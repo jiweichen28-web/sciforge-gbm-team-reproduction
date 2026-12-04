@@ -1,0 +1,54 @@
+overlap	rule	minimum	scope	excluded_patient	remaining_n	ratio_delta	abundance_delta
+0.75	author_overlap	5	all_sections	AT10	3	0.4509902295	42.19875972
+0.75	author_overlap	5	all_sections	AT15	3	0.4296874119	43.02728097
+0.75	author_overlap	5	all_sections	AT3	3	0.2688393199	14.07067451
+0.75	author_overlap	5	all_sections	AT4	3	0.2903098752	31.82971002
+0.75	exclusive	5	all_sections	AT15	2	0.5833812577	54.68276389
+0.75	exclusive	5	all_sections	AT3	2	0.3426684969	11.02107411
+0.75	exclusive	5	all_sections	AT4	2	0.3957117417	45.87948263
+0.9	author_overlap	5	all_sections	AT10	2	0.3760184557	21.22024976
+0.9	author_overlap	5	all_sections	AT15	2	0.3344961308	21.98162514
+0.9	author_overlap	5	all_sections	AT4	2	0.125306548	2.979806048
+0.9	exclusive	5	all_sections	AT15	1	0.4820415451	22.49735467
+0.9	exclusive	5	all_sections	AT4	1	0.1741000363	2.351498354
+0.75	author_overlap	5	paired_sections	AT10	3	0.494059072	48.2901335
+0.75	author_overlap	5	paired_sections	AT15	3	0.4799265126	49.32077632
+0.75	author_overlap	5	paired_sections	AT3	3	0.2458504887	14.28202948
+0.75	author_overlap	5	paired_sections	AT4	3	0.3438856137	37.22224808
+0.75	exclusive	5	paired_sections	AT15	1	0.8261702209	106.2690989
+0.75	exclusive	5	paired_sections	AT3	1	0.1277741386	1.321023106
+0.9	author_overlap	5	paired_sections	AT10	2	0.1715362482	10.83825277
+0.9	author_overlap	5	paired_sections	AT15	2	0.1395713124	11.86892895
+0.9	author_overlap	5	paired_sections	AT4	2	0.1103538589	2.419832151
+0.9	exclusive	5	paired_sections	AT15	0		
+0.75	author_overlap	10	all_sections	AT10	2	0.3598309059	18.84093873
+0.75	author_overlap	10	all_sections	AT15	2	0.3278766795	20.08372061
+0.75	author_overlap	10	all_sections	AT4	2	0.1188103744	3.287364182
+0.75	exclusive	10	all_sections	AT15	0		
+0.9	author_overlap	10	all_sections	AT10	2	0.3760184557	21.22024976
+0.9	author_overlap	10	all_sections	AT15	2	0.3344961308	21.98162514
+0.9	author_overlap	10	all_sections	AT4	2	0.125306548	2.979806048
+0.9	exclusive	10	all_sections	AT15	0		
+0.75	author_overlap	10	paired_sections	AT10	2	0.3280034976	19.30065079
+0.75	author_overlap	10	paired_sections	AT15	2	0.3068046584	20.84661501
+0.75	author_overlap	10	paired_sections	AT4	2	0.1027433101	2.698822656
+0.75	exclusive	10	paired_sections	AT15	0		
+0.9	author_overlap	10	paired_sections	AT10	2	0.1715362482	10.83825277
+0.9	author_overlap	10	paired_sections	AT15	2	0.1395713124	11.86892895
+0.9	author_overlap	10	paired_sections	AT4	2	0.1103538589	2.419832151
+0.9	exclusive	10	paired_sections	AT15	0		
+0.75	author_overlap	20	all_sections	AT10	2	0.3598309059	18.84093873
+0.75	author_overlap	20	all_sections	AT15	2	0.3278766795	20.08372061
+0.75	author_overlap	20	all_sections	AT4	2	0.1188103744	3.287364182
+0.75	exclusive	20	all_sections	AT15	0		
+0.9	author_overlap	20	all_sections	AT10	2	0.3760184557	21.22024976
+0.9	author_overlap	20	all_sections	AT15	2	0.3344961308	21.98162514
+0.9	author_overlap	20	all_sections	AT4	2	0.125306548	2.979806048
+0.9	exclusive	20	all_sections	AT15	0		
+0.75	author_overlap	20	paired_sections	AT10	2	0.3280034976	19.30065079
+0.75	author_overlap	20	paired_sections	AT15	2	0.3068046584	20.84661501
+0.75	author_overlap	20	paired_sections	AT4	2	0.1027433101	2.698822656
+0.75	exclusive	20	paired_sections	AT15	0		
+0.9	author_overlap	20	paired_sections	AT10	1	0.1423187947	1.389155965
+0.9	author_overlap	20	paired_sections	AT15	1	0.07838892318	3.450508337
+0.9	exclusive	20	paired_sections	AT15	0		

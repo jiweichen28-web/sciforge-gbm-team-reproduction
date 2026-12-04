@@ -1,0 +1,15 @@
+predicted	_merge	cell_status	dictionary_match	n
+0	both	Malignant	True	3041
+0	both	TME	True	7
+1	both	Malignant	True	7374
+1	both	TME	True	31
+2	both	Malignant	True	6598
+2	both	TME	True	10
+3	both	Malignant	True	990
+3	both	TME	True	7
+4	both	Malignant	True	1223
+4	both	TME	True	4
+diploid	both	Malignant	True	417
+diploid	both	TME	True	7089
+	right_only	Malignant	True	30010
+	right_only	TME	True	29182
