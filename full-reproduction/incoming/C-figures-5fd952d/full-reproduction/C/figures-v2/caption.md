@@ -1,0 +1,7 @@
+# T01/T02 | Matched-site latent time and AT15 spatial modules
+
+**Top.** Each point is the gliosis–hypoxia minus developmental median latent time within the same patient, clone and sampling site. The 95,014 published records match 88,495 full nuclear keys. Repeated latent-time values for a nucleus were collapsed by the median before computing the state medians. A positive difference indicates later gliosis–hypoxia latent time. It occurs in 87 of 90 strata, including 28 of 29 high-diversity strata and 59 of 61 other strata. Labels identify each of the three negative strata. The accompanying key table reports their full site identifiers, unique nuclear counts and medians.
+
+High diversity is defined within the frozen public subset. For each patient-specific clone, published rows are counted by their original published state (`cell_class_no_prolif`), retaining repeated published rows for this classification. Shannon entropy is computed as −Σ p ln(p) over nonzero state frequencies. Clones strictly above the median across the 11 clones are flagged as high diversity. A clone equal to the median is assigned to Other.
+
+**Bottom.** Spearman correlations of released regional overlap with 17 released Cell2fate module columns across 4,244 spots in AT15-BRA-4-FO-C2-S27. All 102 region–module correlations are defined. Both panels use published latent times or projections. Independent Cell2fate retraining remains unavailable.
