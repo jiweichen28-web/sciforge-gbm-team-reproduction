@@ -1,0 +1,5 @@
+gene_symbol	structure_abbreviation	patients	equal_mean	positive	negative
+HILPDA	CTpan-reference-histology	8	4.083674360706223	8	0
+BNIP3L	CTpan-reference-histology	8	2.073321610003361	8	0
+VEGFA	CTpan-reference-histology	8	4.258623032149151	8	0
+AKAP12	CTpan-reference-histology	8	3.4496906690381834	8	0
