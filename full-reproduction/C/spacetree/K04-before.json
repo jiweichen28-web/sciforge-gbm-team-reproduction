@@ -1,0 +1,11 @@
+{
+  "outcome": "failed",
+  "reason": "mixed-feature integer check",
+  "log_sha256": "83793b262cf18fca7ba1d5f5913b6a0422a58d0cf82aae227bd1ebf67cf09b64",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/spacetree/run_spacetree.py\", line 142, in <module>\n    data=input_data()\n         ^^^^^^^^^^^^\n  File \"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/spacetree/run_spacetree.py\", line 55, in input_data\n    spots=ad.AnnData(blocks(source[\"X\"],np.arange(len(obs))),obs=obs,var=var)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/spacetree/run_spacetree.py\", line 36, in blocks\n    assert np.isfinite(out.data).all() and np.all(out.data==np.floor(out.data)) and out.min() >= 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError",
+  "source_sha256": "b034b622e1c5533d88d39730c789ab19139d86cb95867f4df6b44cff41d0d6e6",
+  "gene_nonzero": 22433403,
+  "other_nonzero": 437006,
+  "gene_fractional": 0,
+  "other_fractional": 435647
+}
