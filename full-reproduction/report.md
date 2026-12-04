@@ -1,5 +1,7 @@
 # 扩围报告｜组织证据与模型阶段
 
+[共同科学正文 v1（阶段稿）](science-manuscript.md) · [已审图拟排](review/manuscript-layout.md) · [待回执附录](science-manuscript-appendix.md)
+
 ## 逐核状态、配对信号与跨队列验证
 
 患者的主导恶性状态不同，同一患者的取样部位也可呈现不同组成。排除低核数部位后，仍有 8 位患者发生主导粗状态切换。AT13 的表观切换依赖一个仅有 16 个恶性核的部位。[患者组成、部位差异及 AT13 图](A/figures/README.md)
