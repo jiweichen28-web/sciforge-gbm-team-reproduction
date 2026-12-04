@@ -8,6 +8,7 @@ import resource
 import sys
 import time
 from importlib.metadata import version
+from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
 
 import cell2cell
@@ -61,7 +62,30 @@ def wait_for_resources(entries):
         time.sleep(10)
 
 
-def checkpoint(out, obj, config_sha, phase, rank, seed):
+def other_solver():
+    """Load the frozen Other executor, retaining the official default."""
+    selection = ROOT / "tensor-other-executor.json"
+    if not selection.exists():
+        return {}, None
+    frozen = json.loads(selection.read_text())
+    module_path = ROOT / "tensor-diagnostic-v1/coo_cp.py"
+    assert frozen == dict(name="coo-mttkrp", implementation_sha256=sha(module_path),
+                          tensorly=version("tensorly"), numba=version("numba"))
+    spec = spec_from_file_location("tensor_coo", module_path)
+    module = module_from_spec(spec)
+    spec.loader.exec_module(module)
+    entries = None
+
+    def solve(obj, rank, seed):
+        nonlocal entries
+        if entries is None:
+            entries = module.observed(obj.tensor, obj.mask)
+        return module.fit(obj.tensor, obj.mask, rank, seed, ITERATIONS, TOLERANCE, entries)
+
+    return {"executor": frozen}, solve
+
+
+def checkpoint(out, obj, config_sha, phase, rank, seed, solver=None):
     directory = out / "checkpoints" / phase / f"rank-{rank:02d}"
     directory.mkdir(parents=True, exist_ok=True)
     params = dict(phase=phase, config_sha=config_sha, rank=rank, seed=seed)
@@ -77,10 +101,13 @@ def checkpoint(out, obj, config_sha, phase, rank, seed):
             return prior
     wait_for_resources(int(np.prod(obj.tensor.shape)))
     start = time.monotonic()
-    model, errors = _compute_tensor_factorization(
-        tensor=obj.tensor, rank=rank, tf_type="non_negative_cp", init="random",
-        svd="numpy_svd", random_state=seed, mask=obj.mask, n_iter_max=ITERATIONS,
-        tol=TOLERANCE, return_errors=True, verbose=False)
+    if solver is None:
+        model, errors = _compute_tensor_factorization(
+            tensor=obj.tensor, rank=rank, tf_type="non_negative_cp", init="random",
+            svd="numpy_svd", random_state=seed, mask=obj.mask, n_iter_max=ITERATIONS,
+            tol=TOLERANCE, return_errors=True, verbose=False)
+    else:
+        model, errors = solver(obj, rank, seed)
     score = float(_compute_norm_error(obj.tensor, model, obj.mask))
     errors = np.asarray(errors)
     weights, factors = tl.cp_tensor.cp_normalize(model)
@@ -133,6 +160,8 @@ def main():
                   ranks=list(RANKS), search_seeds=list(range(SEARCH)), final_seeds=list(range(FINAL)),
                   iterations=ITERATIONS, tolerance=TOLERANCE, initialization="random", svd="numpy_svd",
                   shape=list(obj.tensor.shape), packages={k:version(k) for k in ["liana","cell2cell","tensorly","numpy"]})
+    executor_config, solver = other_solver() if route == "other" else ({}, None)
+    config.update(executor_config)
     shape = obj.tensor.shape
     assert np.isfinite(obj.tensor).all() and np.max(obj.tensor) > 0
     axes = io.StringIO(newline="")
@@ -167,12 +196,12 @@ def main():
                 scheduler_script_sha=sha(Path(__file__)), nice=os.nice(0),
                 runtime_threadpools=threadpool_info()))
     smoke_rank = 5 if route == "gliosis" else 8
-    quick = checkpoint(out, obj, config_sha, "quick", smoke_rank, 0)
+    quick = checkpoint(out, obj, config_sha, "quick", smoke_rank, 0, solver)
     atomic_json(out / "quick-receipt.json", quick)
     records = []
     for rank in RANKS:
         for seed in range(SEARCH):
-            records.append(checkpoint(out, obj, config_sha, "search", rank, seed))
+            records.append(checkpoint(out, obj, config_sha, "search", rank, seed, solver))
     search = pd.DataFrame(records)
     search.to_csv(out / "search.tsv", sep="\t", index=False)
     means = search.groupby("rank").loss.mean()
@@ -181,7 +210,7 @@ def main():
         raise RuntimeError("Kneedle returned no elbow. Search checkpoints saved; no rank substituted.")
     rank = int(rank)
     atomic_json(out / "rank.json", dict(rank=rank, method="Kneedle convex/decreasing on mean masked errors"))
-    final = [checkpoint(out, obj, config_sha, "final", rank, seed) for seed in range(FINAL)]
+    final = [checkpoint(out, obj, config_sha, "final", rank, seed, solver) for seed in range(FINAL)]
     pd.DataFrame(final).to_csv(out / "final.tsv", sep="\t", index=False)
     best = export(out, final, obj.order_names)
     atomic_json(out / "done.json", dict(config_sha=config_sha, rank=rank, best=best, search=len(records), final=len(final)))

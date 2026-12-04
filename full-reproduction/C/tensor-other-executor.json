@@ -1,0 +1,6 @@
+{
+  "name": "coo-mttkrp",
+  "implementation_sha256": "bc674682d01fd892afd3942f08f3dfd7e1ba5f200855d62f8b1cde9f56f3616e",
+  "tensorly": "0.8.1",
+  "numba": "0.68.1"
+}

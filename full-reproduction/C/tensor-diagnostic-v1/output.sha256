@@ -1,0 +1,10 @@
+91f1b4108dcf7d2d7ff908876c31cb001c07c724eddaa8d87c47ff94efc39183  full-reproduction/C/tensor-diagnostic-v1/README.md
+b9987caa796b17f897f1f655baeb8825acbb1ce5714788e9e1c5f351264a57a9  full-reproduction/C/tensor-diagnostic-v1/bench.py
+097a09d61d49bb0be335b38466b55900fcbee851b00f317c57a0d45bd54e70c7  full-reproduction/C/tensor-diagnostic-v1/comparison.tsv
+bc674682d01fd892afd3942f08f3dfd7e1ba5f200855d62f8b1cde9f56f3616e  full-reproduction/C/tensor-diagnostic-v1/coo_cp.py
+704b6977f87075af8c681510e67a09a206455c4173f7239715e728c08ddab208  full-reproduction/C/tensor-diagnostic-v1/gliosis.jsonl
+3c4da9456aefd78bedca903558d8332c3a7d9ea18f5932bcccb57602e959a61b  full-reproduction/C/tensor-diagnostic-v1/other.jsonl
+9027bf62fc6e791d797d0bdfb1f0bc4eb6add2e67ab1685202c27c3f3e784c66  full-reproduction/C/tensor-diagnostic-v1/small.jsonl
+acb6b459646090787b878001e88cb4eb65fa44f16936e5a3ea7ddd93a9815f61  full-reproduction/C/tensor-diagnostic-v1/sources.sha256
+14acf89e0662239e4c1f367c1b37b7adce6c19cea2300921d77c6281ce16084d  full-reproduction/C/tensor-diagnostic-v1/to-A.md
+58de2860d9a250814f79621051413095ef6fae4e47388181b6b2b3e3e6e256f9  full-reproduction/C/tensor-diagnostic-v1/verify.py
