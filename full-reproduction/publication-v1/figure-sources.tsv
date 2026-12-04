@@ -1,0 +1,24 @@
+id	source_path	source_key	script
+01	full-reproduction/incoming/B-figures-55e97aa/full-reproduction/B/spatial/publisher_pathology_contrasts.tsv	region; threshold; rule; scope; minimum	plot_reviewed.py
+02	full-reproduction/incoming/B-183mm-e8b40cc/full-reproduction/B/site-figures-9e84652/inputs/S08-patient-marker.tsv	patient; gene; contrast_region	plot_reviewed.py
+03	full-reproduction/incoming/B-S11-dd618a4/S11-patient-pairs.tsv	panel; patient; gene	plot_reviewed.py
+04	full-reproduction/A/figures-v2/rna-atac/input.tsv	patient; state; gene	plot_A.py
+05	full-reproduction/incoming/C-L05-final-bd9fabb/full-reproduction/C/L05-formal-v1/author-matches.tsv	axis; recomputed_factor; author_factor	plot_reviewed.py
+05	full-reproduction/incoming/C-L05-final-bd9fabb/full-reproduction/C/L05-formal-v1/axis-{0,1,2,3}-loadings.tsv	key; factor	plot_reviewed.py
+06	full-reproduction/incoming/C-communication-dd248d2/full-reproduction/C/communication-v1/L02_selected_direct_umi.tsv	donor; edge_id; arm	plot_reviewed.py
+07	full-reproduction/incoming/C-figures-5fd952d/full-reproduction/C/figures-v1/gbo_state_input.tsv	specimen; state; ratio; gfp	plot_reviewed.py
+08	full-reproduction/incoming/C-figures-5fd952d/full-reproduction/C/gbo/G05_marker_radial_all.tsv	organoid; specimen; gene; hull_ratio; umi_upper_quantile	plot_reviewed.py
+09	full-reproduction/A/endpoint-extension/fig5d_composition_comparison.tsv	sample_name; state	plot_A.py
+10	full-reproduction/publication-v1/report.md	claim; measurement; scope	plot_A.py
+11	full-reproduction/incoming/B-S06-300-recompare-4ef36fa/validated/auxiliary/hypoxic.tsv	section; state; left; right	plot_reviewed.py
+S01	roles/A/results/site_pairs.tsv	patient; level; site_a; site_b	plot_A.py
+S01	roles/A/results/denominators.tsv	patient; site	plot_A.py
+S02	full-reproduction/incoming/B-183mm-e8b40cc/full-reproduction/B/site-figures-9e84652/inputs/S04-within-patient.tsv	patient; rna_site; other_visium_site	plot_reviewed.py
+S03	full-reproduction/incoming/C-figures-5fd952d/full-reproduction/C/special/K05_roi_correlations.tsv	clone	plot_reviewed.py
+S04	handoff/incoming/C-sealed/tables/clone_composition.tsv	probability_gt; site; selection; clone; level; state	plot_reviewed.py
+S05	full-reproduction/incoming/C-figures-5fd952d/full-reproduction/C/figures-v1/t01_unique_nuclear_site.tsv	patient; Patient_Clone; site_id; state	plot_reviewed.py
+S06	full-reproduction/incoming/B-site-validation-48e2252/S08-L01-spots.tsv.gz	section; spot_id	plot_reviewed.py
+S06	full-reproduction/incoming/B-figures-55e97aa/full-reproduction/B/figures-267db5c-v1/pseudopalisade.tsv	scope; threshold; rule; minimum	plot_reviewed.py
+S07	full-reproduction/A/figures-v2/survival/cases.tsv	cohort; case_key_sha256	plot_A.py
+S07	full-reproduction/A/figures-v2/survival/summary.tsv	cohort	plot_A.py
+S08	full-reproduction/incoming/B-figures-55e97aa/full-reproduction/B/spatial/publisher_pathology_contrasts.tsv	region; threshold; rule; scope; minimum	plot_reviewed.py

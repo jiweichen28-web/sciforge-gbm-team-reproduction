@@ -1,0 +1,3 @@
+scope	target_spots	reference_spots	target_fraction_sum	reference_fraction_sum	B_difference	A_recount_difference	discrepancy_pp
+all_sections	26	21522	5.365092110953138	694.0771875115022	0.17410003634319512	0.17410003634319512	0.0
+same_section	26	33	5.365092110953138	1.8858501489492863	0.14920272236453627	0.14920272236453627	0.0

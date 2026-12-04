@@ -1,0 +1,7 @@
+claim	modality	scope	evidence
+Regional composition	Public nucleus labels	12 patients	Recounted
+Clonal coexistence	Public clone assignments	AT10	Recounted
+Pathology association	Published Visium abundance	Four perinecrotic comparisons	Model output
+Hypoxic marker direction	Xenium transcript counts	Eight patients	Direct counts
+Organoid radial pattern	Organoid transcript counts	16 E25 sections	Direct counts
+Trajectory direction	Published latent time	90 matched strata	Model output
