@@ -1,0 +1,28 @@
+data/cache/a-g03-fit.WgfW2UPa/scvi/model.pt: OK
+data/cache/a-g03-fit.WgfW2UPa/scanvi/model.pt: OK
+INFO     File data/cache/a-g03-fit.WgfW2UPa/scanvi/model.pt already downloaded
+{
+  "cells": 9115,
+  "query_unknown": 7296,
+  "atlas_label_source": "data/cache/public_sources/unpacked/snrna/GBM_space_snRNA.h5ad",
+  "prediction_reload_exact": 9115,
+  "epochs": [
+    3,
+    3
+  ],
+  "agreement": {
+    "GBM-space": {
+      "size": 1819,
+      "sum": 1590
+    },
+    "parse_data": {
+      "size": 1024,
+      "sum": 677
+    },
+    "xenium_GFP_data": {
+      "size": 6272,
+      "sum": 3483
+    }
+  },
+  "query_composition_rows": 112
+}
