@@ -1,0 +1,217 @@
+level	state	family	program	variant	n	positive	median
+patient	AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	12	9	0.5794898557844244
+patient	AC-gliosis-like	S10	Gliosis-hypoxia	full	12	9	0.5619223014774526
+patient	AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	12	0	-0.4411997858620609
+patient	AC-gliosis-like	S10	NPC-OPC-like 1	full	12	0	-0.4669861445343009
+patient	AC-gliosis-like	S10	OPC-like	exclusive	12	0	-0.20906058241224246
+patient	AC-gliosis-like	S10	OPC-like	full	12	0	-0.2252144850942801
+patient	AC-gliosis-like	S5	developmental	exclusive	12	0	-0.3536435105703395
+patient	AC-gliosis-like	S5	developmental	full	12	1	-0.2973113334895716
+patient	AC-gliosis-like	S5	gliosis	exclusive	12	12	0.5265404473358479
+patient	AC-gliosis-like	S5	gliosis	full	12	12	0.4778017488069297
+patient	AC-gliosis-like	S5	hypoxia	exclusive	12	6	-0.016568952572487472
+patient	AC-gliosis-like	S5	hypoxia	full	12	8	0.22251616374170347
+patient	AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	12	5	-0.3500625898497989
+patient	AC-progenitor-like	S10	Gliosis-hypoxia	full	12	5	-0.3582800428042108
+patient	AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	12	5	-0.14757581489582194
+patient	AC-progenitor-like	S10	NPC-OPC-like 1	full	12	4	-0.18260946394630562
+patient	AC-progenitor-like	S10	OPC-like	exclusive	12	0	-0.3136709789536014
+patient	AC-progenitor-like	S10	OPC-like	full	12	0	-0.34190517974013135
+patient	AC-progenitor-like	S5	developmental	exclusive	12	0	-0.5041072261327502
+patient	AC-progenitor-like	S5	developmental	full	12	0	-0.45689103156188926
+patient	AC-progenitor-like	S5	gliosis	exclusive	12	7	0.3571215836690056
+patient	AC-progenitor-like	S5	gliosis	full	12	6	0.16733740742600478
+patient	AC-progenitor-like	S5	hypoxia	exclusive	12	4	-0.311176505997832
+patient	AC-progenitor-like	S5	hypoxia	full	12	6	-0.2143594618616762
+patient	Gliosis-like	S10	Gliosis-hypoxia	exclusive	12	12	1.0707833639909277
+patient	Gliosis-like	S10	Gliosis-hypoxia	full	12	12	1.059087905333418
+patient	Gliosis-like	S10	NPC-OPC-like 1	exclusive	12	0	-0.9543672193390984
+patient	Gliosis-like	S10	NPC-OPC-like 1	full	12	0	-0.9552053501024209
+patient	Gliosis-like	S10	OPC-like	exclusive	12	1	-0.3091000444664036
+patient	Gliosis-like	S10	OPC-like	full	12	1	-0.32461183354153533
+patient	Gliosis-like	S5	developmental	exclusive	12	0	-0.43152154931427655
+patient	Gliosis-like	S5	developmental	full	12	0	-0.4417550033031976
+patient	Gliosis-like	S5	gliosis	exclusive	12	8	0.24195706013999807
+patient	Gliosis-like	S5	gliosis	full	12	10	0.304077302854735
+patient	Gliosis-like	S5	hypoxia	exclusive	12	9	0.14999978513124357
+patient	Gliosis-like	S5	hypoxia	full	12	12	0.3957061209477932
+patient	Hypoxic	S10	Gliosis-hypoxia	exclusive	12	12	0.9377297153587769
+patient	Hypoxic	S10	Gliosis-hypoxia	full	12	12	0.9370813147532973
+patient	Hypoxic	S10	NPC-OPC-like 1	exclusive	12	0	-0.5284784860683782
+patient	Hypoxic	S10	NPC-OPC-like 1	full	12	0	-0.5253313995708269
+patient	Hypoxic	S10	OPC-like	exclusive	12	0	-0.22201987988592542
+patient	Hypoxic	S10	OPC-like	full	12	1	-0.22537254509021865
+patient	Hypoxic	S5	developmental	exclusive	12	1	-0.40253252575415566
+patient	Hypoxic	S5	developmental	full	12	0	-0.40446488456696494
+patient	Hypoxic	S5	gliosis	exclusive	12	4	-0.07600691537887494
+patient	Hypoxic	S5	gliosis	full	12	5	-0.028206631018002692
+patient	Hypoxic	S5	hypoxia	exclusive	12	12	0.9582711263454537
+patient	Hypoxic	S5	hypoxia	full	12	12	0.6366604971751357
+patient	NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	12	0	-0.6014023233534485
+patient	NPC-neuronal-like	S10	Gliosis-hypoxia	full	12	0	-0.5853191424880843
+patient	NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	12	5	-0.21820609962817628
+patient	NPC-neuronal-like	S10	NPC-OPC-like 1	full	12	5	-0.2075417996537805
+patient	NPC-neuronal-like	S10	OPC-like	exclusive	12	7	0.23557307775432768
+patient	NPC-neuronal-like	S10	OPC-like	full	12	7	0.21041598539772388
+patient	NPC-neuronal-like	S5	developmental	exclusive	12	12	0.5948750082492975
+patient	NPC-neuronal-like	S5	developmental	full	12	12	0.5391552088833527
+patient	NPC-neuronal-like	S5	gliosis	exclusive	12	1	-0.6275084078816417
+patient	NPC-neuronal-like	S5	gliosis	full	12	1	-0.5881130330996083
+patient	NPC-neuronal-like	S5	hypoxia	exclusive	12	2	-0.3534521548879219
+patient	NPC-neuronal-like	S5	hypoxia	full	12	2	-0.31114052492114763
+patient	OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	12	0	-1.061878823072034
+patient	OPC-NPC-like	S10	Gliosis-hypoxia	full	12	0	-1.068968425066454
+patient	OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	12	11	0.5310561178082704
+patient	OPC-NPC-like	S10	NPC-OPC-like 1	full	12	11	0.5337467868417356
+patient	OPC-NPC-like	S10	OPC-like	exclusive	12	5	-0.05946279415766553
+patient	OPC-NPC-like	S10	OPC-like	full	12	5	-0.02149527995224343
+patient	OPC-NPC-like	S5	developmental	exclusive	12	5	-0.06448550118461926
+patient	OPC-NPC-like	S5	developmental	full	12	3	-0.10865678291534642
+patient	OPC-NPC-like	S5	gliosis	exclusive	12	0	-1.0102572569956376
+patient	OPC-NPC-like	S5	gliosis	full	12	0	-0.9999250015147196
+patient	OPC-NPC-like	S5	hypoxia	exclusive	12	0	-0.8498734982365155
+patient	OPC-NPC-like	S5	hypoxia	full	12	0	-0.7746942475642731
+patient	OPC-like	S10	Gliosis-hypoxia	exclusive	12	6	-0.04017468184671813
+patient	OPC-like	S10	Gliosis-hypoxia	full	12	6	-0.03216505942485526
+patient	OPC-like	S10	NPC-OPC-like 1	exclusive	12	12	0.27033920549992785
+patient	OPC-like	S10	NPC-OPC-like 1	full	12	12	0.3013888054760139
+patient	OPC-like	S10	OPC-like	exclusive	12	12	0.4108789664291934
+patient	OPC-like	S10	OPC-like	full	12	12	0.42941580626826803
+patient	OPC-like	S5	developmental	exclusive	12	10	0.13414429061684396
+patient	OPC-like	S5	developmental	full	12	10	0.16184727111227737
+patient	OPC-like	S5	gliosis	exclusive	12	4	-0.15216247457945142
+patient	OPC-like	S5	gliosis	full	12	4	-0.1140871761853075
+patient	OPC-like	S5	hypoxia	exclusive	12	6	-0.016050604122318957
+patient	OPC-like	S5	hypoxia	full	12	6	-0.014329842374156243
+patient	OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	11	1	-0.8404807154890745
+patient	OPC-neuronal-like	S10	Gliosis-hypoxia	full	11	1	-0.8368571457077234
+patient	OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	11	4	-0.2636510803169374
+patient	OPC-neuronal-like	S10	NPC-OPC-like 1	full	11	4	-0.3260293321638805
+patient	OPC-neuronal-like	S10	OPC-like	exclusive	11	1	-0.44649954939887593
+patient	OPC-neuronal-like	S10	OPC-like	full	11	1	-0.4773063903504706
+patient	OPC-neuronal-like	S5	developmental	exclusive	11	5	-0.05249234395351676
+patient	OPC-neuronal-like	S5	developmental	full	11	4	-0.1383218800752446
+patient	OPC-neuronal-like	S5	gliosis	exclusive	11	1	-0.8003111101491998
+patient	OPC-neuronal-like	S5	gliosis	full	11	1	-0.7827901188997819
+patient	OPC-neuronal-like	S5	hypoxia	exclusive	11	0	-0.9595781692598933
+patient	OPC-neuronal-like	S5	hypoxia	full	11	0	-0.6536185006836757
+patient	Proliferative	S10	Gliosis-hypoxia	exclusive	12	1	-0.6266038776206946
+patient	Proliferative	S10	Gliosis-hypoxia	full	12	1	-0.6321947326744086
+patient	Proliferative	S10	NPC-OPC-like 1	exclusive	12	1	-0.15348627698935413
+patient	Proliferative	S10	NPC-OPC-like 1	full	12	0	-0.1764339071197869
+patient	Proliferative	S10	OPC-like	exclusive	12	0	-0.36315597082487794
+patient	Proliferative	S10	OPC-like	full	12	0	-0.3770889441050429
+patient	Proliferative	S5	developmental	exclusive	12	0	-0.5277048795048631
+patient	Proliferative	S5	developmental	full	12	0	-0.5230877206596942
+patient	Proliferative	S5	gliosis	exclusive	12	1	-0.46873854954241656
+patient	Proliferative	S5	gliosis	full	12	1	-0.5107996087620259
+patient	Proliferative	S5	hypoxia	exclusive	12	1	-0.5252594083487705
+patient	Proliferative	S5	hypoxia	full	12	1	-0.501917987286024
+site	AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	54	37	0.4420929553783577
+site	AC-gliosis-like	S10	Gliosis-hypoxia	full	54	37	0.42608143434411194
+site	AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	54	1	-0.45093236552556193
+site	AC-gliosis-like	S10	NPC-OPC-like 1	full	54	0	-0.4798274043751456
+site	AC-gliosis-like	S10	OPC-like	exclusive	54	1	-0.32975422987153546
+site	AC-gliosis-like	S10	OPC-like	full	54	0	-0.3521022035089636
+site	AC-gliosis-like	S5	developmental	exclusive	54	1	-0.44756807890475625
+site	AC-gliosis-like	S5	developmental	full	54	2	-0.4111862092200633
+site	AC-gliosis-like	S5	gliosis	exclusive	54	47	0.428180145808732
+site	AC-gliosis-like	S5	gliosis	full	54	44	0.4391390092321592
+site	AC-gliosis-like	S5	hypoxia	exclusive	54	25	-0.06941062290126587
+site	AC-gliosis-like	S5	hypoxia	full	54	34	0.15136390974540737
+site	AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	57	27	-0.07738098160786056
+site	AC-progenitor-like	S10	Gliosis-hypoxia	full	57	27	-0.09652763441332546
+site	AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	57	23	-0.19720894989746984
+site	AC-progenitor-like	S10	NPC-OPC-like 1	full	57	23	-0.2289868966152051
+site	AC-progenitor-like	S10	OPC-like	exclusive	57	3	-0.26505718465861516
+site	AC-progenitor-like	S10	OPC-like	full	57	2	-0.30533197327068873
+site	AC-progenitor-like	S5	developmental	exclusive	57	2	-0.5407522580443072
+site	AC-progenitor-like	S5	developmental	full	57	2	-0.47535799930864675
+site	AC-progenitor-like	S5	gliosis	exclusive	57	43	0.5301892329750166
+site	AC-progenitor-like	S5	gliosis	full	57	39	0.37933437867562736
+site	AC-progenitor-like	S5	hypoxia	exclusive	57	26	-0.10025209548872693
+site	AC-progenitor-like	S5	hypoxia	full	57	28	-0.013519960879071036
+site	Gliosis-like	S10	Gliosis-hypoxia	exclusive	54	50	0.9607390132417133
+site	Gliosis-like	S10	Gliosis-hypoxia	full	54	50	0.9498405253624584
+site	Gliosis-like	S10	NPC-OPC-like 1	exclusive	54	0	-0.9867534124215305
+site	Gliosis-like	S10	NPC-OPC-like 1	full	54	0	-1.0110097509845135
+site	Gliosis-like	S10	OPC-like	exclusive	54	2	-0.4109555939506635
+site	Gliosis-like	S10	OPC-like	full	54	2	-0.42153752707920966
+site	Gliosis-like	S5	developmental	exclusive	54	3	-0.7054769237775667
+site	Gliosis-like	S5	developmental	full	54	2	-0.6781388252008578
+site	Gliosis-like	S5	gliosis	exclusive	54	32	0.0650731075629345
+site	Gliosis-like	S5	gliosis	full	54	36	0.114887438161422
+site	Gliosis-like	S5	hypoxia	exclusive	54	37	0.2693747642411255
+site	Gliosis-like	S5	hypoxia	full	54	40	0.448228941113765
+site	Hypoxic	S10	Gliosis-hypoxia	exclusive	56	53	0.9563144209112828
+site	Hypoxic	S10	Gliosis-hypoxia	full	56	53	0.9457676471058172
+site	Hypoxic	S10	NPC-OPC-like 1	exclusive	56	0	-0.5317540467399378
+site	Hypoxic	S10	NPC-OPC-like 1	full	56	0	-0.5364152398710846
+site	Hypoxic	S10	OPC-like	exclusive	56	7	-0.2201665602149463
+site	Hypoxic	S10	OPC-like	full	56	7	-0.23405315922832637
+site	Hypoxic	S5	developmental	exclusive	56	6	-0.43485811784785455
+site	Hypoxic	S5	developmental	full	56	4	-0.41685145170102
+site	Hypoxic	S5	gliosis	exclusive	56	22	-0.10861156921698711
+site	Hypoxic	S5	gliosis	full	56	29	0.025523707676315066
+site	Hypoxic	S5	hypoxia	exclusive	56	53	0.847083388912218
+site	Hypoxic	S5	hypoxia	full	56	52	0.6043025315939623
+site	NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	57	3	-0.7697156989219844
+site	NPC-neuronal-like	S10	Gliosis-hypoxia	full	57	4	-0.7462537401447462
+site	NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	57	7	-0.5369139095401523
+site	NPC-neuronal-like	S10	NPC-OPC-like 1	full	57	7	-0.5261562421184682
+site	NPC-neuronal-like	S10	OPC-like	exclusive	57	21	-0.11861796214306164
+site	NPC-neuronal-like	S10	OPC-like	full	57	20	-0.146705235891202
+site	NPC-neuronal-like	S5	developmental	exclusive	57	50	0.24499055408829218
+site	NPC-neuronal-like	S5	developmental	full	57	47	0.1991957646678717
+site	NPC-neuronal-like	S5	gliosis	exclusive	57	5	-0.9319245865726673
+site	NPC-neuronal-like	S5	gliosis	full	57	3	-0.8260440145198378
+site	NPC-neuronal-like	S5	hypoxia	exclusive	57	4	-0.8498453958139618
+site	NPC-neuronal-like	S5	hypoxia	full	57	4	-0.572138215847259
+site	OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	54	2	-0.9528521140875887
+site	OPC-NPC-like	S10	Gliosis-hypoxia	full	54	1	-0.9646928354329097
+site	OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	54	45	0.3987210929054059
+site	OPC-NPC-like	S10	NPC-OPC-like 1	full	54	46	0.386066736438605
+site	OPC-NPC-like	S10	OPC-like	exclusive	54	20	-0.09303676386352122
+site	OPC-NPC-like	S10	OPC-like	full	54	23	-0.06696538644470262
+site	OPC-NPC-like	S5	developmental	exclusive	54	6	-0.341227598246034
+site	OPC-NPC-like	S5	developmental	full	54	4	-0.33990519127707897
+site	OPC-NPC-like	S5	gliosis	exclusive	54	2	-1.0723103555991371
+site	OPC-NPC-like	S5	gliosis	full	54	1	-1.03362010372802
+site	OPC-NPC-like	S5	hypoxia	exclusive	54	0	-0.9090587804061301
+site	OPC-NPC-like	S5	hypoxia	full	54	0	-0.7426588524256341
+site	OPC-like	S10	Gliosis-hypoxia	exclusive	56	24	-0.033121951470879596
+site	OPC-like	S10	Gliosis-hypoxia	full	56	26	-0.028210061653957785
+site	OPC-like	S10	NPC-OPC-like 1	exclusive	56	52	0.2995393640986179
+site	OPC-like	S10	NPC-OPC-like 1	full	56	52	0.3187330063970777
+site	OPC-like	S10	OPC-like	exclusive	56	51	0.2488857536707092
+site	OPC-like	S10	OPC-like	full	56	52	0.26548417255267953
+site	OPC-like	S5	developmental	exclusive	56	42	0.10693014924023236
+site	OPC-like	S5	developmental	full	56	41	0.12594566428416165
+site	OPC-like	S5	gliosis	exclusive	56	21	-0.12599657459457747
+site	OPC-like	S5	gliosis	full	56	24	-0.059403429226628335
+site	OPC-like	S5	hypoxia	exclusive	56	27	-0.022211513162273322
+site	OPC-like	S5	hypoxia	full	56	29	0.005712525423438919
+site	OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	50	3	-1.067660900975711
+site	OPC-neuronal-like	S10	Gliosis-hypoxia	full	50	3	-1.0535112367233
+site	OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	50	7	-0.3867795681989339
+site	OPC-neuronal-like	S10	NPC-OPC-like 1	full	50	6	-0.4380389911271758
+site	OPC-neuronal-like	S10	OPC-like	exclusive	50	2	-0.6354602447651296
+site	OPC-neuronal-like	S10	OPC-like	full	50	2	-0.6548837708348862
+site	OPC-neuronal-like	S5	developmental	exclusive	50	7	-0.37521176732302686
+site	OPC-neuronal-like	S5	developmental	full	50	7	-0.39300393002910283
+site	OPC-neuronal-like	S5	gliosis	exclusive	50	2	-1.1195606627389896
+site	OPC-neuronal-like	S5	gliosis	full	50	2	-1.1465787903699056
+site	OPC-neuronal-like	S5	hypoxia	exclusive	50	2	-0.8995943108941375
+site	OPC-neuronal-like	S5	hypoxia	full	50	0	-0.8107122783551126
+site	Proliferative	S10	Gliosis-hypoxia	exclusive	55	13	-0.4539365021110662
+site	Proliferative	S10	Gliosis-hypoxia	full	55	12	-0.4655399395867046
+site	Proliferative	S10	NPC-OPC-like 1	exclusive	55	10	-0.1709502939589571
+site	Proliferative	S10	NPC-OPC-like 1	full	55	9	-0.20576608469082025
+site	Proliferative	S10	OPC-like	exclusive	55	0	-0.38592231670449095
+site	Proliferative	S10	OPC-like	full	55	0	-0.40069026717493417
+site	Proliferative	S5	developmental	exclusive	55	0	-0.5771698045569971
+site	Proliferative	S5	developmental	full	55	0	-0.5697203791254948
+site	Proliferative	S5	gliosis	exclusive	55	13	-0.33413151586231393
+site	Proliferative	S5	gliosis	full	55	13	-0.4330493448046502
+site	Proliferative	S5	hypoxia	exclusive	55	4	-0.30637712230447756
+site	Proliferative	S5	hypoxia	full	55	9	-0.356907923755859

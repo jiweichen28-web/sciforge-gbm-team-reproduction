@@ -1,0 +1,1285 @@
+state	family	program	variant	patient	sites	median
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT10	4	0.6316867761986515
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT11	4	0.6711513382885907
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT12	4	-0.38085219873106624
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT13	3	0.516383595803235
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT14	2	0.22231480562534411
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT15	13	1.1076257527342488
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT3	4	-0.2582980642648469
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT4	4	0.4572204321510491
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT5	4	0.8598574012081759
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT6	4	0.01742108596989267
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT7	4	0.15392863319837313
+AC-gliosis-like	S10	Gliosis-hypoxia	exclusive	AT9	4	0.7749831243203087
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT10	4	0.6089157197206541
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT11	4	0.622251763774352
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT12	4	-0.3934475971083482
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT13	3	0.49700293994403477
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT14	2	0.2016470389102345
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT15	13	1.0852157278318435
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT3	4	-0.2722104935551517
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT4	4	0.43834221416638
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT5	4	0.8253562945722386
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT6	4	0.002060003172618563
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT7	4	0.15104172136449412
+AC-gliosis-like	S10	Gliosis-hypoxia	full	AT9	4	0.7514532083340197
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT10	4	-0.6091689879643583
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT11	4	-0.7046161067936771
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT12	4	-0.2720514149445068
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT13	3	-0.2515086810187017
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT14	2	-0.33903246400776155
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT15	13	-0.39768864182609853
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT3	4	-0.16826731616192725
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT4	4	-0.952790854555259
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT5	4	-0.4932439536381148
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.6936190800249069
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT7	4	-0.6212659980619746
+AC-gliosis-like	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.34665068000003485
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT10	4	-0.6384420635903525
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT11	4	-0.7114195347994356
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT12	4	-0.264374611909189
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT13	3	-0.26343612245456827
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT14	2	-0.3351536976648779
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT15	13	-0.4200489241475389
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT3	4	-0.1712614802349537
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT4	4	-1.0179642356075262
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT5	4	-0.5344234051636936
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT6	4	-0.6881773880566899
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT7	4	-0.6030549820920892
+AC-gliosis-like	S10	NPC-OPC-like 1	full	AT9	4	-0.37459470966790365
+AC-gliosis-like	S10	OPC-like	exclusive	AT10	4	-0.30386696265405333
+AC-gliosis-like	S10	OPC-like	exclusive	AT11	4	-0.3002718047860782
+AC-gliosis-like	S10	OPC-like	exclusive	AT12	4	-0.23654486445348244
+AC-gliosis-like	S10	OPC-like	exclusive	AT13	3	-0.15354270916218038
+AC-gliosis-like	S10	OPC-like	exclusive	AT14	2	-0.19195986776183815
+AC-gliosis-like	S10	OPC-like	exclusive	AT15	13	-0.3243897407117511
+AC-gliosis-like	S10	OPC-like	exclusive	AT3	4	-0.061784660779923506
+AC-gliosis-like	S10	OPC-like	exclusive	AT4	4	-0.5879637132934521
+AC-gliosis-like	S10	OPC-like	exclusive	AT5	4	-0.42416205630744064
+AC-gliosis-like	S10	OPC-like	exclusive	AT6	4	-0.3227007233559587
+AC-gliosis-like	S10	OPC-like	exclusive	AT7	4	-0.13290871849536012
+AC-gliosis-like	S10	OPC-like	exclusive	AT9	4	-0.4681383394757219
+AC-gliosis-like	S10	OPC-like	full	AT10	4	-0.34182318473269446
+AC-gliosis-like	S10	OPC-like	full	AT11	4	-0.3340660564392415
+AC-gliosis-like	S10	OPC-like	full	AT12	4	-0.2520154336250968
+AC-gliosis-like	S10	OPC-like	full	AT13	3	-0.16941832438210147
+AC-gliosis-like	S10	OPC-like	full	AT14	2	-0.20360538410340645
+AC-gliosis-like	S10	OPC-like	full	AT15	13	-0.3502406841838672
+AC-gliosis-like	S10	OPC-like	full	AT3	4	-0.07206366624926641
+AC-gliosis-like	S10	OPC-like	full	AT4	4	-0.6519153048725217
+AC-gliosis-like	S10	OPC-like	full	AT5	4	-0.4553054656063167
+AC-gliosis-like	S10	OPC-like	full	AT6	4	-0.34624676055069314
+AC-gliosis-like	S10	OPC-like	full	AT7	4	-0.15859381325881206
+AC-gliosis-like	S10	OPC-like	full	AT9	4	-0.4727433888788204
+AC-gliosis-like	S5	developmental	exclusive	AT10	4	-0.37205397834989107
+AC-gliosis-like	S5	developmental	exclusive	AT11	4	-0.4427244881485233
+AC-gliosis-like	S5	developmental	exclusive	AT12	4	-0.3622353857001406
+AC-gliosis-like	S5	developmental	exclusive	AT13	3	-0.16507045120305985
+AC-gliosis-like	S5	developmental	exclusive	AT14	2	-0.34750118417742515
+AC-gliosis-like	S5	developmental	exclusive	AT15	13	-0.6023941960549117
+AC-gliosis-like	S5	developmental	exclusive	AT3	4	-0.08012157600058778
+AC-gliosis-like	S5	developmental	exclusive	AT4	4	-0.6055218909474416
+AC-gliosis-like	S5	developmental	exclusive	AT5	4	-0.5271786615623242
+AC-gliosis-like	S5	developmental	exclusive	AT6	4	-0.5643937325771251
+AC-gliosis-like	S5	developmental	exclusive	AT7	4	-0.2345380495462983
+AC-gliosis-like	S5	developmental	exclusive	AT9	4	-0.3981798291247156
+AC-gliosis-like	S5	developmental	full	AT10	4	-0.3190173029608385
+AC-gliosis-like	S5	developmental	full	AT11	4	-0.3792586557296955
+AC-gliosis-like	S5	developmental	full	AT12	4	-0.3269050278386678
+AC-gliosis-like	S5	developmental	full	AT13	3	-0.1604097164072038
+AC-gliosis-like	S5	developmental	full	AT14	2	-0.3129376192695541
+AC-gliosis-like	S5	developmental	full	AT15	13	-0.5612983537915444
+AC-gliosis-like	S5	developmental	full	AT3	4	-0.06659487750257664
+AC-gliosis-like	S5	developmental	full	AT4	4	-0.5730982250855488
+AC-gliosis-like	S5	developmental	full	AT5	4	-0.46965385817213345
+AC-gliosis-like	S5	developmental	full	AT6	4	-0.5029953424856186
+AC-gliosis-like	S5	developmental	full	AT7	4	-0.201926861531748
+AC-gliosis-like	S5	developmental	full	AT9	4	-0.3326439111576198
+AC-gliosis-like	S5	gliosis	exclusive	AT10	4	0.7069290084337418
+AC-gliosis-like	S5	gliosis	exclusive	AT11	4	0.7146877369647933
+AC-gliosis-like	S5	gliosis	exclusive	AT12	4	0.056311754621692245
+AC-gliosis-like	S5	gliosis	exclusive	AT13	3	0.266661314830559
+AC-gliosis-like	S5	gliosis	exclusive	AT14	2	0.44606067358098933
+AC-gliosis-like	S5	gliosis	exclusive	AT15	13	0.6388451340376813
+AC-gliosis-like	S5	gliosis	exclusive	AT3	4	0.08044466563184471
+AC-gliosis-like	S5	gliosis	exclusive	AT4	4	0.47403420591883605
+AC-gliosis-like	S5	gliosis	exclusive	AT5	4	0.8744676588670521
+AC-gliosis-like	S5	gliosis	exclusive	AT6	4	0.1945787799314136
+AC-gliosis-like	S5	gliosis	exclusive	AT7	4	0.23946315243309124
+AC-gliosis-like	S5	gliosis	exclusive	AT9	4	0.7011846352964826
+AC-gliosis-like	S5	gliosis	full	AT10	4	0.7694808037872876
+AC-gliosis-like	S5	gliosis	full	AT11	4	0.6551740267832322
+AC-gliosis-like	S5	gliosis	full	AT12	4	-0.012692026731698558
+AC-gliosis-like	S5	gliosis	full	AT13	3	0.30485040704246114
+AC-gliosis-like	S5	gliosis	full	AT14	2	0.3996527360104638
+AC-gliosis-like	S5	gliosis	full	AT15	13	0.7005426744590766
+AC-gliosis-like	S5	gliosis	full	AT3	4	0.04814280094043211
+AC-gliosis-like	S5	gliosis	full	AT4	4	0.4391390092321592
+AC-gliosis-like	S5	gliosis	full	AT5	4	0.8136138293395418
+AC-gliosis-like	S5	gliosis	full	AT6	4	0.2554284505084148
+AC-gliosis-like	S5	gliosis	full	AT7	4	0.17015324168816948
+AC-gliosis-like	S5	gliosis	full	AT9	4	0.6817980288833261
+AC-gliosis-like	S5	hypoxia	exclusive	AT10	4	-0.06268763243684661
+AC-gliosis-like	S5	hypoxia	exclusive	AT11	4	0.05443906314049385
+AC-gliosis-like	S5	hypoxia	exclusive	AT12	4	-0.7585508207954315
+AC-gliosis-like	S5	hypoxia	exclusive	AT13	3	-0.2920344508399628
+AC-gliosis-like	S5	hypoxia	exclusive	AT14	2	-0.01016197167987154
+AC-gliosis-like	S5	hypoxia	exclusive	AT15	13	0.36967079680553416
+AC-gliosis-like	S5	hypoxia	exclusive	AT3	4	-0.47582316430953564
+AC-gliosis-like	S5	hypoxia	exclusive	AT4	4	0.0729585970498734
+AC-gliosis-like	S5	hypoxia	exclusive	AT5	4	0.03565096009261448
+AC-gliosis-like	S5	hypoxia	exclusive	AT6	4	-0.4980301426251008
+AC-gliosis-like	S5	hypoxia	exclusive	AT7	4	-0.6400198195454456
+AC-gliosis-like	S5	hypoxia	exclusive	AT9	4	0.4193667430288983
+AC-gliosis-like	S5	hypoxia	full	AT10	4	0.29194955379313203
+AC-gliosis-like	S5	hypoxia	full	AT11	4	0.046651154764016045
+AC-gliosis-like	S5	hypoxia	full	AT12	4	-0.4832553582050927
+AC-gliosis-like	S5	hypoxia	full	AT13	3	0.146136531122127
+AC-gliosis-like	S5	hypoxia	full	AT14	2	0.11189060948348684
+AC-gliosis-like	S5	hypoxia	full	AT15	13	0.4472196311428913
+AC-gliosis-like	S5	hypoxia	full	AT3	4	-0.25889327902203085
+AC-gliosis-like	S5	hypoxia	full	AT4	4	0.17370976106960256
+AC-gliosis-like	S5	hypoxia	full	AT5	4	0.358911336061571
+AC-gliosis-like	S5	hypoxia	full	AT6	4	-0.2306807323813982
+AC-gliosis-like	S5	hypoxia	full	AT7	4	-0.3497338448904097
+AC-gliosis-like	S5	hypoxia	full	AT9	4	0.43216589271030736
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT10	4	-0.06019860553258827
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT11	4	0.7445035602990557
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT12	4	-0.5344570368123169
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT13	4	-1.1684022658226392
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT14	2	-0.6612386905712833
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT15	15	0.3925131685852574
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT3	4	-0.6458628205507779
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT4	4	0.058450786239175656
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT5	4	0.36303857986499133
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT6	4	-0.850656878925109
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT7	4	-0.5353080094319334
+AC-progenitor-like	S10	Gliosis-hypoxia	exclusive	AT9	4	0.6010474641517103
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT10	4	-0.0814275084502476
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT11	4	0.6982465019298068
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT12	4	-0.5330598000355566
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT13	4	-1.17729347776489
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT14	2	-0.6674785853588858
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT15	15	0.35481979110658823
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT3	4	-0.6509549790229769
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT4	4	0.03714766590448382
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT5	4	0.33704900963209616
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT6	4	-0.8692252527420663
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT7	4	-0.559199925983934
+AC-progenitor-like	S10	Gliosis-hypoxia	full	AT9	4	0.5680675535159494
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT10	4	-0.49487268140190865
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT11	4	-0.4833608337736006
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT12	4	0.18605937056675503
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT13	4	-0.03076804566092317
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT14	2	0.10142448114423197
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT15	15	0.12832465922178526
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT3	4	0.23116738846979556
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT4	4	-0.5654175095592422
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT5	4	-0.3140258049036442
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.28132213884829427
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT7	4	-0.10373688280947424
+AC-progenitor-like	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.45250248840182516
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT10	4	-0.581131211009847
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT11	4	-0.5202747373486694
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT12	4	0.163608348028911
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT13	4	-0.0424712671128602
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT14	2	0.0633790572446582
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT15	15	0.09552841591010752
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT3	4	0.201540635950181
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT4	4	-0.6424544644598924
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT5	4	-0.3661194250252864
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT6	4	-0.3232693699217981
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT7	4	-0.12596755737466658
+AC-progenitor-like	S10	NPC-OPC-like 1	full	AT9	4	-0.4965060509795154
+AC-progenitor-like	S10	OPC-like	exclusive	AT10	4	-0.2652062616075186
+AC-progenitor-like	S10	OPC-like	exclusive	AT11	4	-0.22597593092164758
+AC-progenitor-like	S10	OPC-like	exclusive	AT12	4	-0.15095473191061126
+AC-progenitor-like	S10	OPC-like	exclusive	AT13	4	-0.15040561243023198
+AC-progenitor-like	S10	OPC-like	exclusive	AT14	2	-0.33206238165372515
+AC-progenitor-like	S10	OPC-like	exclusive	AT15	15	-0.27172052563407245
+AC-progenitor-like	S10	OPC-like	exclusive	AT3	4	-0.036102530538969724
+AC-progenitor-like	S10	OPC-like	exclusive	AT4	4	-0.4937438617798149
+AC-progenitor-like	S10	OPC-like	exclusive	AT5	4	-0.26797989881642903
+AC-progenitor-like	S10	OPC-like	exclusive	AT6	4	-0.43599985637215943
+AC-progenitor-like	S10	OPC-like	exclusive	AT7	4	-0.03948050046874885
+AC-progenitor-like	S10	OPC-like	exclusive	AT9	4	-0.5551204541328985
+AC-progenitor-like	S10	OPC-like	full	AT10	4	-0.3299039749709549
+AC-progenitor-like	S10	OPC-like	full	AT11	4	-0.2822577632898011
+AC-progenitor-like	S10	OPC-like	full	AT12	4	-0.1476100422912925
+AC-progenitor-like	S10	OPC-like	full	AT13	4	-0.1635171222060232
+AC-progenitor-like	S10	OPC-like	full	AT14	2	-0.3337904797415312
+AC-progenitor-like	S10	OPC-like	full	AT15	15	-0.2801878192520153
+AC-progenitor-like	S10	OPC-like	full	AT3	4	-0.045526411810327794
+AC-progenitor-like	S10	OPC-like	full	AT4	4	-0.5475801505336306
+AC-progenitor-like	S10	OPC-like	full	AT5	4	-0.29721497351267057
+AC-progenitor-like	S10	OPC-like	full	AT6	4	-0.463523463394355
+AC-progenitor-like	S10	OPC-like	full	AT7	4	-0.05967933162706607
+AC-progenitor-like	S10	OPC-like	full	AT9	4	-0.5872303576234204
+AC-progenitor-like	S5	developmental	exclusive	AT10	4	-0.46274567290200275
+AC-progenitor-like	S5	developmental	exclusive	AT11	4	-0.4103963929978238
+AC-progenitor-like	S5	developmental	exclusive	AT12	4	-0.3161826293610066
+AC-progenitor-like	S5	developmental	exclusive	AT13	4	-0.42078320987503526
+AC-progenitor-like	S5	developmental	exclusive	AT14	2	-0.5055187351433561
+AC-progenitor-like	S5	developmental	exclusive	AT15	15	-0.9025288262928051
+AC-progenitor-like	S5	developmental	exclusive	AT3	4	-0.10860013000550017
+AC-progenitor-like	S5	developmental	exclusive	AT4	4	-0.4571925442826923
+AC-progenitor-like	S5	developmental	exclusive	AT5	4	-0.3705138661461129
+AC-progenitor-like	S5	developmental	exclusive	AT6	4	-0.7297053955202322
+AC-progenitor-like	S5	developmental	exclusive	AT7	4	-0.08377981345123908
+AC-progenitor-like	S5	developmental	exclusive	AT9	4	-0.615381951509681
+AC-progenitor-like	S5	developmental	full	AT10	4	-0.4440927886676429
+AC-progenitor-like	S5	developmental	full	AT11	4	-0.351343341640332
+AC-progenitor-like	S5	developmental	full	AT12	4	-0.2998346162893075
+AC-progenitor-like	S5	developmental	full	AT13	4	-0.3511233209521045
+AC-progenitor-like	S5	developmental	full	AT14	2	-0.4802291271336552
+AC-progenitor-like	S5	developmental	full	AT15	15	-0.8149652368787947
+AC-progenitor-like	S5	developmental	full	AT3	4	-0.0924886695258802
+AC-progenitor-like	S5	developmental	full	AT4	4	-0.4313024160522858
+AC-progenitor-like	S5	developmental	full	AT5	4	-0.3432088849680295
+AC-progenitor-like	S5	developmental	full	AT6	4	-0.6784006456063074
+AC-progenitor-like	S5	developmental	full	AT7	4	-0.08224395786680905
+AC-progenitor-like	S5	developmental	full	AT9	4	-0.5823953453247595
+AC-progenitor-like	S5	gliosis	exclusive	AT10	4	0.7429332029778537
+AC-progenitor-like	S5	gliosis	exclusive	AT11	4	1.273477536546172
+AC-progenitor-like	S5	gliosis	exclusive	AT12	4	0.033429182511369504
+AC-progenitor-like	S5	gliosis	exclusive	AT13	4	-0.3265626329326756
+AC-progenitor-like	S5	gliosis	exclusive	AT14	2	-0.2747505839903539
+AC-progenitor-like	S5	gliosis	exclusive	AT15	15	0.8029630438795601
+AC-progenitor-like	S5	gliosis	exclusive	AT3	4	-0.15981057745158855
+AC-progenitor-like	S5	gliosis	exclusive	AT4	4	0.4964624170398837
+AC-progenitor-like	S5	gliosis	exclusive	AT5	4	1.0156302181105852
+AC-progenitor-like	S5	gliosis	exclusive	AT6	4	-0.06507647719302989
+AC-progenitor-like	S5	gliosis	exclusive	AT7	4	0.11428174209320296
+AC-progenitor-like	S5	gliosis	exclusive	AT9	4	1.0571598010129604
+AC-progenitor-like	S5	gliosis	full	AT10	4	0.5320639716257856
+AC-progenitor-like	S5	gliosis	full	AT11	4	1.0920622780795175
+AC-progenitor-like	S5	gliosis	full	AT12	4	-0.08835734791127203
+AC-progenitor-like	S5	gliosis	full	AT13	4	-0.5546620855764663
+AC-progenitor-like	S5	gliosis	full	AT14	2	-0.38226779662269905
+AC-progenitor-like	S5	gliosis	full	AT15	15	0.6872057222031072
+AC-progenitor-like	S5	gliosis	full	AT3	4	-0.17172866998715852
+AC-progenitor-like	S5	gliosis	full	AT4	4	0.3800526143887806
+AC-progenitor-like	S5	gliosis	full	AT5	4	0.841600274411342
+AC-progenitor-like	S5	gliosis	full	AT6	4	-0.15729661505727988
+AC-progenitor-like	S5	gliosis	full	AT7	4	0.022731650627618727
+AC-progenitor-like	S5	gliosis	full	AT9	4	0.9152091086112024
+AC-progenitor-like	S5	hypoxia	exclusive	AT10	4	0.22279732852225487
+AC-progenitor-like	S5	hypoxia	exclusive	AT11	4	0.4832339320114827
+AC-progenitor-like	S5	hypoxia	exclusive	AT12	4	-0.4935503094924012
+AC-progenitor-like	S5	hypoxia	exclusive	AT13	4	-0.7421653611955155
+AC-progenitor-like	S5	hypoxia	exclusive	AT14	2	-0.4567828808644583
+AC-progenitor-like	S5	hypoxia	exclusive	AT15	15	-0.044136154629414115
+AC-progenitor-like	S5	hypoxia	exclusive	AT3	4	-0.6426492713722007
+AC-progenitor-like	S5	hypoxia	exclusive	AT4	4	-0.00273991842532606
+AC-progenitor-like	S5	hypoxia	exclusive	AT5	4	0.48973981219638185
+AC-progenitor-like	S5	hypoxia	exclusive	AT6	4	-0.7966805509308856
+AC-progenitor-like	S5	hypoxia	exclusive	AT7	4	-0.3599298359082659
+AC-progenitor-like	S5	hypoxia	exclusive	AT9	4	0.22746284877673362
+AC-progenitor-like	S5	hypoxia	full	AT10	4	0.13060690669051933
+AC-progenitor-like	S5	hypoxia	full	AT11	4	0.5144480831192542
+AC-progenitor-like	S5	hypoxia	full	AT12	4	-0.3923281692864753
+AC-progenitor-like	S5	hypoxia	full	AT13	4	-0.7851908145143844
+AC-progenitor-like	S5	hypoxia	full	AT14	2	-0.4417356492549285
+AC-progenitor-like	S5	hypoxia	full	AT15	15	0.15725633599879796
+AC-progenitor-like	S5	hypoxia	full	AT3	4	-0.39283255261425776
+AC-progenitor-like	S5	hypoxia	full	AT4	4	0.04971628564781261
+AC-progenitor-like	S5	hypoxia	full	AT5	4	0.5415547857524845
+AC-progenitor-like	S5	hypoxia	full	AT6	4	-0.5550548366869457
+AC-progenitor-like	S5	hypoxia	full	AT7	4	-0.25291826716437105
+AC-progenitor-like	S5	hypoxia	full	AT9	4	0.3786913273494503
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT10	4	1.497728127347811
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT11	4	0.8160047431810453
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT12	4	0.5540402562263784
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT13	3	0.2602379160267527
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT14	2	0.4807325166926726
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT15	14	1.7468949944934045
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT3	4	0.6976980255211314
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT4	4	1.0888664359338964
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT5	4	1.3018689165959645
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT6	4	0.7708982321089188
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT7	3	0.8918743796722572
+Gliosis-like	S10	Gliosis-hypoxia	exclusive	AT9	4	1.002388219160045
+Gliosis-like	S10	Gliosis-hypoxia	full	AT10	4	1.4906010749258887
+Gliosis-like	S10	Gliosis-hypoxia	full	AT11	4	0.8311119366539748
+Gliosis-like	S10	Gliosis-hypoxia	full	AT12	4	0.5341962405055907
+Gliosis-like	S10	Gliosis-hypoxia	full	AT13	3	0.20446298637560156
+Gliosis-like	S10	Gliosis-hypoxia	full	AT14	2	0.4617574611691706
+Gliosis-like	S10	Gliosis-hypoxia	full	AT15	14	1.7017596065504383
+Gliosis-like	S10	Gliosis-hypoxia	full	AT3	4	0.6929956453214938
+Gliosis-like	S10	Gliosis-hypoxia	full	AT4	4	1.0798653183963214
+Gliosis-like	S10	Gliosis-hypoxia	full	AT5	4	1.2881836162262952
+Gliosis-like	S10	Gliosis-hypoxia	full	AT6	4	0.7579770022329371
+Gliosis-like	S10	Gliosis-hypoxia	full	AT7	3	0.8989688514549643
+Gliosis-like	S10	Gliosis-hypoxia	full	AT9	4	0.9843410310766203
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT10	4	-1.118871360978607
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT11	4	-1.486208213689594
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT12	4	-0.7679532236633844
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT13	3	-1.668646094522847
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT14	2	-0.785590120909953
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT15	14	-0.7259262579626109
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT3	4	-0.46671778145777965
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT4	4	-1.3272627496542473
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT5	4	-1.209966704198666
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.9618184552508042
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT7	3	-1.0574091663450984
+Gliosis-like	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.9788751119372088
+Gliosis-like	S10	NPC-OPC-like 1	full	AT10	4	-1.121360305670271
+Gliosis-like	S10	NPC-OPC-like 1	full	AT11	4	-1.4955328277715045
+Gliosis-like	S10	NPC-OPC-like 1	full	AT12	4	-0.7186163221422446
+Gliosis-like	S10	NPC-OPC-like 1	full	AT13	3	-1.537382416424478
+Gliosis-like	S10	NPC-OPC-like 1	full	AT14	2	-0.7552607328321537
+Gliosis-like	S10	NPC-OPC-like 1	full	AT15	14	-0.7206605765813343
+Gliosis-like	S10	NPC-OPC-like 1	full	AT3	4	-0.41925823869176426
+Gliosis-like	S10	NPC-OPC-like 1	full	AT4	4	-1.3710901384477305
+Gliosis-like	S10	NPC-OPC-like 1	full	AT5	4	-1.2536790915142295
+Gliosis-like	S10	NPC-OPC-like 1	full	AT6	4	-0.9507411426547165
+Gliosis-like	S10	NPC-OPC-like 1	full	AT7	3	-1.0146491230644599
+Gliosis-like	S10	NPC-OPC-like 1	full	AT9	4	-1.0264182173868361
+Gliosis-like	S10	OPC-like	exclusive	AT10	4	-0.28778590298050033
+Gliosis-like	S10	OPC-like	exclusive	AT11	4	-0.7669483155201093
+Gliosis-like	S10	OPC-like	exclusive	AT12	4	-0.2025667821576309
+Gliosis-like	S10	OPC-like	exclusive	AT13	3	-1.1634608414463472
+Gliosis-like	S10	OPC-like	exclusive	AT14	2	-0.36922333299237886
+Gliosis-like	S10	OPC-like	exclusive	AT15	14	-0.402138715318223
+Gliosis-like	S10	OPC-like	exclusive	AT3	4	-0.014904663909391047
+Gliosis-like	S10	OPC-like	exclusive	AT4	4	-0.6680642345911525
+Gliosis-like	S10	OPC-like	exclusive	AT5	4	-0.5797347157990513
+Gliosis-like	S10	OPC-like	exclusive	AT6	4	-0.29479707556116885
+Gliosis-like	S10	OPC-like	exclusive	AT7	3	-0.15934299902861948
+Gliosis-like	S10	OPC-like	exclusive	AT9	4	-0.7569567448633256
+Gliosis-like	S10	OPC-like	full	AT10	4	-0.3246975890015129
+Gliosis-like	S10	OPC-like	full	AT11	4	-0.8004586157231095
+Gliosis-like	S10	OPC-like	full	AT12	4	-0.20361006172707197
+Gliosis-like	S10	OPC-like	full	AT13	3	-1.1187271584105754
+Gliosis-like	S10	OPC-like	full	AT14	2	-0.37656003533629234
+Gliosis-like	S10	OPC-like	full	AT15	14	-0.4032238373982995
+Gliosis-like	S10	OPC-like	full	AT3	4	-0.011941923709135827
+Gliosis-like	S10	OPC-like	full	AT4	4	-0.730577316775801
+Gliosis-like	S10	OPC-like	full	AT5	4	-0.6339416642163951
+Gliosis-like	S10	OPC-like	full	AT6	4	-0.32574248880729173
+Gliosis-like	S10	OPC-like	full	AT7	3	-0.1874989561399807
+Gliosis-like	S10	OPC-like	full	AT9	4	-0.7936045457523617
+Gliosis-like	S5	developmental	exclusive	AT10	4	-0.42656296948247996
+Gliosis-like	S5	developmental	exclusive	AT11	4	-0.8500671981505126
+Gliosis-like	S5	developmental	exclusive	AT12	4	-0.3628535733116325
+Gliosis-like	S5	developmental	exclusive	AT13	3	-1.0712469518456291
+Gliosis-like	S5	developmental	exclusive	AT14	2	-0.46998305181625977
+Gliosis-like	S5	developmental	exclusive	AT15	14	-0.8639467967295846
+Gliosis-like	S5	developmental	exclusive	AT3	4	-0.08857408598948391
+Gliosis-like	S5	developmental	exclusive	AT4	4	-0.6902443157468521
+Gliosis-like	S5	developmental	exclusive	AT5	4	-0.8201938951022962
+Gliosis-like	S5	developmental	exclusive	AT6	4	-0.6287552293912253
+Gliosis-like	S5	developmental	exclusive	AT7	3	-0.1986934159360989
+Gliosis-like	S5	developmental	exclusive	AT9	4	-0.7778023812463271
+Gliosis-like	S5	developmental	full	AT10	4	-0.449697226857946
+Gliosis-like	S5	developmental	full	AT11	4	-0.9027163106692759
+Gliosis-like	S5	developmental	full	AT12	4	-0.3752981141854106
+Gliosis-like	S5	developmental	full	AT13	3	-1.14770318329169
+Gliosis-like	S5	developmental	full	AT14	2	-0.4572432153704704
+Gliosis-like	S5	developmental	full	AT15	14	-0.8170068054536765
+Gliosis-like	S5	developmental	full	AT3	4	-0.12066056483709375
+Gliosis-like	S5	developmental	full	AT4	4	-0.6880673447865957
+Gliosis-like	S5	developmental	full	AT5	4	-0.8055993557335568
+Gliosis-like	S5	developmental	full	AT6	4	-0.6282029388368235
+Gliosis-like	S5	developmental	full	AT7	3	-0.2726408766588482
+Gliosis-like	S5	developmental	full	AT9	4	-0.7394088493116728
+Gliosis-like	S5	gliosis	exclusive	AT10	4	0.0040820659586411345
+Gliosis-like	S5	gliosis	exclusive	AT11	4	-0.030457591823900065
+Gliosis-like	S5	gliosis	exclusive	AT12	4	-0.2172928270649932
+Gliosis-like	S5	gliosis	exclusive	AT13	3	-0.5877311397767238
+Gliosis-like	S5	gliosis	exclusive	AT14	2	-0.04112635206206905
+Gliosis-like	S5	gliosis	exclusive	AT15	14	0.6477353514151274
+Gliosis-like	S5	gliosis	exclusive	AT3	4	-0.27049244384529203
+Gliosis-like	S5	gliosis	exclusive	AT4	4	0.20761278913891212
+Gliosis-like	S5	gliosis	exclusive	AT5	4	0.4762098622503512
+Gliosis-like	S5	gliosis	exclusive	AT6	4	0.1888649934118778
+Gliosis-like	S5	gliosis	exclusive	AT7	3	-0.1368662316465512
+Gliosis-like	S5	gliosis	exclusive	AT9	4	0.3033348492861101
+Gliosis-like	S5	gliosis	full	AT10	4	0.12308400439176959
+Gliosis-like	S5	gliosis	full	AT11	4	-0.21151735521465342
+Gliosis-like	S5	gliosis	full	AT12	4	-0.05778944313740575
+Gliosis-like	S5	gliosis	full	AT13	3	-0.4848998233727233
+Gliosis-like	S5	gliosis	full	AT14	2	0.0518834493782272
+Gliosis-like	S5	gliosis	full	AT15	14	0.7354605993590309
+Gliosis-like	S5	gliosis	full	AT3	4	-0.199307701926974
+Gliosis-like	S5	gliosis	full	AT4	4	0.2946489814618809
+Gliosis-like	S5	gliosis	full	AT5	4	0.5021191145928225
+Gliosis-like	S5	gliosis	full	AT6	4	0.14090468369569242
+Gliosis-like	S5	gliosis	full	AT7	3	-0.16963432487636076
+Gliosis-like	S5	gliosis	full	AT9	4	0.336179096874742
+Gliosis-like	S5	hypoxia	exclusive	AT10	4	0.6651626983240122
+Gliosis-like	S5	hypoxia	exclusive	AT11	4	-0.4000512831875793
+Gliosis-like	S5	hypoxia	exclusive	AT12	4	-0.2949692683892742
+Gliosis-like	S5	hypoxia	exclusive	AT13	3	-2.4757460506160474
+Gliosis-like	S5	hypoxia	exclusive	AT14	2	0.3379553056104916
+Gliosis-like	S5	hypoxia	exclusive	AT15	14	0.639770160775643
+Gliosis-like	S5	hypoxia	exclusive	AT3	4	0.12170488918915168
+Gliosis-like	S5	hypoxia	exclusive	AT4	4	0.5553543257509812
+Gliosis-like	S5	hypoxia	exclusive	AT5	4	0.3001203121041005
+Gliosis-like	S5	hypoxia	exclusive	AT6	4	-0.2554898943396646
+Gliosis-like	S5	hypoxia	exclusive	AT7	3	0.26715916748542456
+Gliosis-like	S5	hypoxia	exclusive	AT9	4	0.3064795070206665
+Gliosis-like	S5	hypoxia	full	AT10	4	0.6339171534185062
+Gliosis-like	S5	hypoxia	full	AT11	4	-0.14595032519996987
+Gliosis-like	S5	hypoxia	full	AT12	4	0.007598769363021285
+Gliosis-like	S5	hypoxia	full	AT13	3	-1.1058575991682495
+Gliosis-like	S5	hypoxia	full	AT14	2	0.36960867637673234
+Gliosis-like	S5	hypoxia	full	AT15	14	0.7430659096701759
+Gliosis-like	S5	hypoxia	full	AT3	4	0.18439465397565646
+Gliosis-like	S5	hypoxia	full	AT4	4	0.6221381742100287
+Gliosis-like	S5	hypoxia	full	AT5	4	0.630079506678437
+Gliosis-like	S5	hypoxia	full	AT6	4	-0.06674419277188282
+Gliosis-like	S5	hypoxia	full	AT7	3	0.2560014900114984
+Gliosis-like	S5	hypoxia	full	AT9	4	0.43359492002677347
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT10	4	1.0890345346412758
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT11	4	0.39625019715247656
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT12	4	1.055865537381103
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT13	4	1.015351146918313
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT14	2	0.85323746243311
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT15	15	1.33825567204737
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT3	4	1.1591123605789349
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT4	4	0.9363193412185304
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT5	4	0.8555067402204908
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT6	4	1.1612626312711138
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT7	3	0.5718199268761595
+Hypoxic	S10	Gliosis-hypoxia	exclusive	AT9	4	0.610043835221433
+Hypoxic	S10	Gliosis-hypoxia	full	AT10	4	1.1032631478564197
+Hypoxic	S10	Gliosis-hypoxia	full	AT11	4	0.39740029077775807
+Hypoxic	S10	Gliosis-hypoxia	full	AT12	4	1.0502458318050893
+Hypoxic	S10	Gliosis-hypoxia	full	AT13	4	1.0184863533837902
+Hypoxic	S10	Gliosis-hypoxia	full	AT14	2	0.8637768132529626
+Hypoxic	S10	Gliosis-hypoxia	full	AT15	15	1.3181698682784306
+Hypoxic	S10	Gliosis-hypoxia	full	AT3	4	1.1773898236939833
+Hypoxic	S10	Gliosis-hypoxia	full	AT4	4	0.9398555790388436
+Hypoxic	S10	Gliosis-hypoxia	full	AT5	4	0.8457843121239024
+Hypoxic	S10	Gliosis-hypoxia	full	AT6	4	1.1819125866143765
+Hypoxic	S10	Gliosis-hypoxia	full	AT7	3	0.5963125793921629
+Hypoxic	S10	Gliosis-hypoxia	full	AT9	4	0.6045018145990362
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT10	4	-0.5218475379873513
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT11	4	-0.5503261797301056
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT12	4	-0.7677516364702055
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT13	4	-0.8441994298453889
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT14	2	-0.7359543170814475
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT15	15	-0.435718265059311
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT3	4	-0.36732924234985487
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT4	4	-0.787075241182126
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT5	4	-0.5698490475787077
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.9053368298984756
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT7	3	-0.5996488900125856
+Hypoxic	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.45784008062197934
+Hypoxic	S10	NPC-OPC-like 1	full	AT10	4	-0.5306125863731359
+Hypoxic	S10	NPC-OPC-like 1	full	AT11	4	-0.6023333781639875
+Hypoxic	S10	NPC-OPC-like 1	full	AT12	4	-0.7079976883976253
+Hypoxic	S10	NPC-OPC-like 1	full	AT13	4	-0.8828493212801732
+Hypoxic	S10	NPC-OPC-like 1	full	AT14	2	-0.7014079221307901
+Hypoxic	S10	NPC-OPC-like 1	full	AT15	15	-0.46512267925341
+Hypoxic	S10	NPC-OPC-like 1	full	AT3	4	-0.31804873400228906
+Hypoxic	S10	NPC-OPC-like 1	full	AT4	4	-0.8450781451351281
+Hypoxic	S10	NPC-OPC-like 1	full	AT5	4	-0.6071599611097853
+Hypoxic	S10	NPC-OPC-like 1	full	AT6	4	-0.9036254996330004
+Hypoxic	S10	NPC-OPC-like 1	full	AT7	3	-0.5345249346756535
+Hypoxic	S10	NPC-OPC-like 1	full	AT9	4	-0.48683537992220405
+Hypoxic	S10	OPC-like	exclusive	AT10	4	-0.09599745705411578
+Hypoxic	S10	OPC-like	exclusive	AT11	4	-0.20204199037369097
+Hypoxic	S10	OPC-like	exclusive	AT12	4	-0.12908940954004278
+Hypoxic	S10	OPC-like	exclusive	AT13	4	-0.5693254372816124
+Hypoxic	S10	OPC-like	exclusive	AT14	2	-0.26618978905439694
+Hypoxic	S10	OPC-like	exclusive	AT15	15	-0.2414089644364652
+Hypoxic	S10	OPC-like	exclusive	AT3	4	0.03369295063776012
+Hypoxic	S10	OPC-like	exclusive	AT4	4	-0.5594382087444831
+Hypoxic	S10	OPC-like	exclusive	AT5	4	-0.351997178942167
+Hypoxic	S10	OPC-like	exclusive	AT6	4	-0.16578489630123938
+Hypoxic	S10	OPC-like	exclusive	AT7	3	-0.11309425642687643
+Hypoxic	S10	OPC-like	exclusive	AT9	4	-0.5342255032668215
+Hypoxic	S10	OPC-like	full	AT10	4	-0.09783059795715099
+Hypoxic	S10	OPC-like	full	AT11	4	-0.23401441881979346
+Hypoxic	S10	OPC-like	full	AT12	4	-0.12073301303222927
+Hypoxic	S10	OPC-like	full	AT13	4	-0.5062881865254448
+Hypoxic	S10	OPC-like	full	AT14	2	-0.2598887275479489
+Hypoxic	S10	OPC-like	full	AT15	15	-0.26560325806566487
+Hypoxic	S10	OPC-like	full	AT3	4	0.05150605472547909
+Hypoxic	S10	OPC-like	full	AT4	4	-0.5926589445608959
+Hypoxic	S10	OPC-like	full	AT5	4	-0.3847094662682544
+Hypoxic	S10	OPC-like	full	AT6	4	-0.19051652853384904
+Hypoxic	S10	OPC-like	full	AT7	3	-0.09841418158675319
+Hypoxic	S10	OPC-like	full	AT9	4	-0.549990365249851
+Hypoxic	S5	developmental	exclusive	AT10	4	-0.08263705131471588
+Hypoxic	S5	developmental	exclusive	AT11	4	-0.2858047666390062
+Hypoxic	S5	developmental	exclusive	AT12	4	-0.49659485826133576
+Hypoxic	S5	developmental	exclusive	AT13	4	-0.24432985320542788
+Hypoxic	S5	developmental	exclusive	AT14	2	-0.49884894027504956
+Hypoxic	S5	developmental	exclusive	AT15	15	-0.6074626674472574
+Hypoxic	S5	developmental	exclusive	AT3	4	0.027621690885387906
+Hypoxic	S5	developmental	exclusive	AT4	4	-0.5955605069852716
+Hypoxic	S5	developmental	exclusive	AT5	4	-0.3895502541072249
+Hypoxic	S5	developmental	exclusive	AT6	4	-0.5720436219149225
+Hypoxic	S5	developmental	exclusive	AT7	3	0.036528546271056506
+Hypoxic	S5	developmental	exclusive	AT9	4	-0.4141743630548742
+Hypoxic	S5	developmental	full	AT10	4	-0.06710032381541153
+Hypoxic	S5	developmental	full	AT11	4	-0.2917391180397253
+Hypoxic	S5	developmental	full	AT12	4	-0.5297053178437232
+Hypoxic	S5	developmental	full	AT13	4	-0.32418154910862285
+Hypoxic	S5	developmental	full	AT14	2	-0.5068302938350433
+Hypoxic	S5	developmental	full	AT15	15	-0.5456327258935163
+Hypoxic	S5	developmental	full	AT3	4	-0.006138580645679292
+Hypoxic	S5	developmental	full	AT4	4	-0.5700109283186938
+Hypoxic	S5	developmental	full	AT5	4	-0.3647033026144526
+Hypoxic	S5	developmental	full	AT6	4	-0.5651018793882472
+Hypoxic	S5	developmental	full	AT7	3	-0.023859843573695194
+Hypoxic	S5	developmental	full	AT9	4	-0.39494527398697277
+Hypoxic	S5	gliosis	exclusive	AT10	4	0.13501715385846458
+Hypoxic	S5	gliosis	exclusive	AT11	4	-0.23021262145750598
+Hypoxic	S5	gliosis	exclusive	AT12	4	-0.4041624209865393
+Hypoxic	S5	gliosis	exclusive	AT13	4	-0.04321483644383006
+Hypoxic	S5	gliosis	exclusive	AT14	2	-0.41263197027551435
+Hypoxic	S5	gliosis	exclusive	AT15	15	0.23936903966407552
+Hypoxic	S5	gliosis	exclusive	AT3	4	-0.1589096907383647
+Hypoxic	S5	gliosis	exclusive	AT4	4	0.1020576676093723
+Hypoxic	S5	gliosis	exclusive	AT5	4	0.19880840224788376
+Hypoxic	S5	gliosis	exclusive	AT6	4	-0.13022448236501916
+Hypoxic	S5	gliosis	exclusive	AT7	3	-0.23056814234446765
+Hypoxic	S5	gliosis	exclusive	AT9	4	0.04127672470743593
+Hypoxic	S5	gliosis	full	AT10	4	0.2144347904169206
+Hypoxic	S5	gliosis	full	AT11	4	-0.2502058685769606
+Hypoxic	S5	gliosis	full	AT12	4	-0.22092541389408815
+Hypoxic	S5	gliosis	full	AT13	4	0.0658709369261905
+Hypoxic	S5	gliosis	full	AT14	2	-0.3071227944913755
+Hypoxic	S5	gliosis	full	AT15	15	0.4157036014896649
+Hypoxic	S5	gliosis	full	AT3	4	-0.007533939114456434
+Hypoxic	S5	gliosis	full	AT4	4	0.1562048558084932
+Hypoxic	S5	gliosis	full	AT5	4	0.22552606250925367
+Hypoxic	S5	gliosis	full	AT6	4	-0.05469983999695849
+Hypoxic	S5	gliosis	full	AT7	3	-0.15286361286888184
+Hypoxic	S5	gliosis	full	AT9	4	0.0581542141169622
+Hypoxic	S5	hypoxia	exclusive	AT10	4	0.7384791484864273
+Hypoxic	S5	hypoxia	exclusive	AT11	4	0.6775053003210956
+Hypoxic	S5	hypoxia	exclusive	AT12	4	0.9707373935469696
+Hypoxic	S5	hypoxia	exclusive	AT13	4	0.909338385621796
+Hypoxic	S5	hypoxia	exclusive	AT14	2	0.42772014257475854
+Hypoxic	S5	hypoxia	exclusive	AT15	15	1.1175651589611282
+Hypoxic	S5	hypoxia	exclusive	AT3	4	0.9485465463309268
+Hypoxic	S5	hypoxia	exclusive	AT4	4	0.7466370741031327
+Hypoxic	S5	hypoxia	exclusive	AT5	4	0.7758537584799159
+Hypoxic	S5	hypoxia	exclusive	AT6	4	0.7599192531051471
+Hypoxic	S5	hypoxia	exclusive	AT7	3	0.7754599380336344
+Hypoxic	S5	hypoxia	exclusive	AT9	4	0.85283341459449
+Hypoxic	S5	hypoxia	full	AT10	4	0.5928435934338245
+Hypoxic	S5	hypoxia	full	AT11	4	0.29925874887734594
+Hypoxic	S5	hypoxia	full	AT12	4	0.6899876453541474
+Hypoxic	S5	hypoxia	full	AT13	4	0.46829970710044266
+Hypoxic	S5	hypoxia	full	AT14	2	0.40865196718794183
+Hypoxic	S5	hypoxia	full	AT15	15	1.018880251377242
+Hypoxic	S5	hypoxia	full	AT3	4	0.6929586199607951
+Hypoxic	S5	hypoxia	full	AT4	4	0.5519332075723824
+Hypoxic	S5	hypoxia	full	AT5	4	0.5787366447559268
+Hypoxic	S5	hypoxia	full	AT6	4	0.5293508522690669
+Hypoxic	S5	hypoxia	full	AT7	3	0.5170433013814981
+Hypoxic	S5	hypoxia	full	AT9	4	0.526235509016362
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT10	4	-0.8159052050008636
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT11	4	-0.6223616351669194
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT12	4	-1.0653745431116879
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT13	4	-1.6451936029155423
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT14	2	-0.6367656184781101
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT15	15	-1.6913621186124126
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT3	4	-0.12589359563634028
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT4	4	-0.7133800922897907
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT5	4	-0.11347521148903139
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT6	4	-0.9191378729389046
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT7	4	-0.5742059596510634
+NPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT9	4	-0.4848615593009621
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT10	4	-0.8023639020933068
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT11	4	-0.6147582763309293
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT12	4	-1.0160421504362673
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT13	4	-1.6349848812199919
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT14	2	-0.6019993086124784
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT15	15	-1.653281872488509
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT3	4	-0.12017985878982751
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT4	4	-0.6887304932907594
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT5	4	-0.10991566516275908
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT6	4	-0.9224488524668466
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT7	4	-0.5434788757105233
+NPC-neuronal-like	S10	Gliosis-hypoxia	full	AT9	4	-0.4568825304856371
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT10	4	-0.5751336719197457
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT11	4	-0.7793091651672479
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT12	4	-0.1970371546502201
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT13	4	-0.9419929153982138
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT14	2	0.03555618752756384
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT15	15	-0.6299342889458952
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT3	4	0.044605320155867156
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT4	4	-0.37951327228476317
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT5	4	-0.7475496828711705
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.28667121490664127
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT7	4	-0.4916988156130424
+NPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.541919007759244
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT10	4	-0.6289178991175859
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT11	4	-0.7963172261378617
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT12	4	-0.21108994709805962
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT13	4	-0.97415058728665
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT14	2	0.09714828207015547
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT15	15	-0.5790360174046554
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT3	4	0.03127354829332729
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT4	4	-0.32922760213664093
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT5	4	-0.7573062772265047
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT6	4	-0.3025627670026143
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT7	4	-0.5031914067744347
+NPC-neuronal-like	S10	NPC-OPC-like 1	full	AT9	4	-0.5754305430477675
+NPC-neuronal-like	S10	OPC-like	exclusive	AT10	4	-0.20697282556900842
+NPC-neuronal-like	S10	OPC-like	exclusive	AT11	4	-0.17648829860496407
+NPC-neuronal-like	S10	OPC-like	exclusive	AT12	4	-0.05694490175112632
+NPC-neuronal-like	S10	OPC-like	exclusive	AT13	4	-0.9873059920172036
+NPC-neuronal-like	S10	OPC-like	exclusive	AT14	2	0.4908505640751064
+NPC-neuronal-like	S10	OPC-like	exclusive	AT15	15	-0.1681921280416936
+NPC-neuronal-like	S10	OPC-like	exclusive	AT3	4	0.14341294933231352
+NPC-neuronal-like	S10	OPC-like	exclusive	AT4	4	0.2881658443630428
+NPC-neuronal-like	S10	OPC-like	exclusive	AT5	4	-0.21666016250412867
+NPC-neuronal-like	S10	OPC-like	exclusive	AT6	4	-0.1434373878338029
+NPC-neuronal-like	S10	OPC-like	exclusive	AT7	4	-0.19733812959476937
+NPC-neuronal-like	S10	OPC-like	exclusive	AT9	4	-0.2608148726418009
+NPC-neuronal-like	S10	OPC-like	full	AT10	4	-0.2624512279324205
+NPC-neuronal-like	S10	OPC-like	full	AT11	4	-0.23225654691158804
+NPC-neuronal-like	S10	OPC-like	full	AT12	4	-0.06472949930438476
+NPC-neuronal-like	S10	OPC-like	full	AT13	4	-1.0023292555079977
+NPC-neuronal-like	S10	OPC-like	full	AT14	2	0.5041643762922712
+NPC-neuronal-like	S10	OPC-like	full	AT15	15	-0.2114381076408729
+NPC-neuronal-like	S10	OPC-like	full	AT3	4	0.12753147949087573
+NPC-neuronal-like	S10	OPC-like	full	AT4	4	0.27988836315634913
+NPC-neuronal-like	S10	OPC-like	full	AT5	4	-0.27321987890104094
+NPC-neuronal-like	S10	OPC-like	full	AT6	4	-0.18879432161478804
+NPC-neuronal-like	S10	OPC-like	full	AT7	4	-0.21917152278831975
+NPC-neuronal-like	S10	OPC-like	full	AT9	4	-0.2929447113489061
+NPC-neuronal-like	S5	developmental	exclusive	AT10	4	0.16972802621993965
+NPC-neuronal-like	S5	developmental	exclusive	AT11	4	0.2215646396652775
+NPC-neuronal-like	S5	developmental	exclusive	AT12	4	0.15137320341136795
+NPC-neuronal-like	S5	developmental	exclusive	AT13	4	-0.6267715056640956
+NPC-neuronal-like	S5	developmental	exclusive	AT14	2	0.809989577878609
+NPC-neuronal-like	S5	developmental	exclusive	AT15	15	0.1495496225097086
+NPC-neuronal-like	S5	developmental	exclusive	AT3	4	0.4195465890161225
+NPC-neuronal-like	S5	developmental	exclusive	AT4	4	0.5748069378382974
+NPC-neuronal-like	S5	developmental	exclusive	AT5	4	0.35954158534579017
+NPC-neuronal-like	S5	developmental	exclusive	AT6	4	0.4128014262196895
+NPC-neuronal-like	S5	developmental	exclusive	AT7	4	-0.03311965112055759
+NPC-neuronal-like	S5	developmental	exclusive	AT9	4	0.32204754549574455
+NPC-neuronal-like	S5	developmental	full	AT10	4	0.12208137948166375
+NPC-neuronal-like	S5	developmental	full	AT11	4	0.1381648891427547
+NPC-neuronal-like	S5	developmental	full	AT12	4	0.11317867788576352
+NPC-neuronal-like	S5	developmental	full	AT13	4	-0.6976417537434926
+NPC-neuronal-like	S5	developmental	full	AT14	2	0.7054120638187718
+NPC-neuronal-like	S5	developmental	full	AT15	15	0.06481421477708249
+NPC-neuronal-like	S5	developmental	full	AT3	4	0.40207012567200895
+NPC-neuronal-like	S5	developmental	full	AT4	4	0.5055875922583222
+NPC-neuronal-like	S5	developmental	full	AT5	4	0.36766862941587064
+NPC-neuronal-like	S5	developmental	full	AT6	4	0.3938429437925204
+NPC-neuronal-like	S5	developmental	full	AT7	4	-0.04383883213221651
+NPC-neuronal-like	S5	developmental	full	AT9	4	0.28806076249509927
+NPC-neuronal-like	S5	gliosis	exclusive	AT10	4	-0.9344205534875307
+NPC-neuronal-like	S5	gliosis	exclusive	AT11	4	-0.9540598781806682
+NPC-neuronal-like	S5	gliosis	exclusive	AT12	4	-0.9131962245934533
+NPC-neuronal-like	S5	gliosis	exclusive	AT13	4	-1.8319118234074891
+NPC-neuronal-like	S5	gliosis	exclusive	AT14	2	-0.7620994777112238
+NPC-neuronal-like	S5	gliosis	exclusive	AT15	15	-1.5790202280069687
+NPC-neuronal-like	S5	gliosis	exclusive	AT3	4	-0.12300521699025335
+NPC-neuronal-like	S5	gliosis	exclusive	AT4	4	-0.7342207493342403
+NPC-neuronal-like	S5	gliosis	exclusive	AT5	4	-0.14693541835123725
+NPC-neuronal-like	S5	gliosis	exclusive	AT6	4	-1.0150576209969742
+NPC-neuronal-like	S5	gliosis	exclusive	AT7	4	-0.6225585740524542
+NPC-neuronal-like	S5	gliosis	exclusive	AT9	4	-0.5799181150974058
+NPC-neuronal-like	S5	gliosis	full	AT10	4	-0.8333090002771197
+NPC-neuronal-like	S5	gliosis	full	AT11	4	-0.9146345279619675
+NPC-neuronal-like	S5	gliosis	full	AT12	4	-0.8372686475073392
+NPC-neuronal-like	S5	gliosis	full	AT13	4	-1.8009914291478057
+NPC-neuronal-like	S5	gliosis	full	AT14	2	-0.7614983076963502
+NPC-neuronal-like	S5	gliosis	full	AT15	15	-1.638877228272464
+NPC-neuronal-like	S5	gliosis	full	AT3	4	-0.07041195946566647
+NPC-neuronal-like	S5	gliosis	full	AT4	4	-0.7775881341638291
+NPC-neuronal-like	S5	gliosis	full	AT5	4	-0.14737756647691747
+NPC-neuronal-like	S5	gliosis	full	AT6	4	-0.8435932613873931
+NPC-neuronal-like	S5	gliosis	full	AT7	4	-0.4958042569987513
+NPC-neuronal-like	S5	gliosis	full	AT9	4	-0.5755327053836361
+NPC-neuronal-like	S5	hypoxia	exclusive	AT10	4	-0.8885442601538449
+NPC-neuronal-like	S5	hypoxia	exclusive	AT11	4	-0.30908526034298944
+NPC-neuronal-like	S5	hypoxia	exclusive	AT12	4	-0.8916125431342148
+NPC-neuronal-like	S5	hypoxia	exclusive	AT13	4	-1.9976231183800173
+NPC-neuronal-like	S5	hypoxia	exclusive	AT14	2	-0.2696927538181262
+NPC-neuronal-like	S5	hypoxia	exclusive	AT15	15	-1.0367148564696946
+NPC-neuronal-like	S5	hypoxia	exclusive	AT3	4	-0.20383669854543252
+NPC-neuronal-like	S5	hypoxia	exclusive	AT4	4	-0.8621516912781797
+NPC-neuronal-like	S5	hypoxia	exclusive	AT5	4	-0.26744868916899467
+NPC-neuronal-like	S5	hypoxia	exclusive	AT6	4	-0.9610735593303659
+NPC-neuronal-like	S5	hypoxia	exclusive	AT7	4	0.031731520486327325
+NPC-neuronal-like	S5	hypoxia	exclusive	AT9	4	-0.16740031699208613
+NPC-neuronal-like	S5	hypoxia	full	AT10	4	-0.6661687322211876
+NPC-neuronal-like	S5	hypoxia	full	AT11	4	-0.4143612335651885
+NPC-neuronal-like	S5	hypoxia	full	AT12	4	-0.9232643362779505
+NPC-neuronal-like	S5	hypoxia	full	AT13	4	-1.9900407224452648
+NPC-neuronal-like	S5	hypoxia	full	AT14	2	-0.4044065947110844
+NPC-neuronal-like	S5	hypoxia	full	AT15	15	-1.1346890843989006
+NPC-neuronal-like	S5	hypoxia	full	AT3	4	-0.11697198929508934
+NPC-neuronal-like	S5	hypoxia	full	AT4	4	-0.5769440357609064
+NPC-neuronal-like	S5	hypoxia	full	AT5	4	-0.09676452093451737
+NPC-neuronal-like	S5	hypoxia	full	AT6	4	-0.48992366143902455
+NPC-neuronal-like	S5	hypoxia	full	AT7	4	-0.2875196702613554
+NPC-neuronal-like	S5	hypoxia	full	AT9	4	-0.17842968628615785
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT10	4	-1.336833530389948
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT11	4	-0.7711251999017523
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT12	4	-2.297778489934053
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT13	2	-1.3976854661281366
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT14	2	-2.16315374994642
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT15	14	-0.8890340270128647
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT3	4	-1.0022108688826319
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT4	4	-0.9055680899744163
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT5	4	-0.44231275969629147
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT6	4	-1.1374401165813006
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT7	4	-1.7328654958972423
+OPC-NPC-like	S10	Gliosis-hypoxia	exclusive	AT9	4	-0.7021896059973612
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT10	4	-1.323553640958398
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT11	4	-0.7495318105605102
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT12	4	-2.2640891654444597
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT13	2	-1.4112476757161798
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT14	2	-2.1547725089832626
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT15	14	-0.9023105643239598
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT3	4	-1.0012866624450791
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT4	4	-0.890702286612003
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT5	4	-0.44611196526038366
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT6	4	-1.1454520245019626
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT7	4	-1.7201469963600524
+OPC-NPC-like	S10	Gliosis-hypoxia	full	AT9	4	-0.6902086475495902
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT10	4	0.37919489493942704
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT11	4	0.32544310194347625
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT12	4	-0.2979423406145987
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT13	2	0.2660451695417785
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT14	2	-0.10351423166211404
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT15	14	0.8513374019487008
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT3	4	0.6280888364070525
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT4	4	0.42380791041892163
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT5	4	0.04440178213745183
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT6	4	0.40514858346685223
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT7	4	0.8422204066410999
+OPC-NPC-like	S10	NPC-OPC-like 1	exclusive	AT9	4	0.08242709694323702
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT10	4	0.4080199912457694
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT11	4	0.34345104984037844
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT12	4	-0.2559450915075254
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT13	2	0.26378712392910564
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT14	2	-0.1696139366198357
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT15	14	0.8772558314554166
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT3	4	0.6220990997875737
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT4	4	0.4518071346435071
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT5	4	0.03364653579480015
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT6	4	0.4207177703718674
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT7	4	0.8615098989096228
+OPC-NPC-like	S10	NPC-OPC-like 1	full	AT9	4	0.09427583517477611
+OPC-NPC-like	S10	OPC-like	exclusive	AT10	4	-0.16105244441206334
+OPC-NPC-like	S10	OPC-like	exclusive	AT11	4	0.014397398475735734
+OPC-NPC-like	S10	OPC-like	exclusive	AT12	4	-1.0457253568767628
+OPC-NPC-like	S10	OPC-like	exclusive	AT13	2	-0.40181263523988164
+OPC-NPC-like	S10	OPC-like	exclusive	AT14	2	-0.839251397144835
+OPC-NPC-like	S10	OPC-like	exclusive	AT15	14	0.03435102200918272
+OPC-NPC-like	S10	OPC-like	exclusive	AT3	4	-0.046471560266996725
+OPC-NPC-like	S10	OPC-like	exclusive	AT4	4	0.061277178448615466
+OPC-NPC-like	S10	OPC-like	exclusive	AT5	4	-0.3512854323172545
+OPC-NPC-like	S10	OPC-like	exclusive	AT6	4	-0.13293336488921126
+OPC-NPC-like	S10	OPC-like	exclusive	AT7	4	-0.057533381572512754
+OPC-NPC-like	S10	OPC-like	exclusive	AT9	4	-0.10484574169413796
+OPC-NPC-like	S10	OPC-like	full	AT10	4	-0.1104892191282032
+OPC-NPC-like	S10	OPC-like	full	AT11	4	0.05264120379012871
+OPC-NPC-like	S10	OPC-like	full	AT12	4	-0.9961437669950265
+OPC-NPC-like	S10	OPC-like	full	AT13	2	-0.373208819226305
+OPC-NPC-like	S10	OPC-like	full	AT14	2	-0.8429885984640072
+OPC-NPC-like	S10	OPC-like	full	AT15	14	0.10223969158958046
+OPC-NPC-like	S10	OPC-like	full	AT3	4	-0.024604779657704245
+OPC-NPC-like	S10	OPC-like	full	AT4	4	0.09174426698144944
+OPC-NPC-like	S10	OPC-like	full	AT5	4	-0.33478627740469946
+OPC-NPC-like	S10	OPC-like	full	AT6	4	-0.12678084216778984
+OPC-NPC-like	S10	OPC-like	full	AT7	4	0.007564130349233533
+OPC-NPC-like	S10	OPC-like	full	AT9	4	-0.07900489209625139
+OPC-NPC-like	S5	developmental	exclusive	AT10	4	-0.4812447817772767
+OPC-NPC-like	S5	developmental	exclusive	AT11	4	-0.22856662807515393
+OPC-NPC-like	S5	developmental	exclusive	AT12	4	-0.9875659915273433
+OPC-NPC-like	S5	developmental	exclusive	AT13	2	-0.2984502929976036
+OPC-NPC-like	S5	developmental	exclusive	AT14	2	-0.7630069889953556
+OPC-NPC-like	S5	developmental	exclusive	AT15	14	-0.3721204639306881
+OPC-NPC-like	S5	developmental	exclusive	AT3	4	-0.11086355803772951
+OPC-NPC-like	S5	developmental	exclusive	AT4	4	-0.03092542294825895
+OPC-NPC-like	S5	developmental	exclusive	AT5	4	-0.40162388306992214
+OPC-NPC-like	S5	developmental	exclusive	AT6	4	-0.020175200846124453
+OPC-NPC-like	S5	developmental	exclusive	AT7	4	-0.08836269734072899
+OPC-NPC-like	S5	developmental	exclusive	AT9	4	-0.295333633967801
+OPC-NPC-like	S5	developmental	full	AT10	4	-0.5044230676502393
+OPC-NPC-like	S5	developmental	full	AT11	4	-0.28262561111597106
+OPC-NPC-like	S5	developmental	full	AT12	4	-1.0238918194410076
+OPC-NPC-like	S5	developmental	full	AT13	2	-0.2984067660906702
+OPC-NPC-like	S5	developmental	full	AT14	2	-0.8272030243275699
+OPC-NPC-like	S5	developmental	full	AT15	14	-0.3613885293638006
+OPC-NPC-like	S5	developmental	full	AT3	4	-0.09888947129101
+OPC-NPC-like	S5	developmental	full	AT4	4	-0.056048512603604994
+OPC-NPC-like	S5	developmental	full	AT5	4	-0.4348164942275874
+OPC-NPC-like	S5	developmental	full	AT6	4	-0.046103328622620676
+OPC-NPC-like	S5	developmental	full	AT7	4	-0.12963764319297932
+OPC-NPC-like	S5	developmental	full	AT9	4	-0.31543083206444766
+OPC-NPC-like	S5	gliosis	exclusive	AT10	4	-1.4894874684415274
+OPC-NPC-like	S5	gliosis	exclusive	AT11	4	-1.2141027243831484
+OPC-NPC-like	S5	gliosis	exclusive	AT12	4	-2.263662397605403
+OPC-NPC-like	S5	gliosis	exclusive	AT13	2	-1.1276776329634655
+OPC-NPC-like	S5	gliosis	exclusive	AT14	2	-2.4061336018208768
+OPC-NPC-like	S5	gliosis	exclusive	AT15	14	-0.6746117112099497
+OPC-NPC-like	S5	gliosis	exclusive	AT3	4	-0.7795419044495095
+OPC-NPC-like	S5	gliosis	exclusive	AT4	4	-0.7979874916354273
+OPC-NPC-like	S5	gliosis	exclusive	AT5	4	-0.40389195186743754
+OPC-NPC-like	S5	gliosis	exclusive	AT6	4	-1.0096822011152047
+OPC-NPC-like	S5	gliosis	exclusive	AT7	4	-1.3443903097685423
+OPC-NPC-like	S5	gliosis	exclusive	AT9	4	-0.842196613186045
+OPC-NPC-like	S5	gliosis	full	AT10	4	-1.4088695616147258
+OPC-NPC-like	S5	gliosis	full	AT11	4	-1.1686552712179252
+OPC-NPC-like	S5	gliosis	full	AT12	4	-2.27240312012412
+OPC-NPC-like	S5	gliosis	full	AT13	2	-1.1554413719992627
+OPC-NPC-like	S5	gliosis	full	AT14	2	-2.2409857978488894
+OPC-NPC-like	S5	gliosis	full	AT15	14	-0.6830682321677823
+OPC-NPC-like	S5	gliosis	full	AT3	4	-0.715985233835533
+OPC-NPC-like	S5	gliosis	full	AT4	4	-0.8165802611232855
+OPC-NPC-like	S5	gliosis	full	AT5	4	-0.45052636879106434
+OPC-NPC-like	S5	gliosis	full	AT6	4	-0.9345966331751427
+OPC-NPC-like	S5	gliosis	full	AT7	4	-1.4007350599625172
+OPC-NPC-like	S5	gliosis	full	AT9	4	-0.853783939949667
+OPC-NPC-like	S5	hypoxia	exclusive	AT10	4	-1.0722763115330451
+OPC-NPC-like	S5	hypoxia	exclusive	AT11	4	-0.4799810442678889
+OPC-NPC-like	S5	hypoxia	exclusive	AT12	4	-1.9133216788369074
+OPC-NPC-like	S5	hypoxia	exclusive	AT13	2	-1.2734297745893894
+OPC-NPC-like	S5	hypoxia	exclusive	AT14	2	-2.288334176394039
+OPC-NPC-like	S5	hypoxia	exclusive	AT15	14	-0.7405133897626015
+OPC-NPC-like	S5	hypoxia	exclusive	AT3	4	-0.8942271081468531
+OPC-NPC-like	S5	hypoxia	exclusive	AT4	4	-0.8528372950428218
+OPC-NPC-like	S5	hypoxia	exclusive	AT5	4	-0.6310580170361411
+OPC-NPC-like	S5	hypoxia	exclusive	AT6	4	-1.1372890833487952
+OPC-NPC-like	S5	hypoxia	exclusive	AT7	4	-1.030332129242829
+OPC-NPC-like	S5	hypoxia	exclusive	AT9	4	-0.7748367665048999
+OPC-NPC-like	S5	hypoxia	full	AT10	4	-0.9233946699678341
+OPC-NPC-like	S5	hypoxia	full	AT11	4	-0.49829805910722835
+OPC-NPC-like	S5	hypoxia	full	AT12	4	-2.029107202615895
+OPC-NPC-like	S5	hypoxia	full	AT13	2	-1.2649739424837718
+OPC-NPC-like	S5	hypoxia	full	AT14	2	-1.8408335908133777
+OPC-NPC-like	S5	hypoxia	full	AT15	14	-0.6737243811328035
+OPC-NPC-like	S5	hypoxia	full	AT3	4	-0.6708438519401421
+OPC-NPC-like	S5	hypoxia	full	AT4	4	-0.7576166156840922
+OPC-NPC-like	S5	hypoxia	full	AT5	4	-0.4318374645330636
+OPC-NPC-like	S5	hypoxia	full	AT6	4	-0.8172837282323986
+OPC-NPC-like	S5	hypoxia	full	AT7	4	-1.0150949211374578
+OPC-NPC-like	S5	hypoxia	full	AT9	4	-0.6721336918054188
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT10	4	-0.26149275193832744
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT11	4	0.2814295107402758
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT12	4	0.2352816664038413
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT13	3	0.2917340150467398
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT14	2	0.013023766269682602
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT15	15	0.21390114932788906
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT3	4	-0.007390215608331863
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT4	4	-0.9330521035861574
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT5	4	-0.7199005579161443
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT6	4	-0.40136480448101874
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT7	4	-0.482037120018842
+OPC-like	S10	Gliosis-hypoxia	exclusive	AT9	4	-0.31785447378243625
+OPC-like	S10	Gliosis-hypoxia	full	AT10	4	-0.2559662485646792
+OPC-like	S10	Gliosis-hypoxia	full	AT11	4	0.28158079960293336
+OPC-like	S10	Gliosis-hypoxia	full	AT12	4	0.2445829173310432
+OPC-like	S10	Gliosis-hypoxia	full	AT13	3	0.30474331202138316
+OPC-like	S10	Gliosis-hypoxia	full	AT14	2	0.025615623276577848
+OPC-like	S10	Gliosis-hypoxia	full	AT15	15	0.18528053935947808
+OPC-like	S10	Gliosis-hypoxia	full	AT3	4	-0.006237370966462041
+OPC-like	S10	Gliosis-hypoxia	full	AT4	4	-0.9236341540603399
+OPC-like	S10	Gliosis-hypoxia	full	AT5	4	-0.6994891858101351
+OPC-like	S10	Gliosis-hypoxia	full	AT6	4	-0.3985517973318542
+OPC-like	S10	Gliosis-hypoxia	full	AT7	4	-0.47928976535095935
+OPC-like	S10	Gliosis-hypoxia	full	AT9	4	-0.3007546695747094
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT10	4	0.3204529690925364
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT11	4	0.110611707863701
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT12	4	0.19426535682263135
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT13	3	0.13501883363034972
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT14	2	0.04194136081993438
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT15	15	0.5015249611777053
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT3	4	0.19734152068780397
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT4	4	0.5487671136969858
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT5	4	0.30040500493394706
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT6	4	0.7760920659392829
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT7	4	0.38764539115622965
+OPC-like	S10	NPC-OPC-like 1	exclusive	AT9	4	0.312868875939027
+OPC-like	S10	NPC-OPC-like 1	full	AT10	4	0.37226942203691893
+OPC-like	S10	NPC-OPC-like 1	full	AT11	4	0.10578523164780895
+OPC-like	S10	NPC-OPC-like 1	full	AT12	4	0.19947662796676924
+OPC-like	S10	NPC-OPC-like 1	full	AT13	3	0.16592094021742154
+OPC-like	S10	NPC-OPC-like 1	full	AT14	2	0.05950475066495531
+OPC-like	S10	NPC-OPC-like 1	full	AT15	15	0.5012376607578659
+OPC-like	S10	NPC-OPC-like 1	full	AT3	4	0.2051549012391103
+OPC-like	S10	NPC-OPC-like 1	full	AT4	4	0.6111452506889439
+OPC-like	S10	NPC-OPC-like 1	full	AT5	4	0.3367497982753327
+OPC-like	S10	NPC-OPC-like 1	full	AT6	4	0.8374124540746795
+OPC-like	S10	NPC-OPC-like 1	full	AT7	4	0.39028259635659834
+OPC-like	S10	NPC-OPC-like 1	full	AT9	4	0.34113098870901926
+OPC-like	S10	OPC-like	exclusive	AT10	4	0.39093991193542044
+OPC-like	S10	OPC-like	exclusive	AT11	4	0.268574768565935
+OPC-like	S10	OPC-like	exclusive	AT12	4	0.16469257921227287
+OPC-like	S10	OPC-like	exclusive	AT13	3	0.25049315673922257
+OPC-like	S10	OPC-like	exclusive	AT14	2	0.09985377055978994
+OPC-like	S10	OPC-like	exclusive	AT15	15	0.28077581747218394
+OPC-like	S10	OPC-like	exclusive	AT3	4	0.13586608526093635
+OPC-like	S10	OPC-like	exclusive	AT4	4	0.3904503996763995
+OPC-like	S10	OPC-like	exclusive	AT5	4	0.36268152452739066
+OPC-like	S10	OPC-like	exclusive	AT6	4	0.6370461052686556
+OPC-like	S10	OPC-like	exclusive	AT7	4	0.08703545152075187
+OPC-like	S10	OPC-like	exclusive	AT9	4	0.6480524289874776
+OPC-like	S10	OPC-like	full	AT10	4	0.41711658317023437
+OPC-like	S10	OPC-like	full	AT11	4	0.25336213818046005
+OPC-like	S10	OPC-like	full	AT12	4	0.17371285287065508
+OPC-like	S10	OPC-like	full	AT13	3	0.26889945408705795
+OPC-like	S10	OPC-like	full	AT14	2	0.11185588739673191
+OPC-like	S10	OPC-like	full	AT15	15	0.31655615921316915
+OPC-like	S10	OPC-like	full	AT3	4	0.13528251044069162
+OPC-like	S10	OPC-like	full	AT4	4	0.43367076006060423
+OPC-like	S10	OPC-like	full	AT5	4	0.3804239879414717
+OPC-like	S10	OPC-like	full	AT6	4	0.683583356809695
+OPC-like	S10	OPC-like	full	AT7	4	0.10904023936639962
+OPC-like	S10	OPC-like	full	AT9	4	0.6525773615544579
+OPC-like	S5	developmental	exclusive	AT10	4	-0.15538329781374194
+OPC-like	S5	developmental	exclusive	AT11	4	0.0574111332719236
+OPC-like	S5	developmental	exclusive	AT12	4	0.28240655600168263
+OPC-like	S5	developmental	exclusive	AT13	3	0.2860944049711067
+OPC-like	S5	developmental	exclusive	AT14	2	0.10420931444385206
+OPC-like	S5	developmental	exclusive	AT15	15	0.03837198802104247
+OPC-like	S5	developmental	exclusive	AT3	4	0.24710608650363342
+OPC-like	S5	developmental	exclusive	AT4	4	0.10505201577888768
+OPC-like	S5	developmental	exclusive	AT5	4	0.04031609419460702
+OPC-like	S5	developmental	exclusive	AT6	4	1.0294452694857703
+OPC-like	S5	developmental	exclusive	AT7	4	0.14421951719305626
+OPC-like	S5	developmental	exclusive	AT9	4	0.018361738343353418
+OPC-like	S5	developmental	full	AT10	4	-0.17666819678097778
+OPC-like	S5	developmental	full	AT11	4	0.10100211064647757
+OPC-like	S5	developmental	full	AT12	4	0.2736015154451288
+OPC-like	S5	developmental	full	AT13	3	0.31773636067139766
+OPC-like	S5	developmental	full	AT14	2	0.11473462737862694
+OPC-like	S5	developmental	full	AT15	15	0.09324325802638445
+OPC-like	S5	developmental	full	AT3	4	0.245184076372313
+OPC-like	S5	developmental	full	AT4	4	0.09058959410258094
+OPC-like	S5	developmental	full	AT5	4	0.004893317349306869
+OPC-like	S5	developmental	full	AT6	4	0.9404570945496313
+OPC-like	S5	developmental	full	AT7	4	0.1397721300391115
+OPC-like	S5	developmental	full	AT9	4	-0.0067839612441447095
+OPC-like	S5	gliosis	exclusive	AT10	4	-0.5919108457369251
+OPC-like	S5	gliosis	exclusive	AT11	4	0.014932246096657442
+OPC-like	S5	gliosis	exclusive	AT12	4	0.025672421935228673
+OPC-like	S5	gliosis	exclusive	AT13	3	0.03997831719978073
+OPC-like	S5	gliosis	exclusive	AT14	2	-0.06932798420440367
+OPC-like	S5	gliosis	exclusive	AT15	15	0.11733120633572236
+OPC-like	S5	gliosis	exclusive	AT3	4	-0.04248043246047528
+OPC-like	S5	gliosis	exclusive	AT4	4	-0.903534653199709
+OPC-like	S5	gliosis	exclusive	AT5	4	-0.7296411152431115
+OPC-like	S5	gliosis	exclusive	AT6	4	-0.4916677016289741
+OPC-like	S5	gliosis	exclusive	AT7	4	-0.37495252976201043
+OPC-like	S5	gliosis	exclusive	AT9	4	-0.3612317600281052
+OPC-like	S5	gliosis	full	AT10	4	-0.5086394992697234
+OPC-like	S5	gliosis	full	AT11	4	0.20351312676326283
+OPC-like	S5	gliosis	full	AT12	4	0.13538677398047438
+OPC-like	S5	gliosis	full	AT13	3	0.18331270044749015
+OPC-like	S5	gliosis	full	AT14	2	0.014380056954852005
+OPC-like	S5	gliosis	full	AT15	15	0.28837088767003083
+OPC-like	S5	gliosis	full	AT3	4	-0.011505960864165221
+OPC-like	S5	gliosis	full	AT4	4	-0.7870996386719156
+OPC-like	S5	gliosis	full	AT5	4	-0.6659019884006827
+OPC-like	S5	gliosis	full	AT6	4	-0.4592441768788307
+OPC-like	S5	gliosis	full	AT7	4	-0.3561085392641883
+OPC-like	S5	gliosis	full	AT9	4	-0.37566131635371725
+OPC-like	S5	hypoxia	exclusive	AT10	4	-0.3604813126521793
+OPC-like	S5	hypoxia	exclusive	AT11	4	0.06359839480886698
+OPC-like	S5	hypoxia	exclusive	AT12	4	0.34269670850305256
+OPC-like	S5	hypoxia	exclusive	AT13	3	0.04273764287241999
+OPC-like	S5	hypoxia	exclusive	AT14	2	0.044190505531119584
+OPC-like	S5	hypoxia	exclusive	AT15	15	0.21790878913590594
+OPC-like	S5	hypoxia	exclusive	AT3	4	-0.013879769251326168
+OPC-like	S5	hypoxia	exclusive	AT4	4	-0.4960553806651764
+OPC-like	S5	hypoxia	exclusive	AT5	4	-0.33070177337581064
+OPC-like	S5	hypoxia	exclusive	AT6	4	-0.19984906289877258
+OPC-like	S5	hypoxia	exclusive	AT7	4	-0.31141761797044065
+OPC-like	S5	hypoxia	exclusive	AT9	4	-0.10704696385663737
+OPC-like	S5	hypoxia	full	AT10	4	-0.3560575339120988
+OPC-like	S5	hypoxia	full	AT11	4	0.05842530858200812
+OPC-like	S5	hypoxia	full	AT12	4	0.27475522889302595
+OPC-like	S5	hypoxia	full	AT13	3	0.04300526267216753
+OPC-like	S5	hypoxia	full	AT14	2	0.04422163493031661
+OPC-like	S5	hypoxia	full	AT15	15	0.18222189739410055
+OPC-like	S5	hypoxia	full	AT3	4	0.026448494770545228
+OPC-like	S5	hypoxia	full	AT4	4	-0.5056915719037383
+OPC-like	S5	hypoxia	full	AT5	4	-0.38642820063207717
+OPC-like	S5	hypoxia	full	AT6	4	-0.1936180106365284
+OPC-like	S5	hypoxia	full	AT7	4	-0.2931118621179154
+OPC-like	S5	hypoxia	full	AT9	4	-0.17143330288663372
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT10	4	-1.0735758761182925
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT11	4	-1.0519971943787745
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT12	3	-1.8150586247472857
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT14	2	-2.280522247856297
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT15	14	-1.0100106612020376
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT3	3	-1.0853744614217864
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT4	4	-0.7684570014149421
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT5	4	0.06227410369951536
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT6	4	-1.026210543725477
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT7	4	-2.452565838580614
+OPC-neuronal-like	S10	Gliosis-hypoxia	exclusive	AT9	4	-0.27890032210799554
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT10	4	-1.0546323630139978
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT11	4	-1.0702783118293082
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT12	3	-1.7767421243256216
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT14	2	-2.2781767013954357
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT15	14	-0.9876873584710646
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT3	3	-1.1271803744925504
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT4	4	-0.7733099623480859
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT5	4	0.04734824633690504
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT6	4	-1.0375170337925532
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT7	4	-2.438479448515709
+OPC-neuronal-like	S10	Gliosis-hypoxia	full	AT9	4	-0.2874447063568215
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT10	4	-0.5136443931159063
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT11	4	-1.402751115563079
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT12	3	0.7534837332651954
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT14	2	-0.7399899315364575
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT15	14	-0.3461912745724056
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT3	3	-0.07407987275780492
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT4	4	-0.2736130159749093
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT5	4	-0.6767131814656633
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.1253223020789591
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT7	4	-1.2068321463789762
+OPC-neuronal-like	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.29412068977687644
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT10	4	-0.5748778247145894
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT11	4	-1.4353329157562913
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT12	3	0.7272078185938522
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT14	2	-0.7785551583750103
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT15	14	-0.3770275468672284
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT3	3	-0.12318951666074929
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT4	4	-0.3408314737630498
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT5	4	-0.7533679869702121
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT6	4	-0.14701976856812093
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT7	4	-1.2457008552147084
+OPC-neuronal-like	S10	NPC-OPC-like 1	full	AT9	4	-0.3601035546736244
+OPC-neuronal-like	S10	OPC-like	exclusive	AT10	4	-0.4578181636529852
+OPC-neuronal-like	S10	OPC-like	exclusive	AT11	4	-0.9552203378052573
+OPC-neuronal-like	S10	OPC-like	exclusive	AT12	3	0.09073055113745232
+OPC-neuronal-like	S10	OPC-like	exclusive	AT14	2	-0.9050055002499391
+OPC-neuronal-like	S10	OPC-like	exclusive	AT15	14	-0.34323960469935244
+OPC-neuronal-like	S10	OPC-like	exclusive	AT3	3	-0.5838487512025647
+OPC-neuronal-like	S10	OPC-like	exclusive	AT4	4	-0.5979664082822402
+OPC-neuronal-like	S10	OPC-like	exclusive	AT5	4	-0.7900012681448108
+OPC-neuronal-like	S10	OPC-like	exclusive	AT6	4	-0.37201436323892323
+OPC-neuronal-like	S10	OPC-like	exclusive	AT7	4	-1.6806627380121955
+OPC-neuronal-like	S10	OPC-like	exclusive	AT9	4	-0.7980393809792399
+OPC-neuronal-like	S10	OPC-like	full	AT10	4	-0.5007697801282185
+OPC-neuronal-like	S10	OPC-like	full	AT11	4	-1.0138075269117455
+OPC-neuronal-like	S10	OPC-like	full	AT12	3	0.11498736035663892
+OPC-neuronal-like	S10	OPC-like	full	AT14	2	-0.9319047103015943
+OPC-neuronal-like	S10	OPC-like	full	AT15	14	-0.37481903787956194
+OPC-neuronal-like	S10	OPC-like	full	AT3	3	-0.595439869094093
+OPC-neuronal-like	S10	OPC-like	full	AT4	4	-0.6248918222761792
+OPC-neuronal-like	S10	OPC-like	full	AT5	4	-0.8169191283749748
+OPC-neuronal-like	S10	OPC-like	full	AT6	4	-0.36142717969595184
+OPC-neuronal-like	S10	OPC-like	full	AT7	4	-1.6829160521701025
+OPC-neuronal-like	S10	OPC-like	full	AT9	4	-0.8035912663721207
+OPC-neuronal-like	S5	developmental	exclusive	AT10	4	-0.041803507881112534
+OPC-neuronal-like	S5	developmental	exclusive	AT11	4	-0.5036361125280673
+OPC-neuronal-like	S5	developmental	exclusive	AT12	3	0.6554857178062203
+OPC-neuronal-like	S5	developmental	exclusive	AT14	2	-0.41136546326209156
+OPC-neuronal-like	S5	developmental	exclusive	AT15	14	-0.34369102374906024
+OPC-neuronal-like	S5	developmental	exclusive	AT3	3	-0.609032290533974
+OPC-neuronal-like	S5	developmental	exclusive	AT4	4	-0.5458255022588805
+OPC-neuronal-like	S5	developmental	exclusive	AT5	4	-0.5083891004707408
+OPC-neuronal-like	S5	developmental	exclusive	AT6	4	-0.009082356339631614
+OPC-neuronal-like	S5	developmental	exclusive	AT7	4	-1.4929946916861394
+OPC-neuronal-like	S5	developmental	exclusive	AT9	4	-0.3202002004336184
+OPC-neuronal-like	S5	developmental	full	AT10	4	-0.032151542646589926
+OPC-neuronal-like	S5	developmental	full	AT11	4	-0.5068450471106889
+OPC-neuronal-like	S5	developmental	full	AT12	3	0.5970436884010955
+OPC-neuronal-like	S5	developmental	full	AT14	2	-0.6407456922030179
+OPC-neuronal-like	S5	developmental	full	AT15	14	-0.39300393002910283
+OPC-neuronal-like	S5	developmental	full	AT3	3	-0.6181007362824162
+OPC-neuronal-like	S5	developmental	full	AT4	4	-0.5080788111014998
+OPC-neuronal-like	S5	developmental	full	AT5	4	-0.44090157851100775
+OPC-neuronal-like	S5	developmental	full	AT6	4	-0.013845445318726002
+OPC-neuronal-like	S5	developmental	full	AT7	4	-1.5542120653228277
+OPC-neuronal-like	S5	developmental	full	AT9	4	-0.2683876380689203
+OPC-neuronal-like	S5	gliosis	exclusive	AT10	4	-1.5386080671287505
+OPC-neuronal-like	S5	gliosis	exclusive	AT11	4	-1.3990242036702716
+OPC-neuronal-like	S5	gliosis	exclusive	AT12	3	-1.845223969178086
+OPC-neuronal-like	S5	gliosis	exclusive	AT14	2	-2.6734060046524526
+OPC-neuronal-like	S5	gliosis	exclusive	AT15	14	-0.9812398614241109
+OPC-neuronal-like	S5	gliosis	exclusive	AT3	3	-0.946877787060064
+OPC-neuronal-like	S5	gliosis	exclusive	AT4	4	-0.9484429932162568
+OPC-neuronal-like	S5	gliosis	exclusive	AT5	4	0.04355573822653103
+OPC-neuronal-like	S5	gliosis	exclusive	AT6	4	-1.1500518180350248
+OPC-neuronal-like	S5	gliosis	exclusive	AT7	4	-2.8140925995281916
+OPC-neuronal-like	S5	gliosis	exclusive	AT9	4	-0.41104333533157855
+OPC-neuronal-like	S5	gliosis	full	AT10	4	-1.4263389193855311
+OPC-neuronal-like	S5	gliosis	full	AT11	4	-1.3326550479892139
+OPC-neuronal-like	S5	gliosis	full	AT12	3	-1.750720756964935
+OPC-neuronal-like	S5	gliosis	full	AT14	2	-2.766657251223591
+OPC-neuronal-like	S5	gliosis	full	AT15	14	-1.063413041344236
+OPC-neuronal-like	S5	gliosis	full	AT3	3	-0.8472451448949387
+OPC-neuronal-like	S5	gliosis	full	AT4	4	-0.9118706224243418
+OPC-neuronal-like	S5	gliosis	full	AT5	4	0.04452473796086376
+OPC-neuronal-like	S5	gliosis	full	AT6	4	-1.057798924087011
+OPC-neuronal-like	S5	gliosis	full	AT7	4	-2.646758483958451
+OPC-neuronal-like	S5	gliosis	full	AT9	4	-0.35485281254612033
+OPC-neuronal-like	S5	hypoxia	exclusive	AT10	4	-0.9890041708795965
+OPC-neuronal-like	S5	hypoxia	exclusive	AT11	4	-0.960665367021811
+OPC-neuronal-like	S5	hypoxia	exclusive	AT12	3	-1.004983955418432
+OPC-neuronal-like	S5	hypoxia	exclusive	AT14	2	-2.6897405125791147
+OPC-neuronal-like	S5	hypoxia	exclusive	AT15	14	-0.8097777699132362
+OPC-neuronal-like	S5	hypoxia	exclusive	AT3	3	-1.3921200104059914
+OPC-neuronal-like	S5	hypoxia	exclusive	AT4	4	-0.5224653032135627
+OPC-neuronal-like	S5	hypoxia	exclusive	AT5	4	-0.30671672365904046
+OPC-neuronal-like	S5	hypoxia	exclusive	AT6	4	-0.9994262035644408
+OPC-neuronal-like	S5	hypoxia	exclusive	AT7	4	-2.2405396342887616
+OPC-neuronal-like	S5	hypoxia	exclusive	AT9	4	-0.5975731471049512
+OPC-neuronal-like	S5	hypoxia	full	AT10	4	-1.0024369813531764
+OPC-neuronal-like	S5	hypoxia	full	AT11	4	-0.8695609877813968
+OPC-neuronal-like	S5	hypoxia	full	AT12	3	-1.0418475214710927
+OPC-neuronal-like	S5	hypoxia	full	AT14	2	-2.355834636041903
+OPC-neuronal-like	S5	hypoxia	full	AT15	14	-0.7524000751447628
+OPC-neuronal-like	S5	hypoxia	full	AT3	3	-1.0812355507693971
+OPC-neuronal-like	S5	hypoxia	full	AT4	4	-0.7162040052679872
+OPC-neuronal-like	S5	hypoxia	full	AT5	4	-0.0801610921425957
+OPC-neuronal-like	S5	hypoxia	full	AT6	4	-0.7586923228276274
+OPC-neuronal-like	S5	hypoxia	full	AT7	4	-2.0771207971573373
+OPC-neuronal-like	S5	hypoxia	full	AT9	4	-0.498430810793727
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT10	4	-0.5966940164169132
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT11	4	-0.387750436298654
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT12	4	-1.0209710814608803
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT13	2	-0.8194847117253437
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT14	2	-0.7404095926104612
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT15	15	0.23389896311996816
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT3	4	-0.6462988637102318
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT4	4	-0.5339020719776748
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT5	4	-0.4552062105474305
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT6	4	-0.842456204786961
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT7	4	-0.7820896408397331
+Proliferative	S10	Gliosis-hypoxia	exclusive	AT9	4	-0.34705330286283353
+Proliferative	S10	Gliosis-hypoxia	full	AT10	4	-0.5999258550242401
+Proliferative	S10	Gliosis-hypoxia	full	AT11	4	-0.39944030638096595
+Proliferative	S10	Gliosis-hypoxia	full	AT12	4	-1.0136683503900634
+Proliferative	S10	Gliosis-hypoxia	full	AT13	2	-0.8185841269636791
+Proliferative	S10	Gliosis-hypoxia	full	AT14	2	-0.739550519442854
+Proliferative	S10	Gliosis-hypoxia	full	AT15	15	0.1960146840936554
+Proliferative	S10	Gliosis-hypoxia	full	AT3	4	-0.6499132467210478
+Proliferative	S10	Gliosis-hypoxia	full	AT4	4	-0.5517756194646504
+Proliferative	S10	Gliosis-hypoxia	full	AT5	4	-0.46339877376008176
+Proliferative	S10	Gliosis-hypoxia	full	AT6	4	-0.8452272016282705
+Proliferative	S10	Gliosis-hypoxia	full	AT7	4	-0.7867345446095326
+Proliferative	S10	Gliosis-hypoxia	full	AT9	4	-0.3709359595845203
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT10	4	-0.17546946591673418
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT11	4	-0.26004918544620415
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT12	4	-0.22522407891599538
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT13	2	-0.15655538507315092
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT14	2	-0.08520683453382705
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT15	15	-0.08151885621175214
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT3	4	-0.15958911328755732
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT4	4	-0.28066879619144647
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT5	4	-0.17030131569314078
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT6	4	-0.2681229017063773
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT7	4	-0.0580896798417605
+Proliferative	S10	NPC-OPC-like 1	exclusive	AT9	4	-0.24583661521374767
+Proliferative	S10	NPC-OPC-like 1	full	AT10	4	-0.19918634555084225
+Proliferative	S10	NPC-OPC-like 1	full	AT11	4	-0.2682455207374521
+Proliferative	S10	NPC-OPC-like 1	full	AT12	4	-0.22982245966295833
+Proliferative	S10	NPC-OPC-like 1	full	AT13	2	-0.18737228532468042
+Proliferative	S10	NPC-OPC-like 1	full	AT14	2	-0.10996451803535456
+Proliferative	S10	NPC-OPC-like 1	full	AT15	15	-0.12852140368210296
+Proliferative	S10	NPC-OPC-like 1	full	AT3	4	-0.16453857096003155
+Proliferative	S10	NPC-OPC-like 1	full	AT4	4	-0.3615191444489496
+Proliferative	S10	NPC-OPC-like 1	full	AT5	4	-0.2104276952559223
+Proliferative	S10	NPC-OPC-like 1	full	AT6	4	-0.30714310507365417
+Proliferative	S10	NPC-OPC-like 1	full	AT7	4	-0.07627523714443729
+Proliferative	S10	NPC-OPC-like 1	full	AT9	4	-0.2771433420542899
+Proliferative	S10	OPC-like	exclusive	AT10	4	-0.39171520538565074
+Proliferative	S10	OPC-like	exclusive	AT11	4	-0.3509651697900471
+Proliferative	S10	OPC-like	exclusive	AT12	4	-0.2434528168453851
+Proliferative	S10	OPC-like	exclusive	AT13	2	-0.3262331208267746
+Proliferative	S10	OPC-like	exclusive	AT14	2	-0.2645903218125125
+Proliferative	S10	OPC-like	exclusive	AT15	15	-0.384034386484156
+Proliferative	S10	OPC-like	exclusive	AT3	4	-0.18151669702703188
+Proliferative	S10	OPC-like	exclusive	AT4	4	-0.552656215219145
+Proliferative	S10	OPC-like	exclusive	AT5	4	-0.6325915637437405
+Proliferative	S10	OPC-like	exclusive	AT6	4	-0.3506814805941767
+Proliferative	S10	OPC-like	exclusive	AT7	4	-0.30571920339296144
+Proliferative	S10	OPC-like	exclusive	AT9	4	-0.7687860397731214
+Proliferative	S10	OPC-like	full	AT10	4	-0.39948622959926916
+Proliferative	S10	OPC-like	full	AT11	4	-0.3524193067405019
+Proliferative	S10	OPC-like	full	AT12	4	-0.25603336091794304
+Proliferative	S10	OPC-like	full	AT13	2	-0.33970654392213384
+Proliferative	S10	OPC-like	full	AT14	2	-0.2732160559670709
+Proliferative	S10	OPC-like	full	AT15	15	-0.3968557112749913
+Proliferative	S10	OPC-like	full	AT3	4	-0.18927320480342247
+Proliferative	S10	OPC-like	full	AT4	4	-0.5918730929276173
+Proliferative	S10	OPC-like	full	AT5	4	-0.6269635561608684
+Proliferative	S10	OPC-like	full	AT6	4	-0.377824988756462
+Proliferative	S10	OPC-like	full	AT7	4	-0.3262179758676158
+Proliferative	S10	OPC-like	full	AT9	4	-0.7557819711095619
+Proliferative	S5	developmental	exclusive	AT10	4	-0.6105357513173024
+Proliferative	S5	developmental	exclusive	AT11	4	-0.5029757061846425
+Proliferative	S5	developmental	exclusive	AT12	4	-0.47128449466102973
+Proliferative	S5	developmental	exclusive	AT13	2	-0.46256916540687776
+Proliferative	S5	developmental	exclusive	AT14	2	-0.4026003056837113
+Proliferative	S5	developmental	exclusive	AT15	15	-0.6734366523265027
+Proliferative	S5	developmental	exclusive	AT3	4	-0.22437803098177866
+Proliferative	S5	developmental	exclusive	AT4	4	-0.6880670737371644
+Proliferative	S5	developmental	exclusive	AT5	4	-0.5722736069201175
+Proliferative	S5	developmental	exclusive	AT6	4	-0.5311414270206622
+Proliferative	S5	developmental	exclusive	AT7	4	-0.37168430929634977
+Proliferative	S5	developmental	exclusive	AT9	4	-0.5916951456234543
+Proliferative	S5	developmental	full	AT10	4	-0.6242826918851445
+Proliferative	S5	developmental	full	AT11	4	-0.5115240181777585
+Proliferative	S5	developmental	full	AT12	4	-0.4711031975492366
+Proliferative	S5	developmental	full	AT13	2	-0.43503552959932823
+Proliferative	S5	developmental	full	AT14	2	-0.4489933458171773
+Proliferative	S5	developmental	full	AT15	15	-0.6392759046687781
+Proliferative	S5	developmental	full	AT3	4	-0.22727696726957403
+Proliferative	S5	developmental	full	AT4	4	-0.6632311475802644
+Proliferative	S5	developmental	full	AT5	4	-0.5924896726689626
+Proliferative	S5	developmental	full	AT6	4	-0.5149288943641552
+Proliferative	S5	developmental	full	AT7	4	-0.38202467156969533
+Proliferative	S5	developmental	full	AT9	4	-0.6002025010978957
+Proliferative	S5	gliosis	exclusive	AT10	4	-0.8187746610233473
+Proliferative	S5	gliosis	exclusive	AT11	4	-0.7459253765424358
+Proliferative	S5	gliosis	exclusive	AT12	4	-0.7720758645958372
+Proliferative	S5	gliosis	exclusive	AT13	2	-0.30005396864717504
+Proliferative	S5	gliosis	exclusive	AT14	2	-0.6431417602522043
+Proliferative	S5	gliosis	exclusive	AT15	15	0.3223029283296719
+Proliferative	S5	gliosis	exclusive	AT3	4	-0.30639872122664435
+Proliferative	S5	gliosis	exclusive	AT4	4	-0.3898020667795554
+Proliferative	S5	gliosis	exclusive	AT5	4	-0.5966099001060858
+Proliferative	S5	gliosis	exclusive	AT6	4	-0.34670155368382716
+Proliferative	S5	gliosis	exclusive	AT7	4	-0.4733349480425353
+Proliferative	S5	gliosis	exclusive	AT9	4	-0.44510910254623903
+Proliferative	S5	gliosis	full	AT10	4	-0.7427950718994609
+Proliferative	S5	gliosis	full	AT11	4	-0.756669025251145
+Proliferative	S5	gliosis	full	AT12	4	-0.814643591784431
+Proliferative	S5	gliosis	full	AT13	2	-0.38696093475390825
+Proliferative	S5	gliosis	full	AT14	2	-0.715123249919337
+Proliferative	S5	gliosis	full	AT15	15	0.3457445438685909
+Proliferative	S5	gliosis	full	AT3	4	-0.3676859025888035
+Proliferative	S5	gliosis	full	AT4	4	-0.4919690310802214
+Proliferative	S5	gliosis	full	AT5	4	-0.6325224015150985
+Proliferative	S5	gliosis	full	AT6	4	-0.41900022501063017
+Proliferative	S5	gliosis	full	AT7	4	-0.575368131685686
+Proliferative	S5	gliosis	full	AT9	4	-0.5179236600299821
+Proliferative	S5	hypoxia	exclusive	AT10	4	-0.36618923299813266
+Proliferative	S5	hypoxia	exclusive	AT11	4	-0.12795468483210137
+Proliferative	S5	hypoxia	exclusive	AT12	4	-0.9081150057114782
+Proliferative	S5	hypoxia	exclusive	AT13	2	-0.6394630660254643
+Proliferative	S5	hypoxia	exclusive	AT14	2	-0.7602010510822304
+Proliferative	S5	hypoxia	exclusive	AT15	15	-0.16421454134646707
+Proliferative	S5	hypoxia	exclusive	AT3	4	-0.5782973220222403
+Proliferative	S5	hypoxia	exclusive	AT4	4	-0.21249844382021976
+Proliferative	S5	hypoxia	exclusive	AT5	4	-0.14427041797801832
+Proliferative	S5	hypoxia	exclusive	AT6	4	-0.8733909421458741
+Proliferative	S5	hypoxia	exclusive	AT7	4	-0.5550142846524817
+Proliferative	S5	hypoxia	exclusive	AT9	4	-0.029011460101881825
+Proliferative	S5	hypoxia	full	AT10	4	-0.35094867704246213
+Proliferative	S5	hypoxia	full	AT11	4	-0.2969239776063872
+Proliferative	S5	hypoxia	full	AT12	4	-0.8319720086262936
+Proliferative	S5	hypoxia	full	AT13	2	-0.6772837604859756
+Proliferative	S5	hypoxia	full	AT14	2	-0.7506470387021364
+Proliferative	S5	hypoxia	full	AT15	15	0.050027383403896675
+Proliferative	S5	hypoxia	full	AT3	4	-0.5171795317213497
+Proliferative	S5	hypoxia	full	AT4	4	-0.37342333473347633
+Proliferative	S5	hypoxia	full	AT5	4	-0.2755222012633032
+Proliferative	S5	hypoxia	full	AT6	4	-0.6819743908738927
+Proliferative	S5	hypoxia	full	AT7	4	-0.5174171229412146
+Proliferative	S5	hypoxia	full	AT9	4	-0.2714580367825612

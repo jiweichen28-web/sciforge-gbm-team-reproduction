@@ -1,0 +1,639 @@
+family	program	published_group	gene
+S5	developmental	NPC-neuronal-like 1	LRRC7
+S5	developmental	NPC-neuronal-like 1	KIRREL3
+S5	developmental	NPC-neuronal-like 1	NEGR1
+S5	developmental	NPC-neuronal-like 1	ST18
+S5	developmental	NPC-neuronal-like 1	CNTN5
+S5	developmental	NPC-neuronal-like 1	RBFOX1
+S5	developmental	NPC-neuronal-like 1	SEMA3C
+S5	developmental	NPC-neuronal-like 1	GRM7
+S5	developmental	NPC-neuronal-like 1	AC024230.1
+S5	developmental	NPC-neuronal-like 1	RASGEF1B
+S5	developmental	NPC-neuronal-like 2	DLX6-AS1
+S5	developmental	NPC-neuronal-like 2	KIRREL3
+S5	developmental	NPC-neuronal-like 2	CNTNAP5
+S5	developmental	NPC-neuronal-like 2	CACNA2D3
+S5	developmental	NPC-neuronal-like 2	CNTN5
+S5	developmental	NPC-neuronal-like 2	PDZRN4
+S5	developmental	NPC-neuronal-like 2	EPHB2
+S5	developmental	NPC-neuronal-like 2	AC024230.1
+S5	developmental	NPC-neuronal-like 2	KLHDC8A
+S5	developmental	NPC-neuronal-like 2	NRG1
+S5	developmental	NPC-neuronal-like 3	NOL4
+S5	developmental	NPC-neuronal-like 3	PLEKHA6
+S5	developmental	NPC-neuronal-like 3	ASXL3
+S5	developmental	NPC-neuronal-like 3	EBF1
+S5	developmental	NPC-neuronal-like 3	AC007100.1
+S5	developmental	NPC-neuronal-like 3	ROBO3
+S5	developmental	NPC-neuronal-like 3	KLHDC8A
+S5	developmental	NPC-neuronal-like 3	EPHB2
+S5	developmental	NPC-neuronal-like 3	EPHA3
+S5	developmental	NPC-neuronal-like 3	OLFM3
+S5	developmental	NPC-neuronal-like 4	PLP1
+S5	developmental	NPC-neuronal-like 4	MBP
+S5	developmental	NPC-neuronal-like 4	PTGDS
+S5	developmental	NPC-neuronal-like 4	NKAIN2
+S5	developmental	NPC-neuronal-like 4	RBFOX1
+S5	developmental	NPC-neuronal-like 4	ST18
+S5	developmental	NPC-neuronal-like 4	LRRC7
+S5	developmental	NPC-neuronal-like 4	KIRREL3
+S5	developmental	NPC-neuronal-like 4	SPP1
+S5	developmental	NPC-neuronal-like 4	SPOCK3
+S5	developmental	NPC-neuronal-like 5	DLX6-AS1
+S5	developmental	NPC-neuronal-like 5	ST18
+S5	developmental	NPC-neuronal-like 5	SLC35E3
+S5	developmental	NPC-neuronal-like 5	MDM2
+S5	developmental	NPC-neuronal-like 5	KIRREL3
+S5	developmental	NPC-neuronal-like 5	LRRC7
+S5	developmental	NPC-neuronal-like 5	DACH2
+S5	developmental	NPC-neuronal-like 5	NRG1
+S5	developmental	NPC-neuronal-like 5	NDST4
+S5	developmental	NPC-neuronal-like 5	NOL4
+S5	developmental	OPC-NPC-like 1	MDM2
+S5	developmental	OPC-NPC-like 1	ARHGAP24
+S5	developmental	OPC-NPC-like 1	NUP107
+S5	developmental	OPC-NPC-like 1	SLC35E3
+S5	developmental	OPC-NPC-like 1	CCDC26
+S5	developmental	OPC-NPC-like 1	PCDH15
+S5	developmental	OPC-NPC-like 1	NOL4
+S5	developmental	OPC-NPC-like 1	AC002069.2
+S5	developmental	OPC-NPC-like 1	LINC02008
+S5	developmental	OPC-NPC-like 1	AL139231.1
+S5	developmental	OPC-NPC-like 2	DACH2
+S5	developmental	OPC-NPC-like 2	CNTN3
+S5	developmental	OPC-NPC-like 2	DACH1
+S5	developmental	OPC-NPC-like 2	TSHR
+S5	developmental	OPC-NPC-like 2	PCDH15
+S5	developmental	OPC-NPC-like 2	TNS3
+S5	developmental	OPC-NPC-like 2	P2RX7
+S5	developmental	OPC-NPC-like 2	SGCD
+S5	developmental	OPC-NPC-like 2	TLL1
+S5	developmental	OPC-NPC-like 2	NEGR1
+S5	developmental	OPC-NPC-like 3	MET
+S5	developmental	OPC-NPC-like 3	PCDH15
+S5	developmental	OPC-NPC-like 3	CAND1
+S5	developmental	OPC-NPC-like 3	CNTNAP2
+S5	developmental	OPC-NPC-like 3	GCFC2
+S5	developmental	OPC-NPC-like 3	AC007389.1
+S5	developmental	OPC-NPC-like 3	MRPL19
+S5	developmental	OPC-NPC-like 3	AC011754.2
+S5	developmental	OPC-NPC-like 3	CPM
+S5	developmental	OPC-NPC-like 3	SLC35E3
+S5	developmental	OPC-like 1	SCFD2
+S5	developmental	OPC-like 1	PDGFRA
+S5	developmental	OPC-like 1	UBA6-AS1
+S5	developmental	OPC-like 1	PCDH11X
+S5	developmental	OPC-like 1	BCAS1
+S5	developmental	OPC-like 1	LINC02283
+S5	developmental	OPC-like 1	APOE
+S5	developmental	OPC-like 1	PCDH15
+S5	developmental	OPC-like 1	CNTNAP2
+S5	developmental	OPC-like 1	TNS3
+S5	developmental	OPC-like 2	LRRN2
+S5	developmental	OPC-like 2	NOL4
+S5	developmental	OPC-like 2	MDM4
+S5	developmental	OPC-like 2	AC007402.1
+S5	developmental	OPC-like 2	TNS3
+S5	developmental	OPC-like 2	PDGFRA
+S5	developmental	OPC-like 2	PCDH15
+S5	developmental	OPC-like 2	CNTNAP2
+S5	developmental	OPC-like 2	RBBP5
+S5	developmental	OPC-like 2	GCFC2
+S5	developmental	OPC-like 3	SCFD2
+S5	developmental	OPC-like 3	PDGFRA
+S5	developmental	OPC-like 3	UBA6-AS1
+S5	developmental	OPC-like 3	LINC02283
+S5	developmental	OPC-like 3	PCDH15
+S5	developmental	OPC-like 3	CEP135
+S5	developmental	OPC-like 3	PCDH11X
+S5	developmental	OPC-like 3	TNS3
+S5	developmental	OPC-like 3	P2RX7
+S5	developmental	OPC-like 3	DPP10
+S5	developmental	OPC-like 4	TNS3
+S5	developmental	OPC-like 4	BCAS1
+S5	developmental	OPC-like 4	P2RX7
+S5	developmental	OPC-like 4	BMPER
+S5	developmental	OPC-like 4	PPP1R16B
+S5	developmental	OPC-like 4	NFASC
+S5	developmental	OPC-like 4	LINC01170
+S5	developmental	OPC-like 4	PLP1
+S5	developmental	OPC-like 4	PCDH11X
+S5	developmental	OPC-like 4	MBP
+S5	developmental	OPC-like 5	PCDH11X
+S5	developmental	OPC-like 5	NEGR1
+S5	developmental	OPC-like 5	TAFA1
+S5	developmental	OPC-like 5	SGCD
+S5	developmental	OPC-like 5	PCDH15
+S5	developmental	OPC-like 5	PDGFRA
+S5	developmental	OPC-like 5	GRM7
+S5	developmental	OPC-like 5	RBFOX1
+S5	developmental	OPC-like 5	NOL4
+S5	developmental	OPC-like 5	ADARB2
+S5	developmental	OPC-neuronal-like	CNTNAP5
+S5	developmental	OPC-neuronal-like	MET
+S5	developmental	OPC-neuronal-like	VGF
+S5	developmental	OPC-neuronal-like	TENM2
+S5	developmental	OPC-neuronal-like	POSTN
+S5	developmental	OPC-neuronal-like	CPM
+S5	developmental	OPC-neuronal-like	GRM7
+S5	developmental	OPC-neuronal-like	DPP10
+S5	developmental	OPC-neuronal-like	HMGA2
+S5	developmental	OPC-neuronal-like	EPHA3
+S5	gliosis	AC-gliosis-like 1	POSTN
+S5	gliosis	AC-gliosis-like 1	JPH1
+S5	gliosis	AC-gliosis-like 1	EYA4
+S5	gliosis	AC-gliosis-like 1	RTN1
+S5	gliosis	AC-gliosis-like 1	LAMA2
+S5	gliosis	AC-gliosis-like 1	AC092957.1
+S5	gliosis	AC-gliosis-like 1	TNC
+S5	gliosis	AC-gliosis-like 1	IGFBP7
+S5	gliosis	AC-gliosis-like 1	COL23A1
+S5	gliosis	AC-gliosis-like 1	NAMPT
+S5	gliosis	AC-gliosis-like 2	CFAP54
+S5	gliosis	AC-gliosis-like 2	IGFBP7
+S5	gliosis	AC-gliosis-like 2	VOPP1
+S5	gliosis	AC-gliosis-like 2	AQP4
+S5	gliosis	AC-gliosis-like 2	LANCL2
+S5	gliosis	AC-gliosis-like 2	AC074351.1
+S5	gliosis	AC-gliosis-like 2	DTHD1
+S5	gliosis	AC-gliosis-like 2	AC012405.1
+S5	gliosis	AC-gliosis-like 2	RTN1
+S5	gliosis	AC-gliosis-like 2	MTRNR2L12
+S5	gliosis	AC-gliosis-like 3	LAMA2
+S5	gliosis	AC-gliosis-like 3	AC012405.1
+S5	gliosis	AC-gliosis-like 3	COL8A1
+S5	gliosis	AC-gliosis-like 3	AC007402.1
+S5	gliosis	AC-gliosis-like 3	IGFBP7
+S5	gliosis	AC-gliosis-like 3	TNC
+S5	gliosis	AC-gliosis-like 3	APOLD1
+S5	gliosis	AC-gliosis-like 3	CCN1
+S5	gliosis	AC-gliosis-like 3	SLC25A18
+S5	gliosis	AC-gliosis-like 3	CST3
+S5	gliosis	AC-gliosis-like 4	CST3
+S5	gliosis	AC-gliosis-like 4	MTRNR2L12
+S5	gliosis	AC-gliosis-like 4	SPP1
+S5	gliosis	AC-gliosis-like 4	APOE
+S5	gliosis	AC-gliosis-like 4	IGFBP7
+S5	gliosis	AC-gliosis-like 4	AQP4
+S5	gliosis	AC-gliosis-like 4	CHI3L1
+S5	gliosis	AC-gliosis-like 4	CRYAB
+S5	gliosis	AC-gliosis-like 4	CXCL14
+S5	gliosis	AC-gliosis-like 4	VOPP1
+S5	gliosis	Gliosis-like	NAMPT
+S5	gliosis	Gliosis-like	VOPP1
+S5	gliosis	Gliosis-like	AKAP12
+S5	gliosis	Gliosis-like	CD44
+S5	gliosis	Gliosis-like	SERPINE1
+S5	gliosis	Gliosis-like	PLCG2
+S5	gliosis	Gliosis-like	TNC
+S5	gliosis	Gliosis-like	LUCAT1
+S5	gliosis	Gliosis-like	MTRNR2L12
+S5	gliosis	Gliosis-like	CHI3L1
+S5	hypoxia	Hypoxic 1	AKAP12
+S5	hypoxia	Hypoxic 1	NAMPT
+S5	hypoxia	Hypoxic 1	AC074351.1
+S5	hypoxia	Hypoxic 1	CD44
+S5	hypoxia	Hypoxic 1	PLCG2
+S5	hypoxia	Hypoxic 1	HSPH1
+S5	hypoxia	Hypoxic 1	DNAJB1
+S5	hypoxia	Hypoxic 1	CHI3L1
+S5	hypoxia	Hypoxic 1	HSPA1B
+S5	hypoxia	Hypoxic 1	MTRNR2L12
+S5	hypoxia	Hypoxic 2	AL355306.2
+S5	hypoxia	Hypoxic 2	FN1
+S5	hypoxia	Hypoxic 2	MDM4
+S5	hypoxia	Hypoxic 2	AKAP12
+S5	hypoxia	Hypoxic 2	NOL4
+S5	hypoxia	Hypoxic 2	DSTYK
+S5	hypoxia	Hypoxic 2	PLEKHA6
+S5	hypoxia	Hypoxic 2	GPC5
+S5	hypoxia	Hypoxic 2	NPTX2
+S5	hypoxia	Hypoxic 2	ANGPTL4
+S10	Gliosis-hypoxia	2	NDRG1
+S10	Gliosis-hypoxia	2	AKAP12
+S10	Gliosis-hypoxia	2	ANGPTL4
+S10	Gliosis-hypoxia	2	BHLHE40
+S10	Gliosis-hypoxia	2	MET
+S10	Gliosis-hypoxia	2	EPAS1
+S10	Gliosis-hypoxia	2	PFKP
+S10	Gliosis-hypoxia	2	CAV1
+S10	Gliosis-hypoxia	2	SLC2A3
+S10	Gliosis-hypoxia	2	VEGFA
+S10	Gliosis-hypoxia	2	BACE2
+S10	Gliosis-hypoxia	2	HILPDA
+S10	Gliosis-hypoxia	2	ANKRD33B
+S10	Gliosis-hypoxia	2	COL5A1
+S10	Gliosis-hypoxia	2	EGLN3
+S10	Gliosis-hypoxia	2	HMOX1
+S10	Gliosis-hypoxia	2	SERPINE1
+S10	Gliosis-hypoxia	2	PTGS2
+S10	Gliosis-hypoxia	2	MYOF
+S10	Gliosis-hypoxia	2	LUCAT1
+S10	Gliosis-hypoxia	2	SLC39A14
+S10	Gliosis-hypoxia	2	ATF3
+S10	Gliosis-hypoxia	2	PPP1R3C
+S10	Gliosis-hypoxia	2	LGALS3
+S10	Gliosis-hypoxia	2	CA12
+S10	Gliosis-hypoxia	2	FOSL2
+S10	Gliosis-hypoxia	2	SLC2A1
+S10	Gliosis-hypoxia	2	HK2
+S10	Gliosis-hypoxia	2	ARSJ
+S10	Gliosis-hypoxia	2	AMPD3
+S10	Gliosis-hypoxia	2	SLC6A6
+S10	Gliosis-hypoxia	2	ADAMTS9-AS2
+S10	Gliosis-hypoxia	2	CCN1
+S10	Gliosis-hypoxia	2	PRELID2
+S10	Gliosis-hypoxia	2	SPOCD1
+S10	Gliosis-hypoxia	2	YBX3
+S10	Gliosis-hypoxia	2	PLOD2
+S10	Gliosis-hypoxia	2	ANXA2
+S10	Gliosis-hypoxia	2	SPNS2
+S10	Gliosis-hypoxia	2	IGFBP3
+S10	Gliosis-hypoxia	2	NAMPT
+S10	Gliosis-hypoxia	2	LOX
+S10	Gliosis-hypoxia	2	AC021851.2
+S10	Gliosis-hypoxia	2	RBM47
+S10	Gliosis-hypoxia	2	GBP2
+S10	Gliosis-hypoxia	2	C6orf141
+S10	Gliosis-hypoxia	2	KLF5
+S10	Gliosis-hypoxia	2	BAG3
+S10	Gliosis-hypoxia	2	ICAM1
+S10	Gliosis-hypoxia	2	FBXO32
+S10	Gliosis-hypoxia	2	KLF6
+S10	Gliosis-hypoxia	2	EMP1
+S10	Gliosis-hypoxia	2	GBE1
+S10	Gliosis-hypoxia	2	DUSP1
+S10	Gliosis-hypoxia	2	CHI3L1
+S10	Gliosis-hypoxia	2	MIR222HG
+S10	Gliosis-hypoxia	2	ERRFI1
+S10	Gliosis-hypoxia	2	PYGL
+S10	Gliosis-hypoxia	2	PDK1
+S10	Gliosis-hypoxia	2	ERO1A
+S10	Gliosis-hypoxia	2	LOXL2
+S10	Gliosis-hypoxia	2	APLN
+S10	Gliosis-hypoxia	2	P3H2
+S10	Gliosis-hypoxia	2	GEM
+S10	Gliosis-hypoxia	2	HSPH1
+S10	Gliosis-hypoxia	2	SRPX2
+S10	Gliosis-hypoxia	2	PTX3
+S10	Gliosis-hypoxia	2	CXCL10
+S10	Gliosis-hypoxia	2	DNAJB1
+S10	Gliosis-hypoxia	2	COL6A2
+S10	Gliosis-hypoxia	2	TGFBR2
+S10	Gliosis-hypoxia	2	RGS2
+S10	Gliosis-hypoxia	2	BIRC3
+S10	Gliosis-hypoxia	2	S100A10
+S10	Gliosis-hypoxia	2	ADAM12
+S10	Gliosis-hypoxia	2	NFATC2
+S10	Gliosis-hypoxia	2	BNC2
+S10	Gliosis-hypoxia	2	CD44
+S10	Gliosis-hypoxia	2	RRAD
+S10	Gliosis-hypoxia	2	ITGA5
+S10	Gliosis-hypoxia	2	VLDLR-AS1
+S10	Gliosis-hypoxia	2	NPAS2
+S10	Gliosis-hypoxia	2	AL390957.1
+S10	NPC-OPC-like 1	7	DLL3
+S10	NPC-OPC-like 1	7	COL20A1
+S10	NPC-OPC-like 1	7	PCDH15
+S10	NPC-OPC-like 1	7	RAB27B
+S10	NPC-OPC-like 1	7	HIP1
+S10	NPC-OPC-like 1	7	ELMO1
+S10	NPC-OPC-like 1	7	KIF13A
+S10	NPC-OPC-like 1	7	MEGF11
+S10	NPC-OPC-like 1	7	TMEM132C
+S10	NPC-OPC-like 1	7	COL4A3
+S10	NPC-OPC-like 1	7	LUZP2
+S10	NPC-OPC-like 1	7	CALCRL
+S10	NPC-OPC-like 1	7	PLA2G4A
+S10	NPC-OPC-like 1	7	OR4N2
+S10	NPC-OPC-like 1	7	AL353784.1
+S10	NPC-OPC-like 1	7	CCDC26
+S10	NPC-OPC-like 1	7	CHST9
+S10	NPC-OPC-like 1	7	CDH20
+S10	NPC-OPC-like 1	7	SLC24A3
+S10	NPC-OPC-like 1	7	VIPR2
+S10	NPC-OPC-like 1	7	GLCCI1
+S10	NPC-OPC-like 1	7	TNR
+S10	NPC-OPC-like 1	7	DISC1
+S10	NPC-OPC-like 1	7	HS6ST2
+S10	NPC-OPC-like 1	7	ASCL1
+S10	NPC-OPC-like 1	7	AC023480.1
+S10	NPC-OPC-like 1	7	SMOC1
+S10	NPC-OPC-like 1	7	MYO5C
+S10	NPC-OPC-like 1	7	CDH10
+S10	NPC-OPC-like 1	7	LRRN1
+S10	NPC-OPC-like 1	7	ATP10B
+S10	NPC-OPC-like 1	7	LINC02397
+S10	NPC-OPC-like 1	7	NKD1
+S10	NPC-OPC-like 1	7	CSPG4
+S10	NPC-OPC-like 1	7	DLL1
+S10	NPC-OPC-like 1	7	ST6GAL2
+S10	NPC-OPC-like 1	7	EGFR
+S10	NPC-OPC-like 1	7	GSG1L
+S10	NPC-OPC-like 1	7	AC003991.1
+S10	NPC-OPC-like 1	7	SOX9-AS1
+S10	NPC-OPC-like 1	7	DOCK10
+S10	NPC-OPC-like 1	7	BCAN
+S10	NPC-OPC-like 1	7	MIR181A2HG
+S10	NPC-OPC-like 1	7	TRPC4
+S10	NPC-OPC-like 1	7	AC004852.2
+S10	NPC-OPC-like 1	7	IGSF9B
+S10	NPC-OPC-like 1	7	RGCC
+S10	NPC-OPC-like 1	7	AC117464.1
+S10	NPC-OPC-like 1	7	AC092958.1
+S10	NPC-OPC-like 1	7	EPN2
+S10	NPC-OPC-like 1	7	FERMT1
+S10	NPC-OPC-like 1	7	AFAP1L2
+S10	NPC-OPC-like 1	7	LINC01505
+S10	NPC-OPC-like 1	7	ADAMTS17
+S10	NPC-OPC-like 1	7	MEGF10
+S10	NPC-OPC-like 1	7	EYA1
+S10	NPC-OPC-like 1	7	MDGA2
+S10	NPC-OPC-like 1	7	OTOGL
+S10	NPC-OPC-like 1	7	AC068308.1
+S10	NPC-OPC-like 1	7	LRRC7
+S10	NPC-OPC-like 1	7	LINC01322
+S10	NPC-OPC-like 1	7	KCNIP3
+S10	NPC-OPC-like 1	7	EPCAM-DT
+S10	NPC-OPC-like 1	7	LRRC4C
+S10	NPC-OPC-like 1	7	AC007402.1
+S10	NPC-OPC-like 1	7	CA10
+S10	NPC-OPC-like 1	7	SCD5
+S10	NPC-OPC-like 1	7	LHFPL3
+S10	NPC-OPC-like 1	7	SPHKAP
+S10	NPC-OPC-like 1	7	ZCCHC24
+S10	NPC-OPC-like 1	7	PRR5L
+S10	NPC-OPC-like 1	7	LHFPL3-AS1
+S10	NPC-OPC-like 1	7	KAT2B
+S10	NPC-OPC-like 1	7	PDGFRA
+S10	NPC-OPC-like 1	7	ARPP21
+S10	NPC-OPC-like 1	7	PLAAT1
+S10	NPC-OPC-like 1	7	COL4A4
+S10	NPC-OPC-like 1	7	ETV1
+S10	NPC-OPC-like 1	7	RAPGEF4
+S10	NPC-OPC-like 1	7	USP43
+S10	NPC-OPC-like 1	7	AL110292.1
+S10	NPC-OPC-like 1	7	AC087854.1
+S10	NPC-OPC-like 1	7	AC119674.1
+S10	NPC-OPC-like 1	7	LINC00689
+S10	NPC-OPC-like 1	7	TNK2
+S10	NPC-OPC-like 1	7	SOX10
+S10	NPC-OPC-like 1	7	C1QL1
+S10	NPC-OPC-like 1	7	LINC01748
+S10	NPC-OPC-like 1	7	ATP13A5
+S10	NPC-OPC-like 1	7	DIPK1A
+S10	NPC-OPC-like 1	7	SEMA3E
+S10	NPC-OPC-like 1	7	FAM110B
+S10	NPC-OPC-like 1	7	MYT1
+S10	NPC-OPC-like 1	7	REPS2
+S10	NPC-OPC-like 1	7	NCALD
+S10	NPC-OPC-like 1	7	UGT8
+S10	NPC-OPC-like 1	7	PTCH1
+S10	NPC-OPC-like 1	7	DIRAS2
+S10	NPC-OPC-like 1	7	MTSS1
+S10	NPC-OPC-like 1	7	MAP3K1
+S10	NPC-OPC-like 1	7	ERBB3
+S10	NPC-OPC-like 1	7	GDPD1
+S10	NPC-OPC-like 1	7	BX284613.2
+S10	NPC-OPC-like 1	7	SLC8A3
+S10	NPC-OPC-like 1	7	ALCAM
+S10	NPC-OPC-like 1	7	AC013265.1
+S10	NPC-OPC-like 1	7	ILDR2
+S10	NPC-OPC-like 1	7	DBI
+S10	NPC-OPC-like 1	7	GRID2
+S10	NPC-OPC-like 1	7	SCN3A
+S10	NPC-OPC-like 1	7	KLRC2
+S10	NPC-OPC-like 1	7	GALNT10
+S10	NPC-OPC-like 1	7	PLPPR1
+S10	NPC-OPC-like 1	7	LIN28B
+S10	NPC-OPC-like 1	7	POLR2F
+S10	NPC-OPC-like 1	7	CSPG5
+S10	NPC-OPC-like 1	7	AC114689.3
+S10	NPC-OPC-like 1	7	AQP4-AS1
+S10	NPC-OPC-like 1	7	CSMD3
+S10	NPC-OPC-like 1	7	ATRNL1
+S10	NPC-OPC-like 1	7	PAPPA
+S10	NPC-OPC-like 1	7	VCAN
+S10	NPC-OPC-like 1	7	CCND1
+S10	NPC-OPC-like 1	7	AL512308.1
+S10	NPC-OPC-like 1	7	VCAN-AS1
+S10	NPC-OPC-like 1	7	RFTN2
+S10	NPC-OPC-like 1	7	SLIT1
+S10	NPC-OPC-like 1	7	THSD4
+S10	NPC-OPC-like 1	7	NXPH1
+S10	NPC-OPC-like 1	7	ANO3
+S10	NPC-OPC-like 1	7	GRIK3
+S10	NPC-OPC-like 1	7	SOX13
+S10	NPC-OPC-like 1	7	CHST11
+S10	NPC-OPC-like 1	7	MIR9-3HG
+S10	NPC-OPC-like 1	7	DOCK9
+S10	NPC-OPC-like 1	7	NPPA
+S10	NPC-OPC-like 1	7	AC024588.1
+S10	NPC-OPC-like 1	7	METRN
+S10	OPC-like	11	AC110285.1
+S10	OPC-like	11	P2RX7
+S10	OPC-like	11	MYRF
+S10	OPC-like	11	BCAS1
+S10	OPC-like	11	MOG
+S10	OPC-like	11	PPP1R16B
+S10	OPC-like	11	ENPP6
+S10	OPC-like	11	AC008080.4
+S10	OPC-like	11	ADAM33
+S10	OPC-like	11	CLDN11
+S10	OPC-like	11	MBP
+S10	OPC-like	11	PLD1
+S10	OPC-like	11	PLP1
+S10	OPC-like	11	SEMA4D
+S10	OPC-like	11	PKP4
+S10	OPC-like	11	COL18A1
+S10	OPC-like	11	APCDD1
+S10	OPC-like	11	AATK
+S10	OPC-like	11	PTGDS
+S10	OPC-like	11	TNS3
+S10	OPC-like	11	AC069209.2
+S10	OPC-like	11	GPR17
+S10	OPC-like	11	TAF4B
+S10	OPC-like	11	CCDC148
+S10	OPC-like	11	RASGEF1B
+S10	OPC-like	11	CD22
+S10	OPC-like	11	TMEM108
+S10	OPC-like	11	BMPER
+S10	OPC-like	11	UGT8
+S10	OPC-like	11	GLRA3
+S10	OPC-like	11	ACAN
+S10	OPC-like	11	SIRT2
+S10	OPC-like	11	TNS2
+S10	OPC-like	11	KCNS3
+S10	OPC-like	11	CDK18
+S10	OPC-like	11	ADRA1A
+S10	OPC-like	11	TUBB4A
+S10	OPC-like	11	CADM2
+S10	OPC-like	11	MOB3B
+S10	OPC-like	11	TF
+S10	OPC-like	11	UST
+S10	OPC-like	11	SPNS2
+S10	OPC-like	11	FGF12
+S10	OPC-like	11	FLACC1
+S10	OPC-like	11	DCT
+S10	OPC-like	11	SEMA5B
+S10	OPC-like	11	SRCIN1
+S10	OPC-like	11	ST18
+S10	OPC-like	11	TCF7L2
+S10	OPC-like	11	FAM83D
+S10	OPC-like	11	FA2H
+S10	OPC-like	11	GPC3
+S10	OPC-like	11	LINC01447
+S10	OPC-like	11	FERMT1
+S10	OPC-like	11	NFASC
+S10	OPC-like	11	KIF21B
+S10	OPC-like	11	TMEM163
+S10	OPC-like	11	SH3RF3
+S10	OPC-like	11	PKP4-AS1
+S10	OPC-like	11	SHROOM4
+S10	OPC-like	11	FAM13C
+S10	OPC-like	11	FAM151B
+S10	OPC-like	11	DNAH10
+S10	OPC-like	11	PADI2
+S10	OPC-like	11	LINC01170
+S10	OPC-like	11	AC044781.1
+S10	OPC-like	11	LCNL1
+S10	OPC-like	11	SLC7A14-AS1
+S10	OPC-like	11	CRB1
+S10	OPC-like	11	AL139383.1
+S10	OPC-like	11	PRICKLE1
+S10	OPC-like	11	MAG
+S10	OPC-like	11	KAZN
+S10	OPC-like	11	SERINC5
+S10	OPC-like	11	AC107223.1
+S10	OPC-like	11	OPCML
+S10	OPC-like	11	FRMD4B
+S10	OPC-like	11	TMEFF2
+S10	OPC-like	11	DOCK6
+S10	OPC-like	11	ADAMTS14
+S10	OPC-like	11	TMEM235
+S10	OPC-like	11	RPL32
+S10	OPC-like	11	TMCC3
+S10	OPC-like	11	AL512308.1
+S10	OPC-like	11	NOS1
+S10	OPC-like	11	CNP
+S10	OPC-like	11	REPS2
+S10	OPC-like	11	ARPP21
+S10	OPC-like	11	EYS
+S10	OPC-like	11	HIST1H2AC
+S10	OPC-like	11	PRKG2
+S10	OPC-like	11	GFPT2
+S10	OPC-like	11	ZNF536
+S10	OPC-like	11	SLC44A1
+S10	OPC-like	11	PRDX1
+S10	OPC-like	11	CHST15
+S10	OPC-like	11	C10orf90
+S10	OPC-like	11	SGCD
+S10	OPC-like	11	AC012636.1
+S10	OPC-like	11	CCER2
+S10	OPC-like	11	LIMS2
+S10	OPC-like	11	SEMA3E
+S10	OPC-like	11	RNF125
+S10	OPC-like	11	ANGPTL2
+S10	OPC-like	11	GALNT13
+S10	OPC-like	11	AMPD3
+S10	OPC-like	11	ENOX2
+S10	OPC-like	11	TMTC4
+S10	OPC-like	11	ISG15
+S10	OPC-like	11	THBS1
+S10	OPC-like	11	LSAMP-AS1
+S10	OPC-like	11	FRMD5
+S10	OPC-like	11	PRSS12
+S10	OPC-like	11	PPFIBP1
+S10	OPC-like	11	SOX8
+S10	OPC-like	11	RASGEF1C
+S10	OPC-like	11	SLC7A14
+S10	OPC-like	11	SOX6
+S10	OPC-like	11	PKD1L1
+S10	OPC-like	11	FAM102A
+S10	OPC-like	11	GINS3
+S10	OPC-like	11	TFEB
+S10	OPC-like	11	AL391840.1
+S10	OPC-like	11	DYRK2
+S10	OPC-like	11	TMTC1
+S10	OPC-like	11	IL17D
+S10	OPC-like	11	BRINP1
+S10	OPC-like	11	BRINP2
+S10	OPC-like	11	SERPINB9
+S10	OPC-like	11	CCDC26
+S10	OPC-like	11	CADM2-AS1
+S10	OPC-like	11	C7orf31
+S10	OPC-like	11	VEPH1
+S10	OPC-like	11	AL360091.3
+S10	OPC-like	11	NPAS1
+S10	OPC-like	11	MACROD2
+S10	OPC-like	11	TRG-AS1
+S10	OPC-like	11	P2RX4
+S10	OPC-like	11	DIPK1C
+S10	OPC-like	11	MAT2A
+S10	OPC-like	11	AL353759.1
+S10	OPC-like	11	RNF122
+S10	OPC-like	11	APOD
+S10	OPC-like	11	EPB41L2
+S10	OPC-like	11	RPS5
+S10	OPC-like	11	ACTG1
+S10	OPC-like	11	RPS25
+S10	OPC-like	11	THBS2
+S10	OPC-like	11	IGSF9B
+S10	OPC-like	11	FDFT1
+S10	OPC-like	11	ADAMTSL1
+S10	OPC-like	11	COX7B
+S10	OPC-like	11	RPS23
+S10	OPC-like	11	RPS27
+S10	OPC-like	11	ITPR2
+S10	OPC-like	11	PPP2R2B
+S10	OPC-like	11	TLL1
+S10	OPC-like	11	CPED1
+S10	OPC-like	11	PARD3B
+S10	OPC-like	11	CPM
+S10	OPC-like	11	RHBDL2
+S10	OPC-like	11	HEATR5A
+S10	OPC-like	11	MAN1C1
+S10	OPC-like	11	ZEB2
+S10	OPC-like	11	TM7SF3
+S10	OPC-like	11	LSAMP
+S10	OPC-like	11	POLB
+S10	OPC-like	11	RAPGEF1
+S10	OPC-like	11	AL136114.1
+S10	OPC-like	11	TRAK2
+S10	OPC-like	11	SOX10
+S10	OPC-like	11	SNRPD2
+S10	OPC-like	11	KANK2
+S10	OPC-like	11	NME2
+S10	OPC-like	11	ZNF469
+S10	OPC-like	11	PRKCE
+S10	OPC-like	11	IFI6
+S10	OPC-like	11	GNG2
+S10	OPC-like	11	ANO3
+S10	OPC-like	11	FGD3
+S10	OPC-like	11	ONECUT2
+S10	OPC-like	11	SHANK2
+S10	OPC-like	11	TNK2
+S10	OPC-like	11	SLC2A13
+S10	OPC-like	11	RPS18
+S10	OPC-like	11	NTN1
+S10	OPC-like	11	CDKN1C
+S10	OPC-like	11	EPHB1
+S10	OPC-like	11	CADM1
+S10	OPC-like	11	RPL28
+S10	OPC-like	11	SLC1A1
+S10	OPC-like	11	RPL35A
+S10	OPC-like	11	RPL35
+S10	OPC-like	11	GNAI1
+S10	OPC-like	11	RALYL
+S10	OPC-like	11	SEMA3D
+S10	OPC-like	11	ERBB3
+S10	OPC-like	11	DSCAML1
+S10	OPC-like	11	SHLD1
+S10	OPC-like	11	DACH2
+S10	OPC-like	11	RRAS2
+S10	OPC-like	11	PODN
+S10	OPC-like	11	ATCAY
+S10	OPC-like	11	DSCAM
+S10	OPC-like	11	SYNDIG1
+S10	OPC-like	11	VCAN-AS1
+S10	OPC-like	11	OTOGL

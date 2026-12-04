@@ -1,0 +1,49 @@
+region	family	program	variant	tumors	positive	mean	median
+CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	9	8	0.2803575676008471	0.2746629078677787
+CTmvp-reference-histology	S10	Gliosis-hypoxia	full	9	8	0.27900003476315816	0.2684143679989843
+CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	9	0	-0.4246767895448575	-0.4337623926822147
+CTmvp-reference-histology	S10	NPC-OPC-like 1	full	9	0	-0.4330023600205093	-0.41358387081340875
+CTmvp-reference-histology	S10	OPC-like	exclusive	9	2	-0.13798528685104378	-0.04737269973799596
+CTmvp-reference-histology	S10	OPC-like	full	9	1	-0.15651344250516427	-0.05967528922818088
+CTmvp-reference-histology	S5	developmental	exclusive	9	2	-0.19490845488093678	-0.184623095147866
+CTmvp-reference-histology	S5	developmental	full	9	1	-0.22266167960457148	-0.25644348308374143
+CTmvp-reference-histology	S5	gliosis	exclusive	9	3	-0.18410932192548796	-0.1060423261846748
+CTmvp-reference-histology	S5	gliosis	full	9	3	-0.158311873813476	-0.07195756546762277
+CTmvp-reference-histology	S5	hypoxia	exclusive	9	7	0.18940117543726498	0.12677105843543668
+CTmvp-reference-histology	S5	hypoxia	full	9	4	-0.015803672857632386	-0.04241898819211176
+CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	8	8	1.2978980813922734	1.2565749838781572
+CTpan-reference-histology	S10	Gliosis-hypoxia	full	8	8	1.2781200571822122	1.2397793952252927
+CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	8	0	-0.4793361654723597	-0.48394625061901064
+CTpan-reference-histology	S10	NPC-OPC-like 1	full	8	0	-0.47025351352808875	-0.47593959989862533
+CTpan-reference-histology	S10	OPC-like	exclusive	8	0	-0.2523935786181921	-0.2462226482009766
+CTpan-reference-histology	S10	OPC-like	full	8	0	-0.25171443066812593	-0.2452407063635178
+CTpan-reference-histology	S5	developmental	exclusive	8	0	-0.2940569489173865	-0.32521245678487204
+CTpan-reference-histology	S5	developmental	full	8	0	-0.2842524661660636	-0.3295832681875126
+CTpan-reference-histology	S5	gliosis	exclusive	8	0	-0.2889928400909109	-0.25214157174315255
+CTpan-reference-histology	S5	gliosis	full	8	4	0.024489309546648408	0.01899299222219164
+CTpan-reference-histology	S5	hypoxia	exclusive	8	8	0.6081884125688706	0.6143079859529228
+CTpan-reference-histology	S5	hypoxia	full	8	8	0.7075629793188472	0.7465438936785547
+IT-reference-histology	S10	Gliosis-hypoxia	exclusive	8	3	0.02003969318289406	-0.028328398965347112
+IT-reference-histology	S10	Gliosis-hypoxia	full	8	3	0.02146355105963832	-0.030986673680882593
+IT-reference-histology	S10	NPC-OPC-like 1	exclusive	8	7	0.07688711466107323	0.08893320792630077
+IT-reference-histology	S10	NPC-OPC-like 1	full	8	7	0.10069144427810744	0.08909177540783664
+IT-reference-histology	S10	OPC-like	exclusive	8	7	0.1825128496828108	0.18975604540064006
+IT-reference-histology	S10	OPC-like	full	8	7	0.1891575629972233	0.1897494772139452
+IT-reference-histology	S5	developmental	exclusive	8	8	0.3998621763746997	0.3847502867402113
+IT-reference-histology	S5	developmental	full	8	8	0.36269112971084316	0.32431865846388286
+IT-reference-histology	S5	gliosis	exclusive	8	5	0.16994597032966152	0.09238469414238049
+IT-reference-histology	S5	gliosis	full	8	5	0.11334096785777825	0.05530465757320413
+IT-reference-histology	S5	hypoxia	exclusive	8	7	0.2833325572111477	0.2756835546933758
+IT-reference-histology	S5	hypoxia	full	8	6	0.18586534539453053	0.1465203365981136
+LE-reference-histology	S10	Gliosis-hypoxia	exclusive	8	2	-0.28401419182114906	-0.448318312288695
+LE-reference-histology	S10	Gliosis-hypoxia	full	8	2	-0.27210586339155096	-0.4314036736494632
+LE-reference-histology	S10	NPC-OPC-like 1	exclusive	8	3	0.002718701637269977	-0.050720301770884824
+LE-reference-histology	S10	NPC-OPC-like 1	full	8	5	0.06585604169013062	0.04357228624062748
+LE-reference-histology	S10	OPC-like	exclusive	8	7	0.3063273758200753	0.3522368041219589
+LE-reference-histology	S10	OPC-like	full	8	7	0.3240908980446894	0.3787184311937276
+LE-reference-histology	S5	developmental	exclusive	8	8	0.6970353228049982	0.7626882310695144
+LE-reference-histology	S5	developmental	full	8	8	0.5997783401357799	0.6393675317083302
+LE-reference-histology	S5	gliosis	exclusive	8	2	-0.02863563658954138	-0.15707498630376304
+LE-reference-histology	S5	gliosis	full	8	1	-0.2955990199859493	-0.47449848979971554
+LE-reference-histology	S5	hypoxia	exclusive	8	6	0.34649606645646125	0.33833174596294113
+LE-reference-histology	S5	hypoxia	full	8	3	0.02826006204695064	-0.09527164830330492
