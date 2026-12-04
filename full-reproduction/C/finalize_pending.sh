@@ -23,5 +23,8 @@ while :; do
             fi
         fi
     done
+    if [ -s "$base/spacetree/done.json" ] && [ ! -s "$base/spacetree/K04-training-verification.json" ]; then
+        "$py" "$base/spacetree/verify_training.py" >> "$base/spacetree/verification.log" 2>&1 || :
+    fi
     sleep 60
 done
