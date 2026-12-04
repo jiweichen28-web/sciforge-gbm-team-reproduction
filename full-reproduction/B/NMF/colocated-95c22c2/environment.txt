@@ -1,0 +1,6 @@
+Python 3.12.14
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+data/cache/b-full-env/lib/python3.12/site-packages/cell2location-0.1.5.dist-info/METADATA: 0.1.5
+data/cache/b-full-env/lib/python3.12/site-packages/scikit_learn-1.9.1.dist-info/METADATA: 1.9.1

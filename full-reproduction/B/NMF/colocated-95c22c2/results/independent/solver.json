@@ -1,0 +1,14 @@
+{
+  "alpha_H": "same",
+  "alpha_W": 0.0,
+  "beta_loss": "frobenius",
+  "init": "random",
+  "l1_ratio": 0.0,
+  "max_iter": 20000,
+  "n_components": 16,
+  "random_state": 0,
+  "shuffle": false,
+  "solver": "cd",
+  "tol": 1e-05,
+  "verbose": 0
+}
