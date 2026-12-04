@@ -6,6 +6,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
+from scipy.spatial.distance import jensenshannon
 
 GENES = ["HILPDA", "BNIP3L", "VEGFA", "AKAP12", "ANXA2", "AQP4", "SLC1A3", "ALDH1L1"]
 
@@ -46,6 +47,25 @@ def main(out, only_xenium):
            ylabel="Jensen–Shannon distance (base 2)", xlabel="Patient", ylim=(0, 1))
     ax.tick_params(axis="x", labelrotation=45)
     composition = read("S04-site-composition.tsv")
+    comparisons = []
+    for patient, rows in composition.groupby("patient"):
+        by_site = {key: group.set_index("state") for key, group in rows.groupby("site")}
+        for site_key, matched in by_site.items():
+            for control_key, control in by_site.items():
+                if site_key == control_key:
+                    continue
+                states = matched.index.intersection(control.index)
+                rna = matched.loc[states, "rna_n"]
+                same = matched.loc[states, "visium_sum"]
+                other = control.loc[states, "visium_sum"]
+                if min(rna.sum(), same.sum(), other.sum()) > 0:
+                    same_d = jensenshannon(rna, same, base=2)
+                    other_d = jensenshannon(rna, other, base=2)
+                    comparisons.append((patient, site_key, control_key, len(states), same_d, other_d,
+                                        other_d - same_d))
+    save(pd.DataFrame(comparisons, columns=["patient", "rna_site", "other_visium_site", "common_states",
+                                           "same_site_js", "other_site_js", "other_minus_same"]),
+         "S04-within-patient.tsv")
     composition_ax.scatter(composition.rna_fraction, composition.visium_fraction, s=7,
                            alpha=.32, color="#176B87")
     limits = (0, max(composition.rna_fraction.max(), composition.visium_fraction.max()) * 1.04)
