@@ -1,0 +1,3 @@
+SVG: 95 editable black Arial strings, min 8.5 pt at 183 mm; no raster elements. PNG: 300 dpi.
+Replay: 31 files byte-identical.
+PDF: extractable labels, embedded Arial, no raster objects.

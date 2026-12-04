@@ -1,0 +1,28 @@
+2026-12-04T10:33:51Z
+stage	phase	verified	required	fact
+liana-gliosis	patient	7	7	88069 nuclei; 36450 edges
+tensor-gliosis	quick	1	1	500 recorded iterations
+tensor-gliosis	search	300	300	149302 recorded iterations
+tensor-gliosis	final	100	100	50000 recorded iterations
+liana-other	patient	7	7	277151 nuclei; 902068 edges
+tensor-other	quick	1	1	500 recorded iterations
+tensor-other	search	73	300	36500 recorded iterations
+tensor-other	final	0	100	0 recorded iterations
+gbo	Xenium sections	40	40	G04: unique CRC/local or Range section receipts
+gbo	E25 UMI sections	16	16	G05: unique section receipts
+COMMAND     PID   USER   FD   TYPE DEVICE SIZE/OFF     NODE NAME
+python3.1 79863 cjwylf    3u   REG   1,16        0 74774460 full-reproduction/C/tensor.lock
+python3.1 95710 cjwylf    3u   REG   1,16        0 74774460 full-reproduction/C/tensor.lock
+  PID STAT COMMAND
+79863 RN   full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py other
+95710 SN   full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated
+2026-12-04T16:58:56+0800 full-reproduction/C/tensor-gliosis/checkpoints/final/rank-05/000.json
+2026-12-04T17:41:14+0800 full-reproduction/C/tensor-gliosis/checkpoints/final/rank-05/099.json
+2026-12-04T17:41:15+0800 full-reproduction/C/tensor-gliosis/done.json
+2026-12-04T17:42:14+0800 full-reproduction/C/tensor-gliosis/post.done
+{
+  "acquired_utc": "2026-12-04T09:41:15.361519+00:00",
+  "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/tensor.lock",
+  "pid": 79863,
+  "route": "other"
+}
