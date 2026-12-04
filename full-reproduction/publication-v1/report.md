@@ -168,7 +168,7 @@ The [figure data and analysis keys](figure-sources.tsv) cover each standalone fi
 | [S03](figures/S03-at3-roi.png) | Inferred clone and state correlations across 34 shared AT3 regions. |
 | [S04](figures/S04-at10-clones.png) | Supported coarse states in concordantly assigned AT10 clone nuclei at FO-1 and FO-2. |
 | [S05](figures/S05-pseudotime.png) | Median latent-time differences in 90 patient–clone–site strata containing both states. |
-| [S06](figures/S06-pseudopalisade.png) | Independent B and C results and the harmonized mask for AT15 across sections and within S33. |
+| [S06](figures/S06-pseudopalisade.png) | Independent B and C results at exclusive overlap ≥0.90 across AT15 sections and within S33. Labels show valid target and reference counts before the minimum-count rule. The harmonized mask reproduces C’s counts and effects. |
 | [S08](figures/S08-sensitivity.png) | Effects of pathology overlap and minimum spot count on both pooling estimates. |
 
 The factor results cover the gliosis tensor; the AT14 analysis covers posterior abundance and ordering in one patient.

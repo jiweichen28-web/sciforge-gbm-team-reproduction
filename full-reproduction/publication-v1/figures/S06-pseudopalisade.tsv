@@ -1,13 +1,13 @@
-scope	model	exclude_AT15	patient_n	spot_n_pseudopalisade	spot_n_cellular	patient_equal_delta_pp
-all_sections	B_strict	False	1	26	14435	17.941439866266542
-all_sections	B_strict	True	0	0	0	NA
-all_sections	C_finite	False	1	26	21522	17.410003634319512
-all_sections	C_finite	True	0	0	0	NA
-all_sections	tolerant	False	1	26	21522	17.410003634319512
-all_sections	tolerant	True	0	0	0	NA
-same_section	B_strict	False	0	0	0	NA
-same_section	B_strict	True	0	0	0	NA
-same_section	C_finite	False	1	26	33	14.920272236453627
-same_section	C_finite	True	0	0	0	NA
-same_section	tolerant	False	1	26	33	14.920272236453627
-same_section	tolerant	True	0	0	0	NA
+scope	model	exclude_AT15	patient_n	spot_n_pseudopalisade	spot_n_cellular	patient_equal_delta_pp	observed_target_spots	observed_reference_spots
+all_sections	B_strict	False	1	26	14435	17.941439866266542	26	14435
+all_sections	B_strict	True	0	0	0	NA	0	0
+all_sections	C_finite	False	1	26	21522	17.410003634319512	26	21522
+all_sections	C_finite	True	0	0	0	NA	0	0
+all_sections	tolerant	False	1	26	21522	17.410003634319512	26	21522
+all_sections	tolerant	True	0	0	0	NA	0	0
+same_section	B_strict	False	0	0	0	NA	26	4
+same_section	B_strict	True	0	0	0	NA	0	0
+same_section	C_finite	False	1	26	33	14.920272236453627	26	33
+same_section	C_finite	True	0	0	0	NA	0	0
+same_section	tolerant	False	1	26	33	14.920272236453627	26	33
+same_section	tolerant	True	0	0	0	NA	0	0
