@@ -1,0 +1,9 @@
+Unique S06 supervisor PID 85842; observing reference PID 24837
+Unique S06 supervisor PID 86654; observing reference PID 24837
+Verified legacy post-reference route: intercepted-single
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/anndata/_core/anndata.py:1758: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  utils.warn_names_duplicates("var")
+Spatial input: 4 sections, 13387 spots, 89 states, 12338 intersecting genes
+Official spatial writer PID 26278
+Independent signature-only comparison PID 26279
+Seed set to 0
