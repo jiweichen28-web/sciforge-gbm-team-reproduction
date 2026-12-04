@@ -1,0 +1,6 @@
+figure	width_mm	height_mm	editable_text	min_pt	SVG_images	PDF_images	PNG_ppi
+gbo-outlines	183	198	42	8.5	0	0	300
+gbo-radial	183	82	24	8.5	0	0	300
+clone-space	183	129	24	8.5	0	0	300
+at3-roi	183	83	43	8.5	0	0	300
+latent-time	183	124	43	8.5	0	0	300
