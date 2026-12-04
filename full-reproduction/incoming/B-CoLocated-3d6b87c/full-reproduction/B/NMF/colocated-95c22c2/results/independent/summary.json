@@ -1,0 +1,13 @@
+{
+  "patient": "AT14",
+  "branch": "independent",
+  "requested_mean_field_slot": null,
+  "actual_export_slot": null,
+  "sections": 4,
+  "spots": 13387,
+  "states": 89,
+  "matrix_sha256": "fc0d8fe6481a00fd02dc55a5591a95678c028bd82de3e308c926dbdb6c822073",
+  "wall_seconds": 19.082026624819264,
+  "max_rss": 648036352,
+  "max_rss_unit": "bytes on macOS"
+}

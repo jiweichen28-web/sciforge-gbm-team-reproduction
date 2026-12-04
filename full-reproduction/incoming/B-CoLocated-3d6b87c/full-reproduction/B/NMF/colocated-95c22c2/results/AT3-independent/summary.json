@@ -1,0 +1,13 @@
+{
+  "patient": "AT3",
+  "branch": "independent",
+  "requested_mean_field_slot": null,
+  "actual_export_slot": null,
+  "sections": 8,
+  "spots": 14589,
+  "states": 97,
+  "matrix_sha256": "73b121a8e105c1dce48bccae875fea0a827946d67fe7d493b1a7fc8912944447",
+  "wall_seconds": 15.393938249908388,
+  "max_rss": 536346624,
+  "max_rss_unit": "bytes on macOS"
+}

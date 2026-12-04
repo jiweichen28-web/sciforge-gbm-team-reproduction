@@ -1,0 +1,13 @@
+{
+  "patient": "AT14",
+  "branch": "colocated",
+  "requested_mean_field_slot": "init_1",
+  "actual_export_slot": "init_10",
+  "sections": 4,
+  "spots": 13387,
+  "states": 89,
+  "matrix_sha256": "fc0d8fe6481a00fd02dc55a5591a95678c028bd82de3e308c926dbdb6c822073",
+  "wall_seconds": 42.10789241711609,
+  "max_rss": 693010432,
+  "max_rss_unit": "bytes on macOS"
+}

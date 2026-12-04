@@ -1,0 +1,193 @@
+comparison	side	type	key
+colocated-init_1	left	state	AC progenitor-like 3
+colocated-init_1	left	state	AC progenitor-like 4
+colocated-init_1	left	state	AC-gliosis-like 2
+colocated-init_1	left	state	AC-gliosis-like 3
+colocated-init_1	left	state	Ambiguous (TAMs)
+colocated-init_1	left	state	Ambiguous (astrocytes)
+colocated-init_1	left	state	Ambiguous (lymphocyte)
+colocated-init_1	left	state	Ambiguous (neurons)
+colocated-init_1	left	state	Ambiguous (oligo.)
+colocated-init_1	left	state	Ambiguous (vascular)
+colocated-init_1	left	state	Anti-inflammatory TAMs
+colocated-init_1	left	state	B cells
+colocated-init_1	left	state	CD4+ TEM cells
+colocated-init_1	left	state	CD8+ T cells
+colocated-init_1	left	state	CD8+ T cells (cytotoxic)
+colocated-init_1	left	state	Endothelial (CNA-associated)
+colocated-init_1	left	state	Endothelial (Other)
+colocated-init_1	left	state	Endothelial (venule)
+colocated-init_1	left	state	Exc L4 IT
+colocated-init_1	left	state	Exc L5 ET
+colocated-init_1	left	state	Exc L5-6 NP
+colocated-init_1	left	state	Exc L6 Car3
+colocated-init_1	left	state	Exc L6 IT
+colocated-init_1	left	state	Exc L6CT
+colocated-init_1	left	state	Exc L6b
+colocated-init_1	left	state	HSP-response T cells
+colocated-init_1	left	state	Homeostatic astrocytes 2
+colocated-init_1	left	state	IFN-response T cells
+colocated-init_1	left	state	Inflammatory astrocytes 2
+colocated-init_1	left	state	Inh Chandelier
+colocated-init_1	left	state	Inh LAMP5
+colocated-init_1	left	state	Inh PAX6
+colocated-init_1	left	state	Inh RELN
+colocated-init_1	left	state	Inh SST (Chodl)
+colocated-init_1	left	state	Inh VIP
+colocated-init_1	left	state	Interferon TAMs
+colocated-init_1	left	state	NK cells 1
+colocated-init_1	left	state	NK cells 2
+colocated-init_1	left	state	NPC-neuronal-like 4
+colocated-init_1	left	state	NPC-neuronal-like 5
+colocated-init_1	left	state	Naïve T cells
+colocated-init_1	left	state	OPC-NPC-like 2
+colocated-init_1	left	state	OPC-NPC-like 3
+colocated-init_1	left	state	OPC-like 3
+colocated-init_1	left	state	OPC-like 4
+colocated-init_1	left	state	OPC-like 5
+colocated-init_1	left	state	OPCs
+colocated-init_1	left	state	Pericytes 2
+colocated-init_1	left	state	Plasma cells
+colocated-init_1	left	state	Pro-inflammatory TAMs
+colocated-init_1	left	state	Proliferative T cells
+colocated-init_1	left	state	Proliferative nIPC-like
+colocated-init_1	left	state	Resident BAM TAMs
+colocated-init_1	left	state	T reg
+colocated-init_1	left	state	Undefined 1
+colocated-init_1	left	state	Undefined 2
+colocated-init_1	left	state	Undefined 3
+colocated-init_1	left	state	Undefined 4
+colocated-init_1	left	state	Undefined 6
+colocated-init_1	left	state	Undefined 7
+colocated-actual-export-init_10	left	factor	fact_3
+colocated-actual-export-init_10	left	factor	fact_5
+colocated-actual-export-init_10	right	factor	AT3_15
+colocated-actual-export-init_10	right	factor	AT3_4
+colocated-actual-export-init_10	left	state	AC progenitor-like 3
+colocated-actual-export-init_10	left	state	AC progenitor-like 4
+colocated-actual-export-init_10	left	state	AC-gliosis-like 2
+colocated-actual-export-init_10	left	state	AC-gliosis-like 3
+colocated-actual-export-init_10	left	state	Ambiguous (TAMs)
+colocated-actual-export-init_10	left	state	Ambiguous (astrocytes)
+colocated-actual-export-init_10	left	state	Ambiguous (lymphocyte)
+colocated-actual-export-init_10	left	state	Ambiguous (neurons)
+colocated-actual-export-init_10	left	state	Ambiguous (oligo.)
+colocated-actual-export-init_10	left	state	Ambiguous (vascular)
+colocated-actual-export-init_10	left	state	Anti-inflammatory TAMs
+colocated-actual-export-init_10	left	state	B cells
+colocated-actual-export-init_10	left	state	CD4+ TEM cells
+colocated-actual-export-init_10	left	state	CD8+ T cells
+colocated-actual-export-init_10	left	state	CD8+ T cells (cytotoxic)
+colocated-actual-export-init_10	left	state	Endothelial (CNA-associated)
+colocated-actual-export-init_10	left	state	Endothelial (Other)
+colocated-actual-export-init_10	left	state	Endothelial (venule)
+colocated-actual-export-init_10	left	state	Exc L4 IT
+colocated-actual-export-init_10	left	state	Exc L5 ET
+colocated-actual-export-init_10	left	state	Exc L5-6 NP
+colocated-actual-export-init_10	left	state	Exc L6 Car3
+colocated-actual-export-init_10	left	state	Exc L6 IT
+colocated-actual-export-init_10	left	state	Exc L6CT
+colocated-actual-export-init_10	left	state	Exc L6b
+colocated-actual-export-init_10	left	state	HSP-response T cells
+colocated-actual-export-init_10	left	state	Homeostatic astrocytes 2
+colocated-actual-export-init_10	left	state	IFN-response T cells
+colocated-actual-export-init_10	left	state	Inflammatory astrocytes 2
+colocated-actual-export-init_10	left	state	Inh Chandelier
+colocated-actual-export-init_10	left	state	Inh LAMP5
+colocated-actual-export-init_10	left	state	Inh PAX6
+colocated-actual-export-init_10	left	state	Inh RELN
+colocated-actual-export-init_10	left	state	Inh SST (Chodl)
+colocated-actual-export-init_10	left	state	Inh VIP
+colocated-actual-export-init_10	left	state	Interferon TAMs
+colocated-actual-export-init_10	left	state	NK cells 1
+colocated-actual-export-init_10	left	state	NK cells 2
+colocated-actual-export-init_10	left	state	NPC-neuronal-like 4
+colocated-actual-export-init_10	left	state	NPC-neuronal-like 5
+colocated-actual-export-init_10	left	state	Naïve T cells
+colocated-actual-export-init_10	left	state	OPC-NPC-like 2
+colocated-actual-export-init_10	left	state	OPC-NPC-like 3
+colocated-actual-export-init_10	left	state	OPC-like 3
+colocated-actual-export-init_10	left	state	OPC-like 4
+colocated-actual-export-init_10	left	state	OPC-like 5
+colocated-actual-export-init_10	left	state	OPCs
+colocated-actual-export-init_10	left	state	Pericytes 2
+colocated-actual-export-init_10	left	state	Plasma cells
+colocated-actual-export-init_10	left	state	Pro-inflammatory TAMs
+colocated-actual-export-init_10	left	state	Proliferative T cells
+colocated-actual-export-init_10	left	state	Proliferative nIPC-like
+colocated-actual-export-init_10	left	state	Resident BAM TAMs
+colocated-actual-export-init_10	left	state	T reg
+colocated-actual-export-init_10	left	state	Undefined 1
+colocated-actual-export-init_10	left	state	Undefined 2
+colocated-actual-export-init_10	left	state	Undefined 3
+colocated-actual-export-init_10	left	state	Undefined 4
+colocated-actual-export-init_10	left	state	Undefined 6
+colocated-actual-export-init_10	left	state	Undefined 7
+independent-seed0	left	state	AC progenitor-like 3
+independent-seed0	left	state	AC progenitor-like 4
+independent-seed0	left	state	AC-gliosis-like 2
+independent-seed0	left	state	AC-gliosis-like 3
+independent-seed0	left	state	Ambiguous (TAMs)
+independent-seed0	left	state	Ambiguous (astrocytes)
+independent-seed0	left	state	Ambiguous (lymphocyte)
+independent-seed0	left	state	Ambiguous (neurons)
+independent-seed0	left	state	Ambiguous (oligo.)
+independent-seed0	left	state	Ambiguous (vascular)
+independent-seed0	left	state	Anti-inflammatory TAMs
+independent-seed0	left	state	B cells
+independent-seed0	left	state	CD4+ TEM cells
+independent-seed0	left	state	CD8+ T cells
+independent-seed0	left	state	CD8+ T cells (cytotoxic)
+independent-seed0	left	state	Endothelial (CNA-associated)
+independent-seed0	left	state	Endothelial (Other)
+independent-seed0	left	state	Endothelial (venule)
+independent-seed0	left	state	Exc L4 IT
+independent-seed0	left	state	Exc L5 ET
+independent-seed0	left	state	Exc L5-6 NP
+independent-seed0	left	state	Exc L6 Car3
+independent-seed0	left	state	Exc L6 IT
+independent-seed0	left	state	Exc L6CT
+independent-seed0	left	state	Exc L6b
+independent-seed0	left	state	HSP-response T cells
+independent-seed0	left	state	Homeostatic astrocytes 2
+independent-seed0	left	state	IFN-response T cells
+independent-seed0	left	state	Inflammatory astrocytes 2
+independent-seed0	left	state	Inh Chandelier
+independent-seed0	left	state	Inh LAMP5
+independent-seed0	left	state	Inh PAX6
+independent-seed0	left	state	Inh RELN
+independent-seed0	left	state	Inh SST (Chodl)
+independent-seed0	left	state	Inh VIP
+independent-seed0	left	state	Interferon TAMs
+independent-seed0	left	state	NK cells 1
+independent-seed0	left	state	NK cells 2
+independent-seed0	left	state	NPC-neuronal-like 4
+independent-seed0	left	state	NPC-neuronal-like 5
+independent-seed0	left	state	Naïve T cells
+independent-seed0	left	state	OPC-NPC-like 2
+independent-seed0	left	state	OPC-NPC-like 3
+independent-seed0	left	state	OPC-like 3
+independent-seed0	left	state	OPC-like 4
+independent-seed0	left	state	OPC-like 5
+independent-seed0	left	state	OPCs
+independent-seed0	left	state	Pericytes 2
+independent-seed0	left	state	Plasma cells
+independent-seed0	left	state	Pro-inflammatory TAMs
+independent-seed0	left	state	Proliferative T cells
+independent-seed0	left	state	Proliferative nIPC-like
+independent-seed0	left	state	Resident BAM TAMs
+independent-seed0	left	state	T reg
+independent-seed0	left	state	Undefined 1
+independent-seed0	left	state	Undefined 2
+independent-seed0	left	state	Undefined 3
+independent-seed0	left	state	Undefined 4
+independent-seed0	left	state	Undefined 6
+independent-seed0	left	state	Undefined 7
+independent-seed0 vs colocated-actual-export-init_10 (raw)	left	factor	fact_15
+independent-seed0 vs colocated-actual-export-init_10 (raw)	left	factor	fact_2
+independent-seed0 vs colocated-actual-export-init_10 (raw)	right	factor	fact_3
+independent-seed0 vs colocated-actual-export-init_10 (raw)	right	factor	fact_5
+independent-seed0 vs colocated-actual-export-init_10 (fraction)	left	factor	fact_0
+independent-seed0 vs colocated-actual-export-init_10 (fraction)	left	factor	fact_4
+independent-seed0 vs colocated-actual-export-init_10 (fraction)	right	factor	fact_3
+independent-seed0 vs colocated-actual-export-init_10 (fraction)	right	factor	fact_5
