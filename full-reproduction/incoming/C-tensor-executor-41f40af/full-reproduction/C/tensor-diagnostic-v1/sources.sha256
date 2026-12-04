@@ -1,0 +1,7 @@
+8345b4560f688215c89b7cc51fef80f7c35699c2679f924f9c1918d372247177  full-reproduction/C/environment/.venv/lib/python3.12/site-packages/tensorly/decomposition/_nn_cp.py
+4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a  full-reproduction/C/tensor-gliosis/config.json
+70a36bcc3ab70e361dc580b3482107e5a9dd3dc0e498fec05e3beadb08201b31  full-reproduction/C/tensor-gliosis/tensor.npz
+3ea3dd6c5a847a0e50025cf11d96d1128206898586471df637740beb68bc4ddf  full-reproduction/C/liana-other/done.json
+8bd9d583e8a5b7e1c9a401d60500a30345ac14f2908b6f41c2a2a636b8cd1bbb  full-reproduction/C/communication-v1/tensor-other-preflight.json
+046786f311879bec4e6cb92c116a70a09a7b18a583f1f350601a1705396147d2  full-reproduction/C/run_tensor.py
+d2b3af9bf3fc2632615276307efa4a3d4ea5188efa82317ff15cb33b9d32bcdf  full-reproduction/C/tensor-other-executor.json
