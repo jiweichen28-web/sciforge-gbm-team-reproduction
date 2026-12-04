@@ -1,0 +1,68 @@
+{"phase": "fixture-build", "elapsed_s": 0.005220333114266396, "maxrss_bytes": 154173440}
+rank=10 stability=0.57382 pairs=45
+rank=12 stability=0.574052 pairs=45
+rank=14 stability=0.59703 pairs=45
+rank=16 stability=0.574981 pairs=45
+rank=20 stability=0.575354 pairs=45
+rank=25 stability=0.580619 pairs=45
+rank=30 stability=0.582506 pairs=45
+rank=40 stability=0.585048 pairs=45
+rank=50 stability=0.586363 pairs=45
+{"phase": "old-recipe-fit-and-disk", "elapsed_s": 4.677593625150621, "maxrss_bytes": 154173440}
+PASS cross-output same-patient rejection: /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock; pid=59016
+{"patient": "AT3", "pid": 59205, "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT3.lock", "inputs": {"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x/fixture/AT3.npz": "a262390649c3c24d5f910cab14e30a415d9183ca7dc9d95328a41d8652b06272"}, "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-other/AT3"}
+rank=10 stability=0.618842 pairs=45
+rank=12 stability=0.612359 pairs=45
+rank=14 stability=0.612702 pairs=45
+rank=16 stability=0.606469 pairs=45
+rank=20 stability=0.600405 pairs=45
+rank=25 stability=0.600275 pairs=45
+rank=30 stability=0.593919 pairs=45
+rank=40 stability=0.595062 pairs=45
+rank=50 stability=0.594281 pairs=45
+{"phase": "independent-patient-fit-and-disk", "elapsed_s": 14.834630833007395, "maxrss_bytes": 154173440}
+{"patient": "AT14", "pid": 59016, "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock", "inputs": {"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x/fixture/AT14.npz": "b1bde0bea4e1f79e26beb71e67e679bebbd84f608784823a22cf842713312f7e"}, "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-resumed/AT14"}
+PASS rejection: controlled interruption: injected after the fifth journaled checkpoint
+{"patient": "AT14", "pid": 59016, "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock", "inputs": {"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x/fixture/AT14.npz": "b1bde0bea4e1f79e26beb71e67e679bebbd84f608784823a22cf842713312f7e"}, "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-resumed/AT14"}
+rank=10 stability=0.57382 pairs=45
+rank=12 stability=0.574052 pairs=45
+rank=14 stability=0.59703 pairs=45
+rank=16 stability=0.574981 pairs=45
+rank=20 stability=0.575354 pairs=45
+rank=25 stability=0.580619 pairs=45
+rank=30 stability=0.582506 pairs=45
+rank=40 stability=0.585048 pairs=45
+{"phase": "rank50-fit-and-disk", "elapsed_s": 19.005652292165905, "maxrss_bytes": 154173440}
+rank=50 stability=0.586363 pairs=45
+PASS 90 restart keys exact W/H, error, iterations, convergence and all nine stability rows
+PASS rejection: legacy root target: Use an isolated NMF-handoff-* sibling of the production tree
+PASS rejection: unknown patient: Explicit, unique patients from the frozen 12-patient index are required
+PASS rejection: different input: Frozen input or configuration changed
+PASS rejection: bad-config: Frozen input or configuration changed
+Preserved fixture evidence: /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-bad-config/AT14
+{"patient": "AT14", "pid": 59016, "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock", "inputs": {"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x/fixture/AT14.npz": "b1bde0bea4e1f79e26beb71e67e679bebbd84f608784823a22cf842713312f7e"}, "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-missing/AT14"}
+PASS rejection: missing: Unexpected or missing checkpoint keys
+Preserved fixture evidence: /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-missing/AT14
+{"patient": "AT14", "pid": 59016, "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock", "inputs": {"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x/fixture/AT14.npz": "b1bde0bea4e1f79e26beb71e67e679bebbd84f608784823a22cf842713312f7e"}, "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-sha-conflict/AT14"}
+PASS rejection: sha-conflict: Checkpoint SHA conflict; preserve originals
+Preserved fixture evidence: /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-sha-conflict/AT14
+{"patient": "AT14", "pid": 59016, "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock", "inputs": {"/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x/fixture/AT14.npz": "b1bde0bea4e1f79e26beb71e67e679bebbd84f608784823a22cf842713312f7e"}, "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-6679176-tmp.le6ukpMg3x-resumed/AT14"}
+{"phase": "verification-end", "elapsed_s": 20.979375750059262, "maxrss_bytes": 154173440}
+       24.14 real        17.22 user         2.28 sys
+           168804352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              136887  page reclaims
+                2236  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2207  voluntary context switches
+               45786  involuntary context switches
+         72243278876  instructions retired
+         23307070804  cycles elapsed
+           129057368  peak memory footprint

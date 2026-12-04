@@ -1,0 +1,70 @@
+2026-12-04T19:06:28+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 55%
+vm.swapusage: total = 16384.00M  used = 15232.19M  free = 1151.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54932398.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 3524032 R    106:22.38
+33678     1  52048 Rs   272:07.99
+2026-12-04T19:06:32+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 43%
+vm.swapusage: total = 16384.00M  used = 15224.19M  free = 1159.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54932665.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 2194272 R    106:31.00
+33678     1  51712 Rs   272:11.52
+2026-12-04T19:06:36+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 42%
+vm.swapusage: total = 16384.00M  used = 15216.19M  free = 1167.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54933690.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 2018768 R    106:38.33
+33678     1  52048 Rs   272:14.69
+2026-12-04T19:06:41+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 39%
+vm.swapusage: total = 16384.00M  used = 15216.19M  free = 1167.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54933826.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 2267760 R    106:45.17
+33678     1  52032 Rs   272:17.79
+2026-12-04T19:06:45+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 34%
+vm.swapusage: total = 16384.00M  used = 15216.19M  free = 1167.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54933842.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 2467712 R    106:53.34
+33678     1  51904 Rs   272:21.21
+2026-12-04T19:06:49+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 46%
+vm.swapusage: total = 16384.00M  used = 15216.19M  free = 1167.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54933906.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 3415760 R    107:02.04
+33678     1  51904 Rs   272:24.70
+2026-12-04T19:06:53+08:00
+The system has 25769803776 (1572864 pages with a page size of 16384).
+System-wide memory free percentage: 42%
+vm.swapusage: total = 16384.00M  used = 15216.19M  free = 1167.81M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Swapins:                                    54934146.
+Swapouts:                                   62682640.
+  PID  PPID    RSS STAT      TIME
+26278 86654 3336992 R    107:10.05
+33678     1  51904 Rs   272:27.93

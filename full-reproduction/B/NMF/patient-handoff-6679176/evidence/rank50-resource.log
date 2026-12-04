@@ -1,0 +1,4 @@
+{"phase": "fixture-matrix-constructed", "elapsed_s": 0.004095833050087094, "maxrss_bytes": 163938304}
+{"phase": "rank50-fit-returned", "elapsed_s": 0.12691991706378758, "maxrss_bytes": 163938304}
+{"phase": "rank50-checkpoint-on-disk", "elapsed_s": 0.1303527920972556, "maxrss_bytes": 163938304}
+bytes_on_disk=51371; iterations=180
