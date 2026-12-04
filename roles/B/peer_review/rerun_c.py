@@ -30,7 +30,10 @@ def main():
         sys.modules["analyze"] = runtime
         spatial = runpy.run_path(str(SOURCE / "spatial.py"))
         spatial["summarize"](spatial["section_tables"](spatial["state_columns"]()))
-        for sealed in sorted((SOURCE / "tables").glob("*.tsv")):
+        sealed_tables = sorted((SOURCE / "tables").glob("spatial_*.tsv"))
+        if not sealed_tables:
+            raise ValueError("No sealed spatial tables to compare")
+        for sealed in sealed_tables:
             observed = read(runtime.OUT / sealed.name)
             original = read(sealed)
             pd.testing.assert_frame_equal(observed, original, check_dtype=False, rtol=1e-8, atol=1e-11)
