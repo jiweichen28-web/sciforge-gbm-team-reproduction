@@ -1,0 +1,2 @@
+region	threshold	rule	scope	minimum	n_patients	n1	n2	pooled	equal	positive	negative_patients
+necrosis	0.9	exclusive	all_sections	20	4	10515	60738	-0.055575969780010476	0.2747757659031815	3	AT10

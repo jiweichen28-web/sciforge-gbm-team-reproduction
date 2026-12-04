@@ -1,0 +1,5 @@
+role	submission	panel	science	figure	status	required_return	review
+B	55e97aa	Pathology A–D	接收	A 缺阈值支持人数	待乙返修	PDF/PNG、图注、阈值输入与SHA；保留原面板	B-figures-55e97aa.md
+C	5fd952d	G04/G05 K03/K04 K05	接收	轮廓、径向、克隆、ROI 接收	已审	原封存图	C-figures-5fd952d.md
+C	5fd952d	T01/T02	接收	补三个反例的完整键及高多样性图注	待丙返修	SVG/PDF/PNG、图注、脚本、输入SHA及新输出SHA	C-figures-5fd952d.md
+B/C	67b315d	A 八图	待独立复核	复核包已转交	待乙丙回执	各角色按分工回交独立复画和科学核对	../drafts/review-A-figures.md

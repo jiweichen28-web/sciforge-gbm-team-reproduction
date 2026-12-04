@@ -7,27 +7,27 @@ S05	B	Fig. 2–3	AT14 公布单核与 Visium 计数进行短训练对照和四�
 S06	B	Fig. 2–3	AT14 四片全长度 cell2location、参考与空间后验、下游 NMF 和受硬件限制的真实运行日志	Reference 400 epochs, spatial 6000 epochs, reference sample target 32 for matched run; document publication settings separately	正式参考 CPU 在训；46e8716 快照 47/400	review/B-46e8716.md	MPS 测试出现 Pyro NaN；正式四片联合及新后验 NMF 待回执；候选秩全搜索与固定 rank 16 对照分开验收
 S07	B	Fig. 3 ED3–4	Visium 坏死核心/周边/假栅栏的原汇总核对、患者等权/合并点/同片/逐一排除与范围口径敏感性	Visium pathology overlaps, abundance and explicit labels	乙阶段主口径已核	incoming/B-3792f96/spatial/publisher_pathology_contrasts.tsv	发布丰度层；额外汇总对照单列
 S08	B	Fig. 3 ED3–4	病理分区直接标记、UMI 深度与六状态分母诊断	Visium spot gene counts/portal projection	乙计数及分母阶段回执	incoming/B-3792f96/阶段回执.md	完整逐点表与作者程序验收待交
-S09	B	Fig. 3 ED3–4	坏死核心权重分解与近邻匹配复验	Visium point coordinates and pathology	乙患者近邻表已到	incoming/B-3792f96/spatial/nearest_core_patients.tsv	逐点距离、复用与阈值验收待作者稿
+S09	B	Fig. 3 ED3–4	坏死核心权重分解与近邻匹配复验	Visium point coordinates and pathology	已验近邻与 250 µm 敏感性	review/B-figures-55e97aa.md	逐点距离及对照复用已核；病理图 A 待阈值补图
 S10	A	Fig. 3 ED3–4	Ivy GAP 匹配组织区验证	GEO GSE107559	Ivy 已实跑匹配表达	A/S10/output/paired_coverage.tsv	作者特定程序待核
 S11	B	Fig. 3 ED3–4	315/460-plex Xenium 直接分子计数、组织位置、分细胞类别、同病例样本配对及逐一排除	BioStudies S-BIAD2898 raw published files	乙18份分子表分母已核	incoming/B-3792f96/verification/xenium_cells_denominators.tsv	病理配准和跨病例验证仍待验
 S12	A	Fig. 3 ED3–4	单核发育/胶质反应/缺氧状态轴、程序交叠、全核直接计数与分部位验证	Published label metadata and primary UMI	直接八标记已实跑	A/S12/output/site_marker_effects.tsv	程序构建和交叠待跑
 M01	A	Fig. 3a ED4	RNA/ATAC metacell 键、八个标记、全配对维度可支持的基因方向、患者级一致性与部位覆盖	Paired metacell RNA/ATAC h5ad	全配对矩阵及 57 部位已核	A/M01/output/audit.json;A/M01/site-check/audit.json	发布矩阵层；原始峰及训练分列 A06
 K01	C	Fig. 4a,b,d ED5	AT10 逐核完整键匹配、克隆阈值/联合种子/同部位/混合状态与作者组成核对	AT10 clonality H5AD plus RNA annotations	已验部分	292c83b;49ad417	已有连接与组成，扩展条件以丙回执为准
 K02	C	Fig. 4d ED5	chr17 按位置配对折叠 BAF	Published L0/L1 BAF	已验发布位点层	292c83b	若扩展原始 BAF 列 K02 上游
-K03	C	Fig. 4g ED5	AT10 与 AT15 发布逐点克隆预测对齐到 Visium，定量空间共存、阈值、克隆熵、病理与组织位置	Published clone prediction H5AD, physical/portal key and array coordinates	已验发布点键层	review/C-11fc995.md	AT10 3884/3884；AT15 8374/8380；空间共存、熵和病理定量另验
+K03	C	Fig. 4g ED5	AT10 与 AT15 发布逐点克隆预测对齐到 Visium，定量空间共存、阈值、克隆熵、病理与组织位置	Published clone prediction H5AD, physical/portal key and array coordinates	已验发布点键及空间图	review/C-figures-5fd952d.md	AT10 3884/3884，AT15 8374/8380；独立短训见 K04
 K04	C	Fig. 4f–h ED5	AT10 SpaceTree 短训练重跑，复核已发表切片及输入真值覆盖	AT10 published intermediate maps and seed nuclei; scVI 8 and GAT 30 epochs for matched trial; figure section AT10-BRA-5-FO-1_2	真实短训已验	review/C-spacetree-671e1ad.md	scVI 8 + GAT 30；3885 预测点全部回查；作者原图与全模型另验
-K05	C	Fig. 4c,e Fig. 5b	AT3 LCM-WGS ROI 键、PyClone 组成/混合、Bray-Curtis 聚类、PairTree 父节点、ROI 与 Visium 状态相关	Published ROI proportion/tree tables; WGS remains controlled	已验发布 ROI 关联层	review/C-11fc995.md	35 ROI，34 共有 ROI；聚类与树结构产物另验；受控 WGS 未重跑
-T01	C	Fig. 5a ED6–7	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序和高多样性克隆子集	Published per-nucleus latent-times; raw spliced/unspliced availability audit	待C运行回执	NA	按端点协议及原始分母验收
-T02	C	ED8	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	已验 AT15 发布投影相关矩阵	review/C-11fc995.md	17 列、4244 点；分区结果另验；Cell2fate 未重训
+K05	C	Fig. 4c,e Fig. 5b	AT3 LCM-WGS ROI 键、PyClone 组成/混合、Bray-Curtis 聚类、PairTree 父节点、ROI 与 Visium 状态相关	Published ROI proportion/tree tables; WGS remains controlled	已验发布 ROI 关联和父向量图	review/C-figures-5fd952d.md	35 ROI，34 共有 ROI；受控 WGS 未重跑
+T01	C	Fig. 5a ED6–7	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序和高多样性克隆子集	Published per-nucleus latent-times; raw spliced/unspliced availability audit	已验发布潜时去重与分层	review/C-figures-5fd952d.md	88495 唯一核；87/90 同部位层；反例图标待丙返修
+T02	C	ED8	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	已验发布投影与病理相关	review/C-figures-5fd952d.md	17 列、4244 点、102 个区域相关；Cell2fate 未重训
 G01	A	Fig. 5d ED9e	类器官时间/细胞系/样本状态组成、GFP+ 变化和作者图对账	Published Parse/Xenium GBO processed inputs	发布状态组成及分细胞系时间已实跑	A/G01/time-check/gfp_time_state.tsv;A/G01/publisher-obs/audit.json	GFP 以 49 个发布样本所选细胞为分母；全细胞 GFP 阳性率与作者图对账另验
 G02	A	Fig. 5d	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	发布 Parse Day0 完整细胞键已核并重算	A/G02/output/audit.json;A/G02/output/baseline_by_batch.tsv;A/G02/output/cell_keys.tsv.gz	28,764 个唯一键；原始表达与 QC 复跑另验
 G03	A	Fig. 5d	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	三模态3+3短训已回读，与全发布键逐条对账	A/G03/short-run/audit.json;A/G03/full-key-check/public_key_coverage.tsv;A/G03/full-key-check/main.pdf	主图只用独立短训预测；论文全量50+10及phase另验
-G04	C	Fig. 5e ED9c–d	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	待C运行回执	NA	按端点协议及原始分母验收
-G05	C	Fig. 5e2 ED9c–d	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	待C运行回执	NA	按端点协议及原始分母验收
+G04	C	Fig. 5e ED9c–d	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	已验 40 片发布状态径向复算	review/C-figures-5fd952d.md	40/40 两种包络；按发布状态，对照 E25 直接 UMI
+G05	C	Fig. 5e2 ED9c–d	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	已验 E25 16 片直接 UMI	review/C-figures-5fd952d.md	16/16；两包络与剪尾敏感性；P90 SERPINE1 仅一片
 L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	待B运行回执	NA	按端点协议及原始分母验收
 L02	C	ED10c–e S11–S13	直接配体分子读数、患者级程序及作者 LIANA 边核对	Primary nuclear UMI, public interaction resources	待C运行回执	NA	按端点协议及原始分母验收
 L03	C	ED10	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	已验七供体边及作者键对账	review/C-11fc995.md	36450 共用边行，双方独有键为 0；张量另验
-L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	AT4 边表已核	review/expansion-stage.md	其余供体待回执
-L05	C	ED10	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	quick rank5已验；正式搜秩进行中	incoming/C-11fc995/stage-receipt.tsv;incoming/C-11fc995/tensor-gliosis/quick-receipt.json	quick为500迭代上限；交接搜秩8/300；最终0/100
-L06	C	ED10	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	待其他微环境张量回执	review/C-11fc995.md	11fc995 快照 quick 0/1、搜秩 0/300、最终 0/100
+L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	AT4 边表已核；封存快照 6/7	review/C-figures-5fd952d.md	快照不替代七患者逐患者回执
+L05	C	ED10	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	quick 已验；正式搜秩待齐	review/C-figures-5fd952d.md	5fd952d 快照搜秩103/300；最终0/100
+L06	C	ED10	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	待其他微环境张量回执	review/C-figures-5fd952d.md	5fd952d 快照 quick 0/1、搜秩 0/300、最终 0/100
 V01	A	Supplementary Fig. 22	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	TCGA 与 Wang 原端点同口径实跑	A/V01/wang-original.md;A/V01/wang-original/logrank.tsv	Wang 97 可用 OS；GDC 扩充单列；原 top200 与联合235未恢复
