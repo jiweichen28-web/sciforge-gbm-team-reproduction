@@ -1,0 +1,25 @@
+id	owner	analysis	public_input_or_method	target	round1_status	round1_evidence	new_run_status
+A01	A	Fig1d逐核构成与跨部位差	GBM_LEAP_annotations_v2.18_12_24	12患者57部位155文库	独立标签重算及封存后对照	f0dd55d:roles/A/independent.sha256	可认领
+A02	A	单核状态扩展与原标注模型	GBM_space_snRNA;author;paper	公开计数至新对象	未运行原模型	NA	待输入配置
+A03	A	Xenium验证与面板覆盖	xenium_catalog;xenium_filelist;对应README	315/460/5101面板按用途核对	未认领	NA	待输入配置
+A04	A	Ivy表达验证	paper;author;公开Ivy数据	按作者区域与样本定义	未认领	NA	待确证版本
+A05	A	RNA–ATAC八标记	公开配对metacell八基因投影	逐键配对和预设对照	丙独立投影重算	292c83b;verification清单	甲可启动扩展
+A06	A	RNA–ATAC全矩阵及峰/多组学模型	rna_metacell_scdori_11_03_24;genescore_metacell_scdori_11_03_24;23_05_23_atac_filtered_peaks;GBM_space_ATAC_filtered_peaks	全矩阵和公开可得的上游方法	未运行	NA	待输入配置
+A07	A	GBO整体分析	EDFig9b_atlas_GBO_integrated;GBO5101 Xenium;author	从公开可得最上游输入生成新对象	未运行	NA	待输入配置
+A08	A	生存	论文与作者方法;公开临床队列	队列纳排终点模型敏感性	未运行	NA	待确证队列
+B01	B	AT14 cell2location	GBM_space_snRNA;spatial_data_visium;author	参考400 epoch;空间6000 epoch;四切片	发布丰度下游复算	乙86a9bf3;8f0ed5e	派单待回执
+B02	B	NMF搜秩与rank16	新空间输入;author	12患者;记录作者搜索及rank16	未运行原模型	NA	派单待回执
+B03	B	Fig2生态位与网络	spatial_data_visium;新NMF对象;author	逐点重建与网络权重	发布丰度相关复算;作者网络部分核对	fdca9f1	派单待回执
+B04	B	Fig3病理与缺氧	spatial_data_visium_selected;新空间丰度	阈值与等权效应;全患者覆盖	公开派生逐点已独立复算	86a9bf3;8f0ed5e;65dd807	可认领已有层;新模型层待跑
+B05	B	Xenium/Ivy空间验证	xenium_catalog;xenium_filelist;paper;author	病理定位与空间聚合	未认领	NA	派单待回执
+C01	C	LIANA路线一	公开UMI;author;LIANA库	七患者边与强度	未运行	NA	派单待回执
+C02	C	LIANA路线二	公开UMI;author;LIANA库	七患者边与强度	未运行	NA	派单待回执
+C03	C	Tensor-cell2cell路线一	本轮C01;作者公开方法	rank1–15各20次;选秩100次;最多500迭代;tol1e-8	未运行	NA	依赖C01
+C04	C	Tensor-cell2cell路线二	本轮C02;作者公开方法	rank1–15各20次;选秩100次;最多500迭代;tol1e-8	未运行	NA	依赖C02
+C05	C	AT10克隆连接及Fig4b	公开克隆标签和逐核标签	按完整核键与支持阈值	独立重算及作者对照	292c83b;49ad417	可认领已有层
+C06	C	克隆判定与空间	公开multiome或WGS;AT10/AT15空间公开源	重新预测与新空间输出分层	已验标签连接;未重训	49ad417	待输入配置
+C07	C	Fig4d等位基因差异	Fig4d_BAF_L0_L1;公开可得上游	逐位点配对;原始遗传重算另记	发布位点表独立重算	292c83b	已有层可认领;上游待权限核验
+C08	C	SpaceTree	paper;author;公开克隆空间源	重建空间对象及训练	未运行	NA	待输入配置
+C09	C	LCM	paper;author;公开可得LCM/微活检源	按原层级重建	未运行	NA	待数据权限核验
+C10	C	潜时	paper;author;公开单核/专项表达	端点根和参数固定后重建	未运行	NA	待输入配置
+C11	C	类器官专项	EDFig9b_atlas_GBO_integrated;公开GBO数据;author	专项表型与空间模型	未运行	NA	待输入配置
