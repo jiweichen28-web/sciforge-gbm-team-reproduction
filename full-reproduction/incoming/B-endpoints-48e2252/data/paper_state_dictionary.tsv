@@ -1,0 +1,100 @@
+cell_status	coarse	coarse_total	fine	fine_total	visium_label	visium_sections_with_model_feature	definition_source
+Malignant	AC-gliosis-like	61498.0	AC-gliosis-like 1	51621.0	AC-gliosis-like 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-gliosis-like	NA	AC-gliosis-like 2	4279.0	AC-gliosis-like 2	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-gliosis-like	NA	AC-gliosis-like 3	4021.0	AC-gliosis-like 3	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-gliosis-like	NA	AC-gliosis-like 4	1577.0	AC-gliosis-like 4	79	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-progenitor-like	120713.0	AC progenitor-like 1	79937.0	AC progenitor-like 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-progenitor-like	NA	AC progenitor-like 2	31542.0	AC progenitor-like 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-progenitor-like	NA	AC progenitor-like 3	6226.0	AC progenitor-like 3	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	AC-progenitor-like	NA	AC progenitor-like 4	3008.0	AC progenitor-like 4	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	Gliosis-like	18343.0	Gliosis-like	18343.0	Gliosis-like	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	Hypoxic	68633.0	Hypoxic 1	47312.0	Hypoxic 1 (cell state)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	Hypoxic	NA	Hypoxic 2	21321.0	Hypoxic 2 (cell state)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	NPC-neuronal-like	101044.0	NPC-neuronal-like 1	48101.0	NPC-neuronal-like 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	NPC-neuronal-like	NA	NPC-neuronal-like 2	26426.0	NPC-neuronal-like 2	79	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	NPC-neuronal-like	NA	NPC-neuronal-like 3	10959.0	NPC-neuronal-like 3	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	NPC-neuronal-like	NA	NPC-neuronal-like 4	8941.0	NPC-neuronal-like 4	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	NPC-neuronal-like	NA	NPC-neuronal-like 5	6617.0	NPC-neuronal-like 5	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-NPC-like	76679.0	OPC-NPC-like 1	47789.0	OPC-NPC-like 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-NPC-like	NA	OPC-NPC-like 2	14986.0	OPC-NPC-like 2	81	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-NPC-like	NA	OPC-NPC-like 3	13904.0	OPC-NPC-like 3	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-like	148849.0	OPC-like 1	77700.0	OPC-like 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-like	NA	OPC-like 2	31284.0	OPC-like 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-like	NA	OPC-like 3	19648.0	OPC-like 3	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-like	NA	OPC-like 4	12740.0	OPC-like 4	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-like	NA	OPC-like 5	7477.0	OPC-like 5	93	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	OPC-neuronal-like	16988.0	OPC-neuronal-like	16988.0	OPC-neuronal-like	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	Proliferative	44528.0	Proliferative AC-OPC-like	26250.0	Proliferative AC-OPC-like	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	Proliferative	NA	Proliferative NPC-OPC-like	5010.0	Proliferative NPC-OPC-like	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+Malignant	Proliferative	NA	Proliferative nIPC-like	13268.0	Proliferative nIPC-like	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Astrocytes	7439.0	Ambiguous (astrocytes)	2499.0	Ambiguous (astrocytes)	93	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Astrocytes	NA	Deep layer astrocytes	209.0	Deep layer astrocytes	73	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Astrocytes	NA	Homeostatic astrocytes 2	583.0	Homeostatic astrocytes 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Astrocytes	NA	Inflammatory astrocytes 1	1306.0	Inflammatory astrocytes 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Astrocytes	NA	Inflammatory astrocytes 2	381.0	Inflammatory astrocytes 2	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Astrocytes	NA	Neural-support astrocytes	2461.0	Neural-support astrocytes	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	7305.0	Ambiguous (lymphocyte)	357.0	Ambiguous (lymphocyte)	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	B cells	262.0	B cells	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	CD4+ TEM cells	1543.0	CD4+ TEM cells	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	CD8+ T cells	605.0	CD8+ T cells	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	CD8+ T cells (cytotoxic)	1586.0	CD8+ T cells (cytotoxic)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	Dendritic cells	294.0	Dendritic cells	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	HSP-response T cells	415.0	HSP-response T cells	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	IFN-response T cells	135.0	IFN-response T cells	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	NK cells 1	1123.0	NK cells 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	NK cells 2	284.0	NK cells 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	Naïve T cells	360.0	Naïve T cells	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	Plasma cells	21.0	Plasma cells	55	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	Proliferative T cells	132.0	Proliferative T cells	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Lymphocytes	NA	T reg	188.0	T reg	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	102920.0	Ambiguous (TAMs)	12591.0	Ambiguous (TAMs)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Angiogenic TAMs	8663.0	Angiogenic TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Anti-inflammatory TAMs	6864.0	Anti-inflammatory TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Astrocyte-like TAMs	6263.0	Astrocyte-like TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Interferon TAMs	4684.0	Interferon TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Monocytes	8091.0	Monocytes	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Pro-inflammatory TAMs	30017.0	Pro-inflammatory TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Proliferative TAMs	2875.0	Proliferative TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	RTN1+ TAMs	8267.0	RTN1+ TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Resident BAM TAMs	4906.0	Resident BAM TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Resident-TAMs	8236.0	Resident-TAMs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Myeloid	NA	Stress-response TAMs	1463.0	Stress-response TAMs	87	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	25376.0	Ambiguous (neurons)	649.0	Ambiguous (neurons)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L2-3 IT	11367.0	Exc L2-3 IT	87	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L4 IT	782.0	Exc L4 IT	83	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L4-5 IT	7148.0	Exc L4-5 IT	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L5 ET	115.0	Exc L5 ET	83	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L5-6 NP	610.0	Exc L5-6 NP	83	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L6 Car3	490.0	Exc L6 Car3	73	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L6 IT	1997.0	Exc L6 IT	83	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L6CT	1103.0	Exc L6CT	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Exc)	NA	Exc L6b	1115.0	Exc L6b	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	16566.0	Inh Chandelier	603.0	Inh Chandelier	83	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh LAMP5	1576.0	Inh LAMP5	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh PAX6	391.0	Inh PAX6	83	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh PVALB	2648.0	Inh PVALB	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh RELN	1873.0	Inh RELN	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh SST	4867.0	Inh SST	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh SST (Chodl)	61.0	Inh SST (Chodl)	73	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Neurons (Inh)	NA	Inh VIP	4547.0	Inh VIP	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	OPCs	14091.0	OPCs	13900.0	OPCs	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	OPCs	NA	OPCs (differentiating)	191.0	OPCs (differentiating)	63	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Oligodendrocytes	178239.0	Ambiguous (oligo.)	33913.0	Ambiguous (oligo.)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Oligodendrocytes	NA	Oligodendrocytes 1	72820.0	Oligodendrocytes 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Oligodendrocytes	NA	Oligodendrocytes 2	71506.0	Oligodendrocytes 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	10542.0	Undefined 1	978.0	Undefined 1	89	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	NA	Undefined 2	894.0	Undefined 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	NA	Undefined 3	433.0	Undefined 3	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	NA	Undefined 4	1006.0	Undefined 4	79	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	NA	Undefined 5	119.0	Undefined 5	55	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	NA	Undefined 6	2790.0	Undefined 6	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Undefined	NA	Undefined 7	4322.0	Undefined 7	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	5576.0	Ambiguous (vascular)	633.0	Ambiguous (vascular)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Endothelial (CNA-associated)	445.0	Endothelial (CNA-associated)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Endothelial (Other)	433.0	Endothelial (Other)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Endothelial (arteriole)	560.0	Endothelial (arteriole)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Endothelial (capillary)	632.0	Endothelial (capillary)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Endothelial (venule)	171.0	Endothelial (venule)	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Pericytes 1	846.0	Pericytes 1	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	Pericytes 2	510.0	Pericytes 2	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3
+TME	Vascular-associated	NA	VLMC	1346.0	VLMC	97	DOI 10.1038/s41586-026-11234-8 Supplementary Table 3

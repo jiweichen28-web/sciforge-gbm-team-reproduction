@@ -1,0 +1,6 @@
+sites=49, patients=12, sections=97, spots=343799, zero_UMI=55, zero_six=5084, missing_six=0, full_myeloid_sections=87, myeloid_states=12
+Jensen–Shannon median=0.54345, range=0.33430–0.79194
+S08-patient-marker.tsv delta finite=17
+L01-paired-regions.tsv pseudopalisade finite=12
+L01-paired-regions.tsv necrosis finite=48
+L01-paired-regions.tsv perinecrotic finite=48
