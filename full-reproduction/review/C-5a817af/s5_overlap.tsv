@@ -1,0 +1,4 @@
+program_a	program_b	a_n	b_n	shared_n	jaccard	genes
+developmental	gliosis	80	34	4	0.03636363636363636	AC007402.1|APOE|POSTN|SPP1
+developmental	hypoxia	80	19	3	0.03125	MDM4|NOL4|PLEKHA6
+gliosis	hypoxia	34	19	7	0.15217391304347827	AC074351.1|AKAP12|CD44|CHI3L1|MTRNR2L12|NAMPT|PLCG2
