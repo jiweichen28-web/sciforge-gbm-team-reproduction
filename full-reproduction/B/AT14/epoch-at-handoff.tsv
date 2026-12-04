@@ -1,0 +1,29 @@
+epoch	metrics_json
+1	{}
+2	{"elbo_train": 204748144.0}
+3	{"elbo_train": 206009968.0}
+4	{"elbo_train": 204681280.0}
+5	{"elbo_train": 205239296.0}
+6	{"elbo_train": 205834128.0}
+7	{"elbo_train": 205623248.0}
+8	{"elbo_train": 204206704.0}
+9	{"elbo_train": 204469136.0}
+10	{"elbo_train": 203956384.0}
+11	{"elbo_train": 204873168.0}
+12	{"elbo_train": 203670944.0}
+13	{"elbo_train": 204330112.0}
+14	{"elbo_train": 203902464.0}
+15	{"elbo_train": 203632464.0}
+16	{"elbo_train": 203892000.0}
+17	{"elbo_train": 203384432.0}
+18	{"elbo_train": 203283744.0}
+19	{"elbo_train": 204714960.0}
+20	{"elbo_train": 204019712.0}
+21	{"elbo_train": 203535264.0}
+22	{"elbo_train": 203302816.0}
+23	{"elbo_train": 203577888.0}
+24	{"elbo_train": 203007584.0}
+25	{"elbo_train": 203140608.0}
+26	{"elbo_train": 202979776.0}
+27	{"elbo_train": 201841920.0}
+28	{"elbo_train": 202876704.0}

@@ -1,0 +1,231 @@
+site_id	sample	annotation_granular	0
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC progenitor-like 1	2157
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC progenitor-like 2	35
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC progenitor-like 3	14
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC progenitor-like 4	15
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC-gliosis-like 1	609
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC-gliosis-like 3	1461
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC-gliosis-like 4	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Ambiguous (TAMs)	82
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Ambiguous (neurons)	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Ambiguous (oligo.)	63
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Ambiguous (vascular)	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Angiogenic TAMs	63
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Anti-inflammatory TAMs	211
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Astrocyte-like TAMs	15
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	CD4+ TEM cells	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	CD8+ T cells	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	CD8+ T cells (cytotoxic)	9
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Dendritic cells	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Endothelial (CNA-associated)	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Endothelial (Other)	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Endothelial (arteriole)	7
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Endothelial (capillary)	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Endothelial (venule)	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Exc L2-3 IT	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Exc L6CT	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Exc L6b	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Gliosis-like	110
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	HSP-response T cells	5
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Hypoxic 1	1337
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Hypoxic 2	54
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Inh LAMP5	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Inh RELN	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Inh SST	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Inh VIP	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Interferon TAMs	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Monocytes	64
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NK cells 1	6
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NK cells 2	5
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NPC-neuronal-like 1	16
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NPC-neuronal-like 2	255
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NPC-neuronal-like 3	8
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NPC-neuronal-like 4	56
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	NPC-neuronal-like 5	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Naïve T cells	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-NPC-like 1	40
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-NPC-like 2	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-NPC-like 3	5
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-like 1	981
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-like 2	8
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-like 3	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPC-neuronal-like	6
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	OPCs	9
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Oligodendrocytes 1	43
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Oligodendrocytes 2	57
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Pericytes 1	5
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Pericytes 2	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Pro-inflammatory TAMs	123
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Proliferative AC-OPC-like	525
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Proliferative NPC-OPC-like	55
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Proliferative T cells	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Proliferative TAMs	29
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Proliferative nIPC-like	140
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	RTN1+ TAMs	74
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Resident BAM TAMs	14
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Resident-TAMs	15
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Stress-response TAMs	34
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	T reg	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Undefined 1	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Undefined 3	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Undefined 4	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Undefined 6	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Undefined 7	5
+AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	VLMC	8
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC progenitor-like 1	2630
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC progenitor-like 2	46
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC progenitor-like 3	10
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC progenitor-like 4	14
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC-gliosis-like 1	733
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC-gliosis-like 2	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC-gliosis-like 3	1727
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC-gliosis-like 4	6
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Ambiguous (TAMs)	28
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Ambiguous (lymphocyte)	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Ambiguous (neurons)	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Ambiguous (oligo.)	62
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Ambiguous (vascular)	10
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Angiogenic TAMs	63
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Anti-inflammatory TAMs	156
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Astrocyte-like TAMs	42
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	CD4+ TEM cells	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	CD8+ T cells	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	CD8+ T cells (cytotoxic)	9
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Deep layer astrocytes	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Dendritic cells	7
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Endothelial (CNA-associated)	9
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Endothelial (Other)	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Endothelial (arteriole)	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Endothelial (capillary)	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Exc L2-3 IT	10
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Exc L4-5 IT	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Exc L6CT	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Gliosis-like	168
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	HSP-response T cells	8
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Homeostatic astrocytes 2	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Hypoxic 1	1457
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Hypoxic 2	72
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	IFN-response T cells	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Inflammatory astrocytes 1	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Inh PVALB	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Inh RELN	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Inh SST	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Inh VIP	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Interferon TAMs	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Monocytes	53
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NK cells 1	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NK cells 2	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NPC-neuronal-like 1	22
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NPC-neuronal-like 2	311
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NPC-neuronal-like 3	10
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NPC-neuronal-like 4	104
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	NPC-neuronal-like 5	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Naïve T cells	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Neural-support astrocytes	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-NPC-like 1	47
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-NPC-like 2	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-NPC-like 3	7
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-like 1	2256
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-like 2	10
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-like 3	3
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-like 4	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPC-neuronal-like	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	OPCs	11
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Oligodendrocytes 1	30
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Oligodendrocytes 2	48
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Pericytes 1	7
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Pericytes 2	6
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Plasma cells	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Pro-inflammatory TAMs	113
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Proliferative AC-OPC-like	618
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Proliferative NPC-OPC-like	46
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Proliferative T cells	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Proliferative TAMs	45
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Proliferative nIPC-like	172
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	RTN1+ TAMs	51
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Resident BAM TAMs	16
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Resident-TAMs	64
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Stress-response TAMs	32
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	T reg	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Undefined 1	2
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Undefined 3	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Undefined 4	1
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Undefined 7	4
+AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	VLMC	5
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC progenitor-like 1	121
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC progenitor-like 2	4
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC progenitor-like 3	958
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC progenitor-like 4	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC-gliosis-like 1	840
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC-gliosis-like 3	46
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC-gliosis-like 4	31
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Ambiguous (TAMs)	182
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Ambiguous (lymphocyte)	50
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Ambiguous (oligo.)	3179
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Ambiguous (vascular)	9
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Angiogenic TAMs	56
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Anti-inflammatory TAMs	80
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Astrocyte-like TAMs	87
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	B cells	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	CD4+ TEM cells	20
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	CD8+ T cells	13
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	CD8+ T cells (cytotoxic)	25
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Dendritic cells	34
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Endothelial (CNA-associated)	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Endothelial (Other)	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Exc L6CT	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Exc L6b	6
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Gliosis-like	25
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	HSP-response T cells	9
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Hypoxic 1	109
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Hypoxic 2	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	IFN-response T cells	7
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Inflammatory astrocytes 2	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Inh PVALB	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Interferon TAMs	21
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Monocytes	369
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	NK cells 1	23
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	NK cells 2	8
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	NPC-neuronal-like 1	3
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	NPC-neuronal-like 2	94
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	NPC-neuronal-like 4	68
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	NPC-neuronal-like 5	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Naïve T cells	9
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPC-NPC-like 1	3
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPC-NPC-like 3	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPC-like 1	75
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPC-like 2	4
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPC-like 3	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPC-neuronal-like	5
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPCs	258
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	OPCs (differentiating)	16
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Oligodendrocytes 1	1560
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Oligodendrocytes 2	1162
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Pericytes 1	3
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Pericytes 2	4
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Pro-inflammatory TAMs	875
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Proliferative AC-OPC-like	324
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Proliferative NPC-OPC-like	29
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Proliferative T cells	7
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Proliferative TAMs	64
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Proliferative nIPC-like	24
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	RTN1+ TAMs	5
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Resident BAM TAMs	5
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Resident-TAMs	1148
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Stress-response TAMs	11
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	T reg	5
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 1	6
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 2	3
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 3	14
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 4	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 5	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 6	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Undefined 7	36
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	AC progenitor-like 3	2
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	AC-gliosis-like 1	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	Ambiguous (oligo.)	4
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	Astrocyte-like TAMs	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	NPC-neuronal-like 4	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	Oligodendrocytes 1	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	Pro-inflammatory TAMs	1
+AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	Resident-TAMs	1

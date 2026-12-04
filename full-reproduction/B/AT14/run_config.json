@@ -1,0 +1,8 @@
+{
+  "out": "data/cache/b-full-runs/AT14",
+  "seed": 0,
+  "reference_epochs": 400,
+  "spatial_epochs": 6000,
+  "reference_samples": 32,
+  "device": "cpu"
+}
