@@ -1,0 +1,24 @@
+2026-12-04T07:30:02Z
+25769803776
+total = 14336.00M  used = 12795.12M  free = 1540.88M  (encrypted)
+
+System-wide memory free percentage: 48%
+COMMAND     PID   USER   FD   TYPE DEVICE SIZE/OFF     NODE NAME
+python3.1 45357 cjwylf    3u   REG   1,16        0 74774460 full-reproduction/C/tensor.lock
+python3.1 79863 cjwylf    3u   REG   1,16        0 74774460 full-reproduction/C/tensor.lock
+45356 45353 S     0 /usr/bin/time -l /usr/bin/nice -n 12 full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated
+45357 45356 RN   12 full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated
+79862 78345 S     0 /usr/bin/time -l full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py other
+79863 79862 SN   12 full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py other
+Sentinel admission check: production tensor lock occupied; no fit run
+stage	phase	verified	required	fact
+liana-gliosis	patient	7	7	88069 nuclei; 36450 edges
+tensor-gliosis	quick	1	1	500 recorded iterations
+tensor-gliosis	search	173	300	85802 recorded iterations
+tensor-gliosis	final	0	100	0 recorded iterations
+liana-other	patient	7	7	277151 nuclei; 902068 edges
+tensor-other	quick	0	1	0 recorded iterations
+tensor-other	search	0	300	0 recorded iterations
+tensor-other	final	0	100	0 recorded iterations
+gbo	Xenium sections	40	40	G04: unique CRC/local or Range section receipts
+gbo	E25 UMI sections	16	16	G05: unique section receipts

@@ -1,5 +1,6 @@
 """Build a masked Tensor-cell2cell input and checkpoint each completed restart."""
 import csv
+from datetime import datetime, timezone
 import fcntl
 import json
 import io
@@ -66,8 +67,10 @@ def other_solver():
     """Load the frozen Other executor, retaining the official default."""
     selection = ROOT / "tensor-other-executor.json"
     if not selection.exists():
-        return {}, None
+        raise FileNotFoundError(f"Other requires explicit executor selection: {selection}")
     frozen = json.loads(selection.read_text())
+    if frozen == {"name": "official"}:
+        return {"executor": frozen}, None
     module_path = ROOT / "tensor-diagnostic-v1/coo_cp.py"
     assert frozen == dict(name="coo-mttkrp", implementation_sha256=sha(module_path),
                           tensorly=version("tensorly"), numba=version("numba"))
@@ -85,6 +88,19 @@ def other_solver():
     return {"executor": frozen}, solve
 
 
+def stopping(errors, limit, tolerance):
+    previous = float(errors[-2]) if len(errors) > 1 else None
+    last = float(errors[-1])
+    change = abs(last - previous) if previous is not None else None
+    at_limit = len(errors) == limit
+    threshold = change is not None and change < tolerance
+    assert len(errors) <= limit and (at_limit or threshold)
+    return dict(previous_error=previous, last_error=last, last_error_change=change,
+                reached_iteration_limit=at_limit, reached_threshold=threshold,
+                stop=("threshold_at_limit" if at_limit and threshold else
+                      "iteration_limit" if at_limit else "threshold"))
+
+
 def checkpoint(out, obj, config_sha, phase, rank, seed, solver=None):
     directory = out / "checkpoints" / phase / f"rank-{rank:02d}"
     directory.mkdir(parents=True, exist_ok=True)
@@ -97,8 +113,11 @@ def checkpoint(out, obj, config_sha, phase, rank, seed, solver=None):
             with np.load(result, allow_pickle=False) as stored:
                 for mode, dim in enumerate(obj.tensor.shape):
                     assert stored[f"factor_{mode}"].shape == (dim, rank)
-                assert len(stored["errors"]) == prior["iterations"] and np.isfinite(stored["errors"]).all()
-            return prior
+                stored_errors = stored["errors"]
+                assert len(stored_errors) == prior["iterations"] and np.isfinite(stored_errors).all()
+            return {**prior, **stopping(stored_errors, ITERATIONS, TOLERANCE)}
+    if out.name == "tensor-other" and (receipt.exists() or result.exists()):
+        raise RuntimeError(f"Conflicting or incomplete checkpoint retained: {receipt}, {result}")
     wait_for_resources(int(np.prod(obj.tensor.shape)))
     start = time.monotonic()
     if solver is None:
@@ -108,6 +127,7 @@ def checkpoint(out, obj, config_sha, phase, rank, seed, solver=None):
             tol=TOLERANCE, return_errors=True, verbose=False)
     else:
         model, errors = solver(obj, rank, seed)
+    fit_seconds = time.monotonic()-start
     score = float(_compute_norm_error(obj.tensor, model, obj.mask))
     errors = np.asarray(errors)
     weights, factors = tl.cp_tensor.cp_normalize(model)
@@ -118,9 +138,9 @@ def checkpoint(out, obj, config_sha, phase, rank, seed, solver=None):
                         **{f"factor_{i}":f for i,f in enumerate(factors)})
     temp.replace(result)
     record = dict(**params, sha256=sha(result), loss=score, iterations=len(errors),
-                  stop=("before_iteration_limit" if len(errors)<ITERATIONS else "iteration_limit"),
-                  last_error_change=float(abs(errors[-1] - errors[-2])) if len(errors)>1 else None,
-                  seconds=time.monotonic()-start, peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+                  **stopping(errors, ITERATIONS, TOLERANCE),
+                  fit_seconds=fit_seconds, seconds=time.monotonic()-start,
+                  writer_pid=os.getpid(), peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
                   process_threads=psutil.Process().num_threads(), checkpoint=str(result.relative_to(out)))
     atomic_json(receipt, record)
     print(phase, rank, seed, f"loss={score:.9g}", "iterations", len(errors), flush=True)
@@ -213,7 +233,12 @@ def main():
     final = [checkpoint(out, obj, config_sha, "final", rank, seed, solver) for seed in range(FINAL)]
     pd.DataFrame(final).to_csv(out / "final.tsv", sep="\t", index=False)
     best = export(out, final, obj.order_names)
-    atomic_json(out / "done.json", dict(config_sha=config_sha, rank=rank, best=best, search=len(records), final=len(final)))
+    assert {(r["rank"],r["seed"]) for r in records} == {(r,s) for r in RANKS for s in range(SEARCH)}
+    assert {(r["rank"],r["seed"]) for r in final} == {(rank,s) for s in range(FINAL)}
+    atomic_json(out / "done.json", dict(config_sha=config_sha, rank=rank, best=best, search=len(records), final=len(final),
+                 writer_pid=os.getpid(), first_search=records[0]["sha256"], last_search=records[-1]["sha256"],
+                 first_final=final[0]["sha256"], last_final=final[-1]["sha256"],
+                 peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss))
 
 
 if __name__ == "__main__":
@@ -224,5 +249,19 @@ if __name__ == "__main__":
     if priority < 12:
         os.nice(12 - priority)
     with (ROOT / "tensor.lock").open("a+") as lock, threadpool_limits(limits=1):
+        route = sys.argv[1]
+        if route == "other" and not (ROOT / "tensor-other-executor.json").is_file():
+            raise FileNotFoundError("Other requires tensor-other-executor.json before joining the queue")
         fcntl.flock(lock, fcntl.LOCK_EX)
-        main()
+        event_path = ROOT / f"tensor-{route}" / f"writer-{os.getpid()}.json"
+        event = dict(pid=os.getpid(), route=route, lock=str(Path(lock.name).resolve()),
+                     acquired_utc=datetime.now(timezone.utc).isoformat())
+        try:
+            atomic_json(event_path, event)
+            main()
+            event["completed"] = True
+        finally:
+            fcntl.flock(lock, fcntl.LOCK_UN)
+            event["released_utc"] = datetime.now(timezone.utc).isoformat()
+            event["peak_rss_bytes"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+            atomic_json(event_path, event)
