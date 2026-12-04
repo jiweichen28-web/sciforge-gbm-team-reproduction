@@ -1,0 +1,2 @@
+RuntimeError: Error(s) in loading state_dict for PyroTrainingPlan:
+IndexError: Dimension specified as 0 but tensor has no dimensions

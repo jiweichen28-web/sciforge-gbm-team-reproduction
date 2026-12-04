@@ -1,0 +1,47 @@
+{
+  "formal_reference_epoch_90": {
+    "epoch_serialized": 89,
+    "global_step": 360,
+    "lightning_optimizer_entries": 1,
+    "lightning_optimizer_state_sizes": [
+      0
+    ],
+    "pyro_payload_keys": [],
+    "pyro_optimizer_parameters": 0,
+    "pyro_adam_moments": 0
+  },
+  "diagnostic_first_5": {
+    "epoch_serialized": 5,
+    "global_step": 20,
+    "lightning_optimizer_entries": 1,
+    "lightning_optimizer_state_sizes": [
+      0
+    ],
+    "pyro_payload_keys": [
+      "numpy",
+      "optimizer",
+      "params",
+      "python",
+      "torch"
+    ],
+    "pyro_optimizer_parameters": 34,
+    "pyro_adam_moments": 34
+  },
+  "diagnostic_continuous_10": {
+    "epoch_serialized": 10,
+    "global_step": 40,
+    "lightning_optimizer_entries": 1,
+    "lightning_optimizer_state_sizes": [
+      0
+    ],
+    "pyro_payload_keys": [
+      "numpy",
+      "optimizer",
+      "params",
+      "python",
+      "torch"
+    ],
+    "pyro_optimizer_parameters": 34,
+    "pyro_adam_moments": 34
+  }
+}
