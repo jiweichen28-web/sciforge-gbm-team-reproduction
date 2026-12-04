@@ -1,0 +1,118 @@
+region	state	patients	positive	negative	median_delta
+Hyperplastic blood vessels	Ambiguous (TAMs)	4	1	3	-0.04398956566702554
+Hyperplastic blood vessels	Angiogenic TAMs	4	0	4	-0.6295171542391993
+Hyperplastic blood vessels	Anti-inflammatory TAMs	4	4	0	0.5340439314607823
+Hyperplastic blood vessels	Astrocyte-like TAMs	4	1	3	-0.03213303266448455
+Hyperplastic blood vessels	Dendritic cells	4	2	2	0.001287844542181251
+Hyperplastic blood vessels	Interferon TAMs	4	1	3	-0.015871090537032544
+Hyperplastic blood vessels	Monocytes	4	3	1	0.08125842426922487
+Hyperplastic blood vessels	Pro-inflammatory TAMs	4	2	2	-0.01629546146909005
+Hyperplastic blood vessels	Proliferative TAMs	4	3	1	0.367432291491464
+Hyperplastic blood vessels	RTN1+ TAMs	4	3	1	0.09025293942950723
+Hyperplastic blood vessels	Resident BAM TAMs	4	4	0	0.8626830069319814
+Hyperplastic blood vessels	Resident-TAMs	4	1	3	-0.5722471920460769
+Hyperplastic blood vessels	Stress-response TAMs	4	0	4	-0.5970284421896754
+Infiltrating tumor (grey matter)	Ambiguous (TAMs)	4	1	3	-0.0420677675317043
+Infiltrating tumor (grey matter)	Angiogenic TAMs	4	0	4	-0.7012253344130188
+Infiltrating tumor (grey matter)	Anti-inflammatory TAMs	4	0	4	-0.16689254584530583
+Infiltrating tumor (grey matter)	Astrocyte-like TAMs	4	0	4	-0.11332751558726675
+Infiltrating tumor (grey matter)	Dendritic cells	4	0	4	-0.05531436405825245
+Infiltrating tumor (grey matter)	Interferon TAMs	4	0	4	-0.14515264531388483
+Infiltrating tumor (grey matter)	Monocytes	4	0	4	-0.42603821998121116
+Infiltrating tumor (grey matter)	Pro-inflammatory TAMs	4	1	3	-0.11766968250527671
+Infiltrating tumor (grey matter)	Proliferative TAMs	4	0	4	-0.5712667517226265
+Infiltrating tumor (grey matter)	RTN1+ TAMs	4	0	4	-0.13591488216304118
+Infiltrating tumor (grey matter)	Resident BAM TAMs	4	0	4	-0.148715868249341
+Infiltrating tumor (grey matter)	Resident-TAMs	4	1	3	-0.26745251572786927
+Infiltrating tumor (grey matter)	Stress-response TAMs	4	0	4	-0.6685426776364213
+Infiltrating tumor (white matter)	Ambiguous (TAMs)	2	1	1	0.23637252028141606
+Infiltrating tumor (white matter)	Angiogenic TAMs	2	0	2	-0.5444523218942909
+Infiltrating tumor (white matter)	Anti-inflammatory TAMs	2	0	2	-0.1566293602088262
+Infiltrating tumor (white matter)	Astrocyte-like TAMs	2	0	2	-0.03391688423141109
+Infiltrating tumor (white matter)	Dendritic cells	2	0	2	-0.01700647959083705
+Infiltrating tumor (white matter)	Interferon TAMs	2	0	2	-0.03938278592174145
+Infiltrating tumor (white matter)	Monocytes	2	0	2	-0.411603835155085
+Infiltrating tumor (white matter)	Pro-inflammatory TAMs	2	1	1	0.029556575985865346
+Infiltrating tumor (white matter)	Proliferative TAMs	2	0	2	-0.45150323974311135
+Infiltrating tumor (white matter)	RTN1+ TAMs	2	0	2	-0.09506364199404799
+Infiltrating tumor (white matter)	Resident BAM TAMs	2	0	2	-0.0940135784383174
+Infiltrating tumor (white matter)	Resident-TAMs	2	1	1	0.028778195097597145
+Infiltrating tumor (white matter)	Stress-response TAMs	2	0	2	-1.0906457985080351
+Leading edge (grey matter)	Ambiguous (TAMs)	4	0	4	-0.14579499966637666
+Leading edge (grey matter)	Angiogenic TAMs	4	0	4	-0.7210142017405474
+Leading edge (grey matter)	Anti-inflammatory TAMs	4	0	4	-0.21807021288751832
+Leading edge (grey matter)	Astrocyte-like TAMs	4	0	4	-0.12351204285830389
+Leading edge (grey matter)	Dendritic cells	4	0	4	-0.065315051275967
+Leading edge (grey matter)	Interferon TAMs	4	0	4	-0.24572489747271126
+Leading edge (grey matter)	Monocytes	4	0	4	-0.4614560369795472
+Leading edge (grey matter)	Pro-inflammatory TAMs	4	1	3	-0.17197575090133746
+Leading edge (grey matter)	Proliferative TAMs	4	0	4	-0.6028536864243269
+Leading edge (grey matter)	RTN1+ TAMs	4	0	4	-0.1596610893884305
+Leading edge (grey matter)	Resident BAM TAMs	4	0	4	-0.21167618337663552
+Leading edge (grey matter)	Resident-TAMs	4	0	4	-0.4348125598716823
+Leading edge (grey matter)	Stress-response TAMs	4	0	4	-0.6769339318784882
+Leading edge (white matter)	Ambiguous (TAMs)	1	1	0	2.871414759393761
+Leading edge (white matter)	Angiogenic TAMs	1	0	1	-0.6925291862535182
+Leading edge (white matter)	Anti-inflammatory TAMs	1	0	1	-0.2522761265769085
+Leading edge (white matter)	Astrocyte-like TAMs	1	0	1	-0.012142339410052896
+Leading edge (white matter)	Dendritic cells	1	1	0	0.0038234462280202983
+Leading edge (white matter)	Interferon TAMs	1	1	0	0.014293921970208498
+Leading edge (white matter)	Monocytes	1	0	1	-0.7533942401849045
+Leading edge (white matter)	Pro-inflammatory TAMs	1	1	0	1.5208064342318282
+Leading edge (white matter)	Proliferative TAMs	1	0	1	-0.706429488434933
+Leading edge (white matter)	RTN1+ TAMs	1	0	1	-0.10555200928018971
+Leading edge (white matter)	Resident BAM TAMs	1	0	1	-0.12461571979443228
+Leading edge (white matter)	Resident-TAMs	1	1	0	1.0206369316447428
+Leading edge (white matter)	Stress-response TAMs	1	0	1	-0.7836823644646895
+Microvascular proliferation	Ambiguous (TAMs)	5	3	2	0.046702150035238005
+Microvascular proliferation	Angiogenic TAMs	5	1	4	-0.5007087577648173
+Microvascular proliferation	Anti-inflammatory TAMs	5	5	0	0.22924495160800282
+Microvascular proliferation	Astrocyte-like TAMs	5	3	2	0.01632917245432111
+Microvascular proliferation	Dendritic cells	5	3	2	0.0218697470403348
+Microvascular proliferation	Interferon TAMs	5	4	1	0.027664934946026704
+Microvascular proliferation	Monocytes	5	3	2	0.06677430600440948
+Microvascular proliferation	Pro-inflammatory TAMs	5	3	2	0.029363084275345605
+Microvascular proliferation	Proliferative TAMs	5	3	2	0.42800990862381144
+Microvascular proliferation	RTN1+ TAMs	5	4	1	0.0742801506355279
+Microvascular proliferation	Resident BAM TAMs	5	5	0	0.11995839148185161
+Microvascular proliferation	Resident-TAMs	5	2	3	-0.25323408940465086
+Microvascular proliferation	Stress-response TAMs	5	1	4	-0.5134314048820168
+Necrosis	Ambiguous (TAMs)	4	0	4	-0.20926403472114455
+Necrosis	Angiogenic TAMs	4	1	3	-0.18672192482154118
+Necrosis	Anti-inflammatory TAMs	4	0	4	-0.21216675645876001
+Necrosis	Astrocyte-like TAMs	4	0	4	-0.15831246629508525
+Necrosis	Dendritic cells	4	0	4	-0.05974457952901085
+Necrosis	Interferon TAMs	4	0	4	-0.2553394760908814
+Necrosis	Monocytes	4	0	4	-0.43269123729470227
+Necrosis	Pro-inflammatory TAMs	4	0	4	-0.20673952142849336
+Necrosis	Proliferative TAMs	4	0	4	-0.5818299868775713
+Necrosis	RTN1+ TAMs	4	0	4	-0.16377941754257044
+Necrosis	Resident BAM TAMs	4	0	4	-0.19744017579267248
+Necrosis	Resident-TAMs	4	0	4	-0.650307714189637
+Necrosis	Stress-response TAMs	4	2	2	0.06498571906027176
+Perinecrotic zone	Ambiguous (TAMs)	4	0	4	-0.19759174202152696
+Perinecrotic zone	Angiogenic TAMs	4	4	0	1.2989964439446728
+Perinecrotic zone	Anti-inflammatory TAMs	4	0	4	-0.18286280841649927
+Perinecrotic zone	Astrocyte-like TAMs	4	0	4	-0.14909453557071878
+Perinecrotic zone	Dendritic cells	4	1	3	-0.037375074039685305
+Perinecrotic zone	Interferon TAMs	4	0	4	-0.2159590816934564
+Perinecrotic zone	Monocytes	4	0	4	-0.3406840807729458
+Perinecrotic zone	Pro-inflammatory TAMs	4	0	4	-0.19247915890081455
+Perinecrotic zone	Proliferative TAMs	4	1	3	-0.383806508112098
+Perinecrotic zone	RTN1+ TAMs	4	0	4	-0.14479378890000866
+Perinecrotic zone	Resident BAM TAMs	4	0	4	-0.16063228429427598
+Perinecrotic zone	Resident-TAMs	4	0	4	-0.6271995825794607
+Perinecrotic zone	Stress-response TAMs	4	4	0	1.475691391187706
+Pseudopalisading cells around necrosis	Ambiguous (TAMs)	4	0	4	-0.19184542542092586
+Pseudopalisading cells around necrosis	Angiogenic TAMs	4	4	0	1.6709592143448515
+Pseudopalisading cells around necrosis	Anti-inflammatory TAMs	4	0	4	-0.19671389944788492
+Pseudopalisading cells around necrosis	Astrocyte-like TAMs	4	0	4	-0.12719925323350234
+Pseudopalisading cells around necrosis	Dendritic cells	4	1	3	-0.030563634538985054
+Pseudopalisading cells around necrosis	Interferon TAMs	4	0	4	-0.21950243616821585
+Pseudopalisading cells around necrosis	Monocytes	4	0	4	-0.319172588050703
+Pseudopalisading cells around necrosis	Pro-inflammatory TAMs	4	0	4	-0.18242546872565102
+Pseudopalisading cells around necrosis	Proliferative TAMs	4	0	4	-0.4406369526319625
+Pseudopalisading cells around necrosis	RTN1+ TAMs	4	0	4	-0.14819326005413014
+Pseudopalisading cells around necrosis	Resident BAM TAMs	4	0	4	-0.1981318892723362
+Pseudopalisading cells around necrosis	Resident-TAMs	4	0	4	-0.5662735000903115
+Pseudopalisading cells around necrosis	Stress-response TAMs	4	4	0	0.9535376955307087

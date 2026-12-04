@@ -1,0 +1,21 @@
+{
+  "route": "other",
+  "shape": [
+    7,
+    1889,
+    20,
+    24
+  ],
+  "dtype": "float64",
+  "tensor_bytes": 50776320,
+  "mask_dtype": "int64",
+  "mask_bytes": 50776320,
+  "observed": 866373,
+  "entries": 6347040,
+  "edges": 902068,
+  "fit_gate_bytes": 2147483648,
+  "peak_rss_macos_bytes": 800276480,
+  "available_before_bytes": 4218552320,
+  "available_after_bytes": 7225114624,
+  "liana_config_sha": "1a71adc4b62e5b54369548961d3b4d68f2cc4af1a3680c32a01e9c9ba4dbd890"
+}

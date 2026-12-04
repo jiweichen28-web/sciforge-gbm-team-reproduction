@@ -1,0 +1,57 @@
+donor	edge_id	source	target	ligand	receptor	edge_call	arm	state	gene	n_cells	umis	positive_cells	positive_fraction
+AT10	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	32	624	28	0.875
+AT10	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1468	1096	351	0.2391008174386921
+AT10	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	884	28827	830	0.9389140271493213
+AT10	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1468	1096	351	0.2391008174386921
+AT10	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	source	Angiogenic TAMs	APOE	884	3761	637	0.7205882352941176
+AT10	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	target	Gliosis-like	ABCA1	1468	2334	823	0.5606267029972752
+AT10	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	source	T reg	ADAM10	33	33	20	0.6060606060606061
+AT10	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	target	AC-gliosis-like 1	NRCAM	186	3111	164	0.8817204301075269
+AT12	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	325	1950	272	0.8369230769230769
+AT12	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	219	209	82	0.3744292237442922
+AT12	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	557	2766	425	0.7630161579892281
+AT12	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	219	209	82	0.3744292237442922
+AT12	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	eligible_no_edge	source	Angiogenic TAMs	APOE	557	NA	NA	NA
+AT12	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	eligible_no_edge	target	Gliosis-like	ABCA1	219	722	165	0.7534246575342466
+AT12	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	pair_ineligible	source	T reg	ADAM10	2	NA	NA	NA
+AT12	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	pair_ineligible	target	AC-gliosis-like 1	NRCAM	21795	513791	21531	0.9878871300757054
+AT14	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	77	1091	76	0.987012987012987
+AT14	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	303	291	134	0.44224422442244227
+AT14	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	182	1848	151	0.8296703296703297
+AT14	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	303	291	134	0.44224422442244227
+AT14	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	source	Angiogenic TAMs	APOE	182	322	103	0.5659340659340659
+AT14	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	target	Gliosis-like	ABCA1	303	622	221	0.7293729372937293
+AT14	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	source	T reg	ADAM10	7	2	2	0.2857142857142857
+AT14	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	target	AC-gliosis-like 1	NRCAM	2183	28325	2132	0.9766376546037563
+AT15	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	384	13008	345	0.8984375
+AT15	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1486	7553	982	0.6608344549125168
+AT15	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	1173	19064	954	0.8132992327365729
+AT15	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1486	7553	982	0.6608344549125168
+AT15	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	source	Angiogenic TAMs	APOE	1173	3168	722	0.6155157715260017
+AT15	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	target	Gliosis-like	ABCA1	1486	4333	885	0.5955585464333782
+AT15	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	source	T reg	ADAM10	25	16	12	0.48
+AT15	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	target	AC-gliosis-like 1	NRCAM	743	18639	680	0.9152086137281292
+AT4	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	110	4617	107	0.9727272727272728
+AT4	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1049	9392	759	0.7235462345090562
+AT4	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	546	25429	523	0.9578754578754579
+AT4	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1049	9392	759	0.7235462345090562
+AT4	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	source	Angiogenic TAMs	APOE	546	1386	378	0.6923076923076923
+AT4	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	target	Gliosis-like	ABCA1	1049	6033	662	0.6310772163965681
+AT4	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	source	T reg	ADAM10	21	19	14	0.6666666666666666
+AT4	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	target	AC-gliosis-like 1	NRCAM	1811	84902	1791	0.9889563776918829
+AT5	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	18	332	17	0.9444444444444444
+AT5	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	443	699	160	0.3611738148984199
+AT5	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	438	8503	385	0.8789954337899544
+AT5	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	443	699	160	0.3611738148984199
+AT5	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	source	Angiogenic TAMs	APOE	438	888	248	0.5662100456621004
+AT5	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	target	Gliosis-like	ABCA1	443	2358	325	0.7336343115124153
+AT5	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	source	T reg	ADAM10	9	16	7	0.7777777777777778
+AT5	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	target	AC-gliosis-like 1	NRCAM	224	3326	171	0.7633928571428571
+AT6	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	185	4436	177	0.9567567567567568
+AT6	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	790	2342	510	0.6455696202531646
+AT6	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	2120	51440	1982	0.9349056603773584
+AT6	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	790	2342	510	0.6455696202531646
+AT6	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	source	Angiogenic TAMs	APOE	2120	7606	1422	0.6707547169811321
+AT6	3	Angiogenic TAMs	Gliosis-like	APOE	ABCA1	emitted	target	Gliosis-like	ABCA1	790	2752	603	0.7632911392405063
+AT6	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	source	T reg	ADAM10	6	3	3	0.5
+AT6	4	T reg	AC-gliosis-like 1	ADAM10	NRCAM	emitted	target	AC-gliosis-like 1	NRCAM	7714	183652	7522	0.9751101892662691
