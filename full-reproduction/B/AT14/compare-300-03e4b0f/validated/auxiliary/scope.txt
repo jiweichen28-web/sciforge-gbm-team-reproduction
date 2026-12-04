@@ -1,0 +1,1 @@
+Auxiliary checkpoint q05 only. Neither layer constitutes the exact-300 endpoint.

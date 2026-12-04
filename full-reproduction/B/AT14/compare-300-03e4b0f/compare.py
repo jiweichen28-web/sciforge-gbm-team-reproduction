@@ -52,10 +52,17 @@ def read_layers(short, formal):
             folder = formal / name
             keys = pd.read_csv(folder / "keys.tsv", sep="\t", index_col=0)
             post = pd.read_csv(folder / "posterior_q05.tsv.gz", sep="\t", index_col=0)
+            keys = keys.rename_axis("spot_id")
+            post = post.rename_axis("spot_id")
+            published_keys = pub[s05.KEYS].rename_axis("spot_id")
             assert keys.index.is_unique and post.index.equals(keys.index)
-            assert set(keys.index) == set(pub.index)
-            pd.testing.assert_frame_equal(keys.loc[pub.index, s05.KEYS], pub[s05.KEYS], check_dtype=False)
-            post.columns = post.columns.str.removeprefix("q05cell_abundance_w_sf_")
+            assert published_keys.index.is_unique and set(keys.index) == set(published_keys.index)
+            pd.testing.assert_frame_equal(keys.loc[published_keys.index, s05.KEYS], published_keys,
+                                          check_dtype=False)
+            prefix = "q05cell_abundance_w_sf_"
+            assert post.columns.is_unique and post.columns.str.startswith(prefix).all()
+            post.columns = post.columns.str.removeprefix(prefix)
+            assert post.columns.tolist() == state_order
             layers["joint-300"] = post.loc[pub.index]
         for label, frame in layers.items():
             assert len(frame.columns) == 89 and set(frame) == set(state_order)

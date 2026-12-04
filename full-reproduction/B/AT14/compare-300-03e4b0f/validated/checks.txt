@@ -1,0 +1,2 @@
+Two contiguous 1–300 logs, sum of recorded training epochs 4863.640 s
+1068 primary rows equal shared auxiliary comparisons; 24 Hypoxic map summaries independently recomputed
