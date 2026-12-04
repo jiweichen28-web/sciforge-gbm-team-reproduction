@@ -1,0 +1,21 @@
+{
+  "config_sha": "1a71adc4b62e5b54369548961d3b4d68f2cc4af1a3680c32a01e9c9ba4dbd890",
+  "donors": [
+    "AT4",
+    "AT5",
+    "AT6",
+    "AT10",
+    "AT12",
+    "AT14",
+    "AT15"
+  ],
+  "receipts": {
+    "AT10": "fa5b7b112a938ca37de79649c94e399fc77087481885b569699df75a9f70f234",
+    "AT12": "5f6466af9dcfa098ce927bef47671a6d64dd79495f9675b9bf13f08837141bb3",
+    "AT14": "1b18dab9519207b9defcbd819a8d7f3a5670bd7af6daa36f01e62b1120f82a53",
+    "AT15": "e7bdc92b6968888f444b9dd846eaa26058d3eaadf947b015550c4b95656d1748",
+    "AT4": "1321d795b8204e20a7388551d4fddf0e644a0d68a5edcbff14bee217cdd3f522",
+    "AT5": "ff1fb0ebac9f25260217bd50a5c3346a66e478b92544f305862c5aa619b6eff5",
+    "AT6": "3a2eed4cc120375c68a38f4c190c5a01c8d5670b95b9cbac2a17b895e847a8c8"
+  }
+}
