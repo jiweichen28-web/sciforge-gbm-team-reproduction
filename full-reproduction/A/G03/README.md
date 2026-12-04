@@ -55,3 +55,5 @@ r=full-reproduction/A/G03
 .venv/bin/python -B "$r/published_keys.py" data/cache/public_sources "$r/short-run/predictions.tsv" --out "$r/full-key-check"
 shasum -a 256 -c "$r/full-key-check.sha256"
 ```
+
+协调人确认 73 分片完整到件后，甲重新核对当前目录与正式短训的 `inputs.tsv` 的文件集合。逐片现算 SHA、相邻 JSON、study/batch 与原行号全部一致，9,115 个发布行跨片不重复，分片均为 5,100 个特征。冻结短训确为这批数据，因此直接引用已回读的 3+3 epoch 结果。按 study 的实际行数分别为 atlas 1,819、Parse 1,024、Xenium GFP 6,272，独立训练标签键与事后发布预测对账仍分开。
