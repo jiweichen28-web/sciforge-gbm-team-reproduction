@@ -1,0 +1,7 @@
+id	paper_panel	svg	png	insertion_width_mm	font_pt_at_insertion	seal	review	caption
+C-LR	ED10c–e	full-reproduction/C/draft-v2/main.svg	full-reproduction/C/draft-v2/main.png	183	8.5	ba5f775	267db5c	四条 Gliosis 细胞对边在七位供体的强度秩；×为合格但缺边，短横为不合格。
+C-clones	Fig.4f–h; ED5	full-reproduction/C/figures-v1/clone-space.svg	full-reproduction/C/figures-v1/clone-space.png	183	8.5	5fd952d	6710d9e	上为 AT10/AT15 发布最高分克隆（3884/8374点），下为 AT10 独立短训的六类概率（3885点）。
+C-ROI	Fig.4c,e; Fig.5b	full-reproduction/C/figures-v1/at3-roi.svg	full-reproduction/C/figures-v1/at3-roi.png	183	8.5	5fd952d	6710d9e	左为 AT3 发布父向量的树拓扑，右为34个匹配 ROI 的克隆与状态相关；组成共35 ROI。
+C-latent	Fig.5a; ED6–8	full-reproduction/C/figures-v2/latent-time.svg	full-reproduction/C/figures-v2/latent-time.png	183	8.5	1918ea5	f0d32f8	上为90个同部位层的中位潜时差，标示三个反例；下为4244点中17个发布模块与病理的相关。
+C-hulls	Fig.5e; ED9c,d	full-reproduction/C/figures-v1/gbo-outlines.svg	full-reproduction/C/figures-v1/gbo-outlines.png	183	8.5	5fd952d	6710d9e	40张切片的72个器官区域轮廓；两种曲线对应0.05与0.15的凹包。
+C-radial	Fig.5e; ED9c,d	full-reproduction/C/figures-v1/gbo-radial.svg	full-reproduction/C/figures-v1/gbo-radial.png	183	8.5	5fd952d	6710d9e	左为40片中发布状态的径向秩差，右为16片E25 GFP+ UMI与径向秩相关；点是切片，黑竖线为中位数。
