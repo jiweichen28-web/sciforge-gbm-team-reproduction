@@ -1,0 +1,17 @@
+91a4d2b9ec368dbf62632cc53cff02c5ead220b5e4752e0a2660f5f3a1d71a0a  full-reproduction/C/atlas-prep-v1/plot-data/l05-axis-0-loadings.tsv
+b9ecdf74bdd870e4ff4a3f5420dd6dac6ad3fa13073fd6b86c8e6d37223b0ca4  full-reproduction/C/atlas-prep-v1/plot-data/l05-axis-1-loadings.tsv
+fb1350671c1455294e2d0a263633844f4892cb814434b1831d2f32e0a2205da2  full-reproduction/C/atlas-prep-v1/plot-data/l05-axis-2-loadings.tsv
+34c570e58417e47e2d2ebf670bbc42cd2ae12d0f3ebe87ea987ce110ed532f94  full-reproduction/C/atlas-prep-v1/plot-data/l05-axis-3-loadings.tsv
+7961be46c5a24b4efe623c32fbf6f3becdbff597b22d0738f09a991799c4bcaf  full-reproduction/C/atlas-prep-v1/plot-data/l05-author-matches.tsv
+41e29b37773bb30d732ddd0694c610019efba27a43d60cb4ed4c65e8b37e0a97  full-reproduction/C/atlas-prep-v1/plot-data/l02-spp1-cd44.tsv
+30effbf1828f328a1e6c309fa64a733a987632538c529f18e00d9c701a5fd46c  full-reproduction/C/atlas-prep-v1/plot-data/g04-main.tsv
+405f1fd35ebdeda90ce48d786d1bd7a213073858c4c3c7ec9e255eedb806c329  full-reproduction/C/atlas-prep-v1/plot-data/g05-sensitivity.tsv
+4607100a2032722eb9e4339511514de092015757ff36b15951ae440191d414ba  full-reproduction/C/atlas-prep-v1/plot-data/k05-roi.tsv
+a7676396e1cbf3bc2a61c7c3928581ebd7dc825555d831dc7afa40468258da93  full-reproduction/C/atlas-prep-v1/plot-data/k01-same-site.tsv
+da622129cbbd2393e20c71b8bb0195013ec9e6dc5d6ea8b07ceffdbb385ece09  full-reproduction/C/atlas-prep-v1/plot-data/t01-paired-strata.tsv
+a05c9fcef70fd3ebff0548a7e2c6c3c466a40de9454a4a309586b817de3793ce  full-reproduction/C/gbo/G05_marker_radial_all.tsv
+53680f8ae37813f87f22f79eaece162c6037f954060edd5a726abfa80b218179  full-reproduction/C/L05-formal-v1/author-source.json
+7f0d18cba58c3c61edc6be146b9c52232bd9fe6f0ae5832bb980b9098bb519a2  full-reproduction/C/L05-search-portable-v1/plot-requirements.lock
+d8aa00b43a5f96057acc19be3e5a4bf58ce75de1c4899eca4ed90acbbdbbcd3c  data/frozen_inputs.tsv
+f0d2ec1c1ec79fcee79f789c5056be6bcf4c1e44a8d1ca4f4276ca081fe6087b  config/analysis.yaml
+a0b4d2a7609f3dfb38619bd35ac27c31894b9ea2891e75a65eff7cdbd62ce3af  roles/C/inputs/A-state-dictionary-v1.tsv
