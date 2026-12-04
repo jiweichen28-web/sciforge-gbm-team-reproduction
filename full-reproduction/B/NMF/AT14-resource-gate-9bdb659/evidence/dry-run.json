@@ -1,0 +1,128 @@
+{
+  "record": {
+    "patient": "AT14",
+    "shape": [
+      13387,
+      89
+    ],
+    "matrix_sha256": "33d954288476f782ba9f27b2e3ce81290e7a1e0d43f04a8822f90e82e5c72317",
+    "spot_sha256": "962c559432bcda93d266b12392ea7468d97a57546d0c21d5797a95619a8f9c34",
+    "state_sha256": "f0322ecfeb38ce99480ddb0210c40b39ecbfdbdd78aa7d7877d371a9ef999d04",
+    "source_sha256": {
+      "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-2_1.h5ad": "8415d8142930c21d1b989809ab030f8860ea88770d20f942a076d7d39da32f50",
+      "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-2_2.h5ad": "d15cb20fae78f2eefcd3aa4161e3850aece5200f9d5294b0321dbdb1d8e7dd76",
+      "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-4_1.h5ad": "409ededc2b4070e2af9d9acf51cdc993b4a137a336b89bfb10162291093bd689",
+      "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-4_2.h5ad": "6b6a540260629ddfe0205a80e9c28c402de62ab30a559ade033fe65c0cfcb422"
+    },
+    "ranks": [
+      10,
+      12,
+      14,
+      16,
+      20,
+      25,
+      30,
+      40,
+      50
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "threads": 1,
+    "config": {
+      "alpha_H": "same",
+      "alpha_W": 0.0,
+      "beta_loss": "frobenius",
+      "init": "random",
+      "l1_ratio": 0.0,
+      "max_iter": 20000,
+      "shuffle": false,
+      "solver": "cd",
+      "tol": 1e-05,
+      "verbose": 0
+    },
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.1.2",
+      "threadpoolctl": "3.8.0"
+    },
+    "search_sha256": "cc034a640544f0884a5de30df0e6cae939ba9eacea572836edad4704112e18b2",
+    "index_sha256": "05d0903ca81d4bd5642b7a683a8f4dcc05dffce4aae26dc0cfa1e44657347bc1"
+  },
+  "build_fingerprint_seconds": 3.3451297080609947,
+  "lock": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/S03-patient-locks/AT14.lock",
+  "proposed_output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-handoff-AT14-9bdb659/AT14",
+  "read_only": true,
+  "blockers": [
+    "Production fit awaits A\u2019s explicit approval",
+    "Legacy writer is outside the AT14 lock; no mechanically enforced exclusion",
+    "An isolated AT14 directory exists; distinguish fixture and production before adoption"
+  ],
+  "queue_before": {
+    "order": [
+      "AT10",
+      "AT11",
+      "AT12",
+      "AT13",
+      "AT14",
+      "AT15",
+      "AT3",
+      "AT4",
+      "AT5",
+      "AT6",
+      "AT7",
+      "AT9"
+    ],
+    "latest": "AT10",
+    "pid_33678_command": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/bin/python -u full-reproduction/B/NMF/publisher.py /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-publisher",
+    "legacy_completed": [],
+    "latest_checkpoint": "rank50-seed01.npz"
+  },
+  "queue_after": {
+    "order": [
+      "AT10",
+      "AT11",
+      "AT12",
+      "AT13",
+      "AT14",
+      "AT15",
+      "AT3",
+      "AT4",
+      "AT5",
+      "AT6",
+      "AT7",
+      "AT9"
+    ],
+    "latest": "AT10",
+    "pid_33678_command": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/bin/python -u full-reproduction/B/NMF/publisher.py /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/NMF-publisher",
+    "legacy_completed": [],
+    "latest_checkpoint": "rank50-seed01.npz"
+  },
+  "threads": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "filepath": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ],
+  "sections": {
+    "AT14-BRA-4-FO-2_1": 3534,
+    "AT14-BRA-4-FO-2_2": 3192,
+    "AT14-BRA-4-FO-4_1": 2746,
+    "AT14-BRA-4-FO-4_2": 3915
+  }
+}
