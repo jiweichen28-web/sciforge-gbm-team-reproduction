@@ -28,3 +28,18 @@ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 data/cache/a-g03-env/bin/python -B "$r/
 ```
 
 完整清单到齐后移除 `--inventory` 和 `--check-only` 并指定新输出目录。需记录实际 epoch、检查点与运行回执后才验收短训。
+
+## 三模态短训回执
+
+完整 16/8/49 个批次到件后，甲用冻结的 73 份计数分片完成 SCVI 3 epoch 与 SCANVI 3 epoch。9,115 个细胞、5,100 个共同特征、14,148,834 UMI。Atlas 完整键与独立 snRNA 源中的文库和标签一致，query 一律使用 Unknown 训练。事后与发布标签逐键对账，Parse 677/1,024、Xenium 3,483/6,272 一致。Atlas 1,590/1,819 与发布标签一致，参考核参与拟合。这些比例衡量同一输入短训与发布分配的一致程度，不是外部测试准确率。
+
+两份历史均含 3 个有限 epoch。重新加载本地保存的 SCANVI 检查点，9,115 个预测与保存值逐一一致。权重位于本地缓存，路径和 SHA 在 `short-run/checkpoints.sha256`。此次为 73 批次的固定小样本短训，缺 phase 协变量，批大小 256。完整论文输入规模和 50+10 epochs 均另计。
+
+```sh
+r=full-reproduction/A/G03
+src=data/cache/public_sources
+out=$(mktemp -d)
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 data/cache/a-g03-env/bin/python -B "$r/train_sample.py" "$src/GBO_published_counts_sample" "$src/unpacked/snrna/GBM_space_snRNA.h5ad" --inventory "$r/short-run/inputs.tsv" --out "$out"
+shasum -a 256 -c "$r/short-run.sha256"
+shasum -a 256 -c "$r/short-run/checkpoints.sha256"
+```

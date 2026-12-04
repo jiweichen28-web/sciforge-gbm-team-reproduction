@@ -1,0 +1,11 @@
+8b102679ff092c1746db39fd3a4bc5869c58e9782a6355c0b8daf8e793aa0de3  full-reproduction/A/G03/train_sample.py
+0a4f63b3a6312ab2412455a67b1e4208359e39c667de0af3979fb5ac4178339e  full-reproduction/A/G03/short-run/agreement.tsv
+daaab467e19da3776dab3813bec1a317ec3585aaa24e111bc12c2c550972a280  full-reproduction/A/G03/short-run/audit.json
+c044caa9b841666a11adb5e943f92958054c049ac7b2dd59549d8665af30bef4  full-reproduction/A/G03/short-run/checkpoints.sha256
+0d9098400dbb6d37360316c22a6c8935a83a6ab193f0eeb7684dc717953690ae  full-reproduction/A/G03/short-run/coverage.tsv
+cc4cbcd7b20b23f5c4ac0e617d1fba1be886f029167776c5fcfb5c7dff266e8e  full-reproduction/A/G03/short-run/inputs.tsv
+50a56480ae97678c201f02a9e751e584c2e5aebb551803f0545967d00e68a5b3  full-reproduction/A/G03/short-run/predictions.tsv
+f68fc1e14aaf97d32fbcb0a953d856a62a8acb49b03a935f3dc20e0d865cafa8  full-reproduction/A/G03/short-run/reload.txt
+2ec28d4153ccd04d6be3535d9e4a8ce4db8db86e4a12fb15d167b4efbff6bb5b  full-reproduction/A/G03/short-run/run.log
+c27e4bb6f1175e1993074200d59361bfad70c7274f291031b2897119bcc93e41  full-reproduction/A/G03/short-run/scanvi_history.tsv
+eda827c7ad6f9729fb7c7d93f7230a55c232795c241598411fbc818a10ce0194  full-reproduction/A/G03/short-run/scvi_history.tsv

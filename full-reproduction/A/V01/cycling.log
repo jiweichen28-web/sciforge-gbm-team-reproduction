@@ -1,0 +1,4 @@
+                    cohort   n  cycling_q75  gliosis_q75  cycling_n  gliosis_n  both_high  neither_high  cycling_events  gliosis_events         z        p
+                  TCGA-CDR 283     0.225782     0.667316         63         63          8           149              49              52 -2.176101 0.029548
+        CPTAC GDC expanded 190     0.268173     0.766003         45         45          3            97              33              36 -0.784548 0.432718
+Wang members with GDC data  99     0.246243     0.800003         22         22          3            52              15              18 -0.448804 0.653573

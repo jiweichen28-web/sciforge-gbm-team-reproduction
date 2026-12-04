@@ -17,3 +17,12 @@ r=full-reproduction/A/V01
 .venv/bin/python -B "$r/cptac.py" data/cache/public_sources --out "$r/cptac-expanded"
 shasum -a 256 -c "$r/s22-replay.sha256"
 ```
+
+## Cycling 补充敏感性
+
+确认 17 是部分空间投影的列数，Table S10 为 12 组。Cycling（模块 0）193 个基因在 TCGA STAR 中均可用。按既定 >75 分位排除双高与双低，将 Cycling 与 Gliosis-hypoxia 单列作探索性对照。TCGA 两组各 63 例（p=0.02955），CPTAC GDC 扩充各 45 例（p=0.43272），Wang 成员子集各 22 例（p=0.65357）。Cycling 不进入 Fig. S22 的两项早晚模块主复算。
+
+```sh
+r=full-reproduction/A/V01
+.venv/bin/python -B "$r/cycling.py" "$r/table-s10/scores.tsv" "$r/cptac-expanded/scores.tsv" --out "$r/cycling"
+```

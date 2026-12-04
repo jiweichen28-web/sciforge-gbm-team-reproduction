@@ -1,0 +1,1 @@
+SCANVI checkpoint reloaded with the frozen inventory and matched all 9,115 saved predictions. Both histories contain three finite epochs.

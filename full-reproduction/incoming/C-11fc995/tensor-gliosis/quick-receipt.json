@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoints/quick/rank-05/000.npz",
+  "config_sha": "4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a",
+  "iterations": 500,
+  "last_error_change": 0.0004904105931109459,
+  "loss": 0.38258795287992176,
+  "peak_rss_bytes": 332595200,
+  "phase": "quick",
+  "process_threads": 3,
+  "rank": 5,
+  "seconds": 37.26022991701029,
+  "seed": 0,
+  "sha256": "9ead182b7352954c3537e4f841bb6e247a0dc31cb976e97a0d5fbade679b9345",
+  "stop": "iteration_limit"
+}

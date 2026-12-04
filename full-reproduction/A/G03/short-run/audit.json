@@ -1,0 +1,17 @@
+{
+  "cells": 9115,
+  "features": 5100,
+  "batches": 73,
+  "counts_umi": 14148834,
+  "seed": 0,
+  "scvi_epochs_requested": 3,
+  "scanvi_epochs_requested": 3,
+  "observed_batches": {
+    "GBM-space": 16,
+    "parse_data": 8,
+    "xenium_GFP_data": 49
+  },
+  "includes_phase_covariate": false,
+  "training_complete": true,
+  "scvi_version": "1.4.3"
+}
