@@ -1,0 +1,9 @@
+{
+  "pairs": 16761,
+  "malignant_pairs": 9464,
+  "patients": 12,
+  "rna_features": 3192,
+  "atac_features": 24919,
+  "common_features": 3160,
+  "contrast_groups": 116
+}

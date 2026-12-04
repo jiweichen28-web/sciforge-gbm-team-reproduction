@@ -1,0 +1,3 @@
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/A/full-reproduction/A/V01/run.py:33: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  manifest = pd.read_csv(src / "verified-counts.tsv", sep="\t").set_index("file", verify_integrity=True)
+{"gdc_primary_candidates": 372, "primary_available": 283, "tcga_cdr_eligible": 283, "events": 227}
