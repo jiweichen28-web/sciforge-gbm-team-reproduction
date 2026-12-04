@@ -1,0 +1,3 @@
+Spatial input: 4 sections, 13387 spots, 89 states, 12338 intersecting genes
+{'AT14-BRA-4-FO-2_1': 3534, 'AT14-BRA-4-FO-2_2': 3192, 'AT14-BRA-4-FO-4_1': 2746, 'AT14-BRA-4-FO-4_2': 3915}
+PASS rejected: real S05 reference in formal gate

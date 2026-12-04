@@ -1,0 +1,9 @@
+PASS: unique keys and byte-identical 32-draw gate on the isolated small model
+PASS rejected: reference_epochs=3
+PASS rejected: reference_samples=10000
+PASS rejected: spatial_epochs=35
+PASS rejected: missing reference marker
+PASS rejected: 10,000 draw signature substituted for 32
+PASS rejected: signature hash mismatch
+PASS rejected: model hash mismatch
+PASS rejected: diagnostic source in formal gate

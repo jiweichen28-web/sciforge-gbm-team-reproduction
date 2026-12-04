@@ -1,0 +1,2 @@
+PASS: second owner cannot lock S06
+PASS: four diagnostic posteriors and separate 10,000-draw comparison
