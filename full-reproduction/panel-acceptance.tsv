@@ -21,7 +21,7 @@ T01	C	Fig. 5a ED6–7	发布 Cell2fate 逐核潜时间绑定克隆、联合键�
 T02	C	ED8	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	待C运行回执	NA	按端点协议及原始分母验收
 G01	A	Fig. 5d ED9e	类器官时间/细胞系/样本状态组成、GFP+ 变化和作者图对账	Published Parse/Xenium GBO processed inputs	发布状态组成及分细胞系时间已实跑	A/G01/time-check/gfp_time_state.tsv;A/G01/publisher-obs/audit.json	GFP 以 49 个发布样本所选细胞为分母；全细胞 GFP 阳性率与作者图对账另验
 G02	A	Fig. 5d	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	发布 Parse Day0 完整细胞键已核并重算	A/G02/output/audit.json;A/G02/output/baseline_by_batch.tsv;A/G02/output/cell_keys.tsv.gz	28,764 个唯一键；原始表达与 QC 复跑另验
-G03	A	Fig. 5d	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	73批真实计数完成3+3短训并回读	A/G03/short-run/audit.json;A/G03/short-run/reload.txt	短训无 phase；全量50+10及作者完整训练图层另验
+G03	A	Fig. 5d	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	三模态3+3短训已回读，与全发布键逐条对账	A/G03/short-run/audit.json;A/G03/full-key-check/public_key_coverage.tsv;A/G03/full-key-check/main.pdf	主图只用独立短训预测；论文全量50+10及phase另验
 G04	C	Fig. 5e ED9c–d	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	待C运行回执	NA	按端点协议及原始分母验收
 G05	C	Fig. 5e2 ED9c–d	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	待C运行回执	NA	按端点协议及原始分母验收
 L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	待B运行回执	NA	按端点协议及原始分母验收
@@ -30,4 +30,4 @@ L03	C	ED10	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Publ
 L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	AT4 边表已核	review/expansion-stage.md	其余供体待回执
 L05	C	ED10	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	quick rank5已验；正式搜秩进行中	incoming/C-11fc995/stage-receipt.tsv;incoming/C-11fc995/tensor-gliosis/quick-receipt.json	quick为500迭代上限；交接搜秩8/300；最终0/100
 L06	C	ED10	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	待C运行回执	NA	按端点协议及原始分母验收
-V01	A	Supplementary Fig. 22	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	Table S10 与 Cycling 分队列已实跑	A/V01/s22-replay.md;A/V01/cycling/logrank.tsv	Cycling 为补充；原 top200 与联合235未恢复
+V01	A	Supplementary Fig. 22	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	TCGA 与 Wang 原端点同口径实跑	A/V01/wang-original.md;A/V01/wang-original/logrank.tsv	Wang 97 可用 OS；GDC 扩充单列；原 top200 与联合235未恢复

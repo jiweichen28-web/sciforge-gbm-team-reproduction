@@ -43,3 +43,15 @@ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 data/cache/a-g
 shasum -a 256 -c "$r/short-run.sha256"
 shasum -a 256 -c "$r/short-run/checkpoints.sha256"
 ```
+
+## 全量发布注释对账与独立预测图
+
+核验发布完整 obs 压缩文件 SHA，与四列类目编码逐行对照，2,346,252 行均一致。以 study、batch_category、cell_id 检查键唯一，并按 publisher_row 核对三模态短训的 9,115 条记录和发布标签。三组实际计数输入分别为 atlas 1,819、Parse 1,024、Xenium GFP 6,272。完整发布注释未进入拟合。训练仍为甲方已回读的 3+3 epoch 检查点。
+
+[短训预测组成图](full-key-check/main.pdf)只使用 `independent_prediction`，两条分别为 1,024 条 Parse 和 6,272 条 Xenium GFP 的 query 短训预测。按两组总频数展示六个最常见状态，其余并为 Other。该图描述固定抽样中的模型分配，样本、平台和细胞选择均不同，不能用两条之间的差异估计全量比例或时间效应。逐样本原始计数见 `full-key-check/independent_composition.tsv`。
+
+```sh
+r=full-reproduction/A/G03
+.venv/bin/python -B "$r/published_keys.py" data/cache/public_sources "$r/short-run/predictions.tsv" --out "$r/full-key-check"
+shasum -a 256 -c "$r/full-key-check.sha256"
+```

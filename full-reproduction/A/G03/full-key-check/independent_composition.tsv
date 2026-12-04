@@ -1,0 +1,113 @@
+study	sample_name	independent_prediction	n	denominator
+parse_data	E25 baseline	OPC-NPC-like	3	108
+parse_data	E25 baseline	OPC-like	104	108
+parse_data	E25 baseline	OPC-neuronal-like	1	108
+parse_data	E30 baseine	AC-gliosis-like	29	128
+parse_data	E30 baseine	OPC-NPC-like	32	128
+parse_data	E30 baseine	Proliferative	67	128
+parse_data	cd44- E25	OPC-NPC-like	7	128
+parse_data	cd44- E25	OPC-like	120	128
+parse_data	cd44- E25	OPC-neuronal-like	1	128
+parse_data	cd44- E30	AC-gliosis-like	52	384
+parse_data	cd44- E30	NPC-neuronal-like	1	384
+parse_data	cd44- E30	OPC-NPC-like	91	384
+parse_data	cd44- E30	Proliferative	240	384
+parse_data	cd44- E30-MOI: 0.25	AC-gliosis-like	108	276
+parse_data	cd44- E30-MOI: 0.25	Gliosis-like	1	276
+parse_data	cd44- E30-MOI: 0.25	NPC-neuronal-like	6	276
+parse_data	cd44- E30-MOI: 0.25	OPC-NPC-like	64	276
+parse_data	cd44- E30-MOI: 0.25	Oligodendrocytes	2	276
+parse_data	cd44- E30-MOI: 0.25	Proliferative	95	276
+xenium_GFP_data	E25: Day 14 (0.25)	AC-gliosis-like	1	1024
+xenium_GFP_data	E25: Day 14 (0.25)	AC-progenitor-like	118	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Gliosis-like	4	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Hypoxic	265	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Lymphocytes	1	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Myeloid	10	1024
+xenium_GFP_data	E25: Day 14 (0.25)	NPC-neuronal-like	16	1024
+xenium_GFP_data	E25: Day 14 (0.25)	OPC-NPC-like	187	1024
+xenium_GFP_data	E25: Day 14 (0.25)	OPC-like	270	1024
+xenium_GFP_data	E25: Day 14 (0.25)	OPC-neuronal-like	8	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Oligodendrocytes	34	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Proliferative	108	1024
+xenium_GFP_data	E25: Day 14 (0.25)	Vascular-associated	2	1024
+xenium_GFP_data	E25: Day 14 (0.5)	Lymphocytes	1	128
+xenium_GFP_data	E25: Day 14 (0.5)	Myeloid	14	128
+xenium_GFP_data	E25: Day 14 (0.5)	OPC-like	98	128
+xenium_GFP_data	E25: Day 14 (0.5)	OPC-neuronal-like	5	128
+xenium_GFP_data	E25: Day 14 (0.5)	OPCs	1	128
+xenium_GFP_data	E25: Day 14 (0.5)	Oligodendrocytes	2	128
+xenium_GFP_data	E25: Day 14 (0.5)	Proliferative	3	128
+xenium_GFP_data	E25: Day 14 (0.5)	Vascular-associated	4	128
+xenium_GFP_data	E25: Day 28 (0.25)	AC-gliosis-like	2	1024
+xenium_GFP_data	E25: Day 28 (0.25)	AC-progenitor-like	1	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Hypoxic	9	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Lymphocytes	1	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Myeloid	77	1024
+xenium_GFP_data	E25: Day 28 (0.25)	OPC-NPC-like	14	1024
+xenium_GFP_data	E25: Day 28 (0.25)	OPC-like	822	1024
+xenium_GFP_data	E25: Day 28 (0.25)	OPC-neuronal-like	31	1024
+xenium_GFP_data	E25: Day 28 (0.25)	OPCs	12	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Oligodendrocytes	38	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Proliferative	10	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Undefined	2	1024
+xenium_GFP_data	E25: Day 28 (0.25)	Vascular-associated	5	1024
+xenium_GFP_data	E25: Day 7 (0.25)	AC-gliosis-like	3	1024
+xenium_GFP_data	E25: Day 7 (0.25)	AC-progenitor-like	207	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Astrocytes	10	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Gliosis-like	9	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Hypoxic	244	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Lymphocytes	5	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Myeloid	3	1024
+xenium_GFP_data	E25: Day 7 (0.25)	NPC-neuronal-like	41	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Neurons (Exc)	1	1024
+xenium_GFP_data	E25: Day 7 (0.25)	OPC-NPC-like	140	1024
+xenium_GFP_data	E25: Day 7 (0.25)	OPC-like	236	1024
+xenium_GFP_data	E25: Day 7 (0.25)	OPC-neuronal-like	5	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Oligodendrocytes	27	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Proliferative	87	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Undefined	4	1024
+xenium_GFP_data	E25: Day 7 (0.25)	Vascular-associated	2	1024
+xenium_GFP_data	E30: Day 14 (0.25)	AC-gliosis-like	94	1024
+xenium_GFP_data	E30: Day 14 (0.25)	AC-progenitor-like	173	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Astrocytes	82	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Gliosis-like	17	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Hypoxic	158	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Lymphocytes	6	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Myeloid	34	1024
+xenium_GFP_data	E30: Day 14 (0.25)	NPC-neuronal-like	54	1024
+xenium_GFP_data	E30: Day 14 (0.25)	OPC-NPC-like	82	1024
+xenium_GFP_data	E30: Day 14 (0.25)	OPC-like	3	1024
+xenium_GFP_data	E30: Day 14 (0.25)	OPCs	1	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Oligodendrocytes	129	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Proliferative	173	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Undefined	1	1024
+xenium_GFP_data	E30: Day 14 (0.25)	Vascular-associated	17	1024
+xenium_GFP_data	E30: Day 28 (0.25)	AC-gliosis-like	111	1024
+xenium_GFP_data	E30: Day 28 (0.25)	AC-progenitor-like	140	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Astrocytes	15	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Gliosis-like	24	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Hypoxic	177	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Lymphocytes	1	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Myeloid	36	1024
+xenium_GFP_data	E30: Day 28 (0.25)	NPC-neuronal-like	17	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Neurons (Exc)	2	1024
+xenium_GFP_data	E30: Day 28 (0.25)	OPC-NPC-like	138	1024
+xenium_GFP_data	E30: Day 28 (0.25)	OPC-like	4	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Oligodendrocytes	104	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Proliferative	205	1024
+xenium_GFP_data	E30: Day 28 (0.25)	Vascular-associated	50	1024
+xenium_GFP_data	E30: Day 7 (0.25)	AC-gliosis-like	27	1024
+xenium_GFP_data	E30: Day 7 (0.25)	AC-progenitor-like	258	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Astrocytes	147	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Gliosis-like	16	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Hypoxic	147	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Lymphocytes	6	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Myeloid	3	1024
+xenium_GFP_data	E30: Day 7 (0.25)	NPC-neuronal-like	112	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Neurons (Exc)	2	1024
+xenium_GFP_data	E30: Day 7 (0.25)	OPC-NPC-like	62	1024
+xenium_GFP_data	E30: Day 7 (0.25)	OPC-like	4	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Oligodendrocytes	77	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Proliferative	162	1024
+xenium_GFP_data	E30: Day 7 (0.25)	Vascular-associated	1	1024
