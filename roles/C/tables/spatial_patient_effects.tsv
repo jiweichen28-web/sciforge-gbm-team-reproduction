@@ -1,0 +1,289 @@
+overlap	rule	patient	n_pseudo	ratio_sum_pseudo	abundance_sum_pseudo	n_cellular	ratio_sum_cellular	abundance_sum_cellular	ratio_pseudo	abundance_pseudo	ratio_cellular	abundance_cellular	eligible	ratio_delta	abundance_delta	minimum	scope
+0.75	author_overlap	AT10	59	6.504196794	327.0256599	19289	451.0631492	19533.2322	0.1102406236	5.542807796	0.02338447557	1.012661735	True	0.08685614805	4.530146061	5	all_sections
+0.75	author_overlap	AT11	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT12	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT13	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT14	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT15	34	6.242767282	86.70787754	21807	716.2771184	11026.69622	0.1836108024	2.550231692	0.0328462016	0.5056493887	True	0.1507646008	2.044582304	5	all_sections
+0.75	author_overlap	AT3	5	4.970431736	559.7225761	7873	2840.401024	181316.0838	0.9940863472	111.9445152	0.3607774704	23.03011352	True	0.6333088768	88.91440171	5	all_sections
+0.75	author_overlap	AT4	34	29.98478374	1544.156502	13140	4112.927659	128497.0135	0.8819054041	45.41636772	0.3130081932	9.779072562	True	0.5688972109	35.63729516	5	all_sections
+0.75	author_overlap	AT5	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT6	0	0	0	3036	1235.07779	43262.46312			0.4068108664	14.24982316	False			5	all_sections
+0.75	author_overlap	AT7	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT9	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT10	0	0	0	18966	429.8575714	18681.40144			0.02266464048	0.9849942758	False			5	all_sections
+0.75	exclusive	AT11	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT12	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT13	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT14	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT15	30	5.623283751	81.55189098	21689	703.6738138	10857.58983	0.1874427917	2.718396366	0.03244381086	0.5006035239	True	0.1549989808	2.217792842	5	all_sections
+0.75	exclusive	AT3	5	4.970431736	559.7225761	7833	2801.56523	175485.3843	0.9940863472	111.9445152	0.3576618448	22.40334282	True	0.6364245025	89.54117241	5	all_sections
+0.75	exclusive	AT4	8	6.692553742	234.5356717	12991	3978.249581	123318.4133	0.8365692178	29.31695896	0.3062312047	9.492603594	True	0.530338013	19.82435537	5	all_sections
+0.75	exclusive	AT5	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT6	0	0	0	3036	1235.07779	43262.46312			0.4068108664	14.24982316	False			5	all_sections
+0.75	exclusive	AT7	0	0	0	0	0	0					False			5	all_sections
+0.75	exclusive	AT9	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT10	49	5.250595141	232.9476304	19071	445.7041419	19316.09749	0.1071550029	4.754033273	0.02337077982	1.012851842	True	0.08378422306	3.741181431	5	all_sections
+0.9	author_overlap	AT11	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT12	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT13	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT14	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT15	28	5.58504153	76.10464034	21636	706.1318831	10809.17691	0.1994657689	2.718022869	0.03263689606	0.4995922034	True	0.1668288729	2.218430666	5	all_sections
+0.9	author_overlap	AT3	4	3.975054892	423.1852722	7724	2776.752457	179070.4496	0.993763723	105.7963181	0.359496693	23.18364185	False	0.63426703	82.61267621	5	all_sections
+0.9	author_overlap	AT4	26	23.35530401	1301.452741	12889	4035.196414	126747.9229	0.8982809235	50.05587464	0.3130728849	9.833805794	True	0.5852080385	40.22206885	5	all_sections
+0.9	author_overlap	AT5	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT6	0	0	0	3017	1230.662209	43159.61899			0.4079092505	14.3054753	False			5	all_sections
+0.9	author_overlap	AT7	0	0	0	0	0	0					False			5	all_sections
+0.9	author_overlap	AT9	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT10	0	0	0	18767	426.2217702	18581.19418			0.02271123622	0.9900993328	False			5	all_sections
+0.9	exclusive	AT11	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT12	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT13	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT14	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT15	26	5.365092111	74.00627288	21522	694.0771875	10651.16799	0.2063496966	2.846395111	0.03224966023	0.4948967563	True	0.1741000363	2.351498354	5	all_sections
+0.9	exclusive	AT3	4	3.975054892	423.1852722	7686	2739.87948	173643.9369	0.993763723	105.7963181	0.3564766433	22.59223743	False	0.6372870797	83.20408063	5	all_sections
+0.9	exclusive	AT4	5	3.945929095	160.3842072	12763	3920.082368	122262.9895	0.789185819	32.07684143	0.3071442739	9.57948676	True	0.4820415451	22.49735467	5	all_sections
+0.9	exclusive	AT5	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT6	0	0	0	3017	1230.662209	43159.61899			0.4079092505	14.3054753	False			5	all_sections
+0.9	exclusive	AT7	0	0	0	0	0	0					False			5	all_sections
+0.9	exclusive	AT9	0	0	0	0	0	0					False			5	all_sections
+0.75	author_overlap	AT10	59	6.504196794	327.0256599	7171	205.7801106	9308.107988	0.1102406236	5.542807796	0.02869615265	1.298020916	True	0.08154447097	4.24478688	5	paired_sections
+0.75	author_overlap	AT11	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT12	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT13	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT14	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT15	34	6.242767282	86.70787754	34	2.028734206	47.51069084	0.1836108024	2.550231692	0.0596686531	1.39737326	True	0.1239421493	1.152858432	5	paired_sections
+0.75	author_overlap	AT3	5	4.970431736	559.7225761	783	131.4783269	4443.850962	0.9940863472	111.9445152	0.1679161263	5.675416299	True	0.8261702209	106.2690989	5	paired_sections
+0.75	author_overlap	AT4	26	23.43740596	1289.069259	3138	1159.095125	38067.52906	0.9014386907	49.57958688	0.3693738448	12.13114374	True	0.5320648459	37.44844314	5	paired_sections
+0.75	author_overlap	AT5	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT6	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT7	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT9	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT10	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT11	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT12	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT13	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT14	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT15	30	5.623283751	81.55189098	34	2.028734206	47.51069084	0.1874427917	2.718396366	0.0596686531	1.39737326	True	0.1277741386	1.321023106	5	paired_sections
+0.75	exclusive	AT3	5	4.970431736	559.7225761	783	131.4783269	4443.850962	0.9940863472	111.9445152	0.1679161263	5.675416299	True	0.8261702209	106.2690989	5	paired_sections
+0.75	exclusive	AT4	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT5	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT6	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT7	0	0	0	0	0	0					False			5	paired_sections
+0.75	exclusive	AT9	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT10	49	5.250595141	232.9476304	7098	204.1816337	9252.419998	0.1071550029	4.754033273	0.02876607969	1.303524936	True	0.07838892318	3.450508337	5	paired_sections
+0.9	author_overlap	AT11	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT12	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT13	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT14	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT15	28	5.58504153	76.10464034	33	1.885850149	43.85260784	0.1994657689	2.718022869	0.05714697421	1.328866904	True	0.1423187947	1.389155965	5	paired_sections
+0.9	author_overlap	AT3	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT4	16	14.78599371	1000.894113	302	218.4580134	12765.0968	0.9241246069	62.55588204	0.7233709052	42.26853247	True	0.2007537017	20.28734957	5	paired_sections
+0.9	author_overlap	AT5	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT6	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT7	0	0	0	0	0	0					False			5	paired_sections
+0.9	author_overlap	AT9	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT10	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT11	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT12	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT13	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT14	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT15	26	5.365092111	74.00627288	33	1.885850149	43.85260784	0.2063496966	2.846395111	0.05714697421	1.328866904	True	0.1492027224	1.517528207	5	paired_sections
+0.9	exclusive	AT3	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT4	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT5	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT6	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT7	0	0	0	0	0	0					False			5	paired_sections
+0.9	exclusive	AT9	0	0	0	0	0	0					False			5	paired_sections
+0.75	author_overlap	AT10	59	6.504196794	327.0256599	19289	451.0631492	19533.2322	0.1102406236	5.542807796	0.02338447557	1.012661735	True	0.08685614805	4.530146061	10	all_sections
+0.75	author_overlap	AT11	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT12	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT13	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT14	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT15	34	6.242767282	86.70787754	21807	716.2771184	11026.69622	0.1836108024	2.550231692	0.0328462016	0.5056493887	True	0.1507646008	2.044582304	10	all_sections
+0.75	author_overlap	AT3	5	4.970431736	559.7225761	7873	2840.401024	181316.0838	0.9940863472	111.9445152	0.3607774704	23.03011352	False	0.6333088768	88.91440171	10	all_sections
+0.75	author_overlap	AT4	34	29.98478374	1544.156502	13140	4112.927659	128497.0135	0.8819054041	45.41636772	0.3130081932	9.779072562	True	0.5688972109	35.63729516	10	all_sections
+0.75	author_overlap	AT5	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT6	0	0	0	3036	1235.07779	43262.46312			0.4068108664	14.24982316	False			10	all_sections
+0.75	author_overlap	AT7	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT9	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT10	0	0	0	18966	429.8575714	18681.40144			0.02266464048	0.9849942758	False			10	all_sections
+0.75	exclusive	AT11	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT12	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT13	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT14	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT15	30	5.623283751	81.55189098	21689	703.6738138	10857.58983	0.1874427917	2.718396366	0.03244381086	0.5006035239	True	0.1549989808	2.217792842	10	all_sections
+0.75	exclusive	AT3	5	4.970431736	559.7225761	7833	2801.56523	175485.3843	0.9940863472	111.9445152	0.3576618448	22.40334282	False	0.6364245025	89.54117241	10	all_sections
+0.75	exclusive	AT4	8	6.692553742	234.5356717	12991	3978.249581	123318.4133	0.8365692178	29.31695896	0.3062312047	9.492603594	False	0.530338013	19.82435537	10	all_sections
+0.75	exclusive	AT5	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT6	0	0	0	3036	1235.07779	43262.46312			0.4068108664	14.24982316	False			10	all_sections
+0.75	exclusive	AT7	0	0	0	0	0	0					False			10	all_sections
+0.75	exclusive	AT9	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT10	49	5.250595141	232.9476304	19071	445.7041419	19316.09749	0.1071550029	4.754033273	0.02337077982	1.012851842	True	0.08378422306	3.741181431	10	all_sections
+0.9	author_overlap	AT11	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT12	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT13	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT14	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT15	28	5.58504153	76.10464034	21636	706.1318831	10809.17691	0.1994657689	2.718022869	0.03263689606	0.4995922034	True	0.1668288729	2.218430666	10	all_sections
+0.9	author_overlap	AT3	4	3.975054892	423.1852722	7724	2776.752457	179070.4496	0.993763723	105.7963181	0.359496693	23.18364185	False	0.63426703	82.61267621	10	all_sections
+0.9	author_overlap	AT4	26	23.35530401	1301.452741	12889	4035.196414	126747.9229	0.8982809235	50.05587464	0.3130728849	9.833805794	True	0.5852080385	40.22206885	10	all_sections
+0.9	author_overlap	AT5	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT6	0	0	0	3017	1230.662209	43159.61899			0.4079092505	14.3054753	False			10	all_sections
+0.9	author_overlap	AT7	0	0	0	0	0	0					False			10	all_sections
+0.9	author_overlap	AT9	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT10	0	0	0	18767	426.2217702	18581.19418			0.02271123622	0.9900993328	False			10	all_sections
+0.9	exclusive	AT11	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT12	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT13	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT14	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT15	26	5.365092111	74.00627288	21522	694.0771875	10651.16799	0.2063496966	2.846395111	0.03224966023	0.4948967563	True	0.1741000363	2.351498354	10	all_sections
+0.9	exclusive	AT3	4	3.975054892	423.1852722	7686	2739.87948	173643.9369	0.993763723	105.7963181	0.3564766433	22.59223743	False	0.6372870797	83.20408063	10	all_sections
+0.9	exclusive	AT4	5	3.945929095	160.3842072	12763	3920.082368	122262.9895	0.789185819	32.07684143	0.3071442739	9.57948676	False	0.4820415451	22.49735467	10	all_sections
+0.9	exclusive	AT5	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT6	0	0	0	3017	1230.662209	43159.61899			0.4079092505	14.3054753	False			10	all_sections
+0.9	exclusive	AT7	0	0	0	0	0	0					False			10	all_sections
+0.9	exclusive	AT9	0	0	0	0	0	0					False			10	all_sections
+0.75	author_overlap	AT10	59	6.504196794	327.0256599	7171	205.7801106	9308.107988	0.1102406236	5.542807796	0.02869615265	1.298020916	True	0.08154447097	4.24478688	10	paired_sections
+0.75	author_overlap	AT11	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT12	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT13	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT14	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT15	34	6.242767282	86.70787754	34	2.028734206	47.51069084	0.1836108024	2.550231692	0.0596686531	1.39737326	True	0.1239421493	1.152858432	10	paired_sections
+0.75	author_overlap	AT3	5	4.970431736	559.7225761	783	131.4783269	4443.850962	0.9940863472	111.9445152	0.1679161263	5.675416299	False	0.8261702209	106.2690989	10	paired_sections
+0.75	author_overlap	AT4	26	23.43740596	1289.069259	3138	1159.095125	38067.52906	0.9014386907	49.57958688	0.3693738448	12.13114374	True	0.5320648459	37.44844314	10	paired_sections
+0.75	author_overlap	AT5	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT6	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT7	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT9	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT10	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT11	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT12	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT13	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT14	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT15	30	5.623283751	81.55189098	34	2.028734206	47.51069084	0.1874427917	2.718396366	0.0596686531	1.39737326	True	0.1277741386	1.321023106	10	paired_sections
+0.75	exclusive	AT3	5	4.970431736	559.7225761	783	131.4783269	4443.850962	0.9940863472	111.9445152	0.1679161263	5.675416299	False	0.8261702209	106.2690989	10	paired_sections
+0.75	exclusive	AT4	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT5	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT6	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT7	0	0	0	0	0	0					False			10	paired_sections
+0.75	exclusive	AT9	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT10	49	5.250595141	232.9476304	7098	204.1816337	9252.419998	0.1071550029	4.754033273	0.02876607969	1.303524936	True	0.07838892318	3.450508337	10	paired_sections
+0.9	author_overlap	AT11	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT12	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT13	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT14	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT15	28	5.58504153	76.10464034	33	1.885850149	43.85260784	0.1994657689	2.718022869	0.05714697421	1.328866904	True	0.1423187947	1.389155965	10	paired_sections
+0.9	author_overlap	AT3	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT4	16	14.78599371	1000.894113	302	218.4580134	12765.0968	0.9241246069	62.55588204	0.7233709052	42.26853247	True	0.2007537017	20.28734957	10	paired_sections
+0.9	author_overlap	AT5	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT6	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT7	0	0	0	0	0	0					False			10	paired_sections
+0.9	author_overlap	AT9	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT10	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT11	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT12	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT13	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT14	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT15	26	5.365092111	74.00627288	33	1.885850149	43.85260784	0.2063496966	2.846395111	0.05714697421	1.328866904	True	0.1492027224	1.517528207	10	paired_sections
+0.9	exclusive	AT3	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT4	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT5	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT6	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT7	0	0	0	0	0	0					False			10	paired_sections
+0.9	exclusive	AT9	0	0	0	0	0	0					False			10	paired_sections
+0.75	author_overlap	AT10	59	6.504196794	327.0256599	19289	451.0631492	19533.2322	0.1102406236	5.542807796	0.02338447557	1.012661735	True	0.08685614805	4.530146061	20	all_sections
+0.75	author_overlap	AT11	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT12	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT13	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT14	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT15	34	6.242767282	86.70787754	21807	716.2771184	11026.69622	0.1836108024	2.550231692	0.0328462016	0.5056493887	True	0.1507646008	2.044582304	20	all_sections
+0.75	author_overlap	AT3	5	4.970431736	559.7225761	7873	2840.401024	181316.0838	0.9940863472	111.9445152	0.3607774704	23.03011352	False	0.6333088768	88.91440171	20	all_sections
+0.75	author_overlap	AT4	34	29.98478374	1544.156502	13140	4112.927659	128497.0135	0.8819054041	45.41636772	0.3130081932	9.779072562	True	0.5688972109	35.63729516	20	all_sections
+0.75	author_overlap	AT5	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT6	0	0	0	3036	1235.07779	43262.46312			0.4068108664	14.24982316	False			20	all_sections
+0.75	author_overlap	AT7	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT9	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT10	0	0	0	18966	429.8575714	18681.40144			0.02266464048	0.9849942758	False			20	all_sections
+0.75	exclusive	AT11	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT12	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT13	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT14	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT15	30	5.623283751	81.55189098	21689	703.6738138	10857.58983	0.1874427917	2.718396366	0.03244381086	0.5006035239	True	0.1549989808	2.217792842	20	all_sections
+0.75	exclusive	AT3	5	4.970431736	559.7225761	7833	2801.56523	175485.3843	0.9940863472	111.9445152	0.3576618448	22.40334282	False	0.6364245025	89.54117241	20	all_sections
+0.75	exclusive	AT4	8	6.692553742	234.5356717	12991	3978.249581	123318.4133	0.8365692178	29.31695896	0.3062312047	9.492603594	False	0.530338013	19.82435537	20	all_sections
+0.75	exclusive	AT5	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT6	0	0	0	3036	1235.07779	43262.46312			0.4068108664	14.24982316	False			20	all_sections
+0.75	exclusive	AT7	0	0	0	0	0	0					False			20	all_sections
+0.75	exclusive	AT9	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT10	49	5.250595141	232.9476304	19071	445.7041419	19316.09749	0.1071550029	4.754033273	0.02337077982	1.012851842	True	0.08378422306	3.741181431	20	all_sections
+0.9	author_overlap	AT11	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT12	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT13	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT14	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT15	28	5.58504153	76.10464034	21636	706.1318831	10809.17691	0.1994657689	2.718022869	0.03263689606	0.4995922034	True	0.1668288729	2.218430666	20	all_sections
+0.9	author_overlap	AT3	4	3.975054892	423.1852722	7724	2776.752457	179070.4496	0.993763723	105.7963181	0.359496693	23.18364185	False	0.63426703	82.61267621	20	all_sections
+0.9	author_overlap	AT4	26	23.35530401	1301.452741	12889	4035.196414	126747.9229	0.8982809235	50.05587464	0.3130728849	9.833805794	True	0.5852080385	40.22206885	20	all_sections
+0.9	author_overlap	AT5	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT6	0	0	0	3017	1230.662209	43159.61899			0.4079092505	14.3054753	False			20	all_sections
+0.9	author_overlap	AT7	0	0	0	0	0	0					False			20	all_sections
+0.9	author_overlap	AT9	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT10	0	0	0	18767	426.2217702	18581.19418			0.02271123622	0.9900993328	False			20	all_sections
+0.9	exclusive	AT11	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT12	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT13	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT14	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT15	26	5.365092111	74.00627288	21522	694.0771875	10651.16799	0.2063496966	2.846395111	0.03224966023	0.4948967563	True	0.1741000363	2.351498354	20	all_sections
+0.9	exclusive	AT3	4	3.975054892	423.1852722	7686	2739.87948	173643.9369	0.993763723	105.7963181	0.3564766433	22.59223743	False	0.6372870797	83.20408063	20	all_sections
+0.9	exclusive	AT4	5	3.945929095	160.3842072	12763	3920.082368	122262.9895	0.789185819	32.07684143	0.3071442739	9.57948676	False	0.4820415451	22.49735467	20	all_sections
+0.9	exclusive	AT5	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT6	0	0	0	3017	1230.662209	43159.61899			0.4079092505	14.3054753	False			20	all_sections
+0.9	exclusive	AT7	0	0	0	0	0	0					False			20	all_sections
+0.9	exclusive	AT9	0	0	0	0	0	0					False			20	all_sections
+0.75	author_overlap	AT10	59	6.504196794	327.0256599	7171	205.7801106	9308.107988	0.1102406236	5.542807796	0.02869615265	1.298020916	True	0.08154447097	4.24478688	20	paired_sections
+0.75	author_overlap	AT11	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT12	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT13	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT14	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT15	34	6.242767282	86.70787754	34	2.028734206	47.51069084	0.1836108024	2.550231692	0.0596686531	1.39737326	True	0.1239421493	1.152858432	20	paired_sections
+0.75	author_overlap	AT3	5	4.970431736	559.7225761	783	131.4783269	4443.850962	0.9940863472	111.9445152	0.1679161263	5.675416299	False	0.8261702209	106.2690989	20	paired_sections
+0.75	author_overlap	AT4	26	23.43740596	1289.069259	3138	1159.095125	38067.52906	0.9014386907	49.57958688	0.3693738448	12.13114374	True	0.5320648459	37.44844314	20	paired_sections
+0.75	author_overlap	AT5	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT6	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT7	0	0	0	0	0	0					False			20	paired_sections
+0.75	author_overlap	AT9	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT10	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT11	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT12	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT13	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT14	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT15	30	5.623283751	81.55189098	34	2.028734206	47.51069084	0.1874427917	2.718396366	0.0596686531	1.39737326	True	0.1277741386	1.321023106	20	paired_sections
+0.75	exclusive	AT3	5	4.970431736	559.7225761	783	131.4783269	4443.850962	0.9940863472	111.9445152	0.1679161263	5.675416299	False	0.8261702209	106.2690989	20	paired_sections
+0.75	exclusive	AT4	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT5	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT6	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT7	0	0	0	0	0	0					False			20	paired_sections
+0.75	exclusive	AT9	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT10	49	5.250595141	232.9476304	7098	204.1816337	9252.419998	0.1071550029	4.754033273	0.02876607969	1.303524936	True	0.07838892318	3.450508337	20	paired_sections
+0.9	author_overlap	AT11	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT12	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT13	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT14	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT15	28	5.58504153	76.10464034	33	1.885850149	43.85260784	0.1994657689	2.718022869	0.05714697421	1.328866904	True	0.1423187947	1.389155965	20	paired_sections
+0.9	author_overlap	AT3	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT4	16	14.78599371	1000.894113	302	218.4580134	12765.0968	0.9241246069	62.55588204	0.7233709052	42.26853247	False	0.2007537017	20.28734957	20	paired_sections
+0.9	author_overlap	AT5	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT6	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT7	0	0	0	0	0	0					False			20	paired_sections
+0.9	author_overlap	AT9	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT10	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT11	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT12	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT13	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT14	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT15	26	5.365092111	74.00627288	33	1.885850149	43.85260784	0.2063496966	2.846395111	0.05714697421	1.328866904	True	0.1492027224	1.517528207	20	paired_sections
+0.9	exclusive	AT3	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT4	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT5	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT6	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT7	0	0	0	0	0	0					False			20	paired_sections
+0.9	exclusive	AT9	0	0	0	0	0	0					False			20	paired_sections

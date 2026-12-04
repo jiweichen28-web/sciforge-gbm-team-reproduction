@@ -1,0 +1,1667 @@
+patient	section	overlap	region	column_present	in_tissue_n	na_n	zero_n	hit_n	multi_preset_hit_n
+AT10	AT10-BRA-5-FO-1_1	0.75	Cellular tumor	True	2956	0	675	2174	37
+AT10	AT10-BRA-5-FO-1_1	0.75	Hyperplastic blood vessels	True	2956	0	2942	3	0
+AT10	AT10-BRA-5-FO-1_1	0.75	Infiltrating tumor (grey matter)	True	2956	0	2562	360	0
+AT10	AT10-BRA-5-FO-1_1	0.75	Infiltrating tumor (white matter)	False	2956	2956	0	0	0
+AT10	AT10-BRA-5-FO-1_1	0.75	Leading edge (grey matter)	True	2956	0	2831	112	0
+AT10	AT10-BRA-5-FO-1_1	0.75	Leading edge (white matter)	False	2956	2956	0	0	0
+AT10	AT10-BRA-5-FO-1_1	0.75	Microvascular proliferation	True	2956	0	2941	2	0
+AT10	AT10-BRA-5-FO-1_1	0.75	Necrosis	True	2956	0	2921	16	16
+AT10	AT10-BRA-5-FO-1_1	0.75	Perinecrotic zone	True	2956	0	2918	28	28
+AT10	AT10-BRA-5-FO-1_1	0.75	Pseudopalisading cells around necrosis	True	2956	0	2943	9	9
+AT10	AT10-BRA-5-FO-1_1	0.9	Cellular tumor	True	2956	0	675	2154	36
+AT10	AT10-BRA-5-FO-1_1	0.9	Hyperplastic blood vessels	True	2956	0	2942	0	0
+AT10	AT10-BRA-5-FO-1_1	0.9	Infiltrating tumor (grey matter)	True	2956	0	2562	347	0
+AT10	AT10-BRA-5-FO-1_1	0.9	Infiltrating tumor (white matter)	False	2956	2956	0	0	0
+AT10	AT10-BRA-5-FO-1_1	0.9	Leading edge (grey matter)	True	2956	0	2831	106	0
+AT10	AT10-BRA-5-FO-1_1	0.9	Leading edge (white matter)	False	2956	2956	0	0	0
+AT10	AT10-BRA-5-FO-1_1	0.9	Microvascular proliferation	True	2956	0	2941	2	0
+AT10	AT10-BRA-5-FO-1_1	0.9	Necrosis	True	2956	0	2921	13	13
+AT10	AT10-BRA-5-FO-1_1	0.9	Perinecrotic zone	True	2956	0	2918	27	27
+AT10	AT10-BRA-5-FO-1_1	0.9	Pseudopalisading cells around necrosis	True	2956	0	2943	9	9
+AT10	AT10-BRA-5-FO-1_2	0.75	Cellular tumor	True	3999	0	1358	2507	161
+AT10	AT10-BRA-5-FO-1_2	0.75	Hyperplastic blood vessels	True	3999	0	3961	21	0
+AT10	AT10-BRA-5-FO-1_2	0.75	Infiltrating tumor (grey matter)	True	3999	0	2959	996	0
+AT10	AT10-BRA-5-FO-1_2	0.75	Infiltrating tumor (white matter)	False	3999	3999	0	0	0
+AT10	AT10-BRA-5-FO-1_2	0.75	Leading edge (grey matter)	False	3999	3999	0	0	0
+AT10	AT10-BRA-5-FO-1_2	0.75	Leading edge (white matter)	False	3999	3999	0	0	0
+AT10	AT10-BRA-5-FO-1_2	0.75	Microvascular proliferation	True	3999	0	3975	6	0
+AT10	AT10-BRA-5-FO-1_2	0.75	Necrosis	True	3999	0	3653	246	102
+AT10	AT10-BRA-5-FO-1_2	0.75	Perinecrotic zone	True	3999	0	3549	302	113
+AT10	AT10-BRA-5-FO-1_2	0.75	Pseudopalisading cells around necrosis	True	3999	0	3965	10	10
+AT10	AT10-BRA-5-FO-1_2	0.9	Cellular tumor	True	3999	0	1358	2479	153
+AT10	AT10-BRA-5-FO-1_2	0.9	Hyperplastic blood vessels	True	3999	0	3961	14	0
+AT10	AT10-BRA-5-FO-1_2	0.9	Infiltrating tumor (grey matter)	True	3999	0	2959	990	0
+AT10	AT10-BRA-5-FO-1_2	0.9	Infiltrating tumor (white matter)	False	3999	3999	0	0	0
+AT10	AT10-BRA-5-FO-1_2	0.9	Leading edge (grey matter)	False	3999	3999	0	0	0
+AT10	AT10-BRA-5-FO-1_2	0.9	Leading edge (white matter)	False	3999	3999	0	0	0
+AT10	AT10-BRA-5-FO-1_2	0.9	Microvascular proliferation	True	3999	0	3975	5	0
+AT10	AT10-BRA-5-FO-1_2	0.9	Necrosis	True	3999	0	3653	230	97
+AT10	AT10-BRA-5-FO-1_2	0.9	Perinecrotic zone	True	3999	0	3549	274	110
+AT10	AT10-BRA-5-FO-1_2	0.9	Pseudopalisading cells around necrosis	True	3999	0	3965	6	6
+AT10	AT10-BRA-5-FO-2_1	0.75	Cellular tumor	True	3144	0	882	2131	3
+AT10	AT10-BRA-5-FO-2_1	0.75	Hyperplastic blood vessels	True	3144	0	3070	16	0
+AT10	AT10-BRA-5-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.75	Infiltrating tumor (white matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.75	Leading edge (grey matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.75	Leading edge (white matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.75	Microvascular proliferation	True	3144	0	3135	2	0
+AT10	AT10-BRA-5-FO-2_1	0.75	Necrosis	True	3144	0	2638	407	38
+AT10	AT10-BRA-5-FO-2_1	0.75	Perinecrotic zone	True	3144	0	2744	294	40
+AT10	AT10-BRA-5-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Cellular tumor	True	3144	0	882	2093	3
+AT10	AT10-BRA-5-FO-2_1	0.9	Hyperplastic blood vessels	True	3144	0	3070	7	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Infiltrating tumor (white matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Leading edge (grey matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Leading edge (white matter)	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Microvascular proliferation	True	3144	0	3135	0	0
+AT10	AT10-BRA-5-FO-2_1	0.9	Necrosis	True	3144	0	2638	386	34
+AT10	AT10-BRA-5-FO-2_1	0.9	Perinecrotic zone	True	3144	0	2744	263	36
+AT10	AT10-BRA-5-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	3144	3144	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Cellular tumor	True	3473	0	473	2906	82
+AT10	AT10-BRA-5-FO-2_2	0.75	Hyperplastic blood vessels	True	3473	0	3372	22	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Leading edge (grey matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Leading edge (white matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Microvascular proliferation	True	3473	0	3471	0	0
+AT10	AT10-BRA-5-FO-2_2	0.75	Necrosis	True	3473	0	3091	328	42
+AT10	AT10-BRA-5-FO-2_2	0.75	Perinecrotic zone	True	3473	0	3315	97	82
+AT10	AT10-BRA-5-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Cellular tumor	True	3473	0	473	2871	78
+AT10	AT10-BRA-5-FO-2_2	0.9	Hyperplastic blood vessels	True	3473	0	3372	12	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Leading edge (grey matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Leading edge (white matter)	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Microvascular proliferation	True	3473	0	3471	0	0
+AT10	AT10-BRA-5-FO-2_2	0.9	Necrosis	True	3473	0	3091	306	37
+AT10	AT10-BRA-5-FO-2_2	0.9	Perinecrotic zone	True	3473	0	3315	91	78
+AT10	AT10-BRA-5-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3473	3473	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Cellular tumor	True	3272	0	320	2849	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Hyperplastic blood vessels	True	3272	0	3253	7	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Infiltrating tumor (white matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Leading edge (grey matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Leading edge (white matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Microvascular proliferation	True	3272	0	3266	2	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Necrosis	True	3272	0	3107	131	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Perinecrotic zone	True	3272	0	3054	148	0
+AT10	AT10-BRA-5-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Cellular tumor	True	3272	0	320	2816	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Hyperplastic blood vessels	True	3272	0	3253	4	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Infiltrating tumor (white matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Leading edge (grey matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Leading edge (white matter)	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Microvascular proliferation	True	3272	0	3266	1	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Necrosis	True	3272	0	3107	125	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Perinecrotic zone	True	3272	0	3054	123	0
+AT10	AT10-BRA-5-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	3272	3272	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Cellular tumor	True	3860	0	500	3267	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Hyperplastic blood vessels	True	3860	0	3801	15	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Infiltrating tumor (white matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Leading edge (grey matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Leading edge (white matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Microvascular proliferation	True	3860	0	3849	3	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Necrosis	True	3860	0	3522	310	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Perinecrotic zone	True	3860	0	3688	123	0
+AT10	AT10-BRA-5-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Cellular tumor	True	3860	0	500	3243	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Hyperplastic blood vessels	True	3860	0	3801	6	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Infiltrating tumor (white matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Leading edge (grey matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Leading edge (white matter)	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Microvascular proliferation	True	3860	0	3849	0	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Necrosis	True	3860	0	3522	294	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Perinecrotic zone	True	3860	0	3688	111	0
+AT10	AT10-BRA-5-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	3860	3860	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Cellular tumor	True	2742	0	1718	965	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Hyperplastic blood vessels	True	2742	0	2693	5	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Infiltrating tumor (grey matter)	True	2742	0	992	1685	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Infiltrating tumor (white matter)	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Leading edge (grey matter)	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Leading edge (white matter)	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Microvascular proliferation	True	2742	0	2671	7	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Necrosis	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Perinecrotic zone	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Cellular tumor	True	2742	0	1718	950	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Hyperplastic blood vessels	True	2742	0	2693	1	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Infiltrating tumor (grey matter)	True	2742	0	992	1661	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Infiltrating tumor (white matter)	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Leading edge (grey matter)	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Leading edge (white matter)	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Microvascular proliferation	True	2742	0	2671	5	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Necrosis	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Perinecrotic zone	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	2742	2742	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Cellular tumor	True	2736	0	171	2490	40
+AT10	AT10-BRA-5-FO-4_2	0.75	Hyperplastic blood vessels	True	2736	0	2693	12	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Infiltrating tumor (white matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Leading edge (grey matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Leading edge (white matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Microvascular proliferation	True	2736	0	2733	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Necrosis	True	2736	0	2696	19	19
+AT10	AT10-BRA-5-FO-4_2	0.75	Perinecrotic zone	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.75	Pseudopalisading cells around necrosis	True	2736	0	2682	40	40
+AT10	AT10-BRA-5-FO-4_2	0.9	Cellular tumor	True	2736	0	171	2465	34
+AT10	AT10-BRA-5-FO-4_2	0.9	Hyperplastic blood vessels	True	2736	0	2693	9	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Infiltrating tumor (white matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Leading edge (grey matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Leading edge (white matter)	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Microvascular proliferation	True	2736	0	2733	0	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Necrosis	True	2736	0	2696	14	14
+AT10	AT10-BRA-5-FO-4_2	0.9	Perinecrotic zone	False	2736	2736	0	0	0
+AT10	AT10-BRA-5-FO-4_2	0.9	Pseudopalisading cells around necrosis	True	2736	0	2682	34	34
+AT11	AT11-BRA-6-FO-1_1	0.75	Cellular tumor	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Infiltrating tumor (white matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Leading edge (grey matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Leading edge (white matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Necrosis	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Perinecrotic zone	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Cellular tumor	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Infiltrating tumor (white matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Leading edge (grey matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Leading edge (white matter)	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Necrosis	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Perinecrotic zone	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	3302	3302	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Cellular tumor	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Infiltrating tumor (white matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Leading edge (grey matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Leading edge (white matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Necrosis	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Perinecrotic zone	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Cellular tumor	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Infiltrating tumor (white matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Leading edge (grey matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Leading edge (white matter)	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Necrosis	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Perinecrotic zone	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	3609	3609	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Cellular tumor	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Infiltrating tumor (white matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Leading edge (grey matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Leading edge (white matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Necrosis	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Perinecrotic zone	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Cellular tumor	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Infiltrating tumor (white matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Leading edge (grey matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Leading edge (white matter)	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Necrosis	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Perinecrotic zone	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	3753	3753	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Cellular tumor	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Leading edge (grey matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Leading edge (white matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Necrosis	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Perinecrotic zone	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Cellular tumor	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Leading edge (grey matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Leading edge (white matter)	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Necrosis	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Perinecrotic zone	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3487	3487	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Cellular tumor	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Infiltrating tumor (white matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Leading edge (grey matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Leading edge (white matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Necrosis	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Perinecrotic zone	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Cellular tumor	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Infiltrating tumor (white matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Leading edge (grey matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Leading edge (white matter)	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Necrosis	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Perinecrotic zone	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	3886	3886	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Cellular tumor	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Infiltrating tumor (white matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Leading edge (grey matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Leading edge (white matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Necrosis	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Perinecrotic zone	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Cellular tumor	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Infiltrating tumor (white matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Leading edge (grey matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Leading edge (white matter)	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Necrosis	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Perinecrotic zone	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	3489	3489	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Cellular tumor	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Infiltrating tumor (white matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Leading edge (grey matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Leading edge (white matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Necrosis	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Perinecrotic zone	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Cellular tumor	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Infiltrating tumor (white matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Leading edge (grey matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Leading edge (white matter)	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Necrosis	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Perinecrotic zone	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	1566	1566	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Cellular tumor	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Infiltrating tumor (white matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Leading edge (grey matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Leading edge (white matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Necrosis	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Perinecrotic zone	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Cellular tumor	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Infiltrating tumor (white matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Leading edge (grey matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Leading edge (white matter)	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Necrosis	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Perinecrotic zone	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	2704	2704	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Cellular tumor	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Infiltrating tumor (grey matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Infiltrating tumor (white matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Leading edge (grey matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Leading edge (white matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Necrosis	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Perinecrotic zone	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.75	Pseudopalisading cells around necrosis	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Cellular tumor	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Infiltrating tumor (grey matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Infiltrating tumor (white matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Leading edge (grey matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Leading edge (white matter)	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Necrosis	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Perinecrotic zone	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_3	0.9	Pseudopalisading cells around necrosis	False	3820	3820	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Cellular tumor	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Infiltrating tumor (grey matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Infiltrating tumor (white matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Leading edge (grey matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Leading edge (white matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Necrosis	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Perinecrotic zone	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.75	Pseudopalisading cells around necrosis	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Cellular tumor	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Infiltrating tumor (grey matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Infiltrating tumor (white matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Leading edge (grey matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Leading edge (white matter)	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Necrosis	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Perinecrotic zone	False	3633	3633	0	0	0
+AT11	AT11-BRA-6-FO-4_4	0.9	Pseudopalisading cells around necrosis	False	3633	3633	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Cellular tumor	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Infiltrating tumor (white matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Leading edge (grey matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Leading edge (white matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Necrosis	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Perinecrotic zone	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Cellular tumor	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Infiltrating tumor (white matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Leading edge (grey matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Leading edge (white matter)	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Necrosis	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Perinecrotic zone	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	3963	3963	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Cellular tumor	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Infiltrating tumor (white matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Leading edge (grey matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Leading edge (white matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Necrosis	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Perinecrotic zone	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Cellular tumor	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Infiltrating tumor (white matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Leading edge (grey matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Leading edge (white matter)	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Necrosis	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Perinecrotic zone	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	4679	4679	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Cellular tumor	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Infiltrating tumor (white matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Leading edge (grey matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Leading edge (white matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Necrosis	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Perinecrotic zone	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Cellular tumor	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Infiltrating tumor (white matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Leading edge (grey matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Leading edge (white matter)	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Necrosis	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Perinecrotic zone	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	3108	3108	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Cellular tumor	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Leading edge (grey matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Leading edge (white matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Necrosis	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Perinecrotic zone	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Cellular tumor	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Leading edge (grey matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Leading edge (white matter)	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Necrosis	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Perinecrotic zone	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3996	3996	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Cellular tumor	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Infiltrating tumor (white matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Leading edge (grey matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Leading edge (white matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Necrosis	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Perinecrotic zone	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Cellular tumor	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Infiltrating tumor (white matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Leading edge (grey matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Leading edge (white matter)	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Necrosis	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Perinecrotic zone	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	3566	3566	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Cellular tumor	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Infiltrating tumor (white matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Leading edge (grey matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Leading edge (white matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Necrosis	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Perinecrotic zone	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Cellular tumor	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Infiltrating tumor (white matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Leading edge (grey matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Leading edge (white matter)	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Necrosis	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Perinecrotic zone	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	3028	3028	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Cellular tumor	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Infiltrating tumor (white matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Leading edge (grey matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Leading edge (white matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Necrosis	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Perinecrotic zone	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Cellular tumor	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Infiltrating tumor (white matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Leading edge (grey matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Leading edge (white matter)	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Necrosis	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Perinecrotic zone	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	3401	3401	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Cellular tumor	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Infiltrating tumor (white matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Leading edge (grey matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Leading edge (white matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Necrosis	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Perinecrotic zone	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Cellular tumor	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Infiltrating tumor (white matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Leading edge (grey matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Leading edge (white matter)	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Necrosis	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Perinecrotic zone	False	3844	3844	0	0	0
+AT12	AT12-BRA-4-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	3844	3844	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Cellular tumor	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Infiltrating tumor (white matter)	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Leading edge (grey matter)	True	3039	0	2528	478	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Leading edge (white matter)	True	3039	0	743	2242	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Necrosis	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Perinecrotic zone	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Cellular tumor	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Infiltrating tumor (white matter)	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Leading edge (grey matter)	True	3039	0	2528	471	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Leading edge (white matter)	True	3039	0	743	2218	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Necrosis	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Perinecrotic zone	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	3039	3039	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Cellular tumor	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Infiltrating tumor (white matter)	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Leading edge (grey matter)	True	3821	0	1264	2508	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Leading edge (white matter)	True	3821	0	2601	1140	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Necrosis	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Perinecrotic zone	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Cellular tumor	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Infiltrating tumor (white matter)	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Leading edge (grey matter)	True	3821	0	1264	2501	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Leading edge (white matter)	True	3821	0	2601	1122	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Necrosis	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Perinecrotic zone	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	3821	3821	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Cellular tumor	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Infiltrating tumor (white matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Leading edge (grey matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Leading edge (white matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Necrosis	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Perinecrotic zone	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Cellular tumor	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Infiltrating tumor (white matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Leading edge (grey matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Leading edge (white matter)	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Necrosis	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Perinecrotic zone	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	4823	4823	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Cellular tumor	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Leading edge (grey matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Leading edge (white matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Necrosis	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Perinecrotic zone	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Cellular tumor	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Leading edge (grey matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Leading edge (white matter)	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Necrosis	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Perinecrotic zone	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3541	3541	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Cellular tumor	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Infiltrating tumor (white matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Leading edge (grey matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Leading edge (white matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Necrosis	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Perinecrotic zone	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Cellular tumor	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Infiltrating tumor (white matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Leading edge (grey matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Leading edge (white matter)	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Necrosis	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Perinecrotic zone	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	4838	4838	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Cellular tumor	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Infiltrating tumor (white matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Leading edge (grey matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Leading edge (white matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Necrosis	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Perinecrotic zone	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Cellular tumor	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Infiltrating tumor (white matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Leading edge (grey matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Leading edge (white matter)	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Necrosis	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Perinecrotic zone	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	3288	3288	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Cellular tumor	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Infiltrating tumor (white matter)	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Leading edge (grey matter)	True	4486	0	2765	1662	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Leading edge (white matter)	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Necrosis	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Perinecrotic zone	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Cellular tumor	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Infiltrating tumor (white matter)	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Leading edge (grey matter)	True	4486	0	2765	1643	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Leading edge (white matter)	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Necrosis	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Perinecrotic zone	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	4486	4486	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Cellular tumor	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Infiltrating tumor (white matter)	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Leading edge (grey matter)	True	2604	0	2604	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Leading edge (white matter)	True	2604	0	1772	783	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Necrosis	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Perinecrotic zone	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Cellular tumor	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Infiltrating tumor (white matter)	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Leading edge (grey matter)	True	2604	0	2604	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Leading edge (white matter)	True	2604	0	1772	777	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Necrosis	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Perinecrotic zone	False	2604	2604	0	0	0
+AT13	AT13-BRA-3-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	2604	2604	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Cellular tumor	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Infiltrating tumor (white matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Leading edge (grey matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Leading edge (white matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Necrosis	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Perinecrotic zone	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Cellular tumor	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Infiltrating tumor (white matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Leading edge (grey matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Leading edge (white matter)	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Necrosis	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Perinecrotic zone	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	3534	3534	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Cellular tumor	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Leading edge (grey matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Leading edge (white matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Necrosis	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Perinecrotic zone	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Cellular tumor	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Leading edge (grey matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Leading edge (white matter)	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Necrosis	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Perinecrotic zone	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3192	3192	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Cellular tumor	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Infiltrating tumor (white matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Leading edge (grey matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Leading edge (white matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Necrosis	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Perinecrotic zone	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Cellular tumor	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Infiltrating tumor (white matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Leading edge (grey matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Leading edge (white matter)	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Necrosis	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Perinecrotic zone	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	2746	2746	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Cellular tumor	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Infiltrating tumor (white matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Leading edge (grey matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Leading edge (white matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Necrosis	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Perinecrotic zone	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Cellular tumor	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Infiltrating tumor (white matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Leading edge (grey matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Leading edge (white matter)	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Necrosis	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Perinecrotic zone	False	3915	3915	0	0	0
+AT14	AT14-BRA-4-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	3915	3915	0	0	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Cellular tumor	True	9944	0	8887	991	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Hyperplastic blood vessels	True	9944	0	9930	3	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Infiltrating tumor (grey matter)	True	9944	0	6212	3438	577
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Infiltrating tumor (white matter)	True	9944	0	5779	4049	571
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Leading edge (grey matter)	False	9944	9944	0	0	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Leading edge (white matter)	False	9944	9944	0	0	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Microvascular proliferation	True	9944	0	9882	14	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Necrosis	True	9944	0	8843	891	0
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Perinecrotic zone	True	9944	0	9732	93	6
+AT15	AT15-BRA-4-FO-A2-S21	0.75	Pseudopalisading cells around necrosis	False	9944	9944	0	0	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Cellular tumor	True	9944	0	8887	981	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Hyperplastic blood vessels	True	9944	0	9930	1	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Infiltrating tumor (grey matter)	True	9944	0	6212	3369	564
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Infiltrating tumor (white matter)	True	9944	0	5779	4031	561
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Leading edge (grey matter)	False	9944	9944	0	0	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Leading edge (white matter)	False	9944	9944	0	0	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Microvascular proliferation	True	9944	0	9882	12	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Necrosis	True	9944	0	8843	858	0
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Perinecrotic zone	True	9944	0	9732	75	3
+AT15	AT15-BRA-4-FO-A2-S21	0.9	Pseudopalisading cells around necrosis	False	9944	9944	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Cellular tumor	True	10356	0	8773	1398	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Infiltrating tumor (grey matter)	True	10356	0	7207	3022	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Infiltrating tumor (white matter)	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Leading edge (grey matter)	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Leading edge (white matter)	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Microvascular proliferation	True	10356	0	10336	8	0
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Necrosis	True	10356	0	5412	4802	121
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Perinecrotic zone	True	10356	0	9757	373	121
+AT15	AT15-BRA-4-FO-B2-S25	0.75	Pseudopalisading cells around necrosis	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Cellular tumor	True	10356	0	8773	1357	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Infiltrating tumor (grey matter)	True	10356	0	7207	3001	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Infiltrating tumor (white matter)	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Leading edge (grey matter)	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Leading edge (white matter)	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Microvascular proliferation	True	10356	0	10336	5	0
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Necrosis	True	10356	0	5412	4774	114
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Perinecrotic zone	True	10356	0	9757	324	114
+AT15	AT15-BRA-4-FO-B2-S25	0.9	Pseudopalisading cells around necrosis	False	10356	10356	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Cellular tumor	True	9697	0	5157	4405	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Hyperplastic blood vessels	True	9697	0	9676	4	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Infiltrating tumor (grey matter)	True	9697	0	7039	2553	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Infiltrating tumor (white matter)	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Leading edge (grey matter)	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Leading edge (white matter)	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Microvascular proliferation	True	9697	0	9654	8	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Necrosis	True	9697	0	9010	622	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Perinecrotic zone	True	9697	0	8969	597	0
+AT15	AT15-BRA-4-FO-C2-S27	0.75	Pseudopalisading cells around necrosis	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Cellular tumor	True	9697	0	5157	4375	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Hyperplastic blood vessels	True	9697	0	9676	1	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Infiltrating tumor (grey matter)	True	9697	0	7039	2526	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Infiltrating tumor (white matter)	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Leading edge (grey matter)	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Leading edge (white matter)	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Microvascular proliferation	True	9697	0	9654	7	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Necrosis	True	9697	0	9010	606	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Perinecrotic zone	True	9697	0	8969	558	0
+AT15	AT15-BRA-4-FO-C2-S27	0.9	Pseudopalisading cells around necrosis	False	9697	9697	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Cellular tumor	True	11567	0	11521	34	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Hyperplastic blood vessels	True	11567	0	11554	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Infiltrating tumor (grey matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Infiltrating tumor (white matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Leading edge (grey matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Leading edge (white matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Microvascular proliferation	True	11567	0	11561	3	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Necrosis	True	11567	0	11506	32	4
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Perinecrotic zone	True	11567	0	11507	27	0
+AT15	AT15-BRA-4-FO-C3-S33	0.75	Pseudopalisading cells around necrosis	True	11567	0	11515	34	4
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Cellular tumor	True	11567	0	11521	33	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Hyperplastic blood vessels	True	11567	0	11554	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Infiltrating tumor (grey matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Infiltrating tumor (white matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Leading edge (grey matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Leading edge (white matter)	False	11567	11567	0	0	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Microvascular proliferation	True	11567	0	11561	2	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Necrosis	True	11567	0	11506	29	2
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Perinecrotic zone	True	11567	0	11507	22	0
+AT15	AT15-BRA-4-FO-C3-S33	0.9	Pseudopalisading cells around necrosis	True	11567	0	11515	28	2
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Cellular tumor	True	11709	0	3315	8239	118
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Hyperplastic blood vessels	True	11709	0	11699	3	0
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Infiltrating tumor (grey matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Infiltrating tumor (white matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Leading edge (grey matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Leading edge (white matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Microvascular proliferation	True	11709	0	11677	12	0
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Necrosis	True	11709	0	11617	56	56
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Perinecrotic zone	True	11709	0	11571	118	118
+AT15	AT15-BRA-4-FO-C3-S34	0.75	Pseudopalisading cells around necrosis	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Cellular tumor	True	11709	0	3315	8194	114
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Hyperplastic blood vessels	True	11709	0	11699	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Infiltrating tumor (grey matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Infiltrating tumor (white matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Leading edge (grey matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Leading edge (white matter)	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Microvascular proliferation	True	11709	0	11677	9	0
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Necrosis	True	11709	0	11617	52	52
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Perinecrotic zone	True	11709	0	11571	114	114
+AT15	AT15-BRA-4-FO-C3-S34	0.9	Pseudopalisading cells around necrosis	False	11709	11709	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Cellular tumor	True	7758	0	2881	4722	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Hyperplastic blood vessels	True	7758	0	7736	6	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Infiltrating tumor (grey matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Infiltrating tumor (white matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Leading edge (grey matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Leading edge (white matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Microvascular proliferation	True	7758	0	7715	8	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Necrosis	True	7758	0	5955	1500	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Perinecrotic zone	True	7758	0	7296	282	0
+AT15	AT15-BRA-4-FO-D3-S36	0.75	Pseudopalisading cells around necrosis	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Cellular tumor	True	7758	0	2881	4702	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Hyperplastic blood vessels	True	7758	0	7736	5	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Infiltrating tumor (grey matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Infiltrating tumor (white matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Leading edge (grey matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Leading edge (white matter)	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Microvascular proliferation	True	7758	0	7715	4	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Necrosis	True	7758	0	5955	1445	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Perinecrotic zone	True	7758	0	7296	240	0
+AT15	AT15-BRA-4-FO-D3-S36	0.9	Pseudopalisading cells around necrosis	False	7758	7758	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Cellular tumor	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Infiltrating tumor (grey matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Infiltrating tumor (white matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Leading edge (grey matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Leading edge (white matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Necrosis	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Perinecrotic zone	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.75	Pseudopalisading cells around necrosis	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Cellular tumor	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Infiltrating tumor (grey matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Infiltrating tumor (white matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Leading edge (grey matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Leading edge (white matter)	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Necrosis	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Perinecrotic zone	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S18	0.9	Pseudopalisading cells around necrosis	False	12120	12120	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Cellular tumor	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Infiltrating tumor (grey matter)	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Infiltrating tumor (white matter)	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Leading edge (grey matter)	True	12202	0	12021	178	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Leading edge (white matter)	True	12202	0	9229	2857	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Necrosis	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Perinecrotic zone	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.75	Pseudopalisading cells around necrosis	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Cellular tumor	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Infiltrating tumor (grey matter)	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Infiltrating tumor (white matter)	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Leading edge (grey matter)	True	12202	0	12021	171	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Leading edge (white matter)	True	12202	0	9229	2829	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Necrosis	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Perinecrotic zone	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-F1-S31	0.9	Pseudopalisading cells around necrosis	False	12202	12202	0	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Cellular tumor	True	11001	0	8855	2018	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Hyperplastic blood vessels	True	11001	0	10997	1	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Infiltrating tumor (grey matter)	True	11001	0	8938	1927	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Infiltrating tumor (white matter)	False	11001	11001	0	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Leading edge (grey matter)	True	11001	0	8724	2162	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Leading edge (white matter)	True	11001	0	9107	1796	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Microvascular proliferation	True	11001	0	11001	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Necrosis	True	11001	0	9308	1602	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Perinecrotic zone	True	11001	0	10533	313	0
+AT15	AT15-BRA-4-FO-G1-S21	0.75	Pseudopalisading cells around necrosis	False	11001	11001	0	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Cellular tumor	True	11001	0	8855	1994	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Hyperplastic blood vessels	True	11001	0	10997	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Infiltrating tumor (grey matter)	True	11001	0	8938	1901	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Infiltrating tumor (white matter)	False	11001	11001	0	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Leading edge (grey matter)	True	11001	0	8724	2138	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Leading edge (white matter)	True	11001	0	9107	1782	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Microvascular proliferation	True	11001	0	11001	0	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Necrosis	True	11001	0	9308	1564	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Perinecrotic zone	True	11001	0	10533	290	0
+AT15	AT15-BRA-4-FO-G1-S21	0.9	Pseudopalisading cells around necrosis	False	11001	11001	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.75	Cellular tumor	True	1681	0	1358	286	0
+AT3	AT3-BRA5-FO-1_1	0.75	Hyperplastic blood vessels	True	1681	0	1666	7	0
+AT3	AT3-BRA5-FO-1_1	0.75	Infiltrating tumor (grey matter)	True	1681	0	863	765	0
+AT3	AT3-BRA5-FO-1_1	0.75	Infiltrating tumor (white matter)	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.75	Leading edge (grey matter)	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.75	Leading edge (white matter)	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.75	Microvascular proliferation	True	1681	0	1671	2	0
+AT3	AT3-BRA5-FO-1_1	0.75	Necrosis	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.75	Perinecrotic zone	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.9	Cellular tumor	True	1681	0	1358	279	0
+AT3	AT3-BRA5-FO-1_1	0.9	Hyperplastic blood vessels	True	1681	0	1666	4	0
+AT3	AT3-BRA5-FO-1_1	0.9	Infiltrating tumor (grey matter)	True	1681	0	863	743	0
+AT3	AT3-BRA5-FO-1_1	0.9	Infiltrating tumor (white matter)	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.9	Leading edge (grey matter)	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.9	Leading edge (white matter)	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.9	Microvascular proliferation	True	1681	0	1671	1	0
+AT3	AT3-BRA5-FO-1_1	0.9	Necrosis	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.9	Perinecrotic zone	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	1681	1681	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.75	Cellular tumor	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.75	Infiltrating tumor (grey matter)	True	321	0	269	38	0
+AT3	AT3-BRA5-FO-1_2	0.75	Infiltrating tumor (white matter)	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.75	Leading edge (grey matter)	True	321	0	268	43	0
+AT3	AT3-BRA5-FO-1_2	0.75	Leading edge (white matter)	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.75	Necrosis	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.75	Perinecrotic zone	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.9	Cellular tumor	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.9	Infiltrating tumor (grey matter)	True	321	0	269	36	0
+AT3	AT3-BRA5-FO-1_2	0.9	Infiltrating tumor (white matter)	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.9	Leading edge (grey matter)	True	321	0	268	33	0
+AT3	AT3-BRA5-FO-1_2	0.9	Leading edge (white matter)	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.9	Necrosis	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.9	Perinecrotic zone	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	321	321	0	0	0
+AT3	AT3-BRA5-FO-2_1	0.75	Cellular tumor	True	1338	0	498	783	0
+AT3	AT3-BRA5-FO-2_1	0.75	Hyperplastic blood vessels	True	1338	0	1322	4	0
+AT3	AT3-BRA5-FO-2_1	0.75	Infiltrating tumor (grey matter)	True	1338	0	1105	208	0
+AT3	AT3-BRA5-FO-2_1	0.75	Infiltrating tumor (white matter)	False	1338	1338	0	0	0
+AT3	AT3-BRA5-FO-2_1	0.75	Leading edge (grey matter)	True	1338	0	1237	77	0
+AT3	AT3-BRA5-FO-2_1	0.75	Leading edge (white matter)	False	1338	1338	0	0	0
+AT3	AT3-BRA5-FO-2_1	0.75	Microvascular proliferation	True	1338	0	1326	4	0
+AT3	AT3-BRA5-FO-2_1	0.75	Necrosis	True	1338	0	1237	61	0
+AT3	AT3-BRA5-FO-2_1	0.75	Perinecrotic zone	True	1338	0	1219	80	0
+AT3	AT3-BRA5-FO-2_1	0.75	Pseudopalisading cells around necrosis	True	1338	0	1326	5	0
+AT3	AT3-BRA5-FO-2_1	0.9	Cellular tumor	True	1338	0	498	756	0
+AT3	AT3-BRA5-FO-2_1	0.9	Hyperplastic blood vessels	True	1338	0	1322	1	0
+AT3	AT3-BRA5-FO-2_1	0.9	Infiltrating tumor (grey matter)	True	1338	0	1105	201	0
+AT3	AT3-BRA5-FO-2_1	0.9	Infiltrating tumor (white matter)	False	1338	1338	0	0	0
+AT3	AT3-BRA5-FO-2_1	0.9	Leading edge (grey matter)	True	1338	0	1237	70	0
+AT3	AT3-BRA5-FO-2_1	0.9	Leading edge (white matter)	False	1338	1338	0	0	0
+AT3	AT3-BRA5-FO-2_1	0.9	Microvascular proliferation	True	1338	0	1326	3	0
+AT3	AT3-BRA5-FO-2_1	0.9	Necrosis	True	1338	0	1237	54	0
+AT3	AT3-BRA5-FO-2_1	0.9	Perinecrotic zone	True	1338	0	1219	64	0
+AT3	AT3-BRA5-FO-2_1	0.9	Pseudopalisading cells around necrosis	True	1338	0	1326	4	0
+AT3	AT3-BRA5-FO-2_2	0.75	Cellular tumor	True	2402	0	666	1646	13
+AT3	AT3-BRA5-FO-2_2	0.75	Hyperplastic blood vessels	True	2402	0	2371	3	0
+AT3	AT3-BRA5-FO-2_2	0.75	Infiltrating tumor (grey matter)	True	2402	0	2232	142	0
+AT3	AT3-BRA5-FO-2_2	0.75	Infiltrating tumor (white matter)	False	2402	2402	0	0	0
+AT3	AT3-BRA5-FO-2_2	0.75	Leading edge (grey matter)	True	2402	0	2196	179	0
+AT3	AT3-BRA5-FO-2_2	0.75	Leading edge (white matter)	False	2402	2402	0	0	0
+AT3	AT3-BRA5-FO-2_2	0.75	Microvascular proliferation	True	2402	0	2370	5	0
+AT3	AT3-BRA5-FO-2_2	0.75	Necrosis	True	2402	0	2392	3	3
+AT3	AT3-BRA5-FO-2_2	0.75	Perinecrotic zone	True	2402	0	2382	13	13
+AT3	AT3-BRA5-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	2402	2402	0	0	0
+AT3	AT3-BRA5-FO-2_2	0.9	Cellular tumor	True	2402	0	666	1614	12
+AT3	AT3-BRA5-FO-2_2	0.9	Hyperplastic blood vessels	True	2402	0	2371	2	0
+AT3	AT3-BRA5-FO-2_2	0.9	Infiltrating tumor (grey matter)	True	2402	0	2232	141	0
+AT3	AT3-BRA5-FO-2_2	0.9	Infiltrating tumor (white matter)	False	2402	2402	0	0	0
+AT3	AT3-BRA5-FO-2_2	0.9	Leading edge (grey matter)	True	2402	0	2196	169	0
+AT3	AT3-BRA5-FO-2_2	0.9	Leading edge (white matter)	False	2402	2402	0	0	0
+AT3	AT3-BRA5-FO-2_2	0.9	Microvascular proliferation	True	2402	0	2370	2	0
+AT3	AT3-BRA5-FO-2_2	0.9	Necrosis	True	2402	0	2392	3	3
+AT3	AT3-BRA5-FO-2_2	0.9	Perinecrotic zone	True	2402	0	2382	12	12
+AT3	AT3-BRA5-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	2402	2402	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.75	Cellular tumor	True	2225	0	115	2048	0
+AT3	AT3-BRA5-FO-3_1	0.75	Hyperplastic blood vessels	True	2225	0	2145	14	0
+AT3	AT3-BRA5-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.75	Infiltrating tumor (white matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.75	Leading edge (grey matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.75	Leading edge (white matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.75	Necrosis	True	2225	0	2141	66	0
+AT3	AT3-BRA5-FO-3_1	0.75	Perinecrotic zone	True	2225	0	2147	42	0
+AT3	AT3-BRA5-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.9	Cellular tumor	True	2225	0	115	2031	0
+AT3	AT3-BRA5-FO-3_1	0.9	Hyperplastic blood vessels	True	2225	0	2145	8	0
+AT3	AT3-BRA5-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.9	Infiltrating tumor (white matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.9	Leading edge (grey matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.9	Leading edge (white matter)	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_1	0.9	Necrosis	True	2225	0	2141	57	0
+AT3	AT3-BRA5-FO-3_1	0.9	Perinecrotic zone	True	2225	0	2147	28	0
+AT3	AT3-BRA5-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	2225	2225	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Cellular tumor	True	2765	0	119	2537	0
+AT3	AT3-BRA5-FO-3_2	0.75	Hyperplastic blood vessels	True	2765	0	2759	2	0
+AT3	AT3-BRA5-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Infiltrating tumor (white matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Leading edge (grey matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Leading edge (white matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Microvascular proliferation	True	2765	0	2736	6	0
+AT3	AT3-BRA5-FO-3_2	0.75	Necrosis	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Perinecrotic zone	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Cellular tumor	True	2765	0	119	2494	0
+AT3	AT3-BRA5-FO-3_2	0.9	Hyperplastic blood vessels	True	2765	0	2759	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Infiltrating tumor (white matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Leading edge (grey matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Leading edge (white matter)	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Microvascular proliferation	True	2765	0	2736	4	0
+AT3	AT3-BRA5-FO-3_2	0.9	Necrosis	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Perinecrotic zone	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	2765	2765	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Cellular tumor	True	2040	0	1879	126	0
+AT3	AT3-BRA5-FO-4_1	0.75	Hyperplastic blood vessels	True	2040	0	2032	1	0
+AT3	AT3-BRA5-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Infiltrating tumor (white matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Leading edge (grey matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Leading edge (white matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Necrosis	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Perinecrotic zone	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Cellular tumor	True	2040	0	1879	119	0
+AT3	AT3-BRA5-FO-4_1	0.9	Hyperplastic blood vessels	True	2040	0	2032	1	0
+AT3	AT3-BRA5-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Infiltrating tumor (white matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Leading edge (grey matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Leading edge (white matter)	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Necrosis	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Perinecrotic zone	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	2040	2040	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.75	Cellular tumor	True	1817	0	1299	447	27
+AT3	AT3-BRA5-FO-4_2	0.75	Hyperplastic blood vessels	True	1817	0	1805	1	0
+AT3	AT3-BRA5-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.75	Infiltrating tumor (white matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.75	Leading edge (grey matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.75	Leading edge (white matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.75	Necrosis	True	1817	0	1789	19	19
+AT3	AT3-BRA5-FO-4_2	0.75	Perinecrotic zone	True	1817	0	1777	27	27
+AT3	AT3-BRA5-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.9	Cellular tumor	True	1817	0	1299	431	26
+AT3	AT3-BRA5-FO-4_2	0.9	Hyperplastic blood vessels	True	1817	0	1805	0	0
+AT3	AT3-BRA5-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.9	Infiltrating tumor (white matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.9	Leading edge (grey matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.9	Leading edge (white matter)	False	1817	1817	0	0	0
+AT3	AT3-BRA5-FO-4_2	0.9	Necrosis	True	1817	0	1789	15	15
+AT3	AT3-BRA5-FO-4_2	0.9	Perinecrotic zone	True	1817	0	1777	26	26
+AT3	AT3-BRA5-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	1817	1817	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.75	Cellular tumor	True	2099	0	1121	953	0
+AT4	AT4-BRA5-FO-1_1	0.75	Hyperplastic blood vessels	True	2099	0	2092	1	0
+AT4	AT4-BRA5-FO-1_1	0.75	Infiltrating tumor (grey matter)	True	2099	0	965	1074	0
+AT4	AT4-BRA5-FO-1_1	0.75	Infiltrating tumor (white matter)	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.75	Leading edge (grey matter)	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.75	Leading edge (white matter)	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.75	Necrosis	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.75	Perinecrotic zone	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Cellular tumor	True	2099	0	1121	934	0
+AT4	AT4-BRA5-FO-1_1	0.9	Hyperplastic blood vessels	True	2099	0	2092	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Infiltrating tumor (grey matter)	True	2099	0	965	1040	0
+AT4	AT4-BRA5-FO-1_1	0.9	Infiltrating tumor (white matter)	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Leading edge (grey matter)	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Leading edge (white matter)	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Necrosis	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Perinecrotic zone	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	2099	2099	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.75	Cellular tumor	True	2725	0	1738	917	0
+AT4	AT4-BRA5-FO-1_2	0.75	Hyperplastic blood vessels	True	2725	0	2698	3	0
+AT4	AT4-BRA5-FO-1_2	0.75	Infiltrating tumor (grey matter)	True	2725	0	904	1736	0
+AT4	AT4-BRA5-FO-1_2	0.75	Infiltrating tumor (white matter)	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.75	Leading edge (grey matter)	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.75	Leading edge (white matter)	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.75	Necrosis	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.75	Perinecrotic zone	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.9	Cellular tumor	True	2725	0	1738	904	0
+AT4	AT4-BRA5-FO-1_2	0.9	Hyperplastic blood vessels	True	2725	0	2698	2	0
+AT4	AT4-BRA5-FO-1_2	0.9	Infiltrating tumor (grey matter)	True	2725	0	904	1710	0
+AT4	AT4-BRA5-FO-1_2	0.9	Infiltrating tumor (white matter)	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.9	Leading edge (grey matter)	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.9	Leading edge (white matter)	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.9	Necrosis	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.9	Perinecrotic zone	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	2725	2725	0	0	0
+AT4	AT4-BRA5-FO-2_1	0.75	Cellular tumor	True	1440	0	1080	320	37
+AT4	AT4-BRA5-FO-2_1	0.75	Infiltrating tumor (grey matter)	True	1440	0	390	986	0
+AT4	AT4-BRA5-FO-2_1	0.75	Infiltrating tumor (white matter)	False	1440	1440	0	0	0
+AT4	AT4-BRA5-FO-2_1	0.75	Leading edge (grey matter)	True	1440	0	1420	15	0
+AT4	AT4-BRA5-FO-2_1	0.75	Leading edge (white matter)	False	1440	1440	0	0	0
+AT4	AT4-BRA5-FO-2_1	0.75	Microvascular proliferation	True	1440	0	1413	7	0
+AT4	AT4-BRA5-FO-2_1	0.75	Necrosis	True	1440	0	1393	7	7
+AT4	AT4-BRA5-FO-2_1	0.75	Perinecrotic zone	True	1440	0	1406	19	19
+AT4	AT4-BRA5-FO-2_1	0.75	Pseudopalisading cells around necrosis	True	1440	0	1411	18	18
+AT4	AT4-BRA5-FO-2_1	0.9	Cellular tumor	True	1440	0	1080	302	34
+AT4	AT4-BRA5-FO-2_1	0.9	Infiltrating tumor (grey matter)	True	1440	0	390	970	0
+AT4	AT4-BRA5-FO-2_1	0.9	Infiltrating tumor (white matter)	False	1440	1440	0	0	0
+AT4	AT4-BRA5-FO-2_1	0.9	Leading edge (grey matter)	True	1440	0	1420	14	0
+AT4	AT4-BRA5-FO-2_1	0.9	Leading edge (white matter)	False	1440	1440	0	0	0
+AT4	AT4-BRA5-FO-2_1	0.9	Microvascular proliferation	True	1440	0	1413	3	0
+AT4	AT4-BRA5-FO-2_1	0.9	Necrosis	True	1440	0	1393	7	7
+AT4	AT4-BRA5-FO-2_1	0.9	Perinecrotic zone	True	1440	0	1406	18	18
+AT4	AT4-BRA5-FO-2_1	0.9	Pseudopalisading cells around necrosis	True	1440	0	1411	16	16
+AT4	AT4-BRA5-FO-2_2	0.75	Cellular tumor	True	2178	0	1078	1022	0
+AT4	AT4-BRA5-FO-2_2	0.75	Hyperplastic blood vessels	True	2178	0	2170	3	0
+AT4	AT4-BRA5-FO-2_2	0.75	Infiltrating tumor (grey matter)	True	2178	0	1059	1032	0
+AT4	AT4-BRA5-FO-2_2	0.75	Infiltrating tumor (white matter)	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.75	Leading edge (grey matter)	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.75	Leading edge (white matter)	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.75	Microvascular proliferation	True	2178	0	2175	0	0
+AT4	AT4-BRA5-FO-2_2	0.75	Necrosis	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.75	Perinecrotic zone	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Cellular tumor	True	2178	0	1078	998	0
+AT4	AT4-BRA5-FO-2_2	0.9	Hyperplastic blood vessels	True	2178	0	2170	2	0
+AT4	AT4-BRA5-FO-2_2	0.9	Infiltrating tumor (grey matter)	True	2178	0	1059	1001	0
+AT4	AT4-BRA5-FO-2_2	0.9	Infiltrating tumor (white matter)	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Leading edge (grey matter)	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Leading edge (white matter)	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Microvascular proliferation	True	2178	0	2175	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Necrosis	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Perinecrotic zone	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	2178	2178	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.75	Cellular tumor	True	2490	0	224	2186	23
+AT4	AT4-BRA5-FO-3_1	0.75	Hyperplastic blood vessels	True	2490	0	2440	10	0
+AT4	AT4-BRA5-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.75	Infiltrating tumor (white matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.75	Leading edge (grey matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.75	Leading edge (white matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.75	Microvascular proliferation	True	2490	0	2484	3	0
+AT4	AT4-BRA5-FO-3_1	0.75	Necrosis	True	2490	0	2482	2	2
+AT4	AT4-BRA5-FO-3_1	0.75	Perinecrotic zone	True	2490	0	2265	136	19
+AT4	AT4-BRA5-FO-3_1	0.75	Pseudopalisading cells around necrosis	True	2490	0	2480	4	4
+AT4	AT4-BRA5-FO-3_1	0.9	Cellular tumor	True	2490	0	224	2155	16
+AT4	AT4-BRA5-FO-3_1	0.9	Hyperplastic blood vessels	True	2490	0	2440	6	0
+AT4	AT4-BRA5-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.9	Infiltrating tumor (white matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.9	Leading edge (grey matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.9	Leading edge (white matter)	False	2490	2490	0	0	0
+AT4	AT4-BRA5-FO-3_1	0.9	Microvascular proliferation	True	2490	0	2484	2	0
+AT4	AT4-BRA5-FO-3_1	0.9	Necrosis	True	2490	0	2482	1	1
+AT4	AT4-BRA5-FO-3_1	0.9	Perinecrotic zone	True	2490	0	2265	108	13
+AT4	AT4-BRA5-FO-3_1	0.9	Pseudopalisading cells around necrosis	True	2490	0	2480	3	3
+AT4	AT4-BRA5-FO-3_2	0.75	Cellular tumor	True	3313	0	326	2954	0
+AT4	AT4-BRA5-FO-3_2	0.75	Hyperplastic blood vessels	True	3313	0	3298	1	0
+AT4	AT4-BRA5-FO-3_2	0.75	Infiltrating tumor (grey matter)	True	3313	0	2964	325	0
+AT4	AT4-BRA5-FO-3_2	0.75	Infiltrating tumor (white matter)	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.75	Leading edge (grey matter)	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.75	Leading edge (white matter)	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.75	Microvascular proliferation	True	3313	0	3301	4	0
+AT4	AT4-BRA5-FO-3_2	0.75	Necrosis	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.75	Perinecrotic zone	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Cellular tumor	True	3313	0	326	2920	0
+AT4	AT4-BRA5-FO-3_2	0.9	Hyperplastic blood vessels	True	3313	0	3298	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Infiltrating tumor (grey matter)	True	3313	0	2964	316	0
+AT4	AT4-BRA5-FO-3_2	0.9	Infiltrating tumor (white matter)	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Leading edge (grey matter)	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Leading edge (white matter)	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Microvascular proliferation	True	3313	0	3301	2	0
+AT4	AT4-BRA5-FO-3_2	0.9	Necrosis	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Perinecrotic zone	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	3313	3313	0	0	0
+AT4	AT4-BRA5-FO-4_1	0.75	Cellular tumor	True	2944	0	808	1970	20
+AT4	AT4-BRA5-FO-4_1	0.75	Hyperplastic blood vessels	True	2944	0	2906	8	0
+AT4	AT4-BRA5-FO-4_1	0.75	Infiltrating tumor (grey matter)	True	2944	0	2458	452	0
+AT4	AT4-BRA5-FO-4_1	0.75	Infiltrating tumor (white matter)	False	2944	2944	0	0	0
+AT4	AT4-BRA5-FO-4_1	0.75	Leading edge (grey matter)	True	2944	0	2707	216	0
+AT4	AT4-BRA5-FO-4_1	0.75	Leading edge (white matter)	False	2944	2944	0	0	0
+AT4	AT4-BRA5-FO-4_1	0.75	Microvascular proliferation	True	2944	0	2943	0	0
+AT4	AT4-BRA5-FO-4_1	0.75	Necrosis	True	2944	0	2866	35	13
+AT4	AT4-BRA5-FO-4_1	0.75	Perinecrotic zone	True	2944	0	2821	46	20
+AT4	AT4-BRA5-FO-4_1	0.75	Pseudopalisading cells around necrosis	True	2944	0	2934	4	0
+AT4	AT4-BRA5-FO-4_1	0.9	Cellular tumor	True	2944	0	808	1908	20
+AT4	AT4-BRA5-FO-4_1	0.9	Hyperplastic blood vessels	True	2944	0	2906	4	0
+AT4	AT4-BRA5-FO-4_1	0.9	Infiltrating tumor (grey matter)	True	2944	0	2458	443	0
+AT4	AT4-BRA5-FO-4_1	0.9	Infiltrating tumor (white matter)	False	2944	2944	0	0	0
+AT4	AT4-BRA5-FO-4_1	0.9	Leading edge (grey matter)	True	2944	0	2707	207	0
+AT4	AT4-BRA5-FO-4_1	0.9	Leading edge (white matter)	False	2944	2944	0	0	0
+AT4	AT4-BRA5-FO-4_1	0.9	Microvascular proliferation	True	2944	0	2943	0	0
+AT4	AT4-BRA5-FO-4_1	0.9	Necrosis	True	2944	0	2866	25	9
+AT4	AT4-BRA5-FO-4_1	0.9	Perinecrotic zone	True	2944	0	2821	32	20
+AT4	AT4-BRA5-FO-4_1	0.9	Pseudopalisading cells around necrosis	True	2944	0	2934	4	0
+AT4	AT4-BRA5-FO-4_2	0.75	Cellular tumor	True	3449	0	473	2818	69
+AT4	AT4-BRA5-FO-4_2	0.75	Hyperplastic blood vessels	True	3449	0	3381	10	0
+AT4	AT4-BRA5-FO-4_2	0.75	Infiltrating tumor (grey matter)	True	3449	0	3043	370	0
+AT4	AT4-BRA5-FO-4_2	0.75	Infiltrating tumor (white matter)	False	3449	3449	0	0	0
+AT4	AT4-BRA5-FO-4_2	0.75	Leading edge (grey matter)	False	3449	3449	0	0	0
+AT4	AT4-BRA5-FO-4_2	0.75	Leading edge (white matter)	False	3449	3449	0	0	0
+AT4	AT4-BRA5-FO-4_2	0.75	Microvascular proliferation	True	3449	0	3393	17	0
+AT4	AT4-BRA5-FO-4_2	0.75	Necrosis	True	3449	0	3244	112	46
+AT4	AT4-BRA5-FO-4_2	0.75	Perinecrotic zone	True	3449	0	3253	62	43
+AT4	AT4-BRA5-FO-4_2	0.75	Pseudopalisading cells around necrosis	True	3449	0	3425	8	4
+AT4	AT4-BRA5-FO-4_2	0.9	Cellular tumor	True	3449	0	473	2768	56
+AT4	AT4-BRA5-FO-4_2	0.9	Hyperplastic blood vessels	True	3449	0	3381	5	0
+AT4	AT4-BRA5-FO-4_2	0.9	Infiltrating tumor (grey matter)	True	3449	0	3043	355	0
+AT4	AT4-BRA5-FO-4_2	0.9	Infiltrating tumor (white matter)	False	3449	3449	0	0	0
+AT4	AT4-BRA5-FO-4_2	0.9	Leading edge (grey matter)	False	3449	3449	0	0	0
+AT4	AT4-BRA5-FO-4_2	0.9	Leading edge (white matter)	False	3449	3449	0	0	0
+AT4	AT4-BRA5-FO-4_2	0.9	Microvascular proliferation	True	3449	0	3393	12	0
+AT4	AT4-BRA5-FO-4_2	0.9	Necrosis	True	3449	0	3244	92	37
+AT4	AT4-BRA5-FO-4_2	0.9	Perinecrotic zone	True	3449	0	3253	42	36
+AT4	AT4-BRA5-FO-4_2	0.9	Pseudopalisading cells around necrosis	True	3449	0	3425	3	2
+AT5	AT5-BRA-5-FO-1_1	0.75	Cellular tumor	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Infiltrating tumor (white matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Leading edge (grey matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Leading edge (white matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Necrosis	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Perinecrotic zone	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Cellular tumor	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Infiltrating tumor (white matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Leading edge (grey matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Leading edge (white matter)	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Necrosis	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Perinecrotic zone	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	813	813	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Cellular tumor	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Infiltrating tumor (white matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Leading edge (grey matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Leading edge (white matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Necrosis	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Perinecrotic zone	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Cellular tumor	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Infiltrating tumor (white matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Leading edge (grey matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Leading edge (white matter)	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Necrosis	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Perinecrotic zone	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	876	876	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Cellular tumor	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Infiltrating tumor (white matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Leading edge (grey matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Leading edge (white matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Necrosis	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Perinecrotic zone	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Cellular tumor	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Infiltrating tumor (white matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Leading edge (grey matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Leading edge (white matter)	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Necrosis	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Perinecrotic zone	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	2169	2169	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Cellular tumor	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Leading edge (grey matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Leading edge (white matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Necrosis	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Perinecrotic zone	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Cellular tumor	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Leading edge (grey matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Leading edge (white matter)	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Necrosis	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Perinecrotic zone	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3646	3646	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Cellular tumor	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Infiltrating tumor (white matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Leading edge (grey matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Leading edge (white matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Necrosis	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Perinecrotic zone	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Cellular tumor	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Infiltrating tumor (white matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Leading edge (grey matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Leading edge (white matter)	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Necrosis	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Perinecrotic zone	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	3270	3270	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Cellular tumor	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Infiltrating tumor (white matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Leading edge (grey matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Leading edge (white matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Necrosis	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Perinecrotic zone	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Cellular tumor	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Infiltrating tumor (white matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Leading edge (grey matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Leading edge (white matter)	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Necrosis	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Perinecrotic zone	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	2590	2590	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Cellular tumor	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Infiltrating tumor (white matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Leading edge (grey matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Leading edge (white matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Necrosis	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Perinecrotic zone	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Cellular tumor	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Infiltrating tumor (white matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Leading edge (grey matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Leading edge (white matter)	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Necrosis	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Perinecrotic zone	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	1639	1639	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Cellular tumor	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Infiltrating tumor (white matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Leading edge (grey matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Leading edge (white matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Necrosis	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Perinecrotic zone	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Cellular tumor	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Infiltrating tumor (white matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Leading edge (grey matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Leading edge (white matter)	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Necrosis	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Perinecrotic zone	False	1563	1563	0	0	0
+AT5	AT5-BRA-5-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	1563	1563	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Cellular tumor	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Infiltrating tumor (white matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Leading edge (grey matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Leading edge (white matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Necrosis	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Perinecrotic zone	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Cellular tumor	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Infiltrating tumor (white matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Leading edge (grey matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Leading edge (white matter)	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Necrosis	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Perinecrotic zone	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	1580	1580	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Cellular tumor	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Infiltrating tumor (white matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Leading edge (grey matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Leading edge (white matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Necrosis	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Perinecrotic zone	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Cellular tumor	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Infiltrating tumor (white matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Leading edge (grey matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Leading edge (white matter)	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Necrosis	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Perinecrotic zone	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	1546	1546	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Cellular tumor	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Infiltrating tumor (white matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Leading edge (grey matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Leading edge (white matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Necrosis	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Perinecrotic zone	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Cellular tumor	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Infiltrating tumor (white matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Leading edge (grey matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Leading edge (white matter)	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Necrosis	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Perinecrotic zone	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	3168	3168	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Cellular tumor	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Infiltrating tumor (white matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Leading edge (grey matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Leading edge (white matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Necrosis	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Perinecrotic zone	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Cellular tumor	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Infiltrating tumor (white matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Leading edge (grey matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Leading edge (white matter)	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Necrosis	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Perinecrotic zone	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	2297	2297	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Cellular tumor	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Infiltrating tumor (white matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Leading edge (grey matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Leading edge (white matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Necrosis	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Perinecrotic zone	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Cellular tumor	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Infiltrating tumor (white matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Leading edge (grey matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Leading edge (white matter)	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Necrosis	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Perinecrotic zone	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	3976	3976	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Cellular tumor	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Infiltrating tumor (white matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Leading edge (grey matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Leading edge (white matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Necrosis	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Perinecrotic zone	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Cellular tumor	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Infiltrating tumor (white matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Leading edge (grey matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Leading edge (white matter)	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Necrosis	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Perinecrotic zone	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	1738	1738	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Cellular tumor	True	3105	0	25	3035	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Hyperplastic blood vessels	True	3105	0	3099	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Infiltrating tumor (white matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Leading edge (grey matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Leading edge (white matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Microvascular proliferation	True	3105	0	3050	22	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Necrosis	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Perinecrotic zone	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Cellular tumor	True	3105	0	25	3017	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Hyperplastic blood vessels	True	3105	0	3099	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Infiltrating tumor (white matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Leading edge (grey matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Leading edge (white matter)	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Microvascular proliferation	True	3105	0	3050	17	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Necrosis	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Perinecrotic zone	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	3105	3105	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Cellular tumor	True	2285	0	2284	1	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Hyperplastic blood vessels	True	2285	0	2264	4	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Infiltrating tumor (white matter)	True	2285	0	2156	111	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Leading edge (grey matter)	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Leading edge (white matter)	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Microvascular proliferation	True	2285	0	2273	3	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Necrosis	True	2285	0	2285	0	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Perinecrotic zone	True	2285	0	2285	0	0
+AT6	AT6-BRA-3-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Cellular tumor	True	2285	0	2284	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Hyperplastic blood vessels	True	2285	0	2264	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Infiltrating tumor (white matter)	True	2285	0	2156	105	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Leading edge (grey matter)	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Leading edge (white matter)	False	2285	2285	0	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Microvascular proliferation	True	2285	0	2273	2	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Necrosis	True	2285	0	2285	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Perinecrotic zone	True	2285	0	2285	0	0
+AT6	AT6-BRA-3-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	2285	2285	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Cellular tumor	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Infiltrating tumor (white matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Leading edge (grey matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Leading edge (white matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Necrosis	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Perinecrotic zone	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Cellular tumor	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Infiltrating tumor (white matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Leading edge (grey matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Leading edge (white matter)	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Necrosis	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Perinecrotic zone	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	1712	1712	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Cellular tumor	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Infiltrating tumor (white matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Leading edge (grey matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Leading edge (white matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Necrosis	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Perinecrotic zone	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Cellular tumor	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Infiltrating tumor (white matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Leading edge (grey matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Leading edge (white matter)	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Necrosis	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Perinecrotic zone	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	1721	1721	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Cellular tumor	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Infiltrating tumor (white matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Leading edge (grey matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Leading edge (white matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Necrosis	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Perinecrotic zone	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Cellular tumor	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Infiltrating tumor (white matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Leading edge (grey matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Leading edge (white matter)	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Necrosis	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Perinecrotic zone	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	2333	2333	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Cellular tumor	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Infiltrating tumor (white matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Leading edge (grey matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Leading edge (white matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Necrosis	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Perinecrotic zone	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Cellular tumor	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Infiltrating tumor (white matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Leading edge (grey matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Leading edge (white matter)	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Necrosis	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Perinecrotic zone	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	2225	2225	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Cellular tumor	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Infiltrating tumor (grey matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Infiltrating tumor (white matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Leading edge (grey matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Leading edge (white matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Necrosis	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Perinecrotic zone	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.75	Pseudopalisading cells around necrosis	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Cellular tumor	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Infiltrating tumor (grey matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Infiltrating tumor (white matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Leading edge (grey matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Leading edge (white matter)	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Necrosis	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Perinecrotic zone	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_3	0.9	Pseudopalisading cells around necrosis	False	2676	2676	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Cellular tumor	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Infiltrating tumor (grey matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Infiltrating tumor (white matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Leading edge (grey matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Leading edge (white matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Necrosis	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Perinecrotic zone	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.75	Pseudopalisading cells around necrosis	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Cellular tumor	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Infiltrating tumor (grey matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Infiltrating tumor (white matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Leading edge (grey matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Leading edge (white matter)	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Necrosis	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Perinecrotic zone	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-2_4	0.9	Pseudopalisading cells around necrosis	False	2546	2546	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Cellular tumor	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Infiltrating tumor (white matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Leading edge (grey matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Leading edge (white matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Necrosis	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Perinecrotic zone	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Cellular tumor	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Infiltrating tumor (white matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Leading edge (grey matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Leading edge (white matter)	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Necrosis	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Perinecrotic zone	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	2854	2854	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Cellular tumor	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Infiltrating tumor (white matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Leading edge (grey matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Leading edge (white matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Necrosis	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Perinecrotic zone	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Cellular tumor	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Infiltrating tumor (white matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Leading edge (grey matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Leading edge (white matter)	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Necrosis	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Perinecrotic zone	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	2374	2374	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Cellular tumor	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Infiltrating tumor (white matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Leading edge (grey matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Leading edge (white matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Necrosis	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Perinecrotic zone	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Cellular tumor	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Infiltrating tumor (white matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Leading edge (grey matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Leading edge (white matter)	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Necrosis	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Perinecrotic zone	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	2564	2564	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Cellular tumor	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Infiltrating tumor (white matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Leading edge (grey matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Leading edge (white matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Necrosis	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Perinecrotic zone	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Cellular tumor	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Infiltrating tumor (white matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Leading edge (grey matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Leading edge (white matter)	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Necrosis	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Perinecrotic zone	False	2317	2317	0	0	0
+AT7	AT7-BRA-3-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	2317	2317	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Cellular tumor	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Infiltrating tumor (grey matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Infiltrating tumor (white matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Leading edge (grey matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Leading edge (white matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Necrosis	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Perinecrotic zone	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.75	Pseudopalisading cells around necrosis	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Cellular tumor	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Infiltrating tumor (grey matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Infiltrating tumor (white matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Leading edge (grey matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Leading edge (white matter)	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Necrosis	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Perinecrotic zone	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_1	0.9	Pseudopalisading cells around necrosis	False	780	780	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Cellular tumor	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Infiltrating tumor (grey matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Infiltrating tumor (white matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Leading edge (grey matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Leading edge (white matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Necrosis	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Perinecrotic zone	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.75	Pseudopalisading cells around necrosis	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Cellular tumor	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Infiltrating tumor (grey matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Infiltrating tumor (white matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Leading edge (grey matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Leading edge (white matter)	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Necrosis	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Perinecrotic zone	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-1_2	0.9	Pseudopalisading cells around necrosis	False	1945	1945	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Cellular tumor	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Infiltrating tumor (grey matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Infiltrating tumor (white matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Leading edge (grey matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Leading edge (white matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Necrosis	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Perinecrotic zone	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.75	Pseudopalisading cells around necrosis	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Cellular tumor	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Infiltrating tumor (grey matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Infiltrating tumor (white matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Leading edge (grey matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Leading edge (white matter)	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Necrosis	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Perinecrotic zone	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_1	0.9	Pseudopalisading cells around necrosis	False	1920	1920	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Cellular tumor	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Infiltrating tumor (grey matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Infiltrating tumor (white matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Leading edge (grey matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Leading edge (white matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Necrosis	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Perinecrotic zone	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.75	Pseudopalisading cells around necrosis	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Cellular tumor	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Infiltrating tumor (grey matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Infiltrating tumor (white matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Leading edge (grey matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Leading edge (white matter)	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Necrosis	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Perinecrotic zone	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-2_2	0.9	Pseudopalisading cells around necrosis	False	3263	3263	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Cellular tumor	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Infiltrating tumor (grey matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Infiltrating tumor (white matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Leading edge (grey matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Leading edge (white matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Necrosis	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Perinecrotic zone	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.75	Pseudopalisading cells around necrosis	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Cellular tumor	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Infiltrating tumor (grey matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Infiltrating tumor (white matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Leading edge (grey matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Leading edge (white matter)	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Necrosis	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Perinecrotic zone	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_1	0.9	Pseudopalisading cells around necrosis	False	2062	2062	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Cellular tumor	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Infiltrating tumor (grey matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Infiltrating tumor (white matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Leading edge (grey matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Leading edge (white matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Necrosis	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Perinecrotic zone	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.75	Pseudopalisading cells around necrosis	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Cellular tumor	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Infiltrating tumor (grey matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Infiltrating tumor (white matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Leading edge (grey matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Leading edge (white matter)	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Necrosis	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Perinecrotic zone	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-3_2	0.9	Pseudopalisading cells around necrosis	False	3479	3479	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Cellular tumor	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Infiltrating tumor (grey matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Infiltrating tumor (white matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Leading edge (grey matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Leading edge (white matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Necrosis	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Perinecrotic zone	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.75	Pseudopalisading cells around necrosis	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Cellular tumor	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Infiltrating tumor (grey matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Infiltrating tumor (white matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Leading edge (grey matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Leading edge (white matter)	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Necrosis	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Perinecrotic zone	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_1	0.9	Pseudopalisading cells around necrosis	False	3147	3147	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Cellular tumor	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Infiltrating tumor (grey matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Infiltrating tumor (white matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Leading edge (grey matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Leading edge (white matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Necrosis	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Perinecrotic zone	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.75	Pseudopalisading cells around necrosis	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Cellular tumor	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Infiltrating tumor (grey matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Infiltrating tumor (white matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Leading edge (grey matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Leading edge (white matter)	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Necrosis	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Perinecrotic zone	False	3196	3196	0	0	0
+AT9	AT9-BRA-4-FO-4_2	0.9	Pseudopalisading cells around necrosis	False	3196	3196	0	0	0
