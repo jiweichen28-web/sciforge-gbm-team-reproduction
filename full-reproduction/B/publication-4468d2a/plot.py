@@ -18,8 +18,8 @@ SITE = B / "site-figures-9e84652"
 XEN = B / "S11-c5b8a14/inputs"
 AT = B / "AT14/compare-300-03e4b0f/validated"
 C = Path("../C/full-reproduction/C/atlas-prep-v1/plot-data")
-BLUE, GOLD, GREEN, LILAC = "#73B3CC", "#E9AD65", "#83BDA2", "#B29ACD"
-EDGE = "#354651"
+BLUE, GOLD, LILAC, GREEN = "#69A9BA", "#E3A767", "#AD93C5", "#84B88A"
+EDGE, REFERENCE, CONNECTOR = "#454545", "#8C8C8C", "#CCCCCC"
 SOURCES = {}
 TIMESTAMP = datetime(2026, 12, 4, tzinfo=timezone.utc)
 
@@ -49,7 +49,7 @@ def points(ax, x, y, color=BLUE, marker="o", **kwargs):
 
 
 def zero(ax, vertical=False):
-    (ax.axvline if vertical else ax.axhline)(0, color="#899097", linewidth=.65, zorder=0)
+    (ax.axvline if vertical else ax.axhline)(0, color=REFERENCE, linewidth=.65, zorder=0)
 
 
 def primary():
@@ -84,7 +84,7 @@ def pathology():
     nearest = nearest.set_index("patient", drop=False).loc[weights.patient]
     assert nearest.patient.tolist() == weights.patient.tolist()
     for i, (_, row) in enumerate(weights.iterrows()):
-        b.plot([i-.09, i+.09], [100*row.delta, 100*nearest.iloc[i].difference], color="#C7CDD1", lw=.8)
+        b.plot([i-.09, i+.09], [100*row.delta, 100*nearest.iloc[i].difference], color=CONNECTOR, lw=.8)
     x = np.arange(len(weights))
     points(b, x-.09, 100*weights.delta, BLUE, label="All eligible spots")
     points(b, x+.09, 100*nearest.difference, GREEN, "^", label="Controls within 250 µm")
@@ -165,7 +165,7 @@ def at14():
     assert len(data) == 24 and len(sections) == 4 and data.groupby("section").valid_spots.first().sum() == 13387
     fig, axes = figure(143, cols=2, rows=3, sharex=True)
     schemes = [("joint-35", "35 · alternate reference", GOLD, "s", -.20),
-               ("checkpoint-40", "40 · same reference", GREEN, "^", 0),
+               ("checkpoint-40", "40 · same reference", LILAC, "^", 0),
                ("joint-300", "Exact 300", BLUE, "o", .20)]
     audit = []
     for r, (metric, title) in enumerate([("spearman", "Spearman ρ"), ("signed_difference", "Mean signed bias"),
@@ -203,7 +203,7 @@ def rna_visium():
     fig, (a, b) = figure(110, cols=2)
     points(a, directions.same_site_js, directions.other_site_js, BLUE)
     bounds = (0, max(directions.same_site_js.max(), directions.other_site_js.max())*1.05)
-    a.plot(bounds, bounds, color="#899097", lw=.7)
+    a.plot(bounds, bounds, color=REFERENCE, lw=.7)
     a.set(title="A   Directed comparisons (164)", xlabel="Same-site distance",
           ylabel="Off-site distance", xlim=bounds, ylim=bounds, aspect="equal")
     points(b, patients.mean_other_minus_same, range(len(patients)), GREEN, "D")
@@ -256,10 +256,10 @@ def sensitivity():
     for i, (threshold, scope, label, color, marker) in enumerate([
         (.75, "all_sections", "0.75 · all sections", GOLD, "s"),
         (.90, "all_sections", "0.90 · all sections", BLUE, "o"),
-        (.90, "same_section", "0.90 · same section", GREEN, "^")]):
+        (.90, "same_section", "0.90 · same section", LILAC, "^")]):
         group = support.loc[support.threshold.eq(threshold) & support.scope.eq(scope)]
         x = group.minimum + (i-1)*.45
-        a.plot(x, group.n_patients, color=color, lw=.8)
+        a.plot(x, group.n_patients, color=color, lw=.8, linestyle=("-", "--", ":")[i])
         points(a, x, group.n_patients, color, marker, label=label)
         support.loc[group.index, "plot_x"] = x
     a.set(title="A   Pseudopalisade eligibility", xticks=[5, 10, 20], xlabel="Minimum spots per arm",
@@ -289,7 +289,7 @@ def main(out, font):
     assert ft2font.FT2Font(font).postscript_name == "ArialMT"
     font_manager.fontManager.addfont(font)
     plt.rcParams.update({
-        "font.family": "Arial", "font.size": 8.5, "axes.titlesize": 9,
+        "font.family": "Arial", "font.size": 9, "axes.titlesize": 9,
         "axes.spines.top": False, "axes.spines.right": False, "legend.frameon": False,
         "pdf.fonttype": 42, "svg.fonttype": "none", "svg.hashsalt": "4468d2a",
         "figure.facecolor": "white", "axes.facecolor": "white",
@@ -301,7 +301,7 @@ def main(out, font):
         fig.canvas.draw()
         for label in fig.findobj(Text):
             size = label.get_fontsize()
-            assert size >= 8, (stem, label.get_text(), size)
+            assert size >= 9, (stem, label.get_text(), size)
             label.set_fontproperties(font_manager.FontProperties(fname=font, size=size))
             label.set_color("black")
         fig.canvas.draw()

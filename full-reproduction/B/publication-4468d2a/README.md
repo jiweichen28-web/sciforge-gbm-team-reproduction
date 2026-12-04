@@ -1,6 +1,6 @@
 # B publication figures · 4468d2a
 
-Seven independent 183 mm wide figures indexed by A. The PDF embeds Arial, the SVG retains editable Arial labels, and the PNG is 320 dpi. The exact input rows, panel keys, source paths and physical source line numbers appear in each corresponding TSV. Supplemental rows carry patient/section keys and denominators. See captions.md for scientific scope.
+Seven independent 183 mm wide figures indexed by A. The PDF embeds pure-black Arial at 9 pt or larger, the SVG retains editable Arial labels, and the PNG is 320 dpi. The series use the shared palette (#69A9BA, #E3A767, #AD93C5, #84B88A) with neutral gray and distinct markers or line styles. All seven plot TSVs match the first delivery (0053053) byte for byte. The exact input rows, panel keys, source paths and physical source line numbers appear in each corresponding TSV. Supplemental rows carry patient/section keys and denominators. See captions.md for scientific scope.
 
 Replay from B's repository root, with the C worktree adjacent. Arial defaults to the macOS supplemental font and can be supplied with --font.
 
