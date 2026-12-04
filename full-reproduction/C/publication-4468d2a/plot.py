@@ -14,8 +14,9 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 C = HERE.parent
 DATA = C / "atlas-prep-v1/plot-data"
-COLORS = ["#6da8c0", "#ddaa72", "#a88dbb", "#78ab8d", "#ca8591"]
-MARKS = "os^Dv"
+COLORS = ("#69A9BA", "#E3A767", "#AD93C5", "#84B88A")
+NEUTRAL = "#838383"
+MARKS = "os^DvP"
 font_manager.fontManager.addfont(os.environ.get(
     "ARIAL_FONT", "/System/Library/Fonts/Supplemental/Arial.ttf"))
 mpl.rcParams.update({
@@ -36,12 +37,12 @@ def grid(height, rows=1, cols=1):
 
 
 def points(ax, x, y, i, **kwargs):
-    return ax.scatter(x, y, c=COLORS[i % 5], marker=MARKS[i % 5],
+    return ax.scatter(x, y, c=(*COLORS, NEUTRAL)[i % (len(COLORS) + 1)], marker=MARKS[i % len(MARKS)],
                       linewidths=.4, **kwargs)
 
 
 def zero(ax):
-    ax.axhline(0, color="#838383", linewidth=.7, zorder=0)
+    ax.axhline(0, color=NEUTRAL, linewidth=.7, zorder=0)
 
 
 def panel(ax, label, title):
@@ -67,11 +68,11 @@ def tensor():
                 fit_factor=m.recomputed_factor, author_factor=m.author_factor,
                 fitted=fitted, published=author, cosine=m.cosine,
                 rank_spearman=m.rank_spearman, top5_overlap=m.top5_overlap)))
-        ax.plot([0, vmax], [0, vmax], color="#838383", lw=.7, zorder=0)
+        ax.plot([0, vmax], [0, vmax], color=NEUTRAL, lw=.7, zorder=0)
         ax.set(xlabel="Author loading", ylabel="Refitted loading")
         ax.set_aspect("equal", adjustable="box")
         panel(ax, label, f"{axis} ({len(load)} keys)")
-    axs[0, 0].legend(ncol=2, fontsize=8, loc="lower right")
+    axs[0, 0].legend(ncol=2, loc="upper left")
     return fig, pd.concat(rows)
 
 
@@ -101,7 +102,7 @@ def expression():
     axs[0].yaxis.set_major_locator(FixedLocator([100, 1000, 10000]))
     axs[0].yaxis.set_major_formatter(StrMethodFormatter("{x:,.0f}"))
     axs[1].set_ylim(-3, 104)
-    axs[0].legend(fontsize=8, loc="lower center", bbox_to_anchor=(.52, 1.10))
+    axs[0].legend(loc="lower center", bbox_to_anchor=(.52, 1.10))
     return fig, pd.concat(rows)
 
 
@@ -179,8 +180,8 @@ def clones():
             yy = np.full(len(gg), i)
             d.loc[gg.index, "clone_y"] = yy
             gg = gg[gg.clone_n.gt(0)]
-            ax.scatter(gg.state_x, np.full(len(gg), i), marker=MARKS[i % 5], s=12,
-                       facecolors="white", edgecolors="#777777", linewidths=.55)
+            ax.scatter(gg.state_x, np.full(len(gg), i), marker=MARKS[i % len(MARKS)], s=12,
+                       facecolors="white", edgecolors=NEUTRAL, linewidths=.55)
             yes = gg[gg.supported]
             points(ax, yes.state_x, np.full(len(yes), i), i, s=30)
         ax.set(yticks=range(len(ct)),
@@ -208,7 +209,7 @@ def pseudotime():
             points(ax, d.loc[gg.index, "plot_x"], gg.delta, int(hd), s=23)
     for i, lab in enumerate(["Below diversity threshold", "At or above diversity threshold"]):
         points(ax, [], [], i, label=lab)
-    ax.legend(ncol=2, fontsize=8)
+    ax.legend(ncol=2)
     ax.set(xticks=range(len(patients)), xticklabels=patients,
            ylabel="Median latent-time difference")
     zero(ax)

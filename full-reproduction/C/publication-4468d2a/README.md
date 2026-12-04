@@ -1,6 +1,6 @@
 # C publication delivery for A | 4468d2a
 
-Seven standalone figures follow A's frozen `figure-index.tsv`. Figures 05–08 were generated first. Each figure has a one-page PDF, editable SVG, 320 dpi PNG and long TSV with panel ID. All have a 183 mm canvas and black Arial labels at 8 pt or larger. See `captions.md` for the English captions and science limits. B and A's independent S06 tables are under `S06-independent/`.
+Seven standalone figures follow A's frozen `figure-index.tsv`. Figures 05–08 were generated first. Each figure has a one-page PDF, editable SVG, 320 dpi PNG and long TSV with panel ID. All have a 183 mm canvas and black Arial labels at 9 pt or larger. The shared palette is #69A9BA, #E3A767, #AD93C5 and #84B88A, with neutral gray and distinct markers for additional categories. See `captions.md` for the English captions and science limits. B and A's independent S06 tables are under `S06-independent/`.
 
 | Figure | Frozen source and row keys |
 |---|---|

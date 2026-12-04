@@ -39,7 +39,7 @@ def main():
         for el in labels:
             style = dict(s.strip().split(": ", 1) for s in el.attrib["style"].split(";"))
             assert style["font-family"] == "'Arial'"
-            assert float(style["font-size"].removesuffix("px")) >= 8
+            assert float(style["font-size"].removesuffix("px")) >= 9
             assert style.get("fill", "#000000") == "#000000"
         height = float(svg.attrib["height"].removesuffix("pt"))
         with Image.open(base.with_suffix(".png")) as png:
