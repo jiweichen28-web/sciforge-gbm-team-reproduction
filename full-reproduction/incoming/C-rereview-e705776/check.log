@@ -1,0 +1,8 @@
+v2 evidence SHA-256 18 a88ed4d4d38f351311a9cc41822756de307b55f0e38f404334fec214dc071ceb
+public shards 73 registry labels 1819 atlas; masked query by study {'parse_data': 1024, 'xenium_GFP_data': 6272}
+exact agreement {'GBM-space': {'size': 1819, 'sum': 1590}, 'parse_data': {'size': 1024, 'sum': 677}, 'xenium_GFP_data': {'size': 6272, 'sum': 3483}}
+query composition exact 112 rows
+scvi finite epochs 3
+scanvi finite epochs 3
+revised RNA–ATAC input/SVG/PNG reproduced byte for byte; v1 input retained
+SVG: 33 editable black Arial 9 pt text nodes, no embedded rasters. PNG: 1913 × 862, 300 dpi.

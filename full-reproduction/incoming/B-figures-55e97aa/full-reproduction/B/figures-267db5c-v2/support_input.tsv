@@ -1,0 +1,10 @@
+region	threshold	rule	scope	minimum	n_patients	n1	n2	pooled	equal	positive	negative_patients	positive_n	positive_patients	cohort_n
+pseudopalisade	0.75	exclusive	all_sections	5	3	43	42513	0.2259780197986021	0.4405871654451928	3	NA	3	AT15 | AT3 | AT4	12
+pseudopalisade	0.75	exclusive	all_sections	10	1	30	21689	0.15499898084525096	0.15499898084525096	1	NA	1	AT15	12
+pseudopalisade	0.75	exclusive	all_sections	20	1	30	21689	0.15499898084525096	0.15499898084525096	1	NA	1	AT15	12
+pseudopalisade	0.9	exclusive	all_sections	5	2	31	34285	0.16577306527810576	0.3280707907172742	2	NA	2	AT15 | AT4	12
+pseudopalisade	0.9	exclusive	all_sections	10	1	26	21522	0.17410003634319512	0.17410003634319512	1	NA	1	AT15	12
+pseudopalisade	0.9	exclusive	all_sections	20	1	26	21522	0.17410003634319512	0.17410003634319512	1	NA	1	AT15	12
+pseudopalisade	0.9	exclusive	same_section	5	1	26	33	0.14920272236453627	0.14920272236453627	1	NA	1	AT15	12
+pseudopalisade	0.9	exclusive	same_section	10	1	26	33	0.14920272236453627	0.14920272236453627	1	NA	1	AT15	12
+pseudopalisade	0.9	exclusive	same_section	20	1	26	33	0.14920272236453627	0.14920272236453627	1	NA	1	AT15	12

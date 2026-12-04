@@ -7,7 +7,7 @@ S05	B	Fig. 2–3	AT14 公布单核与 Visium 计数进行短训练对照和四�
 S06	B	Fig. 2–3	AT14 四片全长度 cell2location、参考与空间后验、下游 NMF 和受硬件限制的真实运行日志	Reference 400 epochs, spatial 6000 epochs, reference sample target 32 for matched run; document publication settings separately	正式参考 CPU 在训；46e8716 快照 47/400	review/B-46e8716.md	MPS 测试出现 Pyro NaN；正式四片联合及新后验 NMF 待回执；候选秩全搜索与固定 rank 16 对照分开验收
 S07	B	Fig. 3 ED3–4	Visium 坏死核心/周边/假栅栏的原汇总核对、患者等权/合并点/同片/逐一排除与范围口径敏感性	Visium pathology overlaps, abundance and explicit labels	乙阶段主口径已核	incoming/B-3792f96/spatial/publisher_pathology_contrasts.tsv	发布丰度层；额外汇总对照单列
 S08	B	Fig. 3 ED3–4	病理分区直接标记、UMI 深度与六状态分母诊断	Visium spot gene counts/portal projection	乙计数及分母阶段回执	incoming/B-3792f96/阶段回执.md	完整逐点表与作者程序验收待交
-S09	B	Fig. 3 ED3–4	坏死核心权重分解与近邻匹配复验	Visium point coordinates and pathology	已验近邻与 250 µm 敏感性	review/B-figures-55e97aa.md	逐点距离及对照复用已核；病理图 A 待阈值补图
+S09	B	Fig. 3 ED3–4	坏死核心权重分解与近邻匹配复验	Visium point coordinates and pathology	已验近邻与 250 µm 敏感性	review/B-figures-55e97aa.md	逐点距离及对照复用已核；病理图 A 阈值补图已复审
 S10	A	Fig. 3 ED3–4	Ivy GAP 匹配组织区验证	GEO GSE107559	Ivy 已实跑匹配表达	A/S10/output/paired_coverage.tsv	作者特定程序待核
 S11	B	Fig. 3 ED3–4	315/460-plex Xenium 直接分子计数、组织位置、分细胞类别、同病例样本配对及逐一排除	BioStudies S-BIAD2898 raw published files	乙18份分子表分母已核	incoming/B-3792f96/verification/xenium_cells_denominators.tsv	病理配准和跨病例验证仍待验
 S12	A	Fig. 3 ED3–4	单核发育/胶质反应/缺氧状态轴、程序交叠、全核直接计数与分部位验证	Published label metadata and primary UMI	直接八标记已实跑	A/S12/output/site_marker_effects.tsv	程序构建和交叠待跑
