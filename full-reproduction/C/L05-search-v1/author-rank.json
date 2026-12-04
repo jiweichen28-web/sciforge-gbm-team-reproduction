@@ -1,0 +1,25 @@
+{
+  "route": "Gliosis-VS-Gliosis",
+  "rank": 5,
+  "archive": "data/cache/public_sources/unpacked/author/GBM_space_paper-75049439e7ee24ab4c10e5a807a3cadb5bddade0/data/EDFig10/GBM_CCI_analysis_files.zip",
+  "figure_member": "GBM_CCI_analysis_files/Gliosis-VS-Gliosis/Supp Fig 21 - Tensor-Factorization_by_donor_id_Gliosis-hypoxia.pdf",
+  "figure_sha256": "33bcf1540744996e2d020a0c6df9ee187eb0a5778f58d00be6bde262fa9af080",
+  "factor_labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "author_script": "data/cache/public_sources/unpacked/author/GBM_space_paper-75049439e7ee24ab4c10e5a807a3cadb5bddade0/code/6.MYELOID_SIGNALLING/Analysis/6.1.sc_ccc_analysis_c2c_gliosis.py",
+  "author_script_lines": [
+    332,
+    342
+  ],
+  "methods_pdf": "data/cache/public_sources/paper.pdf",
+  "methods_pdf_page": 20,
+  "author_seed_losses": null,
+  "author_per_rank_means": null,
+  "other_figure_member": "GBM_CCI_analysis_files/TME_Immune 1_Immune 2_Vasculature_Malignant_Non-proliferative 1_Proliferative/Supp Fig 20 - Tensor-Factorization_by_donor_id_nongliosis.pdf",
+  "other_factor_count": 8
+}

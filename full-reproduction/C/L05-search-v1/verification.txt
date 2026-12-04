@@ -1,0 +1,3 @@
+SVG: 183 x 91 mm, 29 editable black Arial 9 pt text nodes, 0 raster objects. PNG: 300 dpi.
+PDF: embedded Arial, no raster objects.
+Isolated replay: all eight compared tables, receipts and graphics byte-identical.
