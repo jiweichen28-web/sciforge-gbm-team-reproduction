@@ -4,7 +4,7 @@
 
 患者的主导恶性状态不同，同一患者的取样部位也可呈现不同组成。排除低核数部位后，仍有 8 位患者发生主导粗状态切换。AT13 的表观切换依赖一个仅有 16 个恶性核的部位。[患者组成、部位差异及 AT13 图](A/figures/README.md)
 
-在患者内比较相同 metacell 的两种模态，Hypoxic 的 HILPDA 在所有患者中方向一致，Gliosis-like 的 AQP4 则有五位患者呈跨模态反向。类器官独立短训在 Parse 和 Xenium GFP 抽样中的最常见预测不同，与发布标签仅部分重合。模型结果与发布注释的证据层级及关键分母见图件附表。[配对与类器官图](A/figures/README.md) · [RNA–ATAC v2 与 GBO 补证](A/figures-v2/README.md)
+在患者内比较相同 metacell 的两种模态，Hypoxic 的 HILPDA 在所有患者中方向一致，Gliosis-like 的 AQP4 则有五位患者呈跨模态反向。类器官独立短训在 Parse 和 Xenium GFP 抽样中的最常见预测不同，与发布标签仅部分重合。模型结果与发布注释的证据层级及关键分母见图件附表。[采用图：RNA–ATAC v2](A/figures-v2/rna-atac/main.svg) · [GBO 独立预测组成](A/figures/gbo-predictions/main.svg) · [GBO 发布标签对账](A/figures/gbo-agreement/main.svg)
 
 TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床终点中未复现。独立 Ivy 组织对照中，假栅栏相关缺氧标记整体升高，支持该标记与组织区域的关联。[生存与 Ivy 图](A/figures/README.md) · [病例级生存补证](A/figures-v2/survival/README.md)
 
@@ -14,13 +14,13 @@ TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床
 
 ## 组织病理与缺氧状态
 
-按覆盖 ≥0.90、八区排他且患者每臂 ≥20 点，假栅栏比较只剩 AT15，全片差为 +17.41 个百分点。坏死核心在全片的点合并差为 −5.56 个百分点，患者等权差为 +27.48 个百分点，四人中三人为正。同片最近邻配对中，AT10、AT15 分别为 −0.67、−0.29 个百分点，限制在 250 µm 后两人均转正，分别为 +0.04 和 +1.96 个百分点。独立 Ivy 组织证据中，同肿瘤 CTpan 对 CT 的比较有 8 位患者，HILPDA、BNIP3L、VEGFA 和 AKAP12 均在 8/8 患者中升高，ANXA2 为 7/8。Ivy 区域尺度支持假栅栏相关组织的缺氧标记表达，无法逐区对应 Visium 的核心、周边和假栅栏。[乙阶段回执](review/B-3792f96.md) · [近邻复算](review/B-draft-c3f53c0.md) · [病理补图复审](review/B-support-1ffe83a.md)
+按覆盖 ≥0.90、八区排他且患者每臂 ≥20 点，假栅栏比较只剩 AT15，全片差为 +17.41 个百分点。坏死核心在全片的点合并差为 −5.56 个百分点，患者等权差为 +27.48 个百分点，四人中三人为正。同片最近邻配对中，AT10、AT15 分别为 −0.67、−0.29 个百分点，限制在 250 µm 后两人均转正，分别为 +0.04 和 +1.96 个百分点。独立 Ivy 组织证据中，同肿瘤 CTpan 对 CT 的比较有 8 位患者，HILPDA、BNIP3L、VEGFA 和 AKAP12 均在 8/8 患者中升高，ANXA2 为 7/8。Ivy 区域尺度支持假栅栏相关组织的缺氧标记表达，无法逐区对应 Visium 的核心、周边和假栅栏。[乙阶段回执](review/B-3792f96.md) · [近邻复算](review/B-draft-c3f53c0.md) · [采用图：乙 1ffe83a 支持人数补图](incoming/B-figures-55e97aa/full-reproduction/B/figures-267db5c-v2/support.pdf) · [补图复审](review/B-support-1ffe83a.md)
 
 ## 克隆组织证据与发布潜时投影
 
 AT3 的 34 个共有 ROI 中，根克隆与 OPC–NPC-like、AC–gliosis–hypoxia 的相关分别为 +0.603、−0.660，末端克隆方向相反（−0.608、+0.637）。这是由公开 LCM 克隆比例、树与状态表重算的组织关联，受控 WGS 变异调用未重做。AT10 与 AT15 发布克隆图分别有 3,884 和 8,374 个点能匹配至门户坐标。AT15 单片的时间模块相关来自 4,244 点、17 列发布投影。SpaceTree 独立短训的核监督留出命中 780/910（85.7%）。与作者空间图共有的点中，最高分克隆标签一致 1,431/3,884（36.8%）。核留出衡量同切片监督预测，点级对账衡量与发布映射的重合。作者原图、完整空间克隆模型及 Cell2fate 重训另验。[丙 K/T 证据分层](review/C-11fc995.md) · [K04 短训验收](review/C-spacetree-671e1ad.md)
 
-发布潜时表的 95,014 行按完整逐核键折合 88,495 核，重复键在核内先取中位数。在同患者、同克隆、同采样部位的 90 个双状态层中，87 层的 gliosis–hypoxia 潜时更晚，公开高多样性子集为 28/29。AT10、AT15、AT4、AT5 的支持分别为 8/8、65/66、12/12、2/4。三个反例为 AT5 at5_2 的 FO-1 和 FO-4，以及 AT15 at15_3 的 FO-D2。AT15 C2-S27 的发布投影中，Module 13 与细胞性肿瘤正相关、与坏死周边负相关。这些比较基于发布潜时与模块投影。[潜时 v2 复审](review/C-latent-1918ea5.md)
+发布潜时表的 95,014 行按完整逐核键折合 88,495 核，重复键在核内先取中位数。在同患者、同克隆、同采样部位的 90 个双状态层中，87 层的 gliosis–hypoxia 潜时更晚，公开高多样性子集为 28/29。AT10、AT15、AT4、AT5 的支持分别为 8/8、65/66、12/12、2/4。三个反例为 AT5 at5_2 的 FO-1 和 FO-4，以及 AT15 at15_3 的 FO-D2。AT15 C2-S27 的发布投影中，Module 13 与细胞性肿瘤正相关、与坏死周边负相关。这些比较基于发布潜时与模块投影。[采用图：丙 1918ea5 潜时 v2](incoming/C-figures-5fd952d/full-reproduction/C/figures-v2/latent-time.svg) · [潜时复审](review/C-latent-1918ea5.md)
 
 ## 后续空间模型及通讯张量
 
@@ -33,3 +33,7 @@ AT14 的分阶段切换已在公开计数子集验证。参考与空间各 10 ep
 ## 新增公开输入与复跑
 
 后勤包的原脚本、依赖及校验和随扩围归档。GBO 类目、Day0、三模态分片、GDC 计数和 Wang 临床表按实际依赖列入源清单。各角色计算和互审见各自回执。[源清单](public-input-sources.tsv) · [复跑附录](public-input-replay.md)
+
+## 图件终审与独立复核
+
+丙在 e705776 独立复画 RNA–ATAC v2，确认 AT3 标签与零线均可辨、24 行输入原样保留。GBO 两图按冻结运行回执接收。丙逐键核对 9,115 行注册与预测，确认 7,296 个查询标签均为 Unknown、1,819 个参考标签与独立公开单核注释一致，并重算查询组成和发布标签一致数。甲完成实际权重回读，丙核验的是注册与预测导出、训练历史和检查点摘要。[图件终审表](review/figures-next.tsv) · [丙独立复审回执](review/C-rereview-e705776.md)
