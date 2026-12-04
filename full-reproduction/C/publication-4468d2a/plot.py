@@ -124,7 +124,21 @@ def radial_labels():
 
 
 def radial_counts():
-    fig, axs = grid(4.15, 2, 2)
+    from radial_bins import radial_bins
+
+    direct, by_organoid, keyed = radial_bins()
+    fig, axs = grid(6.8, 3, 2)
+    for label, (gene, data), ax in zip("AB", direct.groupby("gene"), axs[0], strict=True):
+        direct.loc[data.index, "panel"] = label
+        for i, (day, g) in enumerate(data.groupby("day")):
+            ax.plot(g.radial_bin, g.positive_percent, marker=MARKS[i], color=COLORS[i],
+                    markeredgecolor="#434343", markeredgewidth=.4,
+                    linestyle=["-", "--"][i], label=f"Day {day}")
+        ax.set(xticks=range(1, 6), xticklabels=["0–20", "20–40", "40–60", "60–80", "80–100"],
+               xlabel="Radial rank (%)  ·  outer to inner", ylabel="Cells with ≥1 UMI (%)")
+        panel(ax, label, f"{gene} detection by radial bin")
+    axs[0, 0].legend()
+
     keys = ["specimen", "day", "gene", "hull_ratio", "umi_upper_quantile"]
     raw = read(C / "gbo/G05_marker_radial_all.tsv")
     raw = raw[raw.rho.notna()]
@@ -137,7 +151,7 @@ def radial_counts():
     assert len(d) == 64 and d.n_organoids.eq(d.organoid_n).all()
     np.testing.assert_allclose(d.rho, d.organoid_median_rho)
     d = d.sort_values(["gene", "day", "rho", "specimen"])
-    for label, (gene, g), ax in zip("ABCD", d.groupby("gene"), axs.flat, strict=True):
+    for label, (gene, g), ax in zip("CDEF", d.groupby("gene"), axs[1:].flat, strict=True):
         d.loc[g.index, "panel"] = label
         for i, (day, gg) in enumerate(g.groupby("day")):
             x = i + np.linspace(-.19, .19, len(gg))
@@ -147,7 +161,9 @@ def radial_counts():
         ax.set(xticks=[0, 1], xticklabels=["Day 7", "Day 14"], ylabel="Spearman rho",
                xlim=(-.42, 1.42))
         panel(ax, label, gene)
-    return fig, d
+    d["metric"] = "section_median_organoid_spearman"
+    direct["metric"] = "pooled_cell_detection_by_day"
+    return fig, pd.concat([direct, d]), by_organoid, keyed
 
 
 def roi():
@@ -239,7 +255,16 @@ def main():
     for key in args.ids or PLOTS:
         assert idx.loc[key, "owner"] == "C"
         stem = idx.loc[key, "stem"]
-        fig, data = PLOTS[key]()
+        if key == "08":
+            fig, data, by_organoid, keyed = radial_counts()
+            audit = args.out.parent / "08-radial-audit"
+            audit.mkdir(exist_ok=True)
+            by_organoid.to_csv(audit / "organoid-bins.tsv", sep="\t", index=False, na_rep="NA",
+                               float_format="%.17g")
+            keyed.to_csv(audit / "cell-position-keys.tsv.gz", sep="\t", index=False, na_rep="NA",
+                         compression={"method": "gzip", "mtime": 0}, float_format="%.17g")
+        else:
+            fig, data = PLOTS[key]()
         data.to_csv(args.out / f"{stem}.tsv", sep="\t", index=False, na_rep="NA",
                     float_format="%.17g")
         for ext, metadata in {"pdf": {"CreationDate": None}, "svg": {"Date": None}, "png": {}}.items():

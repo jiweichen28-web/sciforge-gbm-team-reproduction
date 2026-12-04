@@ -1,7 +1,7 @@
 05-gliosis-tensor: 3505 panel rows, 52 SVG text elements, 1 vector PDF, 320 dpi
 06-spp1-cd44: 42 panel rows, 29 SVG text elements, 1 vector PDF, 320 dpi
 07-organoid-labels: 120 panel rows, 9 SVG text elements, 1 vector PDF, 320 dpi
-08-organoid-counts: 64 panel rows, 36 SVG text elements, 1 vector PDF, 320 dpi
+08-organoid-counts: 84 panel rows, 63 SVG text elements, 1 vector PDF, 320 dpi
 S03-at3-roi: 28 panel rows, 25 SVG text elements, 1 vector PDF, 320 dpi
 S04-at10-clones: 216 panel rows, 68 SVG text elements, 1 vector PDF, 320 dpi
 S05-pseudotime: 93 panel rows, 28 SVG text elements, 1 vector PDF, 320 dpi

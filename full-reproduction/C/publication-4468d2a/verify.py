@@ -13,7 +13,7 @@ NS = "{http://www.w3.org/2000/svg}"
 PANEL_COUNTS = {
     "05": {"A": 35, "B": 3435, "C": 20, "D": 15},
     "06": {"A": 21, "B": 21}, "07": {"A": 120},
-    "08": dict.fromkeys("ABCD", 16), "S03": {"A": 28},
+    "08": {"A": 10, "B": 10, **dict.fromkeys("CDEF", 16)}, "S03": {"A": 28},
     "S04": dict.fromkeys("ABCD", 54), "S05": {"A": 90, "B": 3},
 }
 
@@ -31,6 +31,14 @@ def main():
         base = out / item.stem
         d = pd.read_csv(base.with_suffix(".tsv"), sep="\t")
         assert d.panel.value_counts().to_dict() == PANEL_COUNTS[item.id]
+        if item.id == "06":
+            target = d[d.gene.eq("CD44")]
+            assert target.groupby("panel").donor.nunique().to_dict() == {"A": 7, "B": 7}
+            assert not target.duplicated(["panel", "donor"]).any()
+        if item.id == "08":
+            direct = d[d.panel.isin(["A", "B"])]
+            assert direct.n_sections.eq(8).all()
+            assert (direct.positive_percent - 100 * direct.positive_cells / direct.n_cells).abs().lt(1e-10).all()
         svg = ET.parse(base.with_suffix(".svg")).getroot()
         assert abs(float(svg.attrib["width"].removesuffix("pt")) - WIDTH) < .001
         assert not svg.findall(f".//{NS}image")
