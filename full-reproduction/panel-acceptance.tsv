@@ -3,7 +3,7 @@ S01	A	Fig. 1d ED1 S2–S6	逐核粗细状态、患者/取样部位/文库组成�
 S02	A	Fig. 1 and S5–S6	单核原始 UMI、基因程序与病例/部位内匹配 pseudobulk	GBM_space_snRNA	全源 UMI 已聚合	A/S02/output/audit.json	基因程序与病例／部位内匹配继续
 S03	B	Fig. 2b,d ED2	12 患者的 NMF 候选秩全遍历、因子稳定性和与发表载荷的对齐	Visium portal posterior; independently check rank 16	待乙回执	task-B.md	12患者发布去卷积后验独立搜秩和 rank16
 S04	B	Fig. 2–3	逐切片和逐患者空间龛距离、状态顺序、邻接、RNA–Visium 同部位组成和患者内一致性	Visium and RNA processed files	乙发布丰度层已交阶段回执	incoming/B-3792f96/阶段回执.md	距离与同部位 RNA–Visium 完整对账仍分层
-S05	B	Fig. 2–3	AT14 公布单核与 Visium 计数进行短训练对照和四切片 cell2location	AT14 32488 nuclei; 13387 spots; posterior and NMF; short 3/3 or 3/35 epochs	待乙回执	task-B.md	完整输入待验；48 点 10+10 epoch 诊断单列于 review/B-46e8716.md
+S05	B	Fig. 2–3	AT14 公布单核与 Visium 计数进行短训练对照和四切片 cell2location	AT14 32488 nuclei; 13387 spots; posterior and NMF; short 3/3 or 3/35 epochs	待乙回执	task-B.md	全尺寸短跑已启动，据交接与 400/6000 主训练分开；待实测后验；48 点诊断另列
 S06	B	Fig. 2–3	AT14 四片全长度 cell2location、参考与空间后验、下游 NMF 和受硬件限制的真实运行日志	Reference 400 epochs, spatial 6000 epochs, reference sample target 32 for matched run; document publication settings separately	正式参考 CPU 在训；46e8716 快照 47/400	review/B-46e8716.md	MPS 测试出现 Pyro NaN；正式四片联合及新后验 NMF 待回执；候选秩全搜索与固定 rank 16 对照分开验收
 S07	B	Fig. 3 ED3–4	Visium 坏死核心/周边/假栅栏的原汇总核对、患者等权/合并点/同片/逐一排除与范围口径敏感性	Visium pathology overlaps, abundance and explicit labels	乙阶段主口径已核	incoming/B-3792f96/spatial/publisher_pathology_contrasts.tsv	发布丰度层；额外汇总对照单列
 S08	B	Fig. 3 ED3–4	病理分区直接标记、UMI 深度与六状态分母诊断	Visium spot gene counts/portal projection	乙计数及分母阶段回执	incoming/B-3792f96/阶段回执.md	完整逐点表与作者程序验收待交

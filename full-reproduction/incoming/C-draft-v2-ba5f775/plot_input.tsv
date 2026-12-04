@@ -1,0 +1,29 @@
+source	target	ligand_complex	receptor_complex	supported	median_rank	pair_eligible	selection	edge_id	donor_id	magnitude_rank	source_cells	target_cells	call
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT4	3.896767287351732e-05	110	1049	emitted
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT5	6.90700311802808e-05	18	443	emitted
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT6	8.709469993995488e-05	185	790	emitted
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT10	0.000804945517512549	32	1468	emitted
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT12	0.0013913805264559175	325	219	emitted
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT14	5.51324499176036e-06	77	303	emitted
+Stress-response TAMs	Gliosis-like	SPP1	CD44	7	6.90700311802808e-05	7	all_seven	1	AT15	5.660794817357937e-07	384	1486	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT4	2.192693347736265e-05	546	1049	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT5	0.00013049483674558318	438	443	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT6	9.830896710316599e-05	2120	790	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT10	0.00018313589097129822	884	1468	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT12	0.0022486470529818475	557	219	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT14	0.0002693025847385148	182	303	emitted
+Angiogenic TAMs	Gliosis-like	SPP1	CD44	7	0.00013049483674558318	7	all_seven	2	AT15	9.052727546032867e-06	1173	1486	emitted
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT4	0.0502338158733591	546	1049	emitted
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT5	0.005587944230353701	438	443	emitted
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT6	0.02486222767873567	2120	790	emitted
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT10	0.0016382647194063365	884	1468	emitted
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT12		557	219	eligible_no_edge
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT14	0.0019033370193668204	182	303	emitted
+Angiogenic TAMs	Gliosis-like	APOE	ABCA1	6	0.004088083109655281	7	eligible_missing	3	AT15	0.0025882219889568616	1173	1486	emitted
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT4	9.761057543823329e-05	21	1811	emitted
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT5	3.8869880827430623e-05	9	224	emitted
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT6	0.000987161441678801	6	7714	emitted
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT10	1.8363380593806555e-06	33	186	emitted
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT12		2	21795	pair_ineligible
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT14	0.0002443080345251201	7	2183	emitted
+T reg	AC-gliosis-like 1	ADAM10	NRCAM	6	7.706666028959542e-05	6	pair_ineligible	4	AT15	5.6522745140957534e-05	25	743	emitted
