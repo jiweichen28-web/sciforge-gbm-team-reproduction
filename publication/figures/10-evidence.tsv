@@ -1,0 +1,9 @@
+claim	measurement	source_scope	judgment
+Regional composition	Nucleus labels	A · 12 patients	Strongly reproduced
+Within-clone coexistence	Inferred clone labels	C · AT10	Strongly reproduced
+Hypoxic marker direction	Xenium counts	B · eight patients	Strongly reproduced
+Organoid radial pattern	Direct transcript counts	C · 16 E25 sections	Strongly reproduced
+Necrotic core sign reversal	Visium abundance	B · pooled / equal weights	Sensitive to weighting or cohort
+Survival difference	Clinical endpoints	A · TCGA / Wang CPTAC	Sensitive to weighting or cohort
+Trajectory direction	Published latent time	C · 90 matched strata	Model-based inference
+Intercellular signalling	Donor tensor and UMI	C · seven donors	Model-based inference

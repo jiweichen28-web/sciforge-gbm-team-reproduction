@@ -1,0 +1,20 @@
+id	owner	stem	title
+01	B	01-hypoxia-pathology	Tumour hypoxia by pathology and pooling
+02	B	02-pseudopalisade-umi	Pseudopalisade transcript counts
+03	B	03-xenium	Hypoxic marker contrasts in Xenium
+04	A	04-rna-atac	Matched RNA and ATAC
+05	C	05-gliosis-tensor	Gliosis tensor four-axis factor matching
+06	C	06-spp1-cd44	Donor expression of SPP1 and CD44
+07	C	07-organoid-labels	Organoid radial state labels
+08	C	08-organoid-counts	Organoid radial transcript counts
+09	A	09-organoid-proportions	Organoid state proportions
+10	A	10-evidence	Evidence by claim and measurement
+11	B	11-at14	AT14 exact 300 spatial contrasts
+S01	A	S01-composition	Within-patient composition and site depth
+S02	B	S02-rna-visium	Same-site and off-site RNA–Visium
+S03	C	S03-at3-roi	AT3 regional clone associations
+S04	C	S04-at10-clones	AT10 clone state coexistence
+S05	C	S05-pseudotime	Pseudotime and exception strata
+S06	B+C	S06-pseudopalisade	Independent pseudopalisade reconciliation
+S07	A	S07-survival	TCGA and Wang CPTAC survival
+S08	B	S08-sensitivity	Pathology threshold and pooling sensitivity

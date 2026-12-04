@@ -1,0 +1,3 @@
+# Publication figure specification v1
+
+Each topic has its own figure. Use the index stem for PDF, SVG, PNG and TSV. Use Arial in pure black at 8 pt or larger at final width, normally 183 mm. Use white backgrounds, a light palette and distinguishable shapes. Keep SVG labels as editable text. Export PNG at 300 dpi or higher. Verify margins and labels against the final layout. Return plotting scripts, exact source paths and keys and output hashes. Include a concise English caption defining comparison, unit and denominator. Keep panel keys in the plotted TSV. A will assemble and check the publication tree after receipt.

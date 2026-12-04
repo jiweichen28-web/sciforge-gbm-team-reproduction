@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.740157pt" height="223.2pt" viewBox="0 0 518.740157 223.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T21:23:19.151064</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 223.2
+L 518.740157 223.2
+L 518.740157 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 3.00024 27.133804
+L 128.621461 27.133804
+L 128.621461 3.000605
+L 3.00024 3.000605
+z
+" style="fill: #ebf2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="65.81085" y="17.396306" transform="rotate(-0 65.81085 17.396306)">Claim</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 128.621461 27.133804
+L 231.169396 27.133804
+L 231.169396 3.000605
+L 128.621461 3.000605
+z
+" style="fill: #ebf2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="179.895429" y="17.396306" transform="rotate(-0 179.895429 17.396306)">Measurement</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 231.169396 27.133804
+L 356.790617 27.133804
+L 356.790617 3.000605
+L 231.169396 3.000605
+z
+" style="fill: #ebf2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="293.980007" y="17.396306" transform="rotate(-0 293.980007 17.396306)">Source and scope</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 356.790617 27.133804
+L 515.739917 27.133804
+L 515.739917 3.000605
+L 356.790617 3.000605
+z
+" style="fill: #ebf2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: middle" x="436.265267" y="17.396218" transform="rotate(-0 436.265267 17.396218)">Judgment</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 3.00024 51.267003
+L 128.621461 51.267003
+L 128.621461 27.133804
+L 3.00024 27.133804
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="41.529417" transform="rotate(-0 9.281301 41.529417)">Regional composition</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 128.621461 51.267003
+L 231.169396 51.267003
+L 231.169396 27.133804
+L 128.621461 27.133804
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="41.529505" transform="rotate(-0 133.748858 41.529505)">Nucleus labels</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 231.169396 51.267003
+L 356.790617 51.267003
+L 356.790617 27.133804
+L 231.169396 27.133804
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="41.529505" transform="rotate(-0 237.450458 41.529505)">A · 12 patients</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 356.790617 51.267003
+L 515.739917 51.267003
+L 515.739917 27.133804
+L 356.790617 27.133804
+z
+" style="fill: #e6f2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="41.529417" transform="rotate(-0 364.738082 41.529417)">Strongly reproduced</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 3.00024 75.400202
+L 128.621461 75.400202
+L 128.621461 51.267003
+L 3.00024 51.267003
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="65.662704" transform="rotate(-0 9.281301 65.662704)">Within-clone coexistence</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 128.621461 75.400202
+L 231.169396 75.400202
+L 231.169396 51.267003
+L 128.621461 51.267003
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="65.662704" transform="rotate(-0 133.748858 65.662704)">Inferred clone labels</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 231.169396 75.400202
+L 356.790617 75.400202
+L 356.790617 51.267003
+L 231.169396 51.267003
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="65.662704" transform="rotate(-0 237.450458 65.662704)">C · AT10</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 356.790617 75.400202
+L 515.739917 75.400202
+L 515.739917 51.267003
+L 356.790617 51.267003
+z
+" style="fill: #e6f2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="65.662616" transform="rotate(-0 364.738082 65.662616)">Strongly reproduced</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 3.00024 99.533401
+L 128.621461 99.533401
+L 128.621461 75.400202
+L 3.00024 75.400202
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="89.795815" transform="rotate(-0 9.281301 89.795815)">Hypoxic marker direction</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 128.621461 99.533401
+L 231.169396 99.533401
+L 231.169396 75.400202
+L 128.621461 75.400202
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="89.795903" transform="rotate(-0 133.748858 89.795903)">Xenium counts</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 231.169396 99.533401
+L 356.790617 99.533401
+L 356.790617 75.400202
+L 231.169396 75.400202
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="89.795815" transform="rotate(-0 237.450458 89.795815)">B · eight patients</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 356.790617 99.533401
+L 515.739917 99.533401
+L 515.739917 75.400202
+L 356.790617 75.400202
+z
+" style="fill: #e6f2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="89.795815" transform="rotate(-0 364.738082 89.795815)">Strongly reproduced</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 3.00024 123.666599
+L 128.621461 123.666599
+L 128.621461 99.533401
+L 3.00024 99.533401
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="113.931562" transform="rotate(-0 9.281301 113.931562)">Organoid radial pattern</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 128.621461 123.666599
+L 231.169396 123.666599
+L 231.169396 99.533401
+L 128.621461 99.533401
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="113.929102" transform="rotate(-0 133.748858 113.929102)">Direct transcript counts</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 231.169396 123.666599
+L 356.790617 123.666599
+L 356.790617 99.533401
+L 231.169396 99.533401
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="113.929102" transform="rotate(-0 237.450458 113.929102)">C · 16 E25 sections</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 356.790617 123.666599
+L 515.739917 123.666599
+L 515.739917 99.533401
+L 356.790617 99.533401
+z
+" style="fill: #e6f2f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="113.929014" transform="rotate(-0 364.738082 113.929014)">Strongly reproduced</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 3.00024 147.799798
+L 128.621461 147.799798
+L 128.621461 123.666599
+L 3.00024 123.666599
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="138.062212" transform="rotate(-0 9.281301 138.062212)">Necrotic core sign reversal</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 128.621461 147.799798
+L 231.169396 147.799798
+L 231.169396 123.666599
+L 128.621461 123.666599
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="138.0623" transform="rotate(-0 133.748858 138.0623)">Visium abundance</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 231.169396 147.799798
+L 356.790617 147.799798
+L 356.790617 123.666599
+L 231.169396 123.666599
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="138.062212" transform="rotate(-0 237.450458 138.062212)">B · pooled / equal weights</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 356.790617 147.799798
+L 515.739917 147.799798
+L 515.739917 123.666599
+L 356.790617 123.666599
+z
+" style="fill: #f9ead8; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="138.062212" transform="rotate(-0 364.738082 138.062212)">Sensitive to weighting or cohort</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 3.00024 171.932997
+L 128.621461 171.932997
+L 128.621461 147.799798
+L 3.00024 147.799798
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="162.195499" transform="rotate(-0 9.281301 162.195499)">Survival difference</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 128.621461 171.932997
+L 231.169396 171.932997
+L 231.169396 147.799798
+L 128.621461 147.799798
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="162.195499" transform="rotate(-0 133.748858 162.195499)">Clinical endpoints</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 231.169396 171.932997
+L 356.790617 171.932997
+L 356.790617 147.799798
+L 231.169396 147.799798
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="162.195411" transform="rotate(-0 237.450458 162.195411)">A · TCGA / Wang CPTAC</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 356.790617 171.932997
+L 515.739917 171.932997
+L 515.739917 147.799798
+L 356.790617 147.799798
+z
+" style="fill: #f9ead8; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="162.195411" transform="rotate(-0 364.738082 162.195411)">Sensitive to weighting or cohort</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 3.00024 196.066196
+L 128.621461 196.066196
+L 128.621461 171.932997
+L 3.00024 171.932997
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="186.32861" transform="rotate(-0 9.281301 186.32861)">Trajectory direction</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 128.621461 196.066196
+L 231.169396 196.066196
+L 231.169396 171.932997
+L 128.621461 171.932997
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="186.328698" transform="rotate(-0 133.748858 186.328698)">Published latent time</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 231.169396 196.066196
+L 356.790617 196.066196
+L 356.790617 171.932997
+L 231.169396 171.932997
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="186.328698" transform="rotate(-0 237.450458 186.328698)">C · 90 matched strata</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 356.790617 196.066196
+L 515.739917 196.066196
+L 515.739917 171.932997
+L 356.790617 171.932997
+z
+" style="fill: #eee7f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="186.328698" transform="rotate(-0 364.738082 186.328698)">Model-based inference</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 3.00024 220.199395
+L 128.621461 220.199395
+L 128.621461 196.066196
+L 3.00024 196.066196
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="9.281301" y="210.461809" transform="rotate(-0 9.281301 210.461809)">Intercellular signalling</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 128.621461 220.199395
+L 231.169396 220.199395
+L 231.169396 196.066196
+L 128.621461 196.066196
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="133.748858" y="210.461897" transform="rotate(-0 133.748858 210.461897)">Donor tensor and UMI</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 231.169396 220.199395
+L 356.790617 220.199395
+L 356.790617 196.066196
+L 231.169396 196.066196
+z
+" style="fill: #f7f9fa; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="237.450458" y="210.461897" transform="rotate(-0 237.450458 210.461897)">C · seven donors</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 356.790617 220.199395
+L 515.739917 220.199395
+L 515.739917 196.066196
+L 356.790617 196.066196
+z
+" style="fill: #eee7f5; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start" x="364.738082" y="210.461897" transform="rotate(-0 364.738082 210.461897)">Model-based inference</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

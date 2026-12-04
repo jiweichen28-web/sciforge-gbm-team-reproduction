@@ -1,0 +1,20 @@
+figure	pass	minimum_pdf_pt	png_dpi	png_dimensions	issues
+01-hypoxia-pathology	True	8.66667	320.0	2305×1121	
+02-pseudopalisade-umi	True	8.66667	320.0	2305×894	
+03-xenium	True	8.66667	320.0	2305×1121	
+04-rna-atac	True	9	320.0	2305×1440	
+05-gliosis-tensor	True	9	320.0	2305×1760	
+06-spp1-cd44	True	9	320.0	2305×976	
+07-organoid-labels	True	9	320.0	2305×960	
+08-organoid-counts	True	9	320.0	2305×2176	
+09-organoid-proportions	True	9	320.0	2305×992	
+10-evidence	True	9	320.0	2305×992	
+11-at14	True	8.66667	320.0	2305×1801	
+S01-composition	True	9	320.0	2305×1936	
+S02-rna-visium	True	8.66667	320.0	2305×1385	
+S03-at3-roi	True	9	320.0	2305×976	
+S04-at10-clones	True	9	320.0	2305×2528	
+S05-pseudotime	True	9	320.0	2305×1520	
+S06-pseudopalisade	True	8.66667	320.0	2305×831	
+S07-survival	True	8	320.0	2305×928	
+S08-sensitivity	True	8.66667	320.0	2305×1146	
