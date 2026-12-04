@@ -1,0 +1,7 @@
+metric	visium_column
+hypoxic1	Cell state abundances::Hypoxic 1 (cell state)
+gliosis	Cell state abundances::Gliosis-like
+ac_gliosis1	Cell state abundances::AC-gliosis-like 1
+ac_prog1	Cell state abundances::AC progenitor-like 1
+ac_prog2	Cell state abundances::AC progenitor-like 2
+opc_npc1	Cell state abundances::OPC-NPC-like 1

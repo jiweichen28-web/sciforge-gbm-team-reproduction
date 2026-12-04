@@ -1,0 +1,1345 @@
+threshold	rule	evidence	metric	first	second	scope	minimum	n	n1	n2	positive	tie	negative	counterexamples	pooled	equal	same_section_pairs
+0.75	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	2476	40097	2	0	2	AT3 | AT4	1.31586209605	-0.653663671955	21
+0.75	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	2476	40097	2	0	2	AT3 | AT4	1.31586209605	-0.653663671955	21
+0.75	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	2476	40097	2	0	2	AT3 | AT4	1.31586209605	-0.653663671955	21
+0.75	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	same_section	5	4	2476	32944	2	0	2	AT3 | AT4	1.16226813141	-0.90058852169	21
+0.75	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	same_section	10	4	2476	32944	2	0	2	AT3 | AT4	1.16226813141	-0.90058852169	21
+0.75	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	same_section	20	4	2476	32944	2	0	2	AT3 | AT4	1.16226813141	-0.90058852169	21
+0.75	author_overlap	abundance	ac_prog	cellular	perinecrotic	all_sections	5	4	40097	2476	4	0	0		6.13208754484	6.56146104382	21
+0.75	author_overlap	abundance	ac_prog	cellular	perinecrotic	all_sections	10	4	40097	2476	4	0	0		6.13208754484	6.56146104382	21
+0.75	author_overlap	abundance	ac_prog	cellular	perinecrotic	all_sections	20	4	40097	2476	4	0	0		6.13208754484	6.56146104382	21
+0.75	author_overlap	abundance	ac_prog	cellular	perinecrotic	same_section	5	4	32944	2476	4	0	0		5.57107024701	6.1535936311	21
+0.75	author_overlap	abundance	ac_prog	cellular	perinecrotic	same_section	10	4	32944	2476	4	0	0		5.57107024701	6.1535936311	21
+0.75	author_overlap	abundance	ac_prog	cellular	perinecrotic	same_section	20	4	32944	2476	4	0	0		5.57107024701	6.1535936311	21
+0.75	author_overlap	abundance	ac_prog	cellular	necrosis	all_sections	5	4	40097	6242	4	0	0		7.43643398633	7.30863913363	20
+0.75	author_overlap	abundance	ac_prog	cellular	necrosis	all_sections	10	4	40097	6242	4	0	0		7.43643398633	7.30863913363	20
+0.75	author_overlap	abundance	ac_prog	cellular	necrosis	all_sections	20	4	40097	6242	4	0	0		7.43643398633	7.30863913363	20
+0.75	author_overlap	abundance	ac_prog	cellular	necrosis	same_section	5	4	31602	6237	4	0	0		8.14838651665	7.71453650576	20
+0.75	author_overlap	abundance	ac_prog	cellular	necrosis	same_section	10	4	31602	6237	4	0	0		8.14838651665	7.71453650576	20
+0.75	author_overlap	abundance	ac_prog	cellular	necrosis	same_section	20	4	31602	6237	4	0	0		8.14838651665	7.71453650576	20
+0.75	author_overlap	abundance	ac_prog	cellular	pseudopalisade	all_sections	5	4	40097	124	4	0	0		6.45112241643	6.60595568309	7
+0.75	author_overlap	abundance	ac_prog	cellular	pseudopalisade	all_sections	10	3	36024	119	3	0	0		6.47374480645	6.45192289241	7
+0.75	author_overlap	abundance	ac_prog	cellular	pseudopalisade	all_sections	20	3	36024	119	3	0	0		6.47374480645	6.45192289241	7
+0.75	author_overlap	abundance	ac_prog	cellular	pseudopalisade	same_section	5	4	7517	116	3	0	1	AT15	11.6426613714	5.62610413521	7
+0.75	author_overlap	abundance	ac_prog	cellular	pseudopalisade	same_section	10	2	6843	77	2	0	0		12.5551382616	9.26868272479	7
+0.75	author_overlap	abundance	ac_prog	cellular	pseudopalisade	same_section	20	2	6843	77	2	0	0		12.5551382616	9.26868272479	7
+0.75	author_overlap	abundance	gliosis	perinecrotic	cellular	all_sections	5	4	2476	40097	2	0	2	AT3 | AT4	8.29307584541	4.30595366395	21
+0.75	author_overlap	abundance	gliosis	perinecrotic	cellular	all_sections	10	4	2476	40097	2	0	2	AT3 | AT4	8.29307584541	4.30595366395	21
+0.75	author_overlap	abundance	gliosis	perinecrotic	cellular	all_sections	20	4	2476	40097	2	0	2	AT3 | AT4	8.29307584541	4.30595366395	21
+0.75	author_overlap	abundance	gliosis	perinecrotic	cellular	same_section	5	4	2476	32944	2	0	2	AT3 | AT4	9.68902826508	5.29022608601	21
+0.75	author_overlap	abundance	gliosis	perinecrotic	cellular	same_section	10	4	2476	32944	2	0	2	AT3 | AT4	9.68902826508	5.29022608601	21
+0.75	author_overlap	abundance	gliosis	perinecrotic	cellular	same_section	20	4	2476	32944	2	0	2	AT3 | AT4	9.68902826508	5.29022608601	21
+0.75	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	5	4	2476	124	2	0	2	AT10 | AT4	-3.14385986772	-0.636696388524	6
+0.75	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	10	3	2352	119	1	0	2	AT10 | AT4	-3.1597193522	-1.00701869647	6
+0.75	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	20	3	2352	119	1	0	2	AT10 | AT4	-3.1597193522	-1.00701869647	6
+0.75	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	same_section	5	4	199	76	3	0	1	AT3	4.01635265634	2.8099244879	6
+0.75	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	same_section	10	3	156	71	3	0	0		6.08486501382	3.87541209223	6
+0.75	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	same_section	20	2	73	54	2	0	0		0.415774709884	1.52997265027	6
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		11.5588213811	30.0209097519	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		10.525979588	13.3833189762	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		10.525979588	13.3833189762	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	same_section	5	4	116	7517	4	0	0		12.6693068429	37.0453560437	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		12.9673412344	20.6258600251	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		12.9673412344	20.6258600251	7
+0.75	author_overlap	abundance	hypoxic1	necrosis	cellular	all_sections	5	4	6242	40097	3	0	1	AT10	-4.56161011036	3.88744651517	20
+0.75	author_overlap	abundance	hypoxic1	necrosis	cellular	all_sections	10	4	6242	40097	3	0	1	AT10	-4.56161011036	3.88744651517	20
+0.75	author_overlap	abundance	hypoxic1	necrosis	cellular	all_sections	20	4	6242	40097	3	0	1	AT10	-4.56161011036	3.88744651517	20
+0.75	author_overlap	abundance	hypoxic1	necrosis	cellular	same_section	5	4	6237	31602	2	0	2	AT10 | AT3	-2.52428586402	0.916985662596	20
+0.75	author_overlap	abundance	hypoxic1	necrosis	cellular	same_section	10	4	6237	31602	2	0	2	AT10 | AT3	-2.52428586402	0.916985662596	20
+0.75	author_overlap	abundance	hypoxic1	necrosis	cellular	same_section	20	4	6237	31602	2	0	2	AT10 | AT3	-2.52428586402	0.916985662596	20
+0.75	author_overlap	abundance	hypoxic1	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		1.98664370336	14.5030307618	21
+0.75	author_overlap	abundance	hypoxic1	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		1.98664370336	14.5030307618	21
+0.75	author_overlap	abundance	hypoxic1	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		1.98664370336	14.5030307618	21
+0.75	author_overlap	abundance	hypoxic1	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		2.73281344793	14.6762747847	21
+0.75	author_overlap	abundance	hypoxic1	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		2.73281344793	14.6762747847	21
+0.75	author_overlap	abundance	hypoxic1	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		2.73281344793	14.6762747847	21
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	5	4	124	6242	4	0	0		16.1204314915	26.1334632368	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	10	3	119	6119	3	0	0		12.885791992	10.0930080223	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	20	3	119	6119	3	0	0		12.885791992	10.0930080223	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	same_section	5	4	116	203	3	0	1	AT15	6.13876727346	31.4233287168	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	same_section	10	3	111	164	2	0	1	AT15	3.74488756463	10.7588899154	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	same_section	20	3	111	164	2	0	1	AT15	3.74488756463	10.7588899154	7
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	4	124	2476	4	0	0		9.57217767776	15.5178789901	6
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	3	119	2352	3	0	0		8.9053351242	6.90327048953	6
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	3	119	2352	3	0	0		8.9053351242	6.90327048953	6
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	5	4	76	199	2	0	2	AT10 | AT15	1.9999052814	19.4194678684	6
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	10	3	71	156	1	0	2	AT10 | AT15	1.19601353663	1.78438561373	6
+0.75	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	20	2	54	73	1	0	1	AT15	-7.29726471532	3.41384913716	6
+0.75	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		1.48038141651	2.20809031869	7
+0.75	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		1.51968048744	1.88322501153	7
+0.75	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		1.51968048744	1.88322501153	7
+0.75	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	5	4	116	7517	4	0	0		1.53198815182	2.6312992389	7
+0.75	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		1.67521385104	2.49715948613	7
+0.75	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		1.67521385104	2.49715948613	7
+0.75	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	all_sections	5	4	6240	40097	4	0	0		0.7698131349	1.98806566841	20
+0.75	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	all_sections	10	4	6240	40097	4	0	0		0.7698131349	1.98806566841	20
+0.75	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	all_sections	20	4	6240	40097	4	0	0		0.7698131349	1.98806566841	20
+0.75	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	same_section	5	4	6235	31602	4	0	0		0.990205596219	1.73685213799	20
+0.75	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	same_section	10	4	6235	31602	4	0	0		0.990205596219	1.73685213799	20
+0.75	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	same_section	20	4	6235	31602	4	0	0		0.990205596219	1.73685213799	20
+0.75	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		0.80337102527	1.80461401204	21
+0.75	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		0.80337102527	1.80461401204	21
+0.75	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		0.80337102527	1.80461401204	21
+0.75	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		0.891775225623	1.76134885014	21
+0.75	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		0.891775225623	1.76134885014	21
+0.75	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		0.891775225623	1.76134885014	21
+0.75	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	5	4	124	40097	1	0	3	AT15 | AT3 | AT4	-0.252626833352	-0.267986929949	7
+0.75	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	10	3	119	36024	1	0	2	AT15 | AT4	-0.213558456671	-0.107489299797	7
+0.75	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	20	3	119	36024	1	0	2	AT15 | AT4	-0.213558456671	-0.107489299797	7
+0.75	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	5	4	116	7517	2	0	2	AT10 | AT3	0.143007404329	-0.00332776265631	7
+0.75	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	10	2	77	6843	1	0	1	AT10	0.0229509352108	0.0425299977999	7
+0.75	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	20	2	77	6843	1	0	1	AT10	0.0229509352108	0.0425299977999	7
+0.75	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	5	4	6240	40097	0	0	4	AT10 | AT15 | AT3 | AT4	0.140609836902	-0.243216217246	20
+0.75	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	10	4	6240	40097	0	0	4	AT10 | AT15 | AT3 | AT4	0.140609836902	-0.243216217246	20
+0.75	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	20	4	6240	40097	0	0	4	AT10 | AT15 | AT3 | AT4	0.140609836902	-0.243216217246	20
+0.75	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	5	4	6235	31602	0	0	4	AT10 | AT15 | AT3 | AT4	0.128132386273	-0.187064637368	20
+0.75	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	10	4	6235	31602	0	0	4	AT10 | AT15 | AT3 | AT4	0.128132386273	-0.187064637368	20
+0.75	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	20	4	6235	31602	0	0	4	AT10 | AT15 | AT3 | AT4	0.128132386273	-0.187064637368	20
+0.75	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	5	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-0.102658738679	-0.24426299222	21
+0.75	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	10	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-0.102658738679	-0.24426299222	21
+0.75	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	20	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-0.102658738679	-0.24426299222	21
+0.75	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	5	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-0.149886772264	-0.215674139165	21
+0.75	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	10	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-0.149886772264	-0.215674139165	21
+0.75	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	20	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-0.149886772264	-0.215674139165	21
+0.75	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	5	4	124	40097	3	0	1	AT3	0.421847468688	0.00282267961353	7
+0.75	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		0.665589324571	0.447863229767	7
+0.75	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		0.665589324571	0.447863229767	7
+0.75	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	5	4	116	7517	3	0	1	AT15	-0.131611704707	-0.0419663154508	7
+0.75	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		0.637546169703	0.450528334937	7
+0.75	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		0.637546169703	0.450528334937	7
+0.75	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	all_sections	5	4	6240	40097	4	0	0		-0.294019543249	1.04152667673	20
+0.75	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	all_sections	10	4	6240	40097	4	0	0		-0.294019543249	1.04152667673	20
+0.75	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	all_sections	20	4	6240	40097	4	0	0		-0.294019543249	1.04152667673	20
+0.75	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	same_section	5	4	6235	31602	4	0	0		-0.178998937914	0.849082127367	20
+0.75	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	same_section	10	4	6235	31602	4	0	0		-0.178998937914	0.849082127367	20
+0.75	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	same_section	20	4	6235	31602	4	0	0		-0.178998937914	0.849082127367	20
+0.75	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		0.684186466657	1.33324987818	21
+0.75	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		0.684186466657	1.33324987818	21
+0.75	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		0.684186466657	1.33324987818	21
+0.75	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		0.730320705503	1.22109560305	21
+0.75	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		0.730320705503	1.22109560305	21
+0.75	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		0.730320705503	1.22109560305	21
+0.75	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	5	4	124	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-3.63968731754	-4.55529927928	7
+0.75	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	10	3	119	36024	0	0	3	AT10 | AT15 | AT4	-3.37846986797	-3.91525280631	7
+0.75	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	20	3	119	36024	0	0	3	AT10 | AT15 | AT4	-3.37846986797	-3.91525280631	7
+0.75	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	5	4	116	7517	1	0	3	AT10 | AT3 | AT4	-6.90445963067	-3.9366823413	7
+0.75	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	10	2	77	6843	0	0	2	AT10 | AT4	-6.13879609011	-4.89074606867	7
+0.75	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	20	2	77	6843	0	0	2	AT10 | AT4	-6.13879609011	-4.89074606867	7
+0.75	author_overlap	expression_per_10k	AQP4	necrosis	cellular	all_sections	5	4	6240	40097	1	0	3	AT10 | AT15 | AT4	-3.50663604801	-1.06255717535	20
+0.75	author_overlap	expression_per_10k	AQP4	necrosis	cellular	all_sections	10	4	6240	40097	1	0	3	AT10 | AT15 | AT4	-3.50663604801	-1.06255717535	20
+0.75	author_overlap	expression_per_10k	AQP4	necrosis	cellular	all_sections	20	4	6240	40097	1	0	3	AT10 | AT15 | AT4	-3.50663604801	-1.06255717535	20
+0.75	author_overlap	expression_per_10k	AQP4	necrosis	cellular	same_section	5	4	6235	31602	1	0	3	AT10 | AT15 | AT4	-3.64912363731	-0.987670643672	20
+0.75	author_overlap	expression_per_10k	AQP4	necrosis	cellular	same_section	10	4	6235	31602	1	0	3	AT10 | AT15 | AT4	-3.64912363731	-0.987670643672	20
+0.75	author_overlap	expression_per_10k	AQP4	necrosis	cellular	same_section	20	4	6235	31602	1	0	3	AT10 | AT15 | AT4	-3.64912363731	-0.987670643672	20
+0.75	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	5	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-3.66762389705	-3.23914504443	21
+0.75	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	10	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-3.66762389705	-3.23914504443	21
+0.75	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	20	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-3.66762389705	-3.23914504443	21
+0.75	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	same_section	5	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-3.46142421484	-3.25679335501	21
+0.75	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	same_section	10	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-3.46142421484	-3.25679335501	21
+0.75	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	same_section	20	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-3.46142421484	-3.25679335501	21
+0.75	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		1.09281698481	1.25185609004	7
+0.75	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		1.04415917027	1.28169412661	7
+0.75	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		1.04415917027	1.28169412661	7
+0.75	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	5	4	116	7517	3	0	1	AT15	1.4587463651	0.730154629512	7
+0.75	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		0.752192137293	0.820309643663	7
+0.75	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		0.752192137293	0.820309643663	7
+0.75	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	5	4	6240	40097	3	0	1	AT10	1.96287064663	0.553934228552	20
+0.75	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	10	4	6240	40097	3	0	1	AT10	1.96287064663	0.553934228552	20
+0.75	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	20	4	6240	40097	3	0	1	AT10	1.96287064663	0.553934228552	20
+0.75	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	same_section	5	4	6235	31602	3	0	1	AT10	1.91621920846	0.523140474038	20
+0.75	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	same_section	10	4	6235	31602	3	0	1	AT10	1.91621920846	0.523140474038	20
+0.75	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	same_section	20	4	6235	31602	3	0	1	AT10	1.91621920846	0.523140474038	20
+0.75	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		1.83545639647	1.31219054876	21
+0.75	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		1.83545639647	1.31219054876	21
+0.75	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		1.83545639647	1.31219054876	21
+0.75	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		1.81092663393	1.32652463872	21
+0.75	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		1.81092663393	1.32652463872	21
+0.75	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		1.81092663393	1.32652463872	21
+0.75	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		3.1681173426	3.50272005275	7
+0.75	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		3.10232359731	3.33541609426	7
+0.75	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		3.10232359731	3.33541609426	7
+0.75	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	5	4	116	7517	3	0	1	AT15	2.93631852468	2.22183872577	7
+0.75	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		2.71932275065	3.23614639866	7
+0.75	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		2.71932275065	3.23614639866	7
+0.75	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	all_sections	5	4	6240	40097	4	0	0		1.58874513152	1.32527975923	20
+0.75	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	all_sections	10	4	6240	40097	4	0	0		1.58874513152	1.32527975923	20
+0.75	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	all_sections	20	4	6240	40097	4	0	0		1.58874513152	1.32527975923	20
+0.75	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	same_section	5	4	6235	31602	4	0	0		1.64364062171	1.34742345492	20
+0.75	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	same_section	10	4	6235	31602	4	0	0		1.64364062171	1.34742345492	20
+0.75	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	same_section	20	4	6235	31602	4	0	0		1.64364062171	1.34742345492	20
+0.75	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		2.61734820967	2.73293781191	21
+0.75	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		2.61734820967	2.73293781191	21
+0.75	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		2.61734820967	2.73293781191	21
+0.75	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		2.71515819841	2.77714313338	21
+0.75	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		2.71515819841	2.77714313338	21
+0.75	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		2.71515819841	2.77714313338	21
+0.75	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	5	4	124	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-2.49388399499	-2.498214734	7
+0.75	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	10	3	119	36024	0	0	3	AT10 | AT15 | AT4	-2.41129523944	-2.05397789446	7
+0.75	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	20	3	119	36024	0	0	3	AT10 | AT15 | AT4	-2.41129523944	-2.05397789446	7
+0.75	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	5	4	116	7517	1	0	3	AT10 | AT3 | AT4	-1.84631176905	-1.92839953186	7
+0.75	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	10	2	77	6843	0	0	2	AT10 | AT4	-1.90706126655	-1.47416782766	7
+0.75	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	20	2	77	6843	0	0	2	AT10 | AT4	-1.90706126655	-1.47416782766	7
+0.75	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	5	4	6240	40097	0	0	4	AT10 | AT15 | AT3 | AT4	0.162623859781	-1.69259690872	20
+0.75	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	10	4	6240	40097	0	0	4	AT10 | AT15 | AT3 | AT4	0.162623859781	-1.69259690872	20
+0.75	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	20	4	6240	40097	0	0	4	AT10 | AT15 | AT3 | AT4	0.162623859781	-1.69259690872	20
+0.75	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	same_section	5	4	6235	31602	0	0	4	AT10 | AT15 | AT3 | AT4	0.0540566462554	-1.54043862547	20
+0.75	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	same_section	10	4	6235	31602	0	0	4	AT10 | AT15 | AT3 | AT4	0.0540566462554	-1.54043862547	20
+0.75	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	same_section	20	4	6235	31602	0	0	4	AT10 | AT15 | AT3 | AT4	0.0540566462554	-1.54043862547	20
+0.75	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	5	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-1.43052967835	-2.1615949464	21
+0.75	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	10	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-1.43052967835	-2.1615949464	21
+0.75	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	20	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-1.43052967835	-2.1615949464	21
+0.75	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	5	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-1.57663128107	-2.09453103152	21
+0.75	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	10	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-1.57663128107	-2.09453103152	21
+0.75	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	20	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-1.57663128107	-2.09453103152	21
+0.75	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		20.940305263	22.1435669845	7
+0.75	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		20.9545809701	24.1008760282	7
+0.75	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		20.9545809701	24.1008760282	7
+0.75	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	5	4	116	7517	3	0	1	AT15	22.785008783	2.08479075172	7
+0.75	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		8.59904977436	9.94846099428	7
+0.75	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		8.59904977436	9.94846099428	7
+0.75	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	all_sections	5	4	6240	40097	4	0	0		18.4515074806	7.69924959786	20
+0.75	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	all_sections	10	4	6240	40097	4	0	0		18.4515074806	7.69924959786	20
+0.75	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	all_sections	20	4	6240	40097	4	0	0		18.4515074806	7.69924959786	20
+0.75	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	same_section	5	4	6235	31602	4	0	0		18.9059969267	7.60162007308	20
+0.75	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	same_section	10	4	6235	31602	4	0	0		18.9059969267	7.60162007308	20
+0.75	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	same_section	20	4	6235	31602	4	0	0		18.9059969267	7.60162007308	20
+0.75	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		22.051679727	14.3256246276	21
+0.75	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		22.051679727	14.3256246276	21
+0.75	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		22.051679727	14.3256246276	21
+0.75	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		22.2702857855	14.2681867193	21
+0.75	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		22.2702857855	14.2681867193	21
+0.75	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		22.2702857855	14.2681867193	21
+0.75	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	5	4	40097	2476	4	0	0		1.73360410469	1.88166766102	21
+0.75	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	10	4	40097	2476	4	0	0		1.73360410469	1.88166766102	21
+0.75	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	20	4	40097	2476	4	0	0		1.73360410469	1.88166766102	21
+0.75	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	5	4	32944	2476	4	0	0		1.72931408939	1.85566617523	21
+0.75	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	10	4	32944	2476	4	0	0		1.72931408939	1.85566617523	21
+0.75	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	20	4	32944	2476	4	0	0		1.72931408939	1.85566617523	21
+0.75	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	5	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-1.73360410469	-1.88166766102	21
+0.75	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	10	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-1.73360410469	-1.88166766102	21
+0.75	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	20	4	2476	40097	0	0	4	AT10 | AT15 | AT3 | AT4	-1.73360410469	-1.88166766102	21
+0.75	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	5	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-1.72931408939	-1.85566617523	21
+0.75	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	10	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-1.72931408939	-1.85566617523	21
+0.75	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	20	4	2476	32944	0	0	4	AT10 | AT15 | AT3 | AT4	-1.72931408939	-1.85566617523	21
+0.75	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		5.42069369511	5.82181122512	7
+0.75	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		5.45726670993	6.20981489807	7
+0.75	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		5.45726670993	6.20981489807	7
+0.75	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	5	4	116	7517	3	0	1	AT15	5.71609002398	1.52522340609	7
+0.75	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		2.87666493661	3.39052097153	7
+0.75	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		2.87666493661	3.39052097153	7
+0.75	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	5	4	6240	40097	4	0	0		4.49578337008	2.52161118616	20
+0.75	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	10	4	6240	40097	4	0	0		4.49578337008	2.52161118616	20
+0.75	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	20	4	6240	40097	4	0	0		4.49578337008	2.52161118616	20
+0.75	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	5	4	6235	31602	4	0	0		4.65541268304	2.41162365348	20
+0.75	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	10	4	6235	31602	4	0	0		4.65541268304	2.41162365348	20
+0.75	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	20	4	6235	31602	4	0	0		4.65541268304	2.41162365348	20
+0.75	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	5	4	40097	6242	4	0	0		9.21380597064	9.35710091617	20
+0.75	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	10	4	40097	6242	4	0	0		9.21380597064	9.35710091617	20
+0.75	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	20	4	40097	6242	4	0	0		9.21380597064	9.35710091617	20
+0.75	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	5	4	31602	6237	4	0	0		10.3788815242	11.1055498738	20
+0.75	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	10	4	31602	6237	4	0	0		10.3788815242	11.1055498738	20
+0.75	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	20	4	31602	6237	4	0	0		10.3788815242	11.1055498738	20
+0.75	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	5	3	7501	25377	0	0	3	AT10 | AT3 | AT4	-7.1560276909	-6.48947236542	13
+0.75	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	10	3	7501	25377	0	0	3	AT10 | AT3 | AT4	-7.1560276909	-6.48947236542	13
+0.75	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	20	3	7501	25377	0	0	3	AT10 | AT3 | AT4	-7.1560276909	-6.48947236542	13
+0.75	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	5	3	7463	12877	0	0	3	AT10 | AT3 | AT4	-9.37064014439	-11.1857160008	13
+0.75	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	10	3	7463	12877	0	0	3	AT10 | AT3 | AT4	-9.37064014439	-11.1857160008	13
+0.75	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	20	3	7463	12877	0	0	3	AT10 | AT3 | AT4	-9.37064014439	-11.1857160008	13
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	5	3	470	25377	1	0	2	AT3 | AT4	-5.73562805617	-2.48947474772	5
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	10	3	470	25377	1	0	2	AT3 | AT4	-5.73562805617	-2.48947474772	5
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	20	3	470	25377	1	0	2	AT3 | AT4	-5.73562805617	-2.48947474772	5
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	5	3	427	6474	1	0	2	AT10 | AT3	-7.9412256922	-7.17479639059	5
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	10	3	427	6474	1	0	2	AT10 | AT3	-7.9412256922	-7.17479639059	5
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	20	3	427	6474	1	0	2	AT10 | AT3	-7.9412256922	-7.17479639059	5
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	5	0	0	0	0	0	0		NA	NA	0
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	10	0	0	0	0	0	0		NA	NA	0
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	20	0	0	0	0	0	0		NA	NA	0
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	5	0	0	0	0	0	0		NA	NA	0
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	10	0	0	0	0	0	0		NA	NA	0
+0.75	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	20	0	0	0	0	0	0		NA	NA	0
+0.75	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	5	4	2476	40097	2	0	2	AT3 | AT4	12.5039100591	5.89177122035	21
+0.75	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	10	4	2476	40097	2	0	2	AT3 | AT4	12.5039100591	5.89177122035	21
+0.75	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	20	4	2476	40097	2	0	2	AT3 | AT4	12.5039100591	5.89177122035	21
+0.75	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	5	4	2476	32944	2	0	2	AT3 | AT4	14.4311673286	7.28076459254	21
+0.75	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	10	4	2476	32944	2	0	2	AT3 | AT4	14.4311673286	7.28076459254	21
+0.75	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	20	4	2476	32944	2	0	2	AT3 | AT4	14.4311673286	7.28076459254	21
+0.75	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		10.0581469672	32.272479959	7
+0.75	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		8.65386293436	11.2403917407	7
+0.75	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		8.65386293436	11.2403917407	7
+0.75	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	5	4	116	7517	3	0	1	AT15	11.9720395631	38.2505248251	7
+0.75	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		9.53310798174	15.6185663632	7
+0.75	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		9.53310798174	15.6185663632	7
+0.75	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	2476	40097	2	0	2	AT3 | AT4	0.0595912001987	-0.0132510125651	21
+0.75	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	2476	40097	2	0	2	AT3 | AT4	0.0595912001987	-0.0132510125651	21
+0.75	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	2476	40097	2	0	2	AT3 | AT4	0.0595912001987	-0.0132510125651	21
+0.75	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	same_section	5	4	2476	32944	2	0	2	AT3 | AT4	0.0445889289307	-0.027063649785	21
+0.75	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	same_section	10	4	2476	32944	2	0	2	AT3 | AT4	0.0445889289307	-0.027063649785	21
+0.75	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	same_section	20	4	2476	32944	2	0	2	AT3 | AT4	0.0445889289307	-0.027063649785	21
+0.75	author_overlap	relative	ac_prog	cellular	perinecrotic	all_sections	5	4	40097	2476	4	0	0		0.338851521157	0.324056478829	21
+0.75	author_overlap	relative	ac_prog	cellular	perinecrotic	all_sections	10	4	40097	2476	4	0	0		0.338851521157	0.324056478829	21
+0.75	author_overlap	relative	ac_prog	cellular	perinecrotic	all_sections	20	4	40097	2476	4	0	0		0.338851521157	0.324056478829	21
+0.75	author_overlap	relative	ac_prog	cellular	perinecrotic	same_section	5	4	32944	2476	4	0	0		0.347458886994	0.308955661707	21
+0.75	author_overlap	relative	ac_prog	cellular	perinecrotic	same_section	10	4	32944	2476	4	0	0		0.347458886994	0.308955661707	21
+0.75	author_overlap	relative	ac_prog	cellular	perinecrotic	same_section	20	4	32944	2476	4	0	0		0.347458886994	0.308955661707	21
+0.75	author_overlap	relative	ac_prog	cellular	necrosis	all_sections	5	4	40097	6242	4	0	0		0.251806301657	0.302356603431	20
+0.75	author_overlap	relative	ac_prog	cellular	necrosis	all_sections	10	4	40097	6242	4	0	0		0.251806301657	0.302356603431	20
+0.75	author_overlap	relative	ac_prog	cellular	necrosis	all_sections	20	4	40097	6242	4	0	0		0.251806301657	0.302356603431	20
+0.75	author_overlap	relative	ac_prog	cellular	necrosis	same_section	5	4	31602	6237	4	0	0		0.290032260419	0.283869638837	20
+0.75	author_overlap	relative	ac_prog	cellular	necrosis	same_section	10	4	31602	6237	4	0	0		0.290032260419	0.283869638837	20
+0.75	author_overlap	relative	ac_prog	cellular	necrosis	same_section	20	4	31602	6237	4	0	0		0.290032260419	0.283869638837	20
+0.75	author_overlap	relative	ac_prog	cellular	pseudopalisade	all_sections	5	4	40097	124	4	0	0		0.334922245707	0.301016089775	7
+0.75	author_overlap	relative	ac_prog	cellular	pseudopalisade	all_sections	10	3	36024	119	3	0	0		0.354312795157	0.327414618272	7
+0.75	author_overlap	relative	ac_prog	cellular	pseudopalisade	all_sections	20	3	36024	119	3	0	0		0.354312795157	0.327414618272	7
+0.75	author_overlap	relative	ac_prog	cellular	pseudopalisade	same_section	5	4	7517	116	3	0	1	AT15	0.335745172839	0.184057957011	7
+0.75	author_overlap	relative	ac_prog	cellular	pseudopalisade	same_section	10	2	6843	77	2	0	0		0.400008815769	0.320594706884	7
+0.75	author_overlap	relative	ac_prog	cellular	pseudopalisade	same_section	20	2	6843	77	2	0	0		0.400008815769	0.320594706884	7
+0.75	author_overlap	relative	gliosis	perinecrotic	cellular	all_sections	5	4	2476	40097	2	0	2	AT3 | AT4	0.316149087563	0.140207682905	21
+0.75	author_overlap	relative	gliosis	perinecrotic	cellular	all_sections	10	4	2476	40097	2	0	2	AT3 | AT4	0.316149087563	0.140207682905	21
+0.75	author_overlap	relative	gliosis	perinecrotic	cellular	all_sections	20	4	2476	40097	2	0	2	AT3 | AT4	0.316149087563	0.140207682905	21
+0.75	author_overlap	relative	gliosis	perinecrotic	cellular	same_section	5	4	2476	32944	2	0	2	AT3 | AT4	0.326211039234	0.1386997472	21
+0.75	author_overlap	relative	gliosis	perinecrotic	cellular	same_section	10	4	2476	32944	2	0	2	AT3 | AT4	0.326211039234	0.1386997472	21
+0.75	author_overlap	relative	gliosis	perinecrotic	cellular	same_section	20	4	2476	32944	2	0	2	AT3 | AT4	0.326211039234	0.1386997472	21
+0.75	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	all_sections	5	4	2476	124	3	0	1	AT10	0.0414856641064	0.00316098938713	6
+0.75	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	all_sections	10	3	2352	119	2	0	1	AT10	0.0481159618506	0.00186836023281	6
+0.75	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	all_sections	20	3	2352	119	2	0	1	AT10	0.0481159618506	0.00186836023281	6
+0.75	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	same_section	5	4	199	76	4	0	0		0.00462578045483	0.0504956977162	6
+0.75	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	same_section	10	3	156	71	3	0	0		0.0659910952939	0.0668888650413	6
+0.75	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	same_section	20	2	73	54	2	0	0		-0.0206821117579	0.072067595098	6
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	cellular	all_sections	5	4	124	40097	4	0	0		0.20436578681	0.340773802121	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	cellular	all_sections	10	3	119	36024	3	0	0		0.210910266696	0.268876622943	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	cellular	all_sections	20	3	119	36024	3	0	0		0.210910266696	0.268876622943	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	cellular	same_section	5	4	116	7517	4	0	0		0.205259398271	0.408040772371	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	cellular	same_section	10	2	77	6843	2	0	0		0.223245599161	0.339914343907	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	cellular	same_section	20	2	77	6843	2	0	0		0.223245599161	0.339914343907	7
+0.75	author_overlap	relative	hypoxic1	necrosis	cellular	all_sections	5	4	6242	40097	3	0	1	AT10	-0.0558657576793	0.262419753666	20
+0.75	author_overlap	relative	hypoxic1	necrosis	cellular	all_sections	10	4	6242	40097	3	0	1	AT10	-0.0558657576793	0.262419753666	20
+0.75	author_overlap	relative	hypoxic1	necrosis	cellular	all_sections	20	4	6242	40097	3	0	1	AT10	-0.0558657576793	0.262419753666	20
+0.75	author_overlap	relative	hypoxic1	necrosis	cellular	same_section	5	4	6237	31602	3	0	1	AT10	0.0044340731639	0.273310748435	20
+0.75	author_overlap	relative	hypoxic1	necrosis	cellular	same_section	10	4	6237	31602	3	0	1	AT10	0.0044340731639	0.273310748435	20
+0.75	author_overlap	relative	hypoxic1	necrosis	cellular	same_section	20	4	6237	31602	3	0	1	AT10	0.0044340731639	0.273310748435	20
+0.75	author_overlap	relative	hypoxic1	perinecrotic	cellular	all_sections	5	4	2476	40097	4	0	0		0.0566566267784	0.28054181277	21
+0.75	author_overlap	relative	hypoxic1	perinecrotic	cellular	all_sections	10	4	2476	40097	4	0	0		0.0566566267784	0.28054181277	21
+0.75	author_overlap	relative	hypoxic1	perinecrotic	cellular	all_sections	20	4	2476	40097	4	0	0		0.0566566267784	0.28054181277	21
+0.75	author_overlap	relative	hypoxic1	perinecrotic	cellular	same_section	5	4	2476	32944	4	0	0		0.0694547650963	0.270940603021	21
+0.75	author_overlap	relative	hypoxic1	perinecrotic	cellular	same_section	10	4	2476	32944	4	0	0		0.0694547650963	0.270940603021	21
+0.75	author_overlap	relative	hypoxic1	perinecrotic	cellular	same_section	20	4	2476	32944	4	0	0		0.0694547650963	0.270940603021	21
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	all_sections	5	4	124	6242	4	0	0		0.26023154449	0.0783540484546	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	all_sections	10	3	119	6119	3	0	0		0.250306549072	0.0902551024986	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	all_sections	20	3	119	6119	3	0	0		0.250306549072	0.0902551024986	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	same_section	5	4	116	203	3	0	1	AT15	-0.203829981392	0.0206124218801	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	same_section	10	3	111	164	2	0	1	AT15	-0.129498984668	0.0144463241382	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	same_section	20	3	111	164	2	0	1	AT15	-0.129498984668	0.0144463241382	7
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	4	124	2476	4	0	0		0.147709160032	0.0602319893506	6
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	3	119	2352	3	0	0		0.16124840279	0.0725192446593	6
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	3	119	2352	3	0	0		0.16124840279	0.0725192446593	6
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	5	4	76	199	2	0	2	AT10 | AT15	-0.0624506957207	0.0139116437408	6
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	10	3	71	156	1	0	2	AT10 | AT15	0.0339964792568	0.00795367168298	6
+0.75	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	20	2	54	73	1	0	1	AT15	-0.155904232295	0.0218667497052	6
+0.75	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	2007	39712	2	0	2	AT3 | AT4	1.33422049919	-0.508145854741	16
+0.75	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	2007	39712	2	0	2	AT3 | AT4	1.33422049919	-0.508145854741	16
+0.75	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	2007	39712	2	0	2	AT3 | AT4	1.33422049919	-0.508145854741	16
+0.75	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	same_section	5	4	2003	23840	2	0	2	AT3 | AT4	0.925104122442	-0.615940223328	16
+0.75	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	same_section	10	4	2003	23840	2	0	2	AT3 | AT4	0.925104122442	-0.615940223328	16
+0.75	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	same_section	20	4	2003	23840	2	0	2	AT3 | AT4	0.925104122442	-0.615940223328	16
+0.75	exclusive	abundance	ac_prog	cellular	perinecrotic	all_sections	5	4	39712	2007	4	0	0		6.53363940676	6.87144983748	16
+0.75	exclusive	abundance	ac_prog	cellular	perinecrotic	all_sections	10	4	39712	2007	4	0	0		6.53363940676	6.87144983748	16
+0.75	exclusive	abundance	ac_prog	cellular	perinecrotic	all_sections	20	4	39712	2007	4	0	0		6.53363940676	6.87144983748	16
+0.75	exclusive	abundance	ac_prog	cellular	perinecrotic	same_section	5	4	23840	2003	4	0	0		6.06229443153	6.36753783427	16
+0.75	exclusive	abundance	ac_prog	cellular	perinecrotic	same_section	10	4	23840	2003	4	0	0		6.06229443153	6.36753783427	16
+0.75	exclusive	abundance	ac_prog	cellular	perinecrotic	same_section	20	4	23840	2003	4	0	0		6.06229443153	6.36753783427	16
+0.75	exclusive	abundance	ac_prog	cellular	necrosis	all_sections	5	4	39712	5897	4	0	0		7.66426255362	7.51081356156	15
+0.75	exclusive	abundance	ac_prog	cellular	necrosis	all_sections	10	4	39712	5897	4	0	0		7.66426255362	7.51081356156	15
+0.75	exclusive	abundance	ac_prog	cellular	necrosis	all_sections	20	4	39712	5897	4	0	0		7.66426255362	7.51081356156	15
+0.75	exclusive	abundance	ac_prog	cellular	necrosis	same_section	5	4	21741	5896	4	0	0		7.48183411576	6.88258338429	15
+0.75	exclusive	abundance	ac_prog	cellular	necrosis	same_section	10	4	21741	5896	4	0	0		7.48183411576	6.88258338429	15
+0.75	exclusive	abundance	ac_prog	cellular	necrosis	same_section	20	4	21741	5896	4	0	0		7.48183411576	6.88258338429	15
+0.75	exclusive	abundance	ac_prog	cellular	pseudopalisade	all_sections	5	4	39712	58	4	0	0		6.15314608416	6.27153768804	5
+0.75	exclusive	abundance	ac_prog	cellular	pseudopalisade	all_sections	10	2	23964	45	2	0	0		2.74599924453	2.79262645792	5
+0.75	exclusive	abundance	ac_prog	cellular	pseudopalisade	all_sections	20	1	14602	30	1	0	0		2.87210426988	2.87210426988	5
+0.75	exclusive	abundance	ac_prog	cellular	pseudopalisade	same_section	5	4	2900	54	3	0	1	AT15	3.19390344928	2.70118060945	5
+0.75	exclusive	abundance	ac_prog	cellular	pseudopalisade	same_section	10	1	1577	11	1	0	0		2.7101599357	2.7101599357	5
+0.75	exclusive	abundance	ac_prog	cellular	pseudopalisade	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	abundance	gliosis	perinecrotic	cellular	all_sections	5	4	2007	39712	2	0	2	AT3 | AT4	7.87831568903	3.90333890711	16
+0.75	exclusive	abundance	gliosis	perinecrotic	cellular	all_sections	10	4	2007	39712	2	0	2	AT3 | AT4	7.87831568903	3.90333890711	16
+0.75	exclusive	abundance	gliosis	perinecrotic	cellular	all_sections	20	4	2007	39712	2	0	2	AT3 | AT4	7.87831568903	3.90333890711	16
+0.75	exclusive	abundance	gliosis	perinecrotic	cellular	same_section	5	4	2003	23840	2	0	2	AT3 | AT4	8.87096875209	4.92056051785	16
+0.75	exclusive	abundance	gliosis	perinecrotic	cellular	same_section	10	4	2003	23840	2	0	2	AT3 | AT4	8.87096875209	4.92056051785	16
+0.75	exclusive	abundance	gliosis	perinecrotic	cellular	same_section	20	4	2003	23840	2	0	2	AT3 | AT4	8.87096875209	4.92056051785	16
+0.75	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	5	4	2007	58	2	0	2	AT3 | AT4	7.48178595334	3.27713291954	4
+0.75	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	10	2	1496	45	1	0	1	AT4	6.83513130341	2.91535601258	4
+0.75	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	20	1	1323	30	1	0	0		7.76414987663	7.76414987663	4
+0.75	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	same_section	5	4	151	48	2	0	2	AT3 | AT4	2.34334783357	1.44490576135	4
+0.75	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	same_section	10	1	27	30	1	0	0		2.16097071357	2.16097071357	4
+0.75	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	same_section	20	1	27	30	1	0	0		2.16097071357	2.16097071357	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		14.7979201531	27.6313965778	5
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		9.90850680163	14.5118798992	5
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		2.34044674223	2.34044674223	5
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	cellular	same_section	5	4	54	2900	4	0	0		12.5753918921	33.8853610903	5
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		27.5561740794	27.5561740794	5
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	abundance	hypoxic1	necrosis	cellular	all_sections	5	4	5897	39712	1	0	3	AT10 | AT15 | AT3	-5.22655519411	-2.32975802347	15
+0.75	exclusive	abundance	hypoxic1	necrosis	cellular	all_sections	10	4	5897	39712	1	0	3	AT10 | AT15 | AT3	-5.22655519411	-2.32975802347	15
+0.75	exclusive	abundance	hypoxic1	necrosis	cellular	all_sections	20	4	5897	39712	1	0	3	AT10 | AT15 | AT3	-5.22655519411	-2.32975802347	15
+0.75	exclusive	abundance	hypoxic1	necrosis	cellular	same_section	5	4	5896	21741	2	0	2	AT10 | AT15	-1.50611064973	2.71913185268	15
+0.75	exclusive	abundance	hypoxic1	necrosis	cellular	same_section	10	4	5896	21741	2	0	2	AT10 | AT15	-1.50611064973	2.71913185268	15
+0.75	exclusive	abundance	hypoxic1	necrosis	cellular	same_section	20	4	5896	21741	2	0	2	AT10 | AT15	-1.50611064973	2.71913185268	15
+0.75	exclusive	abundance	hypoxic1	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		-0.705424128276	4.79553146636	16
+0.75	exclusive	abundance	hypoxic1	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		-0.705424128276	4.79553146636	16
+0.75	exclusive	abundance	hypoxic1	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		-0.705424128276	4.79553146636	16
+0.75	exclusive	abundance	hypoxic1	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		2.02561537328	9.24603745542	16
+0.75	exclusive	abundance	hypoxic1	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		2.02561537328	9.24603745542	16
+0.75	exclusive	abundance	hypoxic1	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		2.02561537328	9.24603745542	16
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	5	4	58	5897	4	0	0		20.0244753472	29.9611546012	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	10	2	45	5123	2	0	0		13.4916608229	10.1527953912	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	20	1	30	5058	1	0	0		2.43567818047	2.43567818047	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	same_section	5	4	48	143	2	0	2	AT10 | AT15	5.98714949304	25.3701978364	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	same_section	10	1	30	28	0	0	1	AT15	-1.44552889247	-1.44552889247	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	same_section	20	1	30	28	0	0	1	AT15	-1.44552889247	-1.44552889247	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	4	58	2007	3	0	1	AT10	15.5033442814	22.8358651114	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	2	45	1496	2	0	0		9.70935783733	7.65599241209	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	1	30	1323	1	0	0		0.73565585129	0.73565585129	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	5	4	48	151	2	0	2	AT10 | AT15	0.442102339584	19.2310774742	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	10	1	30	27	0	0	1	AT15	-0.786572431307	-0.786572431307	4
+0.75	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	20	1	30	27	0	0	1	AT15	-0.786572431307	-0.786572431307	4
+0.75	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		1.84492289637	2.04626459171	5
+0.75	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		1.85175467382	2.23192585334	5
+0.75	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		1.39658226468	1.39658226468	5
+0.75	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	5	4	54	2900	4	0	0		1.34307578853	2.45102430742	5
+0.75	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		3.50202655778	3.50202655778	5
+0.75	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	AKAP12	necrosis	cellular	all_sections	5	4	5895	39712	4	0	0		0.781515378885	1.94680597325	15
+0.75	exclusive	expression_per_10k	AKAP12	necrosis	cellular	all_sections	10	4	5895	39712	4	0	0		0.781515378885	1.94680597325	15
+0.75	exclusive	expression_per_10k	AKAP12	necrosis	cellular	all_sections	20	4	5895	39712	4	0	0		0.781515378885	1.94680597325	15
+0.75	exclusive	expression_per_10k	AKAP12	necrosis	cellular	same_section	5	4	5894	21741	4	0	0		0.935357190514	1.80930728636	15
+0.75	exclusive	expression_per_10k	AKAP12	necrosis	cellular	same_section	10	4	5894	21741	4	0	0		0.935357190514	1.80930728636	15
+0.75	exclusive	expression_per_10k	AKAP12	necrosis	cellular	same_section	20	4	5894	21741	4	0	0		0.935357190514	1.80930728636	15
+0.75	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		0.804618037289	1.87813007409	16
+0.75	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		0.804618037289	1.87813007409	16
+0.75	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		0.804618037289	1.87813007409	16
+0.75	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		0.887236149014	1.83085897107	16
+0.75	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		0.887236149014	1.83085897107	16
+0.75	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		0.887236149014	1.83085897107	16
+0.75	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	5	4	58	39712	1	0	3	AT15 | AT3 | AT4	-0.0917277543916	-0.296395004311	5
+0.75	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	10	2	45	23964	0	0	2	AT15 | AT4	-0.18630515457	-0.232305585151	5
+0.75	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	20	1	30	14602	0	0	1	AT15	-0.226241856803	-0.226241856803	5
+0.75	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	5	4	54	2900	2	0	2	AT10 | AT3	0.1456682572	-0.0301634934685	5
+0.75	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		0.000688561500139	0.000688561500139	5
+0.75	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	5	4	5895	39712	0	0	4	AT10 | AT15 | AT3 | AT4	0.15367358816	-0.247956822077	15
+0.75	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	10	4	5895	39712	0	0	4	AT10 | AT15 | AT3 | AT4	0.15367358816	-0.247956822077	15
+0.75	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	20	4	5895	39712	0	0	4	AT10 | AT15 | AT3 | AT4	0.15367358816	-0.247956822077	15
+0.75	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	5	4	5894	21741	0	0	4	AT10 | AT15 | AT3 | AT4	0.161692485643	-0.19264741251	15
+0.75	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	10	4	5894	21741	0	0	4	AT10 | AT15 | AT3 | AT4	0.161692485643	-0.19264741251	15
+0.75	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	20	4	5894	21741	0	0	4	AT10 | AT15 | AT3 | AT4	0.161692485643	-0.19264741251	15
+0.75	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	5	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-0.119262772239	-0.24950459741	16
+0.75	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	10	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-0.119262772239	-0.24950459741	16
+0.75	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	20	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-0.119262772239	-0.24950459741	16
+0.75	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	5	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-0.0901790045421	-0.209444932131	16
+0.75	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	10	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-0.0901790045421	-0.209444932131	16
+0.75	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	20	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-0.0901790045421	-0.209444932131	16
+0.75	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	5	4	58	39712	2	0	2	AT10 | AT3	-0.101948521263	-0.0377815915543	5
+0.75	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		0.440013432895	0.769693212616	5
+0.75	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		0.055742451771	0.055742451771	5
+0.75	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	5	4	54	2900	2	0	2	AT10 | AT15	-1.41020556336	-0.336855279471	5
+0.75	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		0.510795131523	0.510795131523	5
+0.75	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	ANXA2	necrosis	cellular	all_sections	5	4	5895	39712	4	0	0		-0.325170160685	1.1313997841	15
+0.75	exclusive	expression_per_10k	ANXA2	necrosis	cellular	all_sections	10	4	5895	39712	4	0	0		-0.325170160685	1.1313997841	15
+0.75	exclusive	expression_per_10k	ANXA2	necrosis	cellular	all_sections	20	4	5895	39712	4	0	0		-0.325170160685	1.1313997841	15
+0.75	exclusive	expression_per_10k	ANXA2	necrosis	cellular	same_section	5	4	5894	21741	4	0	0		-0.391074208734	0.908526809833	15
+0.75	exclusive	expression_per_10k	ANXA2	necrosis	cellular	same_section	10	4	5894	21741	4	0	0		-0.391074208734	0.908526809833	15
+0.75	exclusive	expression_per_10k	ANXA2	necrosis	cellular	same_section	20	4	5894	21741	4	0	0		-0.391074208734	0.908526809833	15
+0.75	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		0.788145701265	1.52727208728	16
+0.75	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		0.788145701265	1.52727208728	16
+0.75	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		0.788145701265	1.52727208728	16
+0.75	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		0.777752535899	1.47394723709	16
+0.75	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		0.777752535899	1.47394723709	16
+0.75	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		0.777752535899	1.47394723709	16
+0.75	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	5	4	58	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-5.0246996231	-4.9679815357	5
+0.75	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	10	2	45	23964	0	0	2	AT15 | AT4	-2.92673439679	-2.98824673784	5
+0.75	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	20	1	30	14602	0	0	1	AT15	-2.64776337447	-2.64776337447	5
+0.75	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	5	4	54	2900	1	0	3	AT10 | AT3 | AT4	-4.89057363399	-3.82771870041	5
+0.75	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	10	1	11	1577	0	0	1	AT4	-2.56151540642	-2.56151540642	5
+0.75	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	AQP4	necrosis	cellular	all_sections	5	4	5895	39712	1	0	3	AT10 | AT15 | AT4	-3.52567716125	-0.682001227257	15
+0.75	exclusive	expression_per_10k	AQP4	necrosis	cellular	all_sections	10	4	5895	39712	1	0	3	AT10 | AT15 | AT4	-3.52567716125	-0.682001227257	15
+0.75	exclusive	expression_per_10k	AQP4	necrosis	cellular	all_sections	20	4	5895	39712	1	0	3	AT10 | AT15 | AT4	-3.52567716125	-0.682001227257	15
+0.75	exclusive	expression_per_10k	AQP4	necrosis	cellular	same_section	5	4	5894	21741	2	0	2	AT15 | AT4	-3.46325316379	-0.831848525928	15
+0.75	exclusive	expression_per_10k	AQP4	necrosis	cellular	same_section	10	4	5894	21741	2	0	2	AT15 | AT4	-3.46325316379	-0.831848525928	15
+0.75	exclusive	expression_per_10k	AQP4	necrosis	cellular	same_section	20	4	5894	21741	2	0	2	AT15 | AT4	-3.46325316379	-0.831848525928	15
+0.75	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	5	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-3.69110326141	-3.14985988732	16
+0.75	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	10	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-3.69110326141	-3.14985988732	16
+0.75	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	20	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-3.69110326141	-3.14985988732	16
+0.75	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	same_section	5	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-3.49692032165	-3.30906730141	16
+0.75	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	same_section	10	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-3.49692032165	-3.30906730141	16
+0.75	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	same_section	20	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-3.49692032165	-3.30906730141	16
+0.75	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	5	4	58	39712	3	0	1	AT10	1.52506129572	0.989032150134	5
+0.75	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		1.6688363165	1.47663129373	5
+0.75	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		1.96059463894	1.96059463894	5
+0.75	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	5	4	54	2900	3	0	1	AT15	2.12346535711	0.574880708562	5
+0.75	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		0.683330359962	0.683330359962	5
+0.75	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	5	4	5895	39712	3	0	1	AT10	2.00877367661	0.496809704053	15
+0.75	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	10	4	5895	39712	3	0	1	AT10	2.00877367661	0.496809704053	15
+0.75	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	20	4	5895	39712	3	0	1	AT10	2.00877367661	0.496809704053	15
+0.75	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	same_section	5	4	5894	21741	3	0	1	AT10	1.79871761742	0.47505311374	15
+0.75	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	same_section	10	4	5894	21741	3	0	1	AT10	1.79871761742	0.47505311374	15
+0.75	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	same_section	20	4	5894	21741	3	0	1	AT10	1.79871761742	0.47505311374	15
+0.75	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		2.01317140738	1.39187522011	16
+0.75	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		2.01317140738	1.39187522011	16
+0.75	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		2.01317140738	1.39187522011	16
+0.75	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		1.77777325949	1.32041198669	16
+0.75	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		1.77777325949	1.32041198669	16
+0.75	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		1.77777325949	1.32041198669	16
+0.75	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		2.92961000922	2.59250920163	5
+0.75	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		3.24658506288	3.02551554546	5
+0.75	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		3.76689056479	3.76689056479	5
+0.75	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	5	4	54	2900	3	0	1	AT15	3.15449187449	1.65325766623	5
+0.75	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		3.14880897168	3.14880897168	5
+0.75	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	HILPDA	necrosis	cellular	all_sections	5	4	5895	39712	4	0	0		1.62656580513	1.35155141858	15
+0.75	exclusive	expression_per_10k	HILPDA	necrosis	cellular	all_sections	10	4	5895	39712	4	0	0		1.62656580513	1.35155141858	15
+0.75	exclusive	expression_per_10k	HILPDA	necrosis	cellular	all_sections	20	4	5895	39712	4	0	0		1.62656580513	1.35155141858	15
+0.75	exclusive	expression_per_10k	HILPDA	necrosis	cellular	same_section	5	4	5894	21741	4	0	0		1.79250145555	1.45435638277	15
+0.75	exclusive	expression_per_10k	HILPDA	necrosis	cellular	same_section	10	4	5894	21741	4	0	0		1.79250145555	1.45435638277	15
+0.75	exclusive	expression_per_10k	HILPDA	necrosis	cellular	same_section	20	4	5894	21741	4	0	0		1.79250145555	1.45435638277	15
+0.75	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		2.96297003677	3.23037978986	16
+0.75	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		2.96297003677	3.23037978986	16
+0.75	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		2.96297003677	3.23037978986	16
+0.75	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		3.01833028242	3.21742691704	16
+0.75	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		3.01833028242	3.21742691704	16
+0.75	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		3.01833028242	3.21742691704	16
+0.75	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	5	4	58	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-2.03456814276	-2.43817047393	5
+0.75	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	10	2	45	23964	0	0	2	AT15 | AT4	-2.24847418431	-2.05092319071	5
+0.75	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	20	1	30	14602	0	0	1	AT15	-3.11635565541	-3.11635565541	5
+0.75	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	5	4	54	2900	1	0	3	AT10 | AT3 | AT4	-1.31728224126	-1.70292564958	5
+0.75	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	10	1	11	1577	0	0	1	AT4	-0.349971720154	-0.349971720154	5
+0.75	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	5	4	5895	39712	0	0	4	AT10 | AT15 | AT3 | AT4	0.289813875525	-1.64849724898	15
+0.75	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	10	4	5895	39712	0	0	4	AT10 | AT15 | AT3 | AT4	0.289813875525	-1.64849724898	15
+0.75	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	20	4	5895	39712	0	0	4	AT10 | AT15 | AT3 | AT4	0.289813875525	-1.64849724898	15
+0.75	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	same_section	5	4	5894	21741	0	0	4	AT10 | AT15 | AT3 | AT4	-0.13674258811	-1.81029469472	15
+0.75	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	same_section	10	4	5894	21741	0	0	4	AT10 | AT15 | AT3 | AT4	-0.13674258811	-1.81029469472	15
+0.75	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	same_section	20	4	5894	21741	0	0	4	AT10 | AT15 | AT3 | AT4	-0.13674258811	-1.81029469472	15
+0.75	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	5	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-1.24261098077	-2.11131470395	16
+0.75	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	10	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-1.24261098077	-2.11131470395	16
+0.75	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	20	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-1.24261098077	-2.11131470395	16
+0.75	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	5	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-1.56220133305	-2.35509195263	16
+0.75	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	10	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-1.56220133305	-2.35509195263	16
+0.75	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	20	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-1.56220133305	-2.35509195263	16
+0.75	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		35.7912142434	24.4976913299	5
+0.75	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		40.8020036526	33.088936944	5
+0.75	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		56.792639235	56.792639235	5
+0.75	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	5	4	54	2900	3	0	1	AT15	38.9190328726	5.26416830294	5
+0.75	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		11.102771398	11.102771398	5
+0.75	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	VEGFA	necrosis	cellular	all_sections	5	4	5895	39712	4	0	0		18.5688996161	7.82022860138	15
+0.75	exclusive	expression_per_10k	VEGFA	necrosis	cellular	all_sections	10	4	5895	39712	4	0	0		18.5688996161	7.82022860138	15
+0.75	exclusive	expression_per_10k	VEGFA	necrosis	cellular	all_sections	20	4	5895	39712	4	0	0		18.5688996161	7.82022860138	15
+0.75	exclusive	expression_per_10k	VEGFA	necrosis	cellular	same_section	5	4	5894	21741	4	0	0		20.4974059604	8.87028547355	15
+0.75	exclusive	expression_per_10k	VEGFA	necrosis	cellular	same_section	10	4	5894	21741	4	0	0		20.4974059604	8.87028547355	15
+0.75	exclusive	expression_per_10k	VEGFA	necrosis	cellular	same_section	20	4	5894	21741	4	0	0		20.4974059604	8.87028547355	15
+0.75	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		22.6984707229	14.8937217474	16
+0.75	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		22.6984707229	14.8937217474	16
+0.75	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		22.6984707229	14.8937217474	16
+0.75	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		23.9558900034	15.641211172	16
+0.75	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		23.9558900034	15.641211172	16
+0.75	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		23.9558900034	15.641211172	16
+0.75	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	5	4	39712	2007	4	0	0		1.68432567147	1.83689306289	16
+0.75	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	10	4	39712	2007	4	0	0		1.68432567147	1.83689306289	16
+0.75	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	20	4	39712	2007	4	0	0		1.68432567147	1.83689306289	16
+0.75	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	5	4	23840	2003	4	0	0		1.71643355308	1.95786806206	16
+0.75	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	10	4	23840	2003	4	0	0		1.71643355308	1.95786806206	16
+0.75	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	20	4	23840	2003	4	0	0		1.71643355308	1.95786806206	16
+0.75	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	5	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-1.68432567147	-1.83689306289	16
+0.75	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	10	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-1.68432567147	-1.83689306289	16
+0.75	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	20	4	2007	39712	0	0	4	AT10 | AT15 | AT3 | AT4	-1.68432567147	-1.83689306289	16
+0.75	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	5	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-1.71643355308	-1.95786806206	16
+0.75	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	10	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-1.71643355308	-1.95786806206	16
+0.75	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	20	4	2003	23840	0	0	4	AT10 | AT15 | AT3 | AT4	-1.71643355308	-1.95786806206	16
+0.75	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		8.39777198469	6.01754313636	5
+0.75	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		9.60183862774	8.11854056982	5
+0.75	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		12.794489831	12.794489831	5
+0.75	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	5	4	54	2900	3	0	1	AT15	8.82597206587	1.92129514114	5
+0.75	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		3.78954648379	3.78954648379	5
+0.75	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	5	4	5895	39712	4	0	0		4.5321168632	2.54935909627	15
+0.75	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	10	4	5895	39712	4	0	0		4.5321168632	2.54935909627	15
+0.75	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	20	4	5895	39712	4	0	0		4.5321168632	2.54935909627	15
+0.75	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	5	4	5894	21741	4	0	0		4.92658160302	2.70350581325	15
+0.75	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	10	4	5894	21741	4	0	0		4.92658160302	2.70350581325	15
+0.75	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	20	4	5894	21741	4	0	0		4.92658160302	2.70350581325	15
+0.75	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	5	4	39712	5897	4	0	0		9.6564677315	9.65081710111	15
+0.75	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	10	4	39712	5897	4	0	0		9.6564677315	9.65081710111	15
+0.75	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	20	4	39712	5897	4	0	0		9.6564677315	9.65081710111	15
+0.75	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	5	4	21741	5896	4	0	0		10.6159485838	9.94250057833	15
+0.75	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	10	4	21741	5896	4	0	0		10.6159485838	9.94250057833	15
+0.75	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	20	4	21741	5896	4	0	0		10.6159485838	9.94250057833	15
+0.75	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	5	3	7501	25110	0	0	3	AT10 | AT3 | AT4	-7.25092949935	-6.57405748824	13
+0.75	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	10	3	7501	25110	0	0	3	AT10 | AT3 | AT4	-7.25092949935	-6.57405748824	13
+0.75	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	20	3	7501	25110	0	0	3	AT10 | AT3 | AT4	-7.25092949935	-6.57405748824	13
+0.75	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	5	3	7463	12767	0	0	3	AT10 | AT3 | AT4	-9.44074135796	-11.2678369742	13
+0.75	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	10	3	7463	12767	0	0	3	AT10 | AT3 | AT4	-9.44074135796	-11.2678369742	13
+0.75	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	20	3	7463	12767	0	0	3	AT10 | AT3 | AT4	-9.44074135796	-11.2678369742	13
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	5	3	470	25110	1	0	2	AT3 | AT4	-5.83052986462	-2.57405987053	5
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	10	3	470	25110	1	0	2	AT3 | AT4	-5.83052986462	-2.57405987053	5
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	20	3	470	25110	1	0	2	AT3 | AT4	-5.83052986462	-2.57405987053	5
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	5	3	427	6386	1	0	2	AT10 | AT3	-8.03922211405	-7.31420006729	5
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	10	3	427	6386	1	0	2	AT10 | AT3	-8.03922211405	-7.31420006729	5
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	20	3	427	6386	1	0	2	AT10 | AT3	-8.03922211405	-7.31420006729	5
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	5	0	0	0	0	0	0		NA	NA	0
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	10	0	0	0	0	0	0		NA	NA	0
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	20	0	0	0	0	0	0		NA	NA	0
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	5	0	0	0	0	0	0		NA	NA	0
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	10	0	0	0	0	0	0		NA	NA	0
+0.75	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	20	0	0	0	0	0	0		NA	NA	0
+0.75	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	5	4	2007	39712	2	0	2	AT3 | AT4	11.8997483179	5.32094259779	16
+0.75	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	10	4	2007	39712	2	0	2	AT3 | AT4	11.8997483179	5.32094259779	16
+0.75	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	20	4	2007	39712	2	0	2	AT3 | AT4	11.8997483179	5.32094259779	16
+0.75	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	5	4	2003	23840	2	0	2	AT3 | AT4	13.3021216722	6.80175871863	16
+0.75	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	10	4	2003	23840	2	0	2	AT3 | AT4	13.3021216722	6.80175871863	16
+0.75	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	20	4	2003	23840	2	0	2	AT3 | AT4	13.3021216722	6.80175871863	16
+0.75	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		14.0564298132	29.4742408076	5
+0.75	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		7.38091464787	10.1484136176	5
+0.75	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		2.86337979676	2.86337979676	5
+0.75	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	5	4	54	2900	3	0	1	AT15	12.9694362659	33.8654829643	5
+0.75	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		13.523721541	13.523721541	5
+0.75	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	relative	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	2007	39712	2	0	2	AT3 | AT4	0.0747178892186	0.000853226582833	16
+0.75	exclusive	relative	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	2007	39712	2	0	2	AT3 | AT4	0.0747178892186	0.000853226582833	16
+0.75	exclusive	relative	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	2007	39712	2	0	2	AT3 | AT4	0.0747178892186	0.000853226582833	16
+0.75	exclusive	relative	ac_gliosis1	perinecrotic	cellular	same_section	5	4	2003	23840	2	0	2	AT3 | AT4	0.0483994749451	-0.0246622778244	16
+0.75	exclusive	relative	ac_gliosis1	perinecrotic	cellular	same_section	10	4	2003	23840	2	0	2	AT3 | AT4	0.0483994749451	-0.0246622778244	16
+0.75	exclusive	relative	ac_gliosis1	perinecrotic	cellular	same_section	20	4	2003	23840	2	0	2	AT3 | AT4	0.0483994749451	-0.0246622778244	16
+0.75	exclusive	relative	ac_prog	cellular	perinecrotic	all_sections	5	4	39712	2007	4	0	0		0.35171414864	0.331498827644	16
+0.75	exclusive	relative	ac_prog	cellular	perinecrotic	all_sections	10	4	39712	2007	4	0	0		0.35171414864	0.331498827644	16
+0.75	exclusive	relative	ac_prog	cellular	perinecrotic	all_sections	20	4	39712	2007	4	0	0		0.35171414864	0.331498827644	16
+0.75	exclusive	relative	ac_prog	cellular	perinecrotic	same_section	5	4	23840	2003	4	0	0		0.375840604029	0.344111491995	16
+0.75	exclusive	relative	ac_prog	cellular	perinecrotic	same_section	10	4	23840	2003	4	0	0		0.375840604029	0.344111491995	16
+0.75	exclusive	relative	ac_prog	cellular	perinecrotic	same_section	20	4	23840	2003	4	0	0		0.375840604029	0.344111491995	16
+0.75	exclusive	relative	ac_prog	cellular	necrosis	all_sections	5	4	39712	5897	4	0	0		0.250911187659	0.303599006049	15
+0.75	exclusive	relative	ac_prog	cellular	necrosis	all_sections	10	4	39712	5897	4	0	0		0.250911187659	0.303599006049	15
+0.75	exclusive	relative	ac_prog	cellular	necrosis	all_sections	20	4	39712	5897	4	0	0		0.250911187659	0.303599006049	15
+0.75	exclusive	relative	ac_prog	cellular	necrosis	same_section	5	4	21741	5896	4	0	0		0.290172793407	0.30159153302	15
+0.75	exclusive	relative	ac_prog	cellular	necrosis	same_section	10	4	21741	5896	4	0	0		0.290172793407	0.30159153302	15
+0.75	exclusive	relative	ac_prog	cellular	necrosis	same_section	20	4	21741	5896	4	0	0		0.290172793407	0.30159153302	15
+0.75	exclusive	relative	ac_prog	cellular	pseudopalisade	all_sections	5	4	39712	58	4	0	0		0.281155746929	0.274168321819	5
+0.75	exclusive	relative	ac_prog	cellular	pseudopalisade	all_sections	10	2	23964	45	2	0	0		0.273653814032	0.275341311341	5
+0.75	exclusive	relative	ac_prog	cellular	pseudopalisade	all_sections	20	1	14602	30	1	0	0		0.323521173705	0.323521173705	5
+0.75	exclusive	relative	ac_prog	cellular	pseudopalisade	same_section	5	4	2900	54	3	0	1	AT15	0.115635827597	0.131706207396	5
+0.75	exclusive	relative	ac_prog	cellular	pseudopalisade	same_section	10	1	1577	11	1	0	0		0.166112454955	0.166112454955	5
+0.75	exclusive	relative	ac_prog	cellular	pseudopalisade	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	relative	gliosis	perinecrotic	cellular	all_sections	5	4	2007	39712	2	0	2	AT3 | AT4	0.338255744683	0.146198795532	16
+0.75	exclusive	relative	gliosis	perinecrotic	cellular	all_sections	10	4	2007	39712	2	0	2	AT3 | AT4	0.338255744683	0.146198795532	16
+0.75	exclusive	relative	gliosis	perinecrotic	cellular	all_sections	20	4	2007	39712	2	0	2	AT3 | AT4	0.338255744683	0.146198795532	16
+0.75	exclusive	relative	gliosis	perinecrotic	cellular	same_section	5	4	2003	23840	2	0	2	AT3 | AT4	0.331153629954	0.134935339662	16
+0.75	exclusive	relative	gliosis	perinecrotic	cellular	same_section	10	4	2003	23840	2	0	2	AT3 | AT4	0.331153629954	0.134935339662	16
+0.75	exclusive	relative	gliosis	perinecrotic	cellular	same_section	20	4	2003	23840	2	0	2	AT3 | AT4	0.331153629954	0.134935339662	16
+0.75	exclusive	relative	gliosis	perinecrotic	pseudopalisade	all_sections	5	4	2007	58	3	0	1	AT10	0.193169922562	0.0311347428204	4
+0.75	exclusive	relative	gliosis	perinecrotic	pseudopalisade	all_sections	10	2	1496	45	2	0	0		0.238281510668	0.101088764642	4
+0.75	exclusive	relative	gliosis	perinecrotic	pseudopalisade	all_sections	20	1	1323	30	1	0	0		0.198390631984	0.198390631984	4
+0.75	exclusive	relative	gliosis	perinecrotic	pseudopalisade	same_section	5	4	151	48	3	0	1	AT10	-0.0602114391773	0.0156553179166	4
+0.75	exclusive	relative	gliosis	perinecrotic	pseudopalisade	same_section	10	1	27	30	1	0	0		0.0750261297224	0.0750261297224	4
+0.75	exclusive	relative	gliosis	perinecrotic	pseudopalisade	same_section	20	1	27	30	1	0	0		0.0750261297224	0.0750261297224	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	cellular	all_sections	5	4	58	39712	4	0	0		0.269040586722	0.317597999621	5
+0.75	exclusive	relative	hypoxic1	pseudopalisade	cellular	all_sections	10	2	45	23964	2	0	0		0.25935396155	0.333638874594	5
+0.75	exclusive	relative	hypoxic1	pseudopalisade	cellular	all_sections	20	1	30	14602	1	0	0		0.160158333986	0.160158333986	5
+0.75	exclusive	relative	hypoxic1	pseudopalisade	cellular	same_section	5	4	54	2900	4	0	0		0.172571559786	0.388138303685	5
+0.75	exclusive	relative	hypoxic1	pseudopalisade	cellular	same_section	10	1	11	1577	1	0	0		0.550973997736	0.550973997736	5
+0.75	exclusive	relative	hypoxic1	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	5
+0.75	exclusive	relative	hypoxic1	necrosis	cellular	all_sections	5	4	5897	39712	3	0	1	AT10	-0.0645269378836	0.244632573708	15
+0.75	exclusive	relative	hypoxic1	necrosis	cellular	all_sections	10	4	5897	39712	3	0	1	AT10	-0.0645269378836	0.244632573708	15
+0.75	exclusive	relative	hypoxic1	necrosis	cellular	all_sections	20	4	5897	39712	3	0	1	AT10	-0.0645269378836	0.244632573708	15
+0.75	exclusive	relative	hypoxic1	necrosis	cellular	same_section	5	4	5896	21741	3	0	1	AT10	-0.00478995414726	0.288163956356	15
+0.75	exclusive	relative	hypoxic1	necrosis	cellular	same_section	10	4	5896	21741	3	0	1	AT10	-0.00478995414726	0.288163956356	15
+0.75	exclusive	relative	hypoxic1	necrosis	cellular	same_section	20	4	5896	21741	3	0	1	AT10	-0.00478995414726	0.288163956356	15
+0.75	exclusive	relative	hypoxic1	perinecrotic	cellular	all_sections	5	4	2007	39712	4	0	0		0.0366034560074	0.27062567227	16
+0.75	exclusive	relative	hypoxic1	perinecrotic	cellular	all_sections	10	4	2007	39712	4	0	0		0.0366034560074	0.27062567227	16
+0.75	exclusive	relative	hypoxic1	perinecrotic	cellular	all_sections	20	4	2007	39712	4	0	0		0.0366034560074	0.27062567227	16
+0.75	exclusive	relative	hypoxic1	perinecrotic	cellular	same_section	5	4	2003	23840	4	0	0		0.058628960507	0.289770856931	16
+0.75	exclusive	relative	hypoxic1	perinecrotic	cellular	same_section	10	4	2003	23840	4	0	0		0.058628960507	0.289770856931	16
+0.75	exclusive	relative	hypoxic1	perinecrotic	cellular	same_section	20	4	2003	23840	4	0	0		0.058628960507	0.289770856931	16
+0.75	exclusive	relative	hypoxic1	pseudopalisade	necrosis	all_sections	5	4	58	5897	4	0	0		0.333567524606	0.0729654259129	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	necrosis	all_sections	10	2	45	5123	2	0	0		0.337830907348	0.0969200982721	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	necrosis	all_sections	20	1	30	5058	1	0	0		0.135518917241	0.135518917241	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	necrosis	same_section	5	4	48	143	3	0	1	AT15	-0.237330560292	0.0033075361211	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	necrosis	same_section	10	1	30	28	0	0	1	AT15	-0.0421607940511	-0.0421607940511	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	necrosis	same_section	20	1	30	28	0	0	1	AT15	-0.0421607940511	-0.0421607940511	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	4	58	2007	4	0	0		0.232437130715	0.0469723273515	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	2	45	1496	2	0	0		0.239278916267	0.0781690439293	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	1	30	1323	1	0	0		0.108208540804	0.108208540804	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	5	4	48	151	3	0	1	AT15	-0.14414404164	0.021210000109	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	10	1	30	27	0	0	1	AT15	-0.0137032524237	-0.0137032524237	4
+0.75	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	20	1	30	27	0	0	1	AT15	-0.0137032524237	-0.0137032524237	4
+0.9	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	2098	39308	2	0	2	AT3 | AT4	1.40292157424	-0.640254586227	20
+0.9	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	2098	39308	2	0	2	AT3 | AT4	1.40292157424	-0.640254586227	20
+0.9	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	2098	39308	2	0	2	AT3 | AT4	1.40292157424	-0.640254586227	20
+0.9	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	same_section	5	4	2076	32338	2	0	2	AT3 | AT4	1.28474249436	-0.864832017031	20
+0.9	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	same_section	10	4	2076	32338	2	0	2	AT3 | AT4	1.28474249436	-0.864832017031	20
+0.9	author_overlap	abundance	ac_gliosis1	perinecrotic	cellular	same_section	20	4	2076	32338	2	0	2	AT3 | AT4	1.28474249436	-0.864832017031	20
+0.9	author_overlap	abundance	ac_prog	cellular	perinecrotic	all_sections	5	4	39308	2098	4	0	0		6.08198586743	6.54520179606	20
+0.9	author_overlap	abundance	ac_prog	cellular	perinecrotic	all_sections	10	4	39308	2098	4	0	0		6.08198586743	6.54520179606	20
+0.9	author_overlap	abundance	ac_prog	cellular	perinecrotic	all_sections	20	4	39308	2098	4	0	0		6.08198586743	6.54520179606	20
+0.9	author_overlap	abundance	ac_prog	cellular	perinecrotic	same_section	5	4	32338	2076	4	0	0		5.50899541811	6.12638229489	20
+0.9	author_overlap	abundance	ac_prog	cellular	perinecrotic	same_section	10	4	32338	2076	4	0	0		5.50899541811	6.12638229489	20
+0.9	author_overlap	abundance	ac_prog	cellular	perinecrotic	same_section	20	4	32338	2076	4	0	0		5.50899541811	6.12638229489	20
+0.9	author_overlap	abundance	ac_prog	cellular	necrosis	all_sections	5	4	39308	5925	4	0	0		7.50115820895	7.38309171892	19
+0.9	author_overlap	abundance	ac_prog	cellular	necrosis	all_sections	10	4	39308	5925	4	0	0		7.50115820895	7.38309171892	19
+0.9	author_overlap	abundance	ac_prog	cellular	necrosis	all_sections	20	4	39308	5925	4	0	0		7.50115820895	7.38309171892	19
+0.9	author_overlap	abundance	ac_prog	cellular	necrosis	same_section	5	4	31034	5892	4	0	0		8.22316304198	7.80643395117	19
+0.9	author_overlap	abundance	ac_prog	cellular	necrosis	same_section	10	4	31034	5892	4	0	0		8.22316304198	7.80643395117	19
+0.9	author_overlap	abundance	ac_prog	cellular	necrosis	same_section	20	4	31034	5892	4	0	0		8.22316304198	7.80643395117	19
+0.9	author_overlap	abundance	ac_prog	cellular	pseudopalisade	all_sections	5	3	35384	95	3	0	0		6.51249143464	6.54141814654	3
+0.9	author_overlap	abundance	ac_prog	cellular	pseudopalisade	all_sections	10	3	35384	95	3	0	0		6.51249143464	6.54141814654	3
+0.9	author_overlap	abundance	ac_prog	cellular	pseudopalisade	all_sections	20	3	35384	95	3	0	0		6.51249143464	6.54141814654	3
+0.9	author_overlap	abundance	ac_prog	cellular	pseudopalisade	same_section	5	2	4694	53	2	0	0		16.6119291763	9.42721789863	3
+0.9	author_overlap	abundance	ac_prog	cellular	pseudopalisade	same_section	10	2	4694	53	2	0	0		16.6119291763	9.42721789863	3
+0.9	author_overlap	abundance	ac_prog	cellular	pseudopalisade	same_section	20	1	4532	43	1	0	0		17.076824165	17.076824165	3
+0.9	author_overlap	abundance	gliosis	perinecrotic	cellular	all_sections	5	4	2098	39308	2	0	2	AT3 | AT4	8.70145832547	4.45492477361	20
+0.9	author_overlap	abundance	gliosis	perinecrotic	cellular	all_sections	10	4	2098	39308	2	0	2	AT3 | AT4	8.70145832547	4.45492477361	20
+0.9	author_overlap	abundance	gliosis	perinecrotic	cellular	all_sections	20	4	2098	39308	2	0	2	AT3 | AT4	8.70145832547	4.45492477361	20
+0.9	author_overlap	abundance	gliosis	perinecrotic	cellular	same_section	5	4	2076	32338	2	0	2	AT3 | AT4	10.205666426	5.49708251233	20
+0.9	author_overlap	abundance	gliosis	perinecrotic	cellular	same_section	10	4	2076	32338	2	0	2	AT3 | AT4	10.205666426	5.49708251233	20
+0.9	author_overlap	abundance	gliosis	perinecrotic	cellular	same_section	20	4	2076	32338	2	0	2	AT3 | AT4	10.205666426	5.49708251233	20
+0.9	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	5	3	2006	95	1	0	2	AT10 | AT4	-1.30788461761	0.495716798553	3
+0.9	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	10	3	2006	95	1	0	2	AT10 | AT4	-1.30788461761	0.495716798553	3
+0.9	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	20	3	2006	95	1	0	2	AT10 | AT4	-1.30788461761	0.495716798553	3
+0.9	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	same_section	5	3	64	47	2	0	1	AT4	5.59967959126	4.6980393192	3
+0.9	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	same_section	10	2	37	38	1	0	1	AT4	0.846911704014	1.12288110997	3
+0.9	author_overlap	abundance	gliosis	perinecrotic	pseudopalisade	same_section	20	1	22	28	1	0	0		2.68930129084	2.68930129084	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		10.3368537989	14.9084882803	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		10.3368537989	14.9084882803	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		10.3368537989	14.9084882803	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		13.8899408748	13.0269987711	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		13.8899408748	13.0269987711	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		3.65195689503	3.65195689503	3
+0.9	author_overlap	abundance	hypoxic1	necrosis	cellular	all_sections	5	4	5925	39308	2	0	2	AT10 | AT3	-4.8637793212	2.39519419896	19
+0.9	author_overlap	abundance	hypoxic1	necrosis	cellular	all_sections	10	4	5925	39308	2	0	2	AT10 | AT3	-4.8637793212	2.39519419896	19
+0.9	author_overlap	abundance	hypoxic1	necrosis	cellular	all_sections	20	4	5925	39308	2	0	2	AT10 | AT3	-4.8637793212	2.39519419896	19
+0.9	author_overlap	abundance	hypoxic1	necrosis	cellular	same_section	5	4	5892	31034	2	0	2	AT10 | AT3	-2.81789352556	-0.657280230993	19
+0.9	author_overlap	abundance	hypoxic1	necrosis	cellular	same_section	10	4	5892	31034	2	0	2	AT10 | AT3	-2.81789352556	-0.657280230993	19
+0.9	author_overlap	abundance	hypoxic1	necrosis	cellular	same_section	20	4	5892	31034	2	0	2	AT10 | AT3	-2.81789352556	-0.657280230993	19
+0.9	author_overlap	abundance	hypoxic1	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		1.90444804921	17.5151728751	20
+0.9	author_overlap	abundance	hypoxic1	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		1.90444804921	17.5151728751	20
+0.9	author_overlap	abundance	hypoxic1	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		1.90444804921	17.5151728751	20
+0.9	author_overlap	abundance	hypoxic1	perinecrotic	cellular	same_section	5	4	2076	32338	4	0	0		2.70168781601	17.7259270424	20
+0.9	author_overlap	abundance	hypoxic1	perinecrotic	cellular	same_section	10	4	2076	32338	4	0	0		2.70168781601	17.7259270424	20
+0.9	author_overlap	abundance	hypoxic1	perinecrotic	cellular	same_section	20	4	2076	32338	4	0	0		2.70168781601	17.7259270424	20
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	5	3	95	5822	3	0	0		12.7907938501	11.2833205369	4
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	10	3	95	5822	3	0	0		12.7907938501	11.2833205369	4
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	20	3	95	5822	3	0	0		12.7907938501	11.2833205369	4
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	same_section	5	3	81	62	1	0	2	AT15 | AT4	0.963822665085	-3.99287390197	4
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	same_section	10	2	71	56	1	0	1	AT15	0.542998052324	0.281353298561	4
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	necrosis	same_section	20	2	71	56	1	0	1	AT15	0.542998052324	0.281353298561	4
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	3	95	2006	3	0	0		8.87569818776	7.95306253439	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	3	95	2006	3	0	0		8.87569818776	7.95306253439	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	3	95	2006	3	0	0		8.87569818776	7.95306253439	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	5	3	47	64	0	0	3	AT10 | AT15 | AT4	-5.27336982064	-5.46295009693	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	10	2	38	37	0	0	2	AT15 | AT4	-14.9311400889	-6.92446899619	3
+0.9	author_overlap	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	20	1	28	22	0	0	1	AT15	-0.533887059805	-0.533887059805	3
+0.9	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		1.44367490699	1.93711269095	3
+0.9	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		1.44367490699	1.93711269095	3
+0.9	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		1.44367490699	1.93711269095	3
+0.9	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		1.63137936547	1.55521012676	3
+0.9	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		1.63137936547	1.55521012676	3
+0.9	author_overlap	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		0.76859035375	0.76859035375	3
+0.9	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	all_sections	5	4	5923	39308	4	0	0		0.789817201901	2.06278042205	19
+0.9	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	all_sections	10	4	5923	39308	4	0	0		0.789817201901	2.06278042205	19
+0.9	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	all_sections	20	4	5923	39308	4	0	0		0.789817201901	2.06278042205	19
+0.9	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	same_section	5	4	5890	31034	4	0	0		1.00998359007	1.82680070707	19
+0.9	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	same_section	10	4	5890	31034	4	0	0		1.00998359007	1.82680070707	19
+0.9	author_overlap	expression_per_10k	AKAP12	necrosis	cellular	same_section	20	4	5890	31034	4	0	0		1.00998359007	1.82680070707	19
+0.9	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		0.72883261686	1.7277683628	20
+0.9	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		0.72883261686	1.7277683628	20
+0.9	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		0.72883261686	1.7277683628	20
+0.9	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	5	4	2076	32338	4	0	0		0.818279831327	1.6834184163	20
+0.9	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	10	4	2076	32338	4	0	0		0.818279831327	1.6834184163	20
+0.9	author_overlap	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	20	4	2076	32338	4	0	0		0.818279831327	1.6834184163	20
+0.9	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	5	3	95	35384	1	0	2	AT15 | AT4	-0.208462585316	-0.0993434376523	3
+0.9	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	10	3	95	35384	1	0	2	AT15 | AT4	-0.208462585316	-0.0993434376523	3
+0.9	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	20	3	95	35384	1	0	2	AT15 | AT4	-0.208462585316	-0.0993434376523	3
+0.9	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	5	2	53	4694	0	0	2	AT10 | AT4	0.032020703257	-0.0638213182005	3
+0.9	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	10	2	53	4694	0	0	2	AT10 | AT4	0.032020703257	-0.0638213182005	3
+0.9	author_overlap	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	20	1	43	4532	0	0	1	AT10	-0.0267201061707	-0.0267201061707	3
+0.9	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	5	4	5923	39308	0	0	4	AT10 | AT15 | AT3 | AT4	0.162664488811	-0.201860490801	19
+0.9	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	10	4	5923	39308	0	0	4	AT10 | AT15 | AT3 | AT4	0.162664488811	-0.201860490801	19
+0.9	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	20	4	5923	39308	0	0	4	AT10 | AT15 | AT3 | AT4	0.162664488811	-0.201860490801	19
+0.9	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	5	4	5890	31034	0	0	4	AT10 | AT15 | AT3 | AT4	0.151137206228	-0.142956733383	19
+0.9	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	10	4	5890	31034	0	0	4	AT10 | AT15 | AT3 | AT4	0.151137206228	-0.142956733383	19
+0.9	author_overlap	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	20	4	5890	31034	0	0	4	AT10 | AT15 | AT3 | AT4	0.151137206228	-0.142956733383	19
+0.9	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	5	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-0.101983561369	-0.283105739591	20
+0.9	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	10	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-0.101983561369	-0.283105739591	20
+0.9	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	20	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-0.101983561369	-0.283105739591	20
+0.9	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	5	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-0.152240763289	-0.254533800999	20
+0.9	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	10	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-0.152240763289	-0.254533800999	20
+0.9	author_overlap	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	20	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-0.152240763289	-0.254533800999	20
+0.9	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		0.55761555588	0.2485080154	3
+0.9	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		0.55761555588	0.2485080154	3
+0.9	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		0.55761555588	0.2485080154	3
+0.9	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	5	2	53	4694	1	0	1	AT4	0.798450461013	0.393818026684	3
+0.9	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	10	2	53	4694	1	0	1	AT4	0.798450461013	0.393818026684	3
+0.9	author_overlap	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		1.0923089574	1.0923089574	3
+0.9	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	all_sections	5	4	5923	39308	4	0	0		-0.31569246456	1.07317252123	19
+0.9	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	all_sections	10	4	5923	39308	4	0	0		-0.31569246456	1.07317252123	19
+0.9	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	all_sections	20	4	5923	39308	4	0	0		-0.31569246456	1.07317252123	19
+0.9	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	same_section	5	4	5890	31034	4	0	0		-0.199010406695	0.879831924038	19
+0.9	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	same_section	10	4	5890	31034	4	0	0		-0.199010406695	0.879831924038	19
+0.9	author_overlap	expression_per_10k	ANXA2	necrosis	cellular	same_section	20	4	5890	31034	4	0	0		-0.199010406695	0.879831924038	19
+0.9	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		0.596710632667	1.30177709162	20
+0.9	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		0.596710632667	1.30177709162	20
+0.9	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		0.596710632667	1.30177709162	20
+0.9	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	5	4	2076	32338	3	0	1	AT4	0.658900499406	1.18904412426	20
+0.9	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	10	4	2076	32338	3	0	1	AT4	0.658900499406	1.18904412426	20
+0.9	author_overlap	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	20	4	2076	32338	3	0	1	AT4	0.658900499406	1.18904412426	20
+0.9	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	5	3	95	35384	0	0	3	AT10 | AT15 | AT4	-3.14317278325	-3.80082857895	3
+0.9	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	10	3	95	35384	0	0	3	AT10 | AT15 | AT4	-3.14317278325	-3.80082857895	3
+0.9	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	20	3	95	35384	0	0	3	AT10 | AT15 | AT4	-3.14317278325	-3.80082857895	3
+0.9	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	5	2	53	4694	0	0	2	AT10 | AT4	-7.25241749566	-4.18479202886	3
+0.9	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	10	2	53	4694	0	0	2	AT10 | AT4	-7.25241749566	-4.18479202886	3
+0.9	author_overlap	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	20	1	43	4532	0	0	1	AT10	-6.82257566107	-6.82257566107	3
+0.9	author_overlap	expression_per_10k	AQP4	necrosis	cellular	all_sections	5	4	5923	39308	1	0	3	AT10 | AT15 | AT4	-3.53239789129	-0.926620294288	19
+0.9	author_overlap	expression_per_10k	AQP4	necrosis	cellular	all_sections	10	4	5923	39308	1	0	3	AT10 | AT15 | AT4	-3.53239789129	-0.926620294288	19
+0.9	author_overlap	expression_per_10k	AQP4	necrosis	cellular	all_sections	20	4	5923	39308	1	0	3	AT10 | AT15 | AT4	-3.53239789129	-0.926620294288	19
+0.9	author_overlap	expression_per_10k	AQP4	necrosis	cellular	same_section	5	4	5890	31034	1	0	3	AT10 | AT15 | AT4	-3.67416158517	-0.837991996716	19
+0.9	author_overlap	expression_per_10k	AQP4	necrosis	cellular	same_section	10	4	5890	31034	1	0	3	AT10 | AT15 | AT4	-3.67416158517	-0.837991996716	19
+0.9	author_overlap	expression_per_10k	AQP4	necrosis	cellular	same_section	20	4	5890	31034	1	0	3	AT10 | AT15 | AT4	-3.67416158517	-0.837991996716	19
+0.9	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	5	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-3.72223002166	-3.2347057054	20
+0.9	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	10	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-3.72223002166	-3.2347057054	20
+0.9	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	20	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-3.72223002166	-3.2347057054	20
+0.9	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	same_section	5	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-3.499496909	-3.24879659088	20
+0.9	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	same_section	10	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-3.499496909	-3.24879659088	20
+0.9	author_overlap	expression_per_10k	AQP4	perinecrotic	cellular	same_section	20	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-3.499496909	-3.24879659088	20
+0.9	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		0.890098116707	1.16513926011	3
+0.9	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		0.890098116707	1.16513926011	3
+0.9	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		0.890098116707	1.16513926011	3
+0.9	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		0.579945113594	0.468940443027	3
+0.9	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		0.579945113594	0.468940443027	3
+0.9	author_overlap	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		0.51324586211	0.51324586211	3
+0.9	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	5	4	5923	39308	2	0	2	AT10 | AT4	2.01004341258	0.489114742631	19
+0.9	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	10	4	5923	39308	2	0	2	AT10 | AT4	2.01004341258	0.489114742631	19
+0.9	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	20	4	5923	39308	2	0	2	AT10 | AT4	2.01004341258	0.489114742631	19
+0.9	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	same_section	5	4	5890	31034	2	0	2	AT10 | AT4	1.96149430409	0.460718523055	19
+0.9	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	same_section	10	4	5890	31034	2	0	2	AT10 | AT4	1.96149430409	0.460718523055	19
+0.9	author_overlap	expression_per_10k	BNIP3L	necrosis	cellular	same_section	20	4	5890	31034	2	0	2	AT10 | AT4	1.96149430409	0.460718523055	19
+0.9	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		1.87823761539	1.38250630813	20
+0.9	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		1.87823761539	1.38250630813	20
+0.9	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		1.87823761539	1.38250630813	20
+0.9	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	5	4	2076	32338	4	0	0		1.84738891959	1.39757492963	20
+0.9	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	10	4	2076	32338	4	0	0		1.84738891959	1.39757492963	20
+0.9	author_overlap	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	20	4	2076	32338	4	0	0		1.84738891959	1.39757492963	20
+0.9	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		3.27061858138	3.62777359986	3
+0.9	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		3.27061858138	3.62777359986	3
+0.9	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		3.27061858138	3.62777359986	3
+0.9	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		2.9508943551	2.60781820918	3
+0.9	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		2.9508943551	2.60781820918	3
+0.9	author_overlap	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		2.26970859804	2.26970859804	3
+0.9	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	all_sections	5	4	5923	39308	4	0	0		1.59820676422	1.39929182473	19
+0.9	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	all_sections	10	4	5923	39308	4	0	0		1.59820676422	1.39929182473	19
+0.9	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	all_sections	20	4	5923	39308	4	0	0		1.59820676422	1.39929182473	19
+0.9	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	same_section	5	4	5890	31034	4	0	0		1.64884598956	1.44493869871	19
+0.9	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	same_section	10	4	5890	31034	4	0	0		1.64884598956	1.44493869871	19
+0.9	author_overlap	expression_per_10k	HILPDA	necrosis	cellular	same_section	20	4	5890	31034	4	0	0		1.64884598956	1.44493869871	19
+0.9	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		2.54227813382	2.73329259076	20
+0.9	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		2.54227813382	2.73329259076	20
+0.9	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		2.54227813382	2.73329259076	20
+0.9	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	5	4	2076	32338	4	0	0		2.62921490047	2.7761618921	20
+0.9	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	10	4	2076	32338	4	0	0		2.62921490047	2.7761618921	20
+0.9	author_overlap	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	20	4	2076	32338	4	0	0		2.62921490047	2.7761618921	20
+0.9	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	5	3	95	35384	0	0	3	AT10 | AT15 | AT4	-2.39776466348	-2.01950657188	3
+0.9	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	10	3	95	35384	0	0	3	AT10 | AT15 | AT4	-2.39776466348	-2.01950657188	3
+0.9	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	20	3	95	35384	0	0	3	AT10 | AT15 | AT4	-2.39776466348	-2.01950657188	3
+0.9	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	5	2	53	4694	0	0	2	AT10 | AT4	-2.06274257104	-1.4917562396	3
+0.9	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	10	2	53	4694	0	0	2	AT10 | AT4	-2.06274257104	-1.4917562396	3
+0.9	author_overlap	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	20	1	43	4532	0	0	1	AT10	-2.35154814428	-2.35154814428	3
+0.9	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	5	4	5923	39308	0	0	4	AT10 | AT15 | AT3 | AT4	0.166494017838	-1.71647956383	19
+0.9	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	10	4	5923	39308	0	0	4	AT10 | AT15 | AT3 | AT4	0.166494017838	-1.71647956383	19
+0.9	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	20	4	5923	39308	0	0	4	AT10 | AT15 | AT3 | AT4	0.166494017838	-1.71647956383	19
+0.9	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	same_section	5	4	5890	31034	0	0	4	AT10 | AT15 | AT3 | AT4	0.0645264028602	-1.54754696869	19
+0.9	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	same_section	10	4	5890	31034	0	0	4	AT10 | AT15 | AT3 | AT4	0.0645264028602	-1.54754696869	19
+0.9	author_overlap	expression_per_10k	SLC1A3	necrosis	cellular	same_section	20	4	5890	31034	0	0	4	AT10 | AT15 | AT3 | AT4	0.0645264028602	-1.54754696869	19
+0.9	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	5	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-1.45591464537	-2.30421235496	20
+0.9	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	10	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-1.45591464537	-2.30421235496	20
+0.9	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	20	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-1.45591464537	-2.30421235496	20
+0.9	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	5	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-1.61239334106	-2.23552761613	20
+0.9	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	10	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-1.61239334106	-2.23552761613	20
+0.9	author_overlap	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	20	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-1.61239334106	-2.23552761613	20
+0.9	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		21.9584851459	25.2414292904	3
+0.9	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		21.9584851459	25.2414292904	3
+0.9	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		21.9584851459	25.2414292904	3
+0.9	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		7.3309561522	5.35634007834	3
+0.9	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		7.3309561522	5.35634007834	3
+0.9	author_overlap	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		5.1146706683	5.1146706683	3
+0.9	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	all_sections	5	4	5923	39308	3	0	1	AT4	18.5328724367	7.35031919189	19
+0.9	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	all_sections	10	4	5923	39308	3	0	1	AT4	18.5328724367	7.35031919189	19
+0.9	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	all_sections	20	4	5923	39308	3	0	1	AT4	18.5328724367	7.35031919189	19
+0.9	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	same_section	5	4	5890	31034	3	0	1	AT4	18.7625495335	7.25450957927	19
+0.9	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	same_section	10	4	5890	31034	3	0	1	AT4	18.7625495335	7.25450957927	19
+0.9	author_overlap	expression_per_10k	VEGFA	necrosis	cellular	same_section	20	4	5890	31034	3	0	1	AT4	18.7625495335	7.25450957927	19
+0.9	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		22.2554238029	14.2253752848	20
+0.9	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		22.2554238029	14.2253752848	20
+0.9	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		22.2554238029	14.2253752848	20
+0.9	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	5	4	2076	32338	4	0	0		22.1236828726	14.0620487435	20
+0.9	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	10	4	2076	32338	4	0	0		22.1236828726	14.0620487435	20
+0.9	author_overlap	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	20	4	2076	32338	4	0	0		22.1236828726	14.0620487435	20
+0.9	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	5	4	39308	2098	4	0	0		1.7600427428	1.94067459998	20
+0.9	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	10	4	39308	2098	4	0	0		1.7600427428	1.94067459998	20
+0.9	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	20	4	39308	2098	4	0	0		1.7600427428	1.94067459998	20
+0.9	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	5	4	32338	2076	4	0	0		1.75471033778	1.91295266933	20
+0.9	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	10	4	32338	2076	4	0	0		1.75471033778	1.91295266933	20
+0.9	author_overlap	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	20	4	32338	2076	4	0	0		1.75471033778	1.91295266933	20
+0.9	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	5	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-1.7600427428	-1.94067459998	20
+0.9	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	10	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-1.7600427428	-1.94067459998	20
+0.9	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	20	4	2098	39308	0	0	4	AT10 | AT15 | AT3 | AT4	-1.7600427428	-1.94067459998	20
+0.9	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	5	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-1.75471033778	-1.91295266933	20
+0.9	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	10	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-1.75471033778	-1.91295266933	20
+0.9	author_overlap	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	20	4	2076	32338	0	0	4	AT10 | AT15 | AT3 | AT4	-1.75471033778	-1.91295266933	20
+0.9	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		5.62409846138	6.44399257135	3
+0.9	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		5.62409846138	6.44399257135	3
+0.9	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		5.62409846138	6.44399257135	3
+0.9	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		2.65832508948	2.0764253768	3
+0.9	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		2.65832508948	2.0764253768	3
+0.9	author_overlap	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		1.95170488792	1.95170488792	3
+0.9	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	5	4	5923	39308	4	0	0		4.52304947017	2.4749357405	19
+0.9	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	10	4	5923	39308	4	0	0		4.52304947017	2.4749357405	19
+0.9	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	20	4	5923	39308	4	0	0		4.52304947017	2.4749357405	19
+0.9	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	5	4	5890	31034	4	0	0		4.6367726021	2.37335988643	19
+0.9	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	10	4	5890	31034	4	0	0		4.6367726021	2.37335988643	19
+0.9	author_overlap	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	20	4	5890	31034	4	0	0		4.6367726021	2.37335988643	19
+0.9	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	5	4	39308	5925	4	0	0		9.28372071683	9.44355890019	19
+0.9	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	10	4	39308	5925	4	0	0		9.28372071683	9.44355890019	19
+0.9	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	20	4	39308	5925	4	0	0		9.28372071683	9.44355890019	19
+0.9	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	5	4	31034	5892	4	0	0		10.4642669591	11.2395455263	19
+0.9	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	10	4	31034	5892	4	0	0		10.4642669591	11.2395455263	19
+0.9	author_overlap	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	20	4	31034	5892	4	0	0		10.4642669591	11.2395455263	19
+0.9	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	5	3	7286	24759	0	0	3	AT10 | AT3 | AT4	-7.33769471382	-6.6278086262	13
+0.9	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	10	3	7286	24759	0	0	3	AT10 | AT3 | AT4	-7.33769471382	-6.6278086262	13
+0.9	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	20	3	7286	24759	0	0	3	AT10 | AT3 | AT4	-7.33769471382	-6.6278086262	13
+0.9	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	5	3	7250	12528	0	0	3	AT10 | AT3 | AT4	-9.57766423541	-11.374842454	13
+0.9	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	10	3	7250	12528	0	0	3	AT10 | AT3 | AT4	-9.57766423541	-11.374842454	13
+0.9	author_overlap	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	20	3	7250	12528	0	0	3	AT10 | AT3 | AT4	-9.57766423541	-11.374842454	13
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	5	3	427	24759	1	0	2	AT3 | AT4	-5.57070680336	-2.55546927917	5
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	10	3	427	24759	1	0	2	AT3 | AT4	-5.57070680336	-2.55546927917	5
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	20	3	427	24759	1	0	2	AT3 | AT4	-5.57070680336	-2.55546927917	5
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	5	3	394	6315	1	0	2	AT10 | AT3	-7.89225593599	-7.13660020993	5
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	10	3	394	6315	1	0	2	AT10 | AT3	-7.89225593599	-7.13660020993	5
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	20	3	394	6315	1	0	2	AT10 | AT3	-7.89225593599	-7.13660020993	5
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	5	0	0	0	0	0	0		NA	NA	0
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	10	0	0	0	0	0	0		NA	NA	0
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	20	0	0	0	0	0	0		NA	NA	0
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	5	0	0	0	0	0	0		NA	NA	0
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	10	0	0	0	0	0	0		NA	NA	0
+0.9	author_overlap	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	20	0	0	0	0	0	0		NA	NA	0
+0.9	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	5	4	2098	39308	2	0	2	AT3 | AT4	13.2145389216	6.12029143675	20
+0.9	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	10	4	2098	39308	2	0	2	AT3 | AT4	13.2145389216	6.12029143675	20
+0.9	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	20	4	2098	39308	2	0	2	AT3 | AT4	13.2145389216	6.12029143675	20
+0.9	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	5	4	2076	32338	2	0	2	AT3 | AT4	15.2897131016	7.59465497396	20
+0.9	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	10	4	2076	32338	2	0	2	AT3 | AT4	15.2897131016	7.59465497396	20
+0.9	author_overlap	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	20	4	2076	32338	2	0	2	AT3 | AT4	15.2897131016	7.59465497396	20
+0.9	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		8.70590341311	12.5253310327	3
+0.9	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		8.70590341311	12.5253310327	3
+0.9	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		8.70590341311	12.5253310327	3
+0.9	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		9.74230311802	8.97716389291	3
+0.9	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		9.74230311802	8.97716389291	3
+0.9	author_overlap	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		2.53137310496	2.53137310496	3
+0.9	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	2098	39308	2	0	2	AT3 | AT4	0.0590667462345	-0.0167163583784	20
+0.9	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	2098	39308	2	0	2	AT3 | AT4	0.0590667462345	-0.0167163583784	20
+0.9	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	2098	39308	2	0	2	AT3 | AT4	0.0590667462345	-0.0167163583784	20
+0.9	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	same_section	5	4	2076	32338	2	0	2	AT3 | AT4	0.044350037609	-0.030292724683	20
+0.9	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	same_section	10	4	2076	32338	2	0	2	AT3 | AT4	0.044350037609	-0.030292724683	20
+0.9	author_overlap	relative	ac_gliosis1	perinecrotic	cellular	same_section	20	4	2076	32338	2	0	2	AT3 | AT4	0.044350037609	-0.030292724683	20
+0.9	author_overlap	relative	ac_prog	cellular	perinecrotic	all_sections	5	4	39308	2098	4	0	0		0.336514949381	0.321821206796	20
+0.9	author_overlap	relative	ac_prog	cellular	perinecrotic	all_sections	10	4	39308	2098	4	0	0		0.336514949381	0.321821206796	20
+0.9	author_overlap	relative	ac_prog	cellular	perinecrotic	all_sections	20	4	39308	2098	4	0	0		0.336514949381	0.321821206796	20
+0.9	author_overlap	relative	ac_prog	cellular	perinecrotic	same_section	5	4	32338	2076	4	0	0		0.345359904661	0.306732236809	20
+0.9	author_overlap	relative	ac_prog	cellular	perinecrotic	same_section	10	4	32338	2076	4	0	0		0.345359904661	0.306732236809	20
+0.9	author_overlap	relative	ac_prog	cellular	perinecrotic	same_section	20	4	32338	2076	4	0	0		0.345359904661	0.306732236809	20
+0.9	author_overlap	relative	ac_prog	cellular	necrosis	all_sections	5	4	39308	5925	4	0	0		0.250821114056	0.304180419913	19
+0.9	author_overlap	relative	ac_prog	cellular	necrosis	all_sections	10	4	39308	5925	4	0	0		0.250821114056	0.304180419913	19
+0.9	author_overlap	relative	ac_prog	cellular	necrosis	all_sections	20	4	39308	5925	4	0	0		0.250821114056	0.304180419913	19
+0.9	author_overlap	relative	ac_prog	cellular	necrosis	same_section	5	4	31034	5892	4	0	0		0.28902072134	0.285374073446	19
+0.9	author_overlap	relative	ac_prog	cellular	necrosis	same_section	10	4	31034	5892	4	0	0		0.28902072134	0.285374073446	19
+0.9	author_overlap	relative	ac_prog	cellular	necrosis	same_section	20	4	31034	5892	4	0	0		0.28902072134	0.285374073446	19
+0.9	author_overlap	relative	ac_prog	cellular	pseudopalisade	all_sections	5	3	35384	95	3	0	0		0.35658670189	0.333103124531	3
+0.9	author_overlap	relative	ac_prog	cellular	pseudopalisade	all_sections	10	3	35384	95	3	0	0		0.35658670189	0.333103124531	3
+0.9	author_overlap	relative	ac_prog	cellular	pseudopalisade	all_sections	20	3	35384	95	3	0	0		0.35658670189	0.333103124531	3
+0.9	author_overlap	relative	ac_prog	cellular	pseudopalisade	same_section	5	2	4694	53	2	0	0		0.487104897297	0.307271775192	3
+0.9	author_overlap	relative	ac_prog	cellular	pseudopalisade	same_section	10	2	4694	53	2	0	0		0.487104897297	0.307271775192	3
+0.9	author_overlap	relative	ac_prog	cellular	pseudopalisade	same_section	20	1	4532	43	1	0	0		0.495747732293	0.495747732293	3
+0.9	author_overlap	relative	gliosis	perinecrotic	cellular	all_sections	5	4	2098	39308	2	0	2	AT3 | AT4	0.325761983156	0.137037943166	20
+0.9	author_overlap	relative	gliosis	perinecrotic	cellular	all_sections	10	4	2098	39308	2	0	2	AT3 | AT4	0.325761983156	0.137037943166	20
+0.9	author_overlap	relative	gliosis	perinecrotic	cellular	all_sections	20	4	2098	39308	2	0	2	AT3 | AT4	0.325761983156	0.137037943166	20
+0.9	author_overlap	relative	gliosis	perinecrotic	cellular	same_section	5	4	2076	32338	2	0	2	AT3 | AT4	0.336331469081	0.136077420519	20
+0.9	author_overlap	relative	gliosis	perinecrotic	cellular	same_section	10	4	2076	32338	2	0	2	AT3 | AT4	0.336331469081	0.136077420519	20
+0.9	author_overlap	relative	gliosis	perinecrotic	cellular	same_section	20	4	2076	32338	2	0	2	AT3 | AT4	0.336331469081	0.136077420519	20
+0.9	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	all_sections	5	3	2006	95	2	0	1	AT10	0.0460083980254	-0.000399439116138	3
+0.9	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	all_sections	10	3	2006	95	2	0	1	AT10	0.0460083980254	-0.000399439116138	3
+0.9	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	all_sections	20	3	2006	95	2	0	1	AT10	0.0460083980254	-0.000399439116138	3
+0.9	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	same_section	5	3	64	47	2	0	1	AT4	0.0621315916669	0.0795873108691	3
+0.9	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	same_section	10	2	37	38	1	0	1	AT4	-0.011690106055	0.0376469996408	3
+0.9	author_overlap	relative	gliosis	perinecrotic	pseudopalisade	same_section	20	1	22	28	1	0	0		0.0858003692453	0.0858003692453	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	cellular	all_sections	5	3	95	35384	3	0	0		0.201157020839	0.280442158257	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	cellular	all_sections	10	3	95	35384	3	0	0		0.201157020839	0.280442158257	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	cellular	all_sections	20	3	95	35384	3	0	0		0.201157020839	0.280442158257	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	cellular	same_section	5	2	53	4694	2	0	0		0.217270361226	0.154736267385	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	cellular	same_section	10	2	53	4694	2	0	0		0.217270361226	0.154736267385	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	cellular	same_section	20	1	43	4532	1	0	0		0.083695833274	0.083695833274	3
+0.9	author_overlap	relative	hypoxic1	necrosis	cellular	all_sections	5	4	5925	39308	3	0	1	AT10	-0.0603946794053	0.262819037644	19
+0.9	author_overlap	relative	hypoxic1	necrosis	cellular	all_sections	10	4	5925	39308	3	0	1	AT10	-0.0603946794053	0.262819037644	19
+0.9	author_overlap	relative	hypoxic1	necrosis	cellular	all_sections	20	4	5925	39308	3	0	1	AT10	-0.0603946794053	0.262819037644	19
+0.9	author_overlap	relative	hypoxic1	necrosis	cellular	same_section	5	4	5892	31034	3	0	1	AT10	-0.000738764804374	0.273932662835	19
+0.9	author_overlap	relative	hypoxic1	necrosis	cellular	same_section	10	4	5892	31034	3	0	1	AT10	-0.000738764804374	0.273932662835	19
+0.9	author_overlap	relative	hypoxic1	necrosis	cellular	same_section	20	4	5892	31034	3	0	1	AT10	-0.000738764804374	0.273932662835	19
+0.9	author_overlap	relative	hypoxic1	perinecrotic	cellular	all_sections	5	4	2098	39308	4	0	0		0.0448789871078	0.28377829712	20
+0.9	author_overlap	relative	hypoxic1	perinecrotic	cellular	all_sections	10	4	2098	39308	4	0	0		0.0448789871078	0.28377829712	20
+0.9	author_overlap	relative	hypoxic1	perinecrotic	cellular	all_sections	20	4	2098	39308	4	0	0		0.0448789871078	0.28377829712	20
+0.9	author_overlap	relative	hypoxic1	perinecrotic	cellular	same_section	5	4	2076	32338	4	0	0		0.0573210467433	0.273748460589	20
+0.9	author_overlap	relative	hypoxic1	perinecrotic	cellular	same_section	10	4	2076	32338	4	0	0		0.0573210467433	0.273748460589	20
+0.9	author_overlap	relative	hypoxic1	perinecrotic	cellular	same_section	20	4	2076	32338	4	0	0		0.0573210467433	0.273748460589	20
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	all_sections	5	3	95	5822	3	0	0		0.243545978246	0.100946416162	4
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	all_sections	10	3	95	5822	3	0	0		0.243545978246	0.100946416162	4
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	all_sections	20	3	95	5822	3	0	0		0.243545978246	0.100946416162	4
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	same_section	5	3	81	62	1	0	2	AT15 | AT4	0.00053803314057	-0.0206722573642	4
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	same_section	10	2	71	56	1	0	1	AT15	-0.0179029796013	-0.00686052090064	4
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	necrosis	same_section	20	2	71	56	1	0	1	AT15	-0.0179029796013	-0.00686052090064	4
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	3	95	2006	3	0	0		0.158709841655	0.077445466077	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	3	95	2006	3	0	0		0.158709841655	0.077445466077	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	3	95	2006	3	0	0		0.158709841655	0.077445466077	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	5	3	47	64	1	0	2	AT10 | AT4	-0.010273924753	-0.0298700853355	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	10	2	38	37	1	0	1	AT4	-0.120016743162	-0.0165226971744	3
+0.9	author_overlap	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	20	1	28	22	1	0	0		0.000550267092632	0.000550267092632	3
+0.9	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	1659	38951	2	0	2	AT3 | AT4	1.42328366738	-0.410606612069	15
+0.9	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	1659	38951	2	0	2	AT3 | AT4	1.42328366738	-0.410606612069	15
+0.9	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	1659	38951	2	0	2	AT3 | AT4	1.42328366738	-0.410606612069	15
+0.9	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	same_section	5	4	1634	23379	2	0	2	AT3 | AT4	1.06032232044	-0.492668752268	15
+0.9	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	same_section	10	4	1634	23379	2	0	2	AT3 | AT4	1.06032232044	-0.492668752268	15
+0.9	exclusive	abundance	ac_gliosis1	perinecrotic	cellular	same_section	20	4	1634	23379	2	0	2	AT3 | AT4	1.06032232044	-0.492668752268	15
+0.9	exclusive	abundance	ac_prog	cellular	perinecrotic	all_sections	5	4	38951	1659	4	0	0		6.52762195237	6.87087076138	15
+0.9	exclusive	abundance	ac_prog	cellular	perinecrotic	all_sections	10	4	38951	1659	4	0	0		6.52762195237	6.87087076138	15
+0.9	exclusive	abundance	ac_prog	cellular	perinecrotic	all_sections	20	4	38951	1659	4	0	0		6.52762195237	6.87087076138	15
+0.9	exclusive	abundance	ac_prog	cellular	perinecrotic	same_section	5	4	23379	1634	4	0	0		6.05430593369	6.35336850859	15
+0.9	exclusive	abundance	ac_prog	cellular	perinecrotic	same_section	10	4	23379	1634	4	0	0		6.05430593369	6.35336850859	15
+0.9	exclusive	abundance	ac_prog	cellular	perinecrotic	same_section	20	4	23379	1634	4	0	0		6.05430593369	6.35336850859	15
+0.9	exclusive	abundance	ac_prog	cellular	necrosis	all_sections	5	4	38951	5619	4	0	0		7.73300986715	7.58747132363	14
+0.9	exclusive	abundance	ac_prog	cellular	necrosis	all_sections	10	4	38951	5619	4	0	0		7.73300986715	7.58747132363	14
+0.9	exclusive	abundance	ac_prog	cellular	necrosis	all_sections	20	4	38951	5619	4	0	0		7.73300986715	7.58747132363	14
+0.9	exclusive	abundance	ac_prog	cellular	necrosis	same_section	5	4	21304	5591	4	0	0		7.5581178057	6.94941203836	14
+0.9	exclusive	abundance	ac_prog	cellular	necrosis	same_section	10	4	21304	5591	4	0	0		7.5581178057	6.94941203836	14
+0.9	exclusive	abundance	ac_prog	cellular	necrosis	same_section	20	4	21304	5591	4	0	0		7.5581178057	6.94941203836	14
+0.9	exclusive	abundance	ac_prog	cellular	pseudopalisade	all_sections	5	2	23559	36	2	0	0		2.8255058765	2.92344080459	1
+0.9	exclusive	abundance	ac_prog	cellular	pseudopalisade	all_sections	10	2	23559	36	2	0	0		2.8255058765	2.92344080459	1
+0.9	exclusive	abundance	ac_prog	cellular	pseudopalisade	all_sections	20	1	14435	26	1	0	0		3.01232710724	3.01232710724	1
+0.9	exclusive	abundance	ac_prog	cellular	pseudopalisade	same_section	5	1	145	5	1	0	0		1.47905556264	1.47905556264	1
+0.9	exclusive	abundance	ac_prog	cellular	pseudopalisade	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	abundance	ac_prog	cellular	pseudopalisade	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	abundance	gliosis	perinecrotic	cellular	all_sections	5	4	1659	38951	2	0	2	AT3 | AT4	8.24801264586	4.00066580402	15
+0.9	exclusive	abundance	gliosis	perinecrotic	cellular	all_sections	10	4	1659	38951	2	0	2	AT3 | AT4	8.24801264586	4.00066580402	15
+0.9	exclusive	abundance	gliosis	perinecrotic	cellular	all_sections	20	4	1659	38951	2	0	2	AT3 | AT4	8.24801264586	4.00066580402	15
+0.9	exclusive	abundance	gliosis	perinecrotic	cellular	same_section	5	4	1634	23379	2	0	2	AT3 | AT4	9.39018095603	5.10663644014	15
+0.9	exclusive	abundance	gliosis	perinecrotic	cellular	same_section	10	4	1634	23379	2	0	2	AT3 | AT4	9.39018095603	5.10663644014	15
+0.9	exclusive	abundance	gliosis	perinecrotic	cellular	same_section	20	4	1634	23379	2	0	2	AT3 | AT4	9.39018095603	5.10663644014	15
+0.9	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	5	2	1274	36	1	0	1	AT4	6.9499425748	2.42483103558	1
+0.9	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	10	2	1274	36	1	0	1	AT4	6.9499425748	2.42483103558	1
+0.9	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	all_sections	20	1	1155	26	1	0	0		7.88795132465	7.88795132465	1
+0.9	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	same_section	5	1	22	26	1	0	0		2.5501951342	2.5501951342	1
+0.9	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	same_section	10	1	22	26	1	0	0		2.5501951342	2.5501951342	1
+0.9	exclusive	abundance	gliosis	perinecrotic	pseudopalisade	same_section	20	1	22	26	1	0	0		2.5501951342	2.5501951342	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		10.1259898044	18.1471564575	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		10.1259898044	18.1471564575	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		2.47837304159	2.47837304159	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		14.6138345412	14.6138345412	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	abundance	hypoxic1	necrosis	cellular	all_sections	5	4	5619	38951	1	0	3	AT10 | AT15 | AT3	-5.37240401668	-2.5327758496	14
+0.9	exclusive	abundance	hypoxic1	necrosis	cellular	all_sections	10	4	5619	38951	1	0	3	AT10 | AT15 | AT3	-5.37240401668	-2.5327758496	14
+0.9	exclusive	abundance	hypoxic1	necrosis	cellular	all_sections	20	4	5619	38951	1	0	3	AT10 | AT15 | AT3	-5.37240401668	-2.5327758496	14
+0.9	exclusive	abundance	hypoxic1	necrosis	cellular	same_section	5	4	5591	21304	1	0	3	AT10 | AT15 | AT3	-1.63089104129	2.47826509532	14
+0.9	exclusive	abundance	hypoxic1	necrosis	cellular	same_section	10	4	5591	21304	1	0	3	AT10 | AT15 | AT3	-1.63089104129	2.47826509532	14
+0.9	exclusive	abundance	hypoxic1	necrosis	cellular	same_section	20	4	5591	21304	1	0	3	AT10 | AT15 | AT3	-1.63089104129	2.47826509532	14
+0.9	exclusive	abundance	hypoxic1	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		-1.07743497396	5.91370989192	15
+0.9	exclusive	abundance	hypoxic1	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		-1.07743497396	5.91370989192	15
+0.9	exclusive	abundance	hypoxic1	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		-1.07743497396	5.91370989192	15
+0.9	exclusive	abundance	hypoxic1	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		1.70520805748	10.4528715197	15
+0.9	exclusive	abundance	hypoxic1	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		1.70520805748	10.4528715197	15
+0.9	exclusive	abundance	hypoxic1	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		1.70520805748	10.4528715197	15
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	5	2	36	4934	2	0	0		13.8115113786	13.6193536899	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	10	2	36	4934	2	0	0		13.8115113786	13.6193536899	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	all_sections	20	1	26	4894	1	0	0		2.57801440729	2.57801440729	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	same_section	5	1	26	27	0	0	1	AT15	-1.38920789812	-1.38920789812	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	same_section	10	1	26	27	0	0	1	AT15	-1.38920789812	-1.38920789812	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	necrosis	same_section	20	1	26	27	0	0	1	AT15	-1.38920789812	-1.38920789812	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	2	36	1274	2	0	0		10.2976998774	10.9416977117	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	2	36	1274	2	0	0		10.2976998774	10.9416977117	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	1	26	1155	1	0	0		0.855664484786	0.855664484786	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	5	1	26	22	0	0	1	AT15	-0.405514818322	-0.405514818322	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	10	1	26	22	0	0	1	AT15	-0.405514818322	-0.405514818322	1
+0.9	exclusive	abundance	hypoxic1	pseudopalisade	perinecrotic	same_section	20	1	26	22	0	0	1	AT15	-0.405514818322	-0.405514818322	1
+0.9	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		1.66838492473	2.18009949464	1
+0.9	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		1.66838492473	2.18009949464	1
+0.9	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		1.46487944142	1.46487944142	1
+0.9	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		1.04768224435	1.04768224435	1
+0.9	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	AKAP12	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	AKAP12	necrosis	cellular	all_sections	5	4	5617	38951	4	0	0		0.805369559124	2.00615835286	14
+0.9	exclusive	expression_per_10k	AKAP12	necrosis	cellular	all_sections	10	4	5617	38951	4	0	0		0.805369559124	2.00615835286	14
+0.9	exclusive	expression_per_10k	AKAP12	necrosis	cellular	all_sections	20	4	5617	38951	4	0	0		0.805369559124	2.00615835286	14
+0.9	exclusive	expression_per_10k	AKAP12	necrosis	cellular	same_section	5	4	5589	21304	4	0	0		0.95952931158	1.87134308895	14
+0.9	exclusive	expression_per_10k	AKAP12	necrosis	cellular	same_section	10	4	5589	21304	4	0	0		0.95952931158	1.87134308895	14
+0.9	exclusive	expression_per_10k	AKAP12	necrosis	cellular	same_section	20	4	5589	21304	4	0	0		0.95952931158	1.87134308895	14
+0.9	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		0.722766972529	1.81396366605	15
+0.9	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		0.722766972529	1.81396366605	15
+0.9	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		0.722766972529	1.81396366605	15
+0.9	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		0.809343972163	1.76878239607	15
+0.9	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		0.809343972163	1.76878239607	15
+0.9	exclusive	expression_per_10k	AKAP12	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		0.809343972163	1.76878239607	15
+0.9	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	5	2	36	23559	0	0	2	AT15 | AT4	-0.18003915349	-0.248700247105	1
+0.9	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	10	2	36	23559	0	0	2	AT15 | AT4	-0.18003915349	-0.248700247105	1
+0.9	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	all_sections	20	1	26	14435	0	0	1	AT15	-0.283719165587	-0.283719165587	1
+0.9	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	5	1	5	145	0	0	1	AT4	-0.118173023656	-0.118173023656	1
+0.9	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	ALDH1L1	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	5	4	5617	38951	0	0	4	AT10 | AT15 | AT3 | AT4	0.175178136842	-0.196195067074	14
+0.9	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	10	4	5617	38951	0	0	4	AT10 | AT15 | AT3 | AT4	0.175178136842	-0.196195067074	14
+0.9	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	all_sections	20	4	5617	38951	0	0	4	AT10 | AT15 | AT3 | AT4	0.175178136842	-0.196195067074	14
+0.9	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	5	4	5589	21304	0	0	4	AT10 | AT15 | AT3 | AT4	0.184772726196	-0.137158628187	14
+0.9	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	10	4	5589	21304	0	0	4	AT10 | AT15 | AT3 | AT4	0.184772726196	-0.137158628187	14
+0.9	exclusive	expression_per_10k	ALDH1L1	necrosis	cellular	same_section	20	4	5589	21304	0	0	4	AT10 | AT15 | AT3 | AT4	0.184772726196	-0.137158628187	14
+0.9	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	5	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-0.119587780877	-0.308245995939	15
+0.9	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	10	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-0.119587780877	-0.308245995939	15
+0.9	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	all_sections	20	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-0.119587780877	-0.308245995939	15
+0.9	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	5	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-0.0922413741536	-0.261851104148	15
+0.9	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	10	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-0.0922413741536	-0.261851104148	15
+0.9	exclusive	expression_per_10k	ALDH1L1	perinecrotic	cellular	same_section	20	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-0.0922413741536	-0.261851104148	15
+0.9	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		0.0125575815416	0.316079836405	1
+0.9	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		0.0125575815416	0.316079836405	1
+0.9	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		0.0260930009321	0.0260930009321	1
+0.9	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	5	1	5	145	0	0	1	AT4	-0.17059773886	-0.17059773886	1
+0.9	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	ANXA2	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	ANXA2	necrosis	cellular	all_sections	5	4	5617	38951	4	0	0		-0.341227225312	1.24799443143	14
+0.9	exclusive	expression_per_10k	ANXA2	necrosis	cellular	all_sections	10	4	5617	38951	4	0	0		-0.341227225312	1.24799443143	14
+0.9	exclusive	expression_per_10k	ANXA2	necrosis	cellular	all_sections	20	4	5617	38951	4	0	0		-0.341227225312	1.24799443143	14
+0.9	exclusive	expression_per_10k	ANXA2	necrosis	cellular	same_section	5	4	5589	21304	4	0	0		-0.403125803418	1.02800768752	14
+0.9	exclusive	expression_per_10k	ANXA2	necrosis	cellular	same_section	10	4	5589	21304	4	0	0		-0.403125803418	1.02800768752	14
+0.9	exclusive	expression_per_10k	ANXA2	necrosis	cellular	same_section	20	4	5589	21304	4	0	0		-0.403125803418	1.02800768752	14
+0.9	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		0.695846371693	1.56352484532	15
+0.9	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		0.695846371693	1.56352484532	15
+0.9	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		0.695846371693	1.56352484532	15
+0.9	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		0.710487709703	1.51264640395	15
+0.9	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		0.710487709703	1.51264640395	15
+0.9	exclusive	expression_per_10k	ANXA2	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		0.710487709703	1.51264640395	15
+0.9	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	5	2	36	23559	0	0	2	AT15 | AT4	-2.93895371464	-2.91345472507	1
+0.9	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	10	2	36	23559	0	0	2	AT15 | AT4	-2.93895371464	-2.91345472507	1
+0.9	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	all_sections	20	1	26	14435	0	0	1	AT15	-2.75312832687	-2.75312832687	1
+0.9	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	5	1	5	145	0	0	1	AT4	-1.28589390595	-1.28589390595	1
+0.9	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	AQP4	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	AQP4	necrosis	cellular	all_sections	5	4	5617	38951	2	0	2	AT15 | AT4	-3.54669321823	-0.532840486604	14
+0.9	exclusive	expression_per_10k	AQP4	necrosis	cellular	all_sections	10	4	5617	38951	2	0	2	AT15 | AT4	-3.54669321823	-0.532840486604	14
+0.9	exclusive	expression_per_10k	AQP4	necrosis	cellular	all_sections	20	4	5617	38951	2	0	2	AT15 | AT4	-3.54669321823	-0.532840486604	14
+0.9	exclusive	expression_per_10k	AQP4	necrosis	cellular	same_section	5	4	5589	21304	2	0	2	AT15 | AT4	-3.47219926953	-0.659525389649	14
+0.9	exclusive	expression_per_10k	AQP4	necrosis	cellular	same_section	10	4	5589	21304	2	0	2	AT15 | AT4	-3.47219926953	-0.659525389649	14
+0.9	exclusive	expression_per_10k	AQP4	necrosis	cellular	same_section	20	4	5589	21304	2	0	2	AT15 | AT4	-3.47219926953	-0.659525389649	14
+0.9	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	5	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-3.76206670366	-3.14233271703	15
+0.9	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	10	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-3.76206670366	-3.14233271703	15
+0.9	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	all_sections	20	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-3.76206670366	-3.14233271703	15
+0.9	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	same_section	5	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-3.5398447626	-3.27316704887	15
+0.9	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	same_section	10	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-3.5398447626	-3.27316704887	15
+0.9	exclusive	expression_per_10k	AQP4	perinecrotic	cellular	same_section	20	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-3.5398447626	-3.27316704887	15
+0.9	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		1.67556482347	1.54252994289	1
+0.9	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		1.67556482347	1.54252994289	1
+0.9	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		1.70885639677	1.70885639677	1
+0.9	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		0.0889116774182	0.0889116774182	1
+0.9	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	BNIP3L	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	5	4	5617	38951	2	0	2	AT10 | AT4	2.05116741008	0.374708594318	14
+0.9	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	10	4	5617	38951	2	0	2	AT10 | AT4	2.05116741008	0.374708594318	14
+0.9	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	all_sections	20	4	5617	38951	2	0	2	AT10 | AT4	2.05116741008	0.374708594318	14
+0.9	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	same_section	5	4	5589	21304	2	0	2	AT10 | AT4	1.83852896108	0.354828214304	14
+0.9	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	same_section	10	4	5589	21304	2	0	2	AT10 | AT4	1.83852896108	0.354828214304	14
+0.9	exclusive	expression_per_10k	BNIP3L	necrosis	cellular	same_section	20	4	5589	21304	2	0	2	AT10 | AT4	1.83852896108	0.354828214304	14
+0.9	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		2.08666753785	1.49671066893	15
+0.9	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		2.08666753785	1.49671066893	15
+0.9	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		2.08666753785	1.49671066893	15
+0.9	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		1.8445415665	1.4257280424	15
+0.9	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		1.8445415665	1.4257280424	15
+0.9	exclusive	expression_per_10k	BNIP3L	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		1.8445415665	1.4257280424	15
+0.9	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		3.51327574878	3.27431253926	1
+0.9	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		3.51327574878	3.27431253926	1
+0.9	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		3.9282672925	3.9282672925	1
+0.9	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		3.07382901931	3.07382901931	1
+0.9	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	HILPDA	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	HILPDA	necrosis	cellular	all_sections	5	4	5617	38951	4	0	0		1.63309066529	1.42143127187	14
+0.9	exclusive	expression_per_10k	HILPDA	necrosis	cellular	all_sections	10	4	5617	38951	4	0	0		1.63309066529	1.42143127187	14
+0.9	exclusive	expression_per_10k	HILPDA	necrosis	cellular	all_sections	20	4	5617	38951	4	0	0		1.63309066529	1.42143127187	14
+0.9	exclusive	expression_per_10k	HILPDA	necrosis	cellular	same_section	5	4	5589	21304	4	0	0		1.80044897875	1.52177339751	14
+0.9	exclusive	expression_per_10k	HILPDA	necrosis	cellular	same_section	10	4	5589	21304	4	0	0		1.80044897875	1.52177339751	14
+0.9	exclusive	expression_per_10k	HILPDA	necrosis	cellular	same_section	20	4	5589	21304	4	0	0		1.80044897875	1.52177339751	14
+0.9	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		2.92151995377	3.3982808329	15
+0.9	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		2.92151995377	3.3982808329	15
+0.9	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		2.92151995377	3.3982808329	15
+0.9	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		2.97389387014	3.39695744748	15
+0.9	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		2.97389387014	3.39695744748	15
+0.9	exclusive	expression_per_10k	HILPDA	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		2.97389387014	3.39695744748	15
+0.9	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	5	2	36	23559	0	0	2	AT15 | AT4	-2.09929105456	-1.73980089316	1
+0.9	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	10	2	36	23559	0	0	2	AT15 | AT4	-2.09929105456	-1.73980089316	1
+0.9	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	all_sections	20	1	26	14435	0	0	1	AT15	-3.23046701655	-3.23046701655	1
+0.9	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		0.082282963928	0.082282963928	1
+0.9	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	SLC1A3	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	5	4	5617	38951	0	0	4	AT10 | AT15 | AT3 | AT4	0.284692436886	-1.61402349317	14
+0.9	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	10	4	5617	38951	0	0	4	AT10 | AT15 | AT3 | AT4	0.284692436886	-1.61402349317	14
+0.9	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	all_sections	20	4	5617	38951	0	0	4	AT10 | AT15 | AT3 | AT4	0.284692436886	-1.61402349317	14
+0.9	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	same_section	5	4	5589	21304	0	0	4	AT10 | AT15 | AT3 | AT4	-0.140251117847	-1.77002125783	14
+0.9	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	same_section	10	4	5589	21304	0	0	4	AT10 | AT15 | AT3 | AT4	-0.140251117847	-1.77002125783	14
+0.9	exclusive	expression_per_10k	SLC1A3	necrosis	cellular	same_section	20	4	5589	21304	0	0	4	AT10 | AT15 | AT3 | AT4	-0.140251117847	-1.77002125783	14
+0.9	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	5	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-1.22996777929	-2.25806621072	15
+0.9	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	10	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-1.22996777929	-2.25806621072	15
+0.9	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	all_sections	20	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-1.22996777929	-2.25806621072	15
+0.9	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	5	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-1.56148432372	-2.49557338823	15
+0.9	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	10	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-1.56148432372	-2.49557338823	15
+0.9	exclusive	expression_per_10k	SLC1A3	perinecrotic	cellular	same_section	20	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-1.56148432372	-2.49557338823	15
+0.9	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		44.9700569417	34.9967857676	1
+0.9	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		44.9700569417	34.9967857676	1
+0.9	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		58.3165220676	58.3165220676	1
+0.9	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		7.42538039636	7.42538039636	1
+0.9	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	VEGFA	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	VEGFA	necrosis	cellular	all_sections	5	4	5617	38951	4	0	0		18.616154323	7.43484966245	14
+0.9	exclusive	expression_per_10k	VEGFA	necrosis	cellular	all_sections	10	4	5617	38951	4	0	0		18.616154323	7.43484966245	14
+0.9	exclusive	expression_per_10k	VEGFA	necrosis	cellular	all_sections	20	4	5617	38951	4	0	0		18.616154323	7.43484966245	14
+0.9	exclusive	expression_per_10k	VEGFA	necrosis	cellular	same_section	5	4	5589	21304	4	0	0		20.3163917	8.37555028158	14
+0.9	exclusive	expression_per_10k	VEGFA	necrosis	cellular	same_section	10	4	5589	21304	4	0	0		20.3163917	8.37555028158	14
+0.9	exclusive	expression_per_10k	VEGFA	necrosis	cellular	same_section	20	4	5589	21304	4	0	0		20.3163917	8.37555028158	14
+0.9	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		23.1539345764	15.303236074	15
+0.9	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		23.1539345764	15.303236074	15
+0.9	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		23.1539345764	15.303236074	15
+0.9	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		23.9563116514	15.9116661025	15
+0.9	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		23.9563116514	15.9116661025	15
+0.9	exclusive	expression_per_10k	VEGFA	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		23.9563116514	15.9116661025	15
+0.9	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	5	4	38951	1659	4	0	0		1.70387408794	1.90288164123	15
+0.9	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	10	4	38951	1659	4	0	0		1.70387408794	1.90288164123	15
+0.9	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	all_sections	20	4	38951	1659	4	0	0		1.70387408794	1.90288164123	15
+0.9	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	5	4	23379	1634	4	0	0		1.73119015349	2.01019718042	15
+0.9	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	10	4	23379	1634	4	0	0		1.73119015349	2.01019718042	15
+0.9	exclusive	expression_per_10k	marker_ac	cellular	perinecrotic	same_section	20	4	23379	1634	4	0	0		1.73119015349	2.01019718042	15
+0.9	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	5	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-1.70387408794	-1.90288164123	15
+0.9	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	10	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-1.70387408794	-1.90288164123	15
+0.9	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	all_sections	20	4	1659	38951	0	0	4	AT10 | AT15 | AT3 | AT4	-1.70387408794	-1.90288164123	15
+0.9	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	5	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-1.73119015349	-2.01019718042	15
+0.9	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	10	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-1.73119015349	-2.01019718042	15
+0.9	exclusive	expression_per_10k	marker_gliosis	perinecrotic	cellular	same_section	20	4	1634	23379	0	0	4	AT10 | AT15 | AT3 | AT4	-1.73119015349	-2.01019718042	15
+0.9	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		10.3679680041	8.46196151617	1
+0.9	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		10.3679680041	8.46196151617	1
+0.9	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		13.0889236398	13.0889236398	1
+0.9	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		2.29304111972	2.29304111972	1
+0.9	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	marker_hypoxia	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	5	4	5617	38951	4	0	0		4.55291094643	2.49702846259	14
+0.9	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	10	4	5617	38951	4	0	0		4.55291094643	2.49702846259	14
+0.9	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	all_sections	20	4	5617	38951	4	0	0		4.55291094643	2.49702846259	14
+0.9	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	5	4	5589	21304	4	0	0		4.90235462961	2.63030053397	14
+0.9	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	10	4	5589	21304	4	0	0		4.90235462961	2.63030053397	14
+0.9	exclusive	expression_per_10k	marker_hypoxia	necrosis	cellular	same_section	20	4	5589	21304	4	0	0		4.90235462961	2.63030053397	14
+0.9	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	5	4	38951	5619	4	0	0		9.74019087398	9.74334897675	14
+0.9	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	10	4	38951	5619	4	0	0		9.74019087398	9.74334897675	14
+0.9	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	all_sections	20	4	38951	5619	4	0	0		9.74019087398	9.74334897675	14
+0.9	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	5	4	21304	5591	4	0	0		10.7192381209	10.012678491	14
+0.9	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	10	4	21304	5591	4	0	0		10.7192381209	10.012678491	14
+0.9	exclusive	niche_abundance	tm_dev_ac	cellular	necrosis	same_section	20	4	21304	5591	4	0	0		10.7192381209	10.012678491	14
+0.9	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	5	3	7286	24516	0	0	3	AT10 | AT3 | AT4	-7.42673502481	-6.70676077324	13
+0.9	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	10	3	7286	24516	0	0	3	AT10 | AT3 | AT4	-7.42673502481	-6.70676077324	13
+0.9	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	all_sections	20	3	7286	24516	0	0	3	AT10 | AT3 | AT4	-7.42673502481	-6.70676077324	13
+0.9	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	5	3	7250	12426	0	0	3	AT10 | AT3 | AT4	-9.64458715856	-11.4577130711	13
+0.9	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	10	3	7250	12426	0	0	3	AT10 | AT3 | AT4	-9.64458715856	-11.4577130711	13
+0.9	exclusive	niche_abundance	tm_dev_opc	infiltrating_grey	cellular	same_section	20	3	7250	12426	0	0	3	AT10 | AT3 | AT4	-9.64458715856	-11.4577130711	13
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	5	3	427	24516	1	0	2	AT3 | AT4	-5.65974711434	-2.63442142621	5
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	10	3	427	24516	1	0	2	AT3 | AT4	-5.65974711434	-2.63442142621	5
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	all_sections	20	3	427	24516	1	0	2	AT3 | AT4	-5.65974711434	-2.63442142621	5
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	5	3	394	6230	1	0	2	AT10 | AT3	-7.9937214585	-7.27682483808	5
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	10	3	394	6230	1	0	2	AT10 | AT3	-7.9937214585	-7.27682483808	5
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_grey	cellular	same_section	20	3	394	6230	1	0	2	AT10 | AT3	-7.9937214585	-7.27682483808	5
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	5	0	0	0	0	0	0		NA	NA	0
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	10	0	0	0	0	0	0		NA	NA	0
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	all_sections	20	0	0	0	0	0	0		NA	NA	0
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	5	0	0	0	0	0	0		NA	NA	0
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	10	0	0	0	0	0	0		NA	NA	0
+0.9	exclusive	niche_abundance	tm_dev_opc	leading_white	cellular	same_section	20	0	0	0	0	0	0		NA	NA	0
+0.9	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	5	4	1659	38951	2	0	2	AT3 | AT4	12.5670287012	5.48276737181	15
+0.9	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	10	4	1659	38951	2	0	2	AT3 | AT4	12.5670287012	5.48276737181	15
+0.9	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	all_sections	20	4	1659	38951	2	0	2	AT3 | AT4	12.5670287012	5.48276737181	15
+0.9	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	5	4	1634	23379	2	0	2	AT3 | AT4	14.1739423507	7.09254446661	15
+0.9	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	10	4	1634	23379	2	0	2	AT3 | AT4	14.1739423507	7.09254446661	15
+0.9	exclusive	niche_abundance	tm_gliosis	perinecrotic	cellular	same_section	20	4	1634	23379	2	0	2	AT3 | AT4	14.1739423507	7.09254446661	15
+0.9	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		7.43643632322	11.8145470678	1
+0.9	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		7.43643632322	11.8145470678	1
+0.9	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		3.44734386222	3.44734386222	1
+0.9	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	5	1	5	145	0	0	1	AT4	-5.03145962613	-5.03145962613	1
+0.9	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	niche_abundance	tm_hypoxia	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	relative	ac_gliosis1	perinecrotic	cellular	all_sections	5	4	1659	38951	2	0	2	AT3 | AT4	0.0754072678214	-0.000436104562769	15
+0.9	exclusive	relative	ac_gliosis1	perinecrotic	cellular	all_sections	10	4	1659	38951	2	0	2	AT3 | AT4	0.0754072678214	-0.000436104562769	15
+0.9	exclusive	relative	ac_gliosis1	perinecrotic	cellular	all_sections	20	4	1659	38951	2	0	2	AT3 | AT4	0.0754072678214	-0.000436104562769	15
+0.9	exclusive	relative	ac_gliosis1	perinecrotic	cellular	same_section	5	4	1634	23379	2	0	2	AT3 | AT4	0.0496571220724	-0.0256675186306	15
+0.9	exclusive	relative	ac_gliosis1	perinecrotic	cellular	same_section	10	4	1634	23379	2	0	2	AT3 | AT4	0.0496571220724	-0.0256675186306	15
+0.9	exclusive	relative	ac_gliosis1	perinecrotic	cellular	same_section	20	4	1634	23379	2	0	2	AT3 | AT4	0.0496571220724	-0.0256675186306	15
+0.9	exclusive	relative	ac_prog	cellular	perinecrotic	all_sections	5	4	38951	1659	4	0	0		0.350055035486	0.328700783249	15
+0.9	exclusive	relative	ac_prog	cellular	perinecrotic	all_sections	10	4	38951	1659	4	0	0		0.350055035486	0.328700783249	15
+0.9	exclusive	relative	ac_prog	cellular	perinecrotic	all_sections	20	4	38951	1659	4	0	0		0.350055035486	0.328700783249	15
+0.9	exclusive	relative	ac_prog	cellular	perinecrotic	same_section	5	4	23379	1634	4	0	0		0.375079366825	0.341335102427	15
+0.9	exclusive	relative	ac_prog	cellular	perinecrotic	same_section	10	4	23379	1634	4	0	0		0.375079366825	0.341335102427	15
+0.9	exclusive	relative	ac_prog	cellular	perinecrotic	same_section	20	4	23379	1634	4	0	0		0.375079366825	0.341335102427	15
+0.9	exclusive	relative	ac_prog	cellular	necrosis	all_sections	5	4	38951	5619	4	0	0		0.250303257627	0.305559626267	14
+0.9	exclusive	relative	ac_prog	cellular	necrosis	all_sections	10	4	38951	5619	4	0	0		0.250303257627	0.305559626267	14
+0.9	exclusive	relative	ac_prog	cellular	necrosis	all_sections	20	4	38951	5619	4	0	0		0.250303257627	0.305559626267	14
+0.9	exclusive	relative	ac_prog	cellular	necrosis	same_section	5	4	21304	5591	4	0	0		0.290216898796	0.303450131944	14
+0.9	exclusive	relative	ac_prog	cellular	necrosis	same_section	10	4	21304	5591	4	0	0		0.290216898796	0.303450131944	14
+0.9	exclusive	relative	ac_prog	cellular	necrosis	same_section	20	4	21304	5591	4	0	0		0.290216898796	0.303450131944	14
+0.9	exclusive	relative	ac_prog	cellular	pseudopalisade	all_sections	5	2	23559	36	2	0	0		0.282057644392	0.290464372104	1
+0.9	exclusive	relative	ac_prog	cellular	pseudopalisade	all_sections	10	2	23559	36	2	0	0		0.282057644392	0.290464372104	1
+0.9	exclusive	relative	ac_prog	cellular	pseudopalisade	all_sections	20	1	14435	26	1	0	0		0.348309277266	0.348309277266	1
+0.9	exclusive	relative	ac_prog	cellular	pseudopalisade	same_section	5	1	145	5	1	0	0		0.123098305146	0.123098305146	1
+0.9	exclusive	relative	ac_prog	cellular	pseudopalisade	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	relative	ac_prog	cellular	pseudopalisade	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	relative	gliosis	perinecrotic	cellular	all_sections	5	4	1659	38951	2	0	2	AT3 | AT4	0.351729331954	0.141674789804	15
+0.9	exclusive	relative	gliosis	perinecrotic	cellular	all_sections	10	4	1659	38951	2	0	2	AT3 | AT4	0.351729331954	0.141674789804	15
+0.9	exclusive	relative	gliosis	perinecrotic	cellular	all_sections	20	4	1659	38951	2	0	2	AT3 | AT4	0.351729331954	0.141674789804	15
+0.9	exclusive	relative	gliosis	perinecrotic	cellular	same_section	5	4	1634	23379	2	0	2	AT3 | AT4	0.345805850611	0.131548941978	15
+0.9	exclusive	relative	gliosis	perinecrotic	cellular	same_section	10	4	1634	23379	2	0	2	AT3 | AT4	0.345805850611	0.131548941978	15
+0.9	exclusive	relative	gliosis	perinecrotic	cellular	same_section	20	4	1634	23379	2	0	2	AT3 | AT4	0.345805850611	0.131548941978	15
+0.9	exclusive	relative	gliosis	perinecrotic	pseudopalisade	all_sections	5	2	1274	36	1	0	1	AT4	0.217744731988	0.0825974801043	1
+0.9	exclusive	relative	gliosis	perinecrotic	pseudopalisade	all_sections	10	2	1274	36	1	0	1	AT4	0.217744731988	0.0825974801043	1
+0.9	exclusive	relative	gliosis	perinecrotic	pseudopalisade	all_sections	20	1	1155	26	1	0	0		0.175618065975	0.175618065975	1
+0.9	exclusive	relative	gliosis	perinecrotic	pseudopalisade	same_section	5	1	22	26	1	0	0		0.0850596731734	0.0850596731734	1
+0.9	exclusive	relative	gliosis	perinecrotic	pseudopalisade	same_section	10	1	22	26	1	0	0		0.0850596731734	0.0850596731734	1
+0.9	exclusive	relative	gliosis	perinecrotic	pseudopalisade	same_section	20	1	22	26	1	0	0		0.0850596731734	0.0850596731734	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	cellular	all_sections	5	2	36	23559	2	0	0		0.246171466047	0.356426880403	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	cellular	all_sections	10	2	36	23559	2	0	0		0.246171466047	0.356426880403	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	cellular	all_sections	20	1	26	14435	1	0	0		0.179414398663	0.179414398663	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	cellular	same_section	5	1	5	145	1	0	0		0.215300120395	0.215300120395	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	cellular	same_section	10	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	cellular	same_section	20	0	0	0	0	0	0		NA	NA	1
+0.9	exclusive	relative	hypoxic1	necrosis	cellular	all_sections	5	4	5619	38951	3	0	1	AT10	-0.0683860722705	0.237901686552	14
+0.9	exclusive	relative	hypoxic1	necrosis	cellular	all_sections	10	4	5619	38951	3	0	1	AT10	-0.0683860722705	0.237901686552	14
+0.9	exclusive	relative	hypoxic1	necrosis	cellular	all_sections	20	4	5619	38951	3	0	1	AT10	-0.0683860722705	0.237901686552	14
+0.9	exclusive	relative	hypoxic1	necrosis	cellular	same_section	5	4	5591	21304	3	0	1	AT10	-0.00965384511799	0.280258199351	14
+0.9	exclusive	relative	hypoxic1	necrosis	cellular	same_section	10	4	5591	21304	3	0	1	AT10	-0.00965384511799	0.280258199351	14
+0.9	exclusive	relative	hypoxic1	necrosis	cellular	same_section	20	4	5591	21304	3	0	1	AT10	-0.00965384511799	0.280258199351	14
+0.9	exclusive	relative	hypoxic1	perinecrotic	cellular	all_sections	5	4	1659	38951	4	0	0		0.0208927960238	0.272474255769	15
+0.9	exclusive	relative	hypoxic1	perinecrotic	cellular	all_sections	10	4	1659	38951	4	0	0		0.0208927960238	0.272474255769	15
+0.9	exclusive	relative	hypoxic1	perinecrotic	cellular	all_sections	20	4	1659	38951	4	0	0		0.0208927960238	0.272474255769	15
+0.9	exclusive	relative	hypoxic1	perinecrotic	cellular	same_section	5	4	1634	23379	4	0	0		0.0417127630309	0.290294616213	15
+0.9	exclusive	relative	hypoxic1	perinecrotic	cellular	same_section	10	4	1634	23379	4	0	0		0.0417127630309	0.290294616213	15
+0.9	exclusive	relative	hypoxic1	perinecrotic	cellular	same_section	20	4	1634	23379	4	0	0		0.0417127630309	0.290294616213	15
+0.9	exclusive	relative	hypoxic1	pseudopalisade	necrosis	all_sections	5	2	36	4934	2	0	0		0.327549885729	0.13205487252	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	necrosis	all_sections	10	2	36	4934	2	0	0		0.327549885729	0.13205487252	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	necrosis	all_sections	20	1	26	4894	1	0	0		0.154668643941	0.154668643941	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	necrosis	same_section	5	1	26	27	0	0	1	AT15	-0.0259391425584	-0.0259391425584	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	necrosis	same_section	10	1	26	27	0	0	1	AT15	-0.0259391425584	-0.0259391425584	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	necrosis	same_section	20	1	26	27	0	0	1	AT15	-0.0259391425584	-0.0259391425584	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	5	2	36	1274	2	0	0		0.239762894828	0.0939457649521	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	10	2	36	1274	2	0	0		0.239762894828	0.0939457649521	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	all_sections	20	1	26	1155	1	0	0		0.127602588741	0.127602588741	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	5	1	26	22	1	0	0		0.00743419474793	0.00743419474793	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	10	1	26	22	1	0	0		0.00743419474793	0.00743419474793	1
+0.9	exclusive	relative	hypoxic1	pseudopalisade	perinecrotic	same_section	20	1	26	22	1	0	0		0.00743419474793	0.00743419474793	1

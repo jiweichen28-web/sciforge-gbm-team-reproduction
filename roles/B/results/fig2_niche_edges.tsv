@@ -1,0 +1,121 @@
+left	right	n_patients	equal_rho
+Astrocyte rich	Dev-like (AC)	5	0.339197105141
+Astrocyte rich	Dev-like (Neuron)	2	0.215412412883
+Astrocyte rich	Dev-like (OPC)	3	0.324575304974
+Astrocyte rich	Gliosis	4	0.0205472940118
+Astrocyte rich	Gliosis (diffuse)	3	0.275152847411
+Astrocyte rich	Gliosis transition	2	0.496536707498
+Astrocyte rich	Grey matter	4	0.154818410548
+Astrocyte rich	Hypoxic 1 (niche)	5	0.0803628168564
+Astrocyte rich	Hypoxic 2 (niche)	1	-0.143749133952
+Astrocyte rich	Immune (TAMs)	4	0.276539867307
+Astrocyte rich	Immune (resident)	1	0.205585959441
+Astrocyte rich	Pial layer	5	0.335213478804
+Astrocyte rich	Proliferative	4	0.21960130684
+Astrocyte rich	Vasculature	5	0.247381814089
+Astrocyte rich	White matter	4	0.310280971489
+Dev-like (AC)	Dev-like (Neuron)	4	0.3389593926
+Dev-like (AC)	Dev-like (OPC)	7	0.514917957558
+Dev-like (AC)	Gliosis	11	0.244650868608
+Dev-like (AC)	Gliosis (diffuse)	9	0.133603389641
+Dev-like (AC)	Gliosis transition	9	0.379631867665
+Dev-like (AC)	Grey matter	9	0.207991017631
+Dev-like (AC)	Hypoxic 1 (niche)	12	0.106331618275
+Dev-like (AC)	Hypoxic 2 (niche)	4	0.355794136796
+Dev-like (AC)	Immune (TAMs)	9	0.296468465532
+Dev-like (AC)	Immune (resident)	7	0.28675230963
+Dev-like (AC)	Pial layer	8	0.437402068268
+Dev-like (AC)	Proliferative	11	0.509186854444
+Dev-like (AC)	Vasculature	11	0.239883764114
+Dev-like (AC)	White matter	11	0.222966046436
+Dev-like (Neuron)	Dev-like (OPC)	3	0.425156275427
+Dev-like (Neuron)	Gliosis	3	0.189201570139
+Dev-like (Neuron)	Gliosis (diffuse)	2	0.351818961942
+Dev-like (Neuron)	Gliosis transition	3	0.319846669369
+Dev-like (Neuron)	Grey matter	3	0.178097593589
+Dev-like (Neuron)	Hypoxic 1 (niche)	4	0.152100376964
+Dev-like (Neuron)	Hypoxic 2 (niche)	1	0.181681767047
+Dev-like (Neuron)	Immune (TAMs)	1	0.320777140091
+Dev-like (Neuron)	Immune (resident)	2	0.294733940474
+Dev-like (Neuron)	Pial layer	3	0.157028888472
+Dev-like (Neuron)	Proliferative	4	0.564908142319
+Dev-like (Neuron)	Vasculature	3	0.230276035929
+Dev-like (Neuron)	White matter	4	0.173552726259
+Dev-like (OPC)	Gliosis	6	0.0367250621278
+Dev-like (OPC)	Gliosis (diffuse)	6	0.211490173187
+Dev-like (OPC)	Gliosis transition	6	0.195655981664
+Dev-like (OPC)	Grey matter	5	0.268690952603
+Dev-like (OPC)	Hypoxic 1 (niche)	7	0.0340066240148
+Dev-like (OPC)	Hypoxic 2 (niche)	3	0.12377495477
+Dev-like (OPC)	Immune (TAMs)	5	0.284248380507
+Dev-like (OPC)	Immune (resident)	5	0.356558753566
+Dev-like (OPC)	Pial layer	4	0.314957021072
+Dev-like (OPC)	Proliferative	7	0.604565896775
+Dev-like (OPC)	Vasculature	6	0.164098553358
+Dev-like (OPC)	White matter	6	0.294665066146
+Gliosis	Gliosis (diffuse)	9	0.193621417777
+Gliosis	Gliosis transition	8	0.583623550301
+Gliosis	Grey matter	8	0.00473416081308
+Gliosis	Hypoxic 1 (niche)	11	0.569621313745
+Gliosis	Hypoxic 2 (niche)	4	0.580823234575
+Gliosis	Immune (TAMs)	8	0.269002997203
+Gliosis	Immune (resident)	7	-0.0527657104791
+Gliosis	Pial layer	7	0.0799914329484
+Gliosis	Proliferative	10	0.138240791387
+Gliosis	Vasculature	10	0.229798358392
+Gliosis	White matter	10	-0.0587808337209
+Gliosis (diffuse)	Gliosis transition	7	0.260757687732
+Gliosis (diffuse)	Grey matter	6	0.0249893672005
+Gliosis (diffuse)	Hypoxic 1 (niche)	9	0.230241350322
+Gliosis (diffuse)	Hypoxic 2 (niche)	4	0.202270842793
+Gliosis (diffuse)	Immune (TAMs)	7	0.281356124275
+Gliosis (diffuse)	Immune (resident)	7	0.296094897402
+Gliosis (diffuse)	Pial layer	5	0.110858976296
+Gliosis (diffuse)	Proliferative	8	0.29938500556
+Gliosis (diffuse)	Vasculature	8	0.0931878400443
+Gliosis (diffuse)	White matter	8	0.0937103543364
+Gliosis transition	Grey matter	7	0.132506873569
+Gliosis transition	Hypoxic 1 (niche)	9	0.352757117496
+Gliosis transition	Hypoxic 2 (niche)	3	0.627400281717
+Gliosis transition	Immune (TAMs)	7	0.362634104084
+Gliosis transition	Immune (resident)	6	0.134700036271
+Gliosis transition	Pial layer	5	0.360919233236
+Gliosis transition	Proliferative	9	0.325837192894
+Gliosis transition	Vasculature	8	0.34362382079
+Gliosis transition	White matter	8	0.00921765461624
+Grey matter	Hypoxic 1 (niche)	9	0.049660020051
+Grey matter	Hypoxic 2 (niche)	2	0.158637384988
+Grey matter	Immune (TAMs)	7	0.0320073271771
+Grey matter	Immune (resident)	4	0.0370799847126
+Grey matter	Pial layer	6	0.446283952551
+Grey matter	Proliferative	8	0.190107936193
+Grey matter	Vasculature	8	0.0757968590754
+Grey matter	White matter	8	0.177186543992
+Hypoxic 1 (niche)	Hypoxic 2 (niche)	4	0.451422161256
+Hypoxic 1 (niche)	Immune (TAMs)	9	0.161194460889
+Hypoxic 1 (niche)	Immune (resident)	7	-0.0204316692979
+Hypoxic 1 (niche)	Pial layer	8	0.110593998396
+Hypoxic 1 (niche)	Proliferative	11	0.0269131223498
+Hypoxic 1 (niche)	Vasculature	11	0.145280860345
+Hypoxic 1 (niche)	White matter	11	-0.0524192447532
+Hypoxic 2 (niche)	Immune (TAMs)	3	0.221152995949
+Hypoxic 2 (niche)	Immune (resident)	4	-0.0825278842653
+Hypoxic 2 (niche)	Pial layer	1	-0.0374294234227
+Hypoxic 2 (niche)	Proliferative	4	0.367754227303
+Hypoxic 2 (niche)	Vasculature	4	0.0533846135641
+Hypoxic 2 (niche)	White matter	4	-0.0267315798191
+Immune (TAMs)	Immune (resident)	5	0.380397548118
+Immune (TAMs)	Pial layer	6	0.170427661602
+Immune (TAMs)	Proliferative	8	0.307284230221
+Immune (TAMs)	Vasculature	9	0.358706900895
+Immune (TAMs)	White matter	8	0.180257729506
+Immune (resident)	Pial layer	3	0.492573172576
+Immune (resident)	Proliferative	7	0.244201071559
+Immune (resident)	Vasculature	6	0.181281666247
+Immune (resident)	White matter	7	0.33291805491
+Pial layer	Proliferative	7	0.280780886674
+Pial layer	Vasculature	7	0.201629459777
+Pial layer	White matter	7	0.280234337611
+Proliferative	Vasculature	10	0.165442078681
+Proliferative	White matter	10	0.201541285032
+Vasculature	White matter	10	0.0661946644156
