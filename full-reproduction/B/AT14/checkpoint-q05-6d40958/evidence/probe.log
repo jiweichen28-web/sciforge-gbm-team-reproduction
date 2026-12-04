@@ -1,0 +1,12 @@
+Seed set to 0
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/anndata/_core/anndata.py:1758: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  utils.warn_names_duplicates("var")
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/lightning/pytorch/trainer/setup.py:175: GPU available but not used. You can set it by doing `Trainer(accelerator='gpu')`.
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/lightning/pytorch/trainer/configuration_validator.py:68: You passed in a `val_dataloader` but have no `validation_step`. Skipping val loop.
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=9` in the `DataLoader` to improve performance.
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/lib/python3.12/site-packages/lightning/pytorch/callbacks/model_checkpoint.py:588: `ModelCheckpoint(monitor='validation_loss')` could not find the monitored key in the returned metrics: ['elbo_train', 'epoch', 'step']. HINT: Did you call `log('validation_loss', value)` in the `LightningModule`?
+`Trainer.fit` stopped: `max_epochs=1` reached.
+Small direct/reloaded q05 max abs: 0.0

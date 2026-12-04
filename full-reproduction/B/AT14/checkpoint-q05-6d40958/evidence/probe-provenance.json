@@ -1,0 +1,30 @@
+{
+  "diagnostic": true,
+  "epoch": 1,
+  "checkpoint_sha256": "9f03634731f1618e4ec4b469ce946be8962f27e3fae51992cb201d9ba6600ba6",
+  "module_tensor_count": 58,
+  "max_abs": 0.0,
+  "rtol": 1e-07,
+  "atol": 1e-08,
+  "rejected": {
+    "missing_file": "[Errno 2] No such file or directory: '/var/folders/c_/q6kxs3vx7dd182784l3s3kgw0000gn/T/tmp.ZpuDz6zsb3/probe/absent.ckpt'",
+    "bad_sha": "Checkpoint SHA mismatch",
+    "wrong_epoch": "Checkpoint epoch or global step mismatch",
+    "missing_parameter": "Incomplete or incompatible module parameter keys"
+  },
+  "sections": {
+    "AT14-BRA-4-FO-2_1": 12,
+    "AT14-BRA-4-FO-2_2": 12,
+    "AT14-BRA-4-FO-4_1": 12,
+    "AT14-BRA-4-FO-4_2": 12
+  },
+  "genes": 128,
+  "states": 3,
+  "fit_device": "cpu",
+  "q05_device": "cpu",
+  "q05_batch_size": 1024,
+  "N_cells_per_location": 30,
+  "detection_alpha": 200,
+  "batch_key": "sample",
+  "spatial_resumed": false
+}

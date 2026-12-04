@@ -1,0 +1,5 @@
+section	tissue_spots	umi_available	umi_positive	umi_zero	umi_total	umi_median	pathology_columns	pathology_effect
+AT14-BRA-4-FO-2_1	3534	3534	3534	0	67172493	19216.5	0	NA
+AT14-BRA-4-FO-2_2	3192	3192	3192	0	30561043	8364.5	0	NA
+AT14-BRA-4-FO-4_1	2746	2746	2746	0	32790319	10809.0	0	NA
+AT14-BRA-4-FO-4_2	3915	3915	3915	0	36732781	9008.0	0	NA
