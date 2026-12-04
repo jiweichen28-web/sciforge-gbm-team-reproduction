@@ -4,7 +4,7 @@ from plot_common import *
 I = Path("full-reproduction/incoming")
 B = I / "B-figures-55e97aa/full-reproduction/B"
 C = I / "C-figures-5fd952d/full-reproduction/C"
-FORMAL = I / "B-S06-300-recompare-4ef36fa/validated"
+AT14 = I / "B-AT14-300-result-4ef36fa/full-reproduction/B/AT14/compare-300-03e4b0f/validated"
 L05 = I / "C-L05-final-bd9fabb/full-reproduction/C/L05-formal-v1"
 
 def dots(ax, data, label, value, unit):
@@ -78,17 +78,24 @@ fig, ax = figure(2.6)
 dots(ax, g, "gene", "rho", "Spearman correlation with radial measure")
 save(fig, "08-organoid-counts", g)
 
-h = read(FORMAL/"auxiliary/hypoxic.tsv").query("left == 'published' and right in ['checkpoint-40','joint-300']").copy()
-h["section_short"] = h.section.str.split("-FO-").str[-1]
-fig, axes = plt.subplots(2, 2, figsize=(183/25.4, 4.5), layout="constrained")
+h = read(AT14/"auxiliary/hypoxic.tsv").query("left == 'published' and right in ['joint-35','checkpoint-40','joint-300']").copy()
+sections = sorted(h.section.unique())
+models = ["joint-35", "checkpoint-40", "joint-300"]
+labels = ["35, short reference", "40, same reference as 300", "300, formal reference"]
+metrics = [("spearman", "Spearman correlation"), ("signed_difference", "Signed mean bias"), ("mae", "Mean absolute error")]
+fig, axes = plt.subplots(2, 3, figsize=(183/25.4, 4.55), layout="constrained")
 for row, (state, group) in zip(axes, h.groupby("state")):
-    for ax, field, label in zip(row, ["spearman","signed_difference"], ["Spearman correlation", "Signed mean bias"]):
-        for i, (model, part) in enumerate(group.groupby("right")):
-            ax.scatter(np.arange(4)+(i-.5)*.12, part[field], color=COLORS[i],
-                       marker="os"[i], label={"checkpoint-40":"40 epochs","joint-300":"300 epochs"}[model])
-        ax.set_xticks(range(4), group.section_short.drop_duplicates())
+    for ax, (field, label) in zip(row, metrics):
+        for i, model in enumerate(models):
+            part = group[group.right == model].set_index("section").loc[sections]
+            ax.scatter(np.arange(4)+(i-1)*.15, part[field], color=COLORS[i],
+                       marker="os^"[i], label=labels[i])
+        if field == "signed_difference":
+            ax.axhline(0, color="0.65", lw=.7)
+        ax.set_xticks(range(4), [section.split("-FO-")[-1] for section in sections])
         ax.set(title=state, ylabel=label)
-row[0].legend()
+handles, names = axes[0,0].get_legend_handles_labels()
+fig.legend(handles, names, loc="outside lower center", ncol=3, fontsize=8)
 save(fig, "11-at14", h)
 
 site = read(B18/"S04-within-patient.tsv")

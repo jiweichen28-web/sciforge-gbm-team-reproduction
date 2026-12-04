@@ -18,7 +18,7 @@
 
 **Direct measurements supported several hypoxia markers, with differences between assays and contrasts.** AT15 pseudopalisades had 52.40 more VEGFA UMIs per 10,000 total UMIs than cellular tumour, while ANXA2 was lower. In a separate within-site cell-type comparison using Xenium, HILPDA, BNIP3L and VEGFA were higher in Hypoxic than in AC-progenitor-like cells in eight of eight evaluable patients. HILPDA agreed in the matched RNA and ATAC analyses in all 12 patients. Gliosis-like AQP4 had opposite RNA and ATAC effects in five patients (Fig. 04).
 
-**Longer spatial fitting improved relative ordering more reliably than it recovered published abundance.** In a controlled comparison on the same AT14 trajectory, increasing from 40 to exactly 300 epochs improved Hypoxic 1 rank agreement with the published layer in all four sections. Mean abundance remained lower in all four. Hypoxic 2 rank agreement declined in both FO-4 sections even as absolute errors fell. The four sections lacked pathology labels for regional contrasts (Fig. 11).
+**Against the published layer, the exact 300-epoch fit lowered mean absolute error in all eight section–state comparisons with the 35-epoch fit, improved Hypoxic 1 ranking in all four sections while its mean abundance remained low, and reduced Hypoxic 2 rank agreement in both FO-4 sections (Fig. 11).** The 35→300 comparison changed both reference and spatial training. The same-reference 40→300 contrast showed the same directional pattern.
 
 ![Hypoxic 1 by pathology and pooling](figures/01-hypoxia-pathology.png)
 
@@ -30,7 +30,7 @@
 
 ![AT14 same-reference comparison](figures/11-at14.png)
 
-**Figure 11.** Rank agreement and mean bias against the published layer at 40 and exactly 300 epochs.
+**Figure 11.** Rank agreement, signed mean bias and mean absolute error against the published layer by section and state. The 35-epoch fit used a short-trained reference. The 40- and 300-epoch fits share the formal reference.
 
 ## Organoids and extended evidence
 
@@ -61,6 +61,23 @@
 **Pathological effect sizes depended on the unit of analysis.** The strict AT15 pseudopalisade contrast used 26 target and 21,522 reference spots across sections, and 26 and 33 within S33. The perinecrotic Hypoxic 1 differences were +1.81 and +29.34 percentage points for pooled spots and equal patient weights. Three of four patients showed positive core effects, with AT10 negative. Direct marker rates used positive-depth spots and summed UMIs. Xenium cell-type contrasts were matched by sampling site and did not register cells to Visium pathology masks.
 
 **The AT14 refit comparison preserved four section keys and 89 states.** The same-reference contrast used seed 0 and a 400-epoch reference with 32 draws. The 35-epoch spatial model used a different, three-epoch reference. The 310-epoch checkpoint came from the earlier spatial trajectory and supplies supplemental evidence. The exact 300 comparison is restricted to posterior abundance and ordering. Its four sections contained 13,387 aligned tissue spots.
+
+### AT14 comparison with the 35-epoch fit
+
+Both the reference signature and the spatial training budget differ between fits. Bias is the fitted mean minus the published mean. MAE is the mean absolute difference across aligned spots.
+
+| Section | State | Spots | Spearman at 35 → 300 | Mean bias at 35 → 300 | MAE at 35 → 300 |
+|---|---|---:|---:|---:|---:|
+| FO-2_1 | Hypoxic 1 | 3,534 | 0.321 → 0.602 | -2.603 → -2.549 | 2.713 → 2.656 |
+| FO-2_1 | Hypoxic 2 | 3,534 | 0.606 → 0.682 | +0.108 → +0.078 | 0.235 → 0.183 |
+| FO-2_2 | Hypoxic 1 | 3,192 | 0.720 → 0.875 | -5.043 → -4.993 | 5.128 → 5.034 |
+| FO-2_2 | Hypoxic 2 | 3,192 | 0.859 → 0.925 | -0.031 → -0.074 | 0.238 → 0.191 |
+| FO-4_1 | Hypoxic 1 | 2,746 | 0.655 → 0.788 | -0.124 → -0.183 | 0.464 → 0.399 |
+| FO-4_1 | Hypoxic 2 | 2,746 | 0.580 → 0.418 | +0.226 → +0.132 | 0.227 → 0.132 |
+| FO-4_2 | Hypoxic 1 | 3,915 | 0.443 → 0.768 | -0.320 → -0.398 | 0.599 → 0.543 |
+| FO-4_2 | Hypoxic 2 | 3,915 | 0.414 → 0.324 | +0.217 → +0.116 | 0.217 → 0.117 |
+
+### AT14 same-reference comparison
 
 | Section | Spots | Hypoxic 1 Spearman at 40 → 300 | Hypoxic 1 bias at 300 | Hypoxic 2 Spearman at 40 → 300 | Hypoxic 2 MAE at 40 → 300 |
 |---|---:|---:|---:|---:|---:|
