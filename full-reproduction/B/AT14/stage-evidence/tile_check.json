@@ -1,0 +1,13 @@
+{
+  "actual_draws": 64,
+  "comparison_draws": 32,
+  "median_abs": 0.1046590805053711,
+  "p95_abs": 1.2529512405395484,
+  "median_relative": 0.013666715051790863,
+  "p95_relative": 0.055285667338154244,
+  "model": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/stage-probe.Xq46QF/ref/model",
+  "model_sha256": "c74960dae14871605cbb9c63db759b115bbe1bb1f771942a1d813a560907e5bb",
+  "diagnostic": true,
+  "signature_sha256": "49a25683b3fd5e8ab458d2e1362077e2ecd0fe7f28c8280c02142bd49bffc5b2",
+  "seed": 0
+}

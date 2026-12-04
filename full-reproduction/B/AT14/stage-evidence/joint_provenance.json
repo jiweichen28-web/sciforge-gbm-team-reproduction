@@ -1,0 +1,8 @@
+{
+  "reference": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/stage-probe.Xq46QF/ref-export",
+  "reference_sha256": "43ed0d364bd2966c3113a6c09f80d0eb6d65bcc4982f18e459ce092f2f982929",
+  "spatial_epochs": 10,
+  "spots": 48,
+  "genes": 128,
+  "diagnostic": true
+}

@@ -1,0 +1,2 @@
+max_absolute_difference 0.0
+默认 32 draws q05 导出与分组抽样前 32 次吻合

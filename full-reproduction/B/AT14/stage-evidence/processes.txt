@@ -1,0 +1,3 @@
+  PID STARTED                      COMMAND
+24837 Fri Dec  4 13:04:17 2026     /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/bin/python -u full-reproduction/B/AT14/train.py --out data/cache/b-full-runs/AT14 --seed 0
+38433 Fri Dec  4 13:34:23 2026     /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/bin/python -u full-reproduction/B/AT14/continue_joint_v2.py

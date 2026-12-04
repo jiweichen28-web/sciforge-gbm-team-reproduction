@@ -1,0 +1,7 @@
+范围键	端点	状态	证据	验收边界
+B01/S06	正式参考持续训练	运行中	AT14/stage-evidence/processes.txt	13:04 启动 PID 24837 仍执行旧脚本，参考完成后由新接续接管
+B01/S05	10轮参考保存与重新载入	诊断通过	AT14/stage-evidence/reference_elbo.tsv;AT14/stage-evidence/checkpoints.sha256	恢复的是已训练模型及后验接口，未验证进行中的 Pyro 优化器逐步续训
+B01/S06	10,000参考 draws 与32对照	诊断通过	AT14/stage-evidence/reference_posterior.json;AT14/stage-evidence/official32.txt	小子集实际10000 draws；正式参考 draws 尚待400轮后重导出
+B01/S05	10轮四片联合及后验分表	诊断通过	AT14/stage-evidence/joint_elbo.tsv;AT14/stage-evidence/section_outputs.tsv	48点诊断，四片各12点，严禁替代正式13387点
+B01/S06	四片正式联合6000轮	已排队	AT14/continue_joint_v2.py;AT14/联合拟合预检.md	等待本轮400轮参考并重导出10000 draws
+B02/S03	AT14新后验NMF接力	诊断通过且正式排队	AT14/stage-evidence/nmf_stability.jsonl	rank 2 小诊断10次重启；正式候选秩等待本轮联合空间后验
