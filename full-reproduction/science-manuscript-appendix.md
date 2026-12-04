@@ -37,3 +37,5 @@
 - M01 在两层完整键上共有 16,761 对 metacell，9,464 对用于恶性比较。BAF 逐臂计数、各供体 UMI 分母和径向例外见丙补表。[丙补表](drafts/manuscript-v1/C/02/results-tables.md)
 
 [逐项采用表](review/manuscript-v1/adoption.tsv) · [返修复审](review/manuscript-v1/rereview.md)
+
+Gliosis 新进度已只读核对：生产搜秩 300/300，Kneedle 文件为 rank 5，17:00:46 回报拟合 6/100，甲复查为 9/100。搜秩阶段包待封存验收，全路线待 100 次拟合、载荷对照与复审。[丙搜秩封存任务](drafts/task-C-L05-search-rank5-v1.md)

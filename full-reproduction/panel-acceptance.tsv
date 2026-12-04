@@ -28,6 +28,6 @@ L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（�
 L02	C	ED10c–e S11–S13	直接配体分子读数、患者级程序及作者 LIANA 边核对	Primary nuclear UMI, public interaction resources	七供体四边两端直接 UMI 已核	review/C-communication-dd248d2.md	AT12 两项源端缺记录分别登记；表达不等同边输出
 L03	C	ED10	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	已验七供体边及作者键对账	review/C-11fc995.md	36450 共用边行，双方独有键为 0；张量另验
 L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	Other 七供体及作者边键已核	review/C-communication-dd248d2.md	共有792048；仅新算110020；仅作者77658；张量另验
-L05	C	ED10	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	quick 与只读种子审计已验，正式搜秩待齐	review/C-Other-lock-791c47d.md	复审搜秩216/300；拟合0/100；封存170条完整复核
+L05	C	ED10	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	生产搜秩 300/300，rank 5；阶段封存已派	drafts/task-C-L05-search-rank5-v1.md	复核时拟合9/100；搜秩图待验；全路线待载荷、对照与复审
 L06	C	ED10	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	共用锁主线及停止记录已签收；Other 排队	review/C-Other-lock-791c47d.md	现有 COO 短试已审；满轮哨兵未运行；正式300+100待回执
 V01	A	Supplementary Fig. 22	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	TCGA 与 Wang 原端点同口径实跑	A/V01/wang-original.md;A/V01/wang-original/logrank.tsv	Wang 97 可用 OS；GDC 扩充单列；原 top200 与联合235未恢复
