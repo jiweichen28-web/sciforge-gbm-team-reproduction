@@ -1,0 +1,6 @@
+ValueError: Expected parameter loc (Parameter of shape (1, 1)) of distribution Normal(loc: Parameter containing:
+tensor([[nan]], device='mps:0', requires_grad=True), scale: tensor([[nan]], device='mps:0', grad_fn=<SoftplusBackward0>)) to satisfy the constraint Real(), but found invalid values:
+Parameter containing:
+tensor([[nan]], device='mps:0', requires_grad=True)
+
+The above exception was the direct cause of the following exception:
