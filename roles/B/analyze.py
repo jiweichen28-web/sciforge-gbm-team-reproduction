@@ -82,7 +82,12 @@ def analysis_metrics(frame, mapping, genes):
     return pd.concat(metric_sets, axis=1), den
 
 
-def prepare(config, mapping, out, sample_map):
+def pathology_scores(labels, tolerance):
+    # 边界容差仅用于范围校验，阈值比较仍使用发布原值。
+    return labels.where(labels.ge(-tolerance) & labels.le(1 + tolerance))
+
+
+def prepare(config, mapping, out, sample_map, tolerance=0):
     audit, coverage, aggregates, positions, correlations = [], [], [], [], []
     regions = {name: HIST + label for name, label in config["regions"].items()}
     for path in sorted((CACHE / "prepared/visium").glob("*.tsv.gz")):
@@ -111,7 +116,7 @@ def prepare(config, mapping, out, sample_map):
                           invalid_six=int(denominator.isna().sum()), zero_six=int(denominator.eq(0).sum())))
         labels = frame.reindex(columns=regions.values())
         labels.columns = list(regions)
-        labels = labels.where(labels.ge(0) & labels.le(1))
+        labels = pathology_scores(labels, tolerance)
         for threshold in config["overlap_sensitivity"]:
             hits = labels.ge(threshold)
             multi = hits.sum(axis=1).gt(1)
@@ -278,7 +283,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dictionary", type=Path, default=BASE / "inputs/A-state-dictionary-v1.tsv")
     parser.add_argument("--out", type=Path, default=BASE / "results")
+    parser.add_argument("--pathology-tolerance", type=float, default=0)
     args = parser.parse_args()
+    if not np.isfinite(args.pathology_tolerance) or not 0 <= args.pathology_tolerance < 1:
+        parser.error("病理范围容差须为 [0,1) 内有限值")
+    if args.pathology_tolerance and args.out.resolve() == (BASE / "results").resolve():
+        parser.error("容差复跑须另设输出目录，保留原封存结果")
     config = yaml.safe_load((ROOT / "config/analysis.yaml").read_text())["spatial"]
     if not args.dictionary.is_file():
         parser.error("缺甲核验字典，主分析停止")
@@ -288,7 +298,7 @@ def main():
     if not sample_map.index.is_unique:
         raise ValueError("样本映射切片键重复")
     mapping = state_columns(config, args.dictionary, args.out)
-    agg, portal = prepare(config, mapping, args.out, sample_map)
+    agg, portal = prepare(config, mapping, args.out, sample_map, args.pathology_tolerance)
     if set(portal.section) != set(sample_map.index):
         raise ValueError("逐点输入和样本映射的切片集合不一致")
     coordinate_checks(portal, args.out)
