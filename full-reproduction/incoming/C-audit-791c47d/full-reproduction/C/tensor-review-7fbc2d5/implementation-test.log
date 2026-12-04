@@ -1,0 +1,2 @@
+quick 1 0 loss=1.57009246e-16 iterations 2
+All stop classes, strict equality at tolerance, COO save/reuse, conflict preservation and missing selector verified.

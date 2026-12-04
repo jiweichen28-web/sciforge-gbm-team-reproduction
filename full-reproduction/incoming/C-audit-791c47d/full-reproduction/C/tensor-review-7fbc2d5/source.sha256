@@ -1,0 +1,3 @@
+2c990e5b13299c76f383029f71e1f77ad3a78479f6e0b139b1dd9563ecc46dfd  full-reproduction/C/run_tensor.py
+d2b3af9bf3fc2632615276307efa4a3d4ea5188efa82317ff15cb33b9d32bcdf  full-reproduction/C/tensor-other-executor.json
+bc674682d01fd892afd3942f08f3dfd7e1ba5f200855d62f8b1cde9f56f3616e  full-reproduction/C/tensor-diagnostic-v1/coo_cp.py
