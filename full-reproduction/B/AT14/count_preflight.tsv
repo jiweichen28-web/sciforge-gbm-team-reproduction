@@ -1,0 +1,13 @@
+section	feature_type	columns	stored_values	nonfinite	negative	fractional	max_distance_to_integer
+AT14-BRA-4-FO-2_1	Cell state abundances	89	314526	0	0	314526	0.4999945923686028
+AT14-BRA-4-FO-2_1	Gene Expression	36601	17145818	0	0	0	0.0
+AT14-BRA-4-FO-2_1	Spatial niche abundances	11	32300	0	0	32300	0.49997005858957033
+AT14-BRA-4-FO-2_2	Cell state abundances	89	284088	0	0	284088	0.4999970391392708
+AT14-BRA-4-FO-2_2	Gene Expression	36601	9720884	0	0	0	0.0
+AT14-BRA-4-FO-2_2	Spatial niche abundances	11	30382	0	0	30382	0.49997043138880315
+AT14-BRA-4-FO-4_1	Cell state abundances	89	244394	0	0	244394	0.49998986124992373
+AT14-BRA-4-FO-4_1	Gene Expression	36601	9640911	0	0	0	0.0
+AT14-BRA-4-FO-4_1	Spatial niche abundances	11	23912	0	0	23912	0.4998942532063876
+AT14-BRA-4-FO-4_2	Cell state abundances	89	348435	0	0	348435	0.4999792486429214
+AT14-BRA-4-FO-4_2	Gene Expression	36601	12459162	0	0	0	0.0
+AT14-BRA-4-FO-4_2	Spatial niche abundances	11	35744	0	0	35744	0.49995673711506794
