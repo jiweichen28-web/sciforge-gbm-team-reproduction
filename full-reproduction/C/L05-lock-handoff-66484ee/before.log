@@ -1,0 +1,20 @@
+2026-12-04T10:41:40Z
+71743     1 71743 S    /bin/sh /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/finalize_pending.sh
+79863 79862 78345 RN   full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py other
+95708     1 95708 S    /bin/sh -c cd "$1"; export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMBA_NUM_THREADS=1 PYTHONUNBUFFERED=1 MPLBACKEND=Agg; /usr/bin/time -l /usr/bin/nice -n 12 full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated sh /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C
+95709 95708 95708 S    /usr/bin/time -l /usr/bin/nice -n 12 full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated
+95710 95709 95708 SN   full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated
+COMMAND     PID   USER   FD   TYPE DEVICE SIZE/OFF     NODE NAME
+python3.1 79863 cjwylf    3u   REG   1,16        0 74774460 full-reproduction/C/tensor.lock
+python3.1 95710 cjwylf    3u   REG   1,16        0 74774460 full-reproduction/C/tensor.lock
+stage	phase	verified	required	fact
+liana-gliosis	patient	7	7	88069 nuclei; 36450 edges
+tensor-gliosis	quick	1	1	500 recorded iterations
+tensor-gliosis	search	300	300	149302 recorded iterations
+tensor-gliosis	final	100	100	50000 recorded iterations
+liana-other	patient	7	7	277151 nuclei; 902068 edges
+tensor-other	quick	1	1	500 recorded iterations
+tensor-other	search	78	300	39000 recorded iterations
+tensor-other	final	0	100	0 recorded iterations
+gbo	Xenium sections	40	40	G04: unique CRC/local or Range section receipts
+gbo	E25 UMI sections	16	16	G05: unique section receipts
