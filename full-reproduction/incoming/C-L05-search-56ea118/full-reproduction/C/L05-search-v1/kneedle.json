@@ -1,0 +1,11 @@
+{
+  "rank": 5,
+  "kneed": "0.9.0",
+  "cell2cell": "0.7.4",
+  "tensorly": "0.8.1",
+  "online": false,
+  "S": 1.0,
+  "curve": "convex",
+  "direction": "decreasing",
+  "interp_method": "interp1d"
+}

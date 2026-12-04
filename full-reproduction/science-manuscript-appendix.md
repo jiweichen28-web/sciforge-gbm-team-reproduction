@@ -39,3 +39,5 @@
 [逐项采用表](review/manuscript-v1/adoption.tsv) · [返修复审](review/manuscript-v1/rereview.md)
 
 Gliosis 新进度已只读核对：生产搜秩 300/300，Kneedle 文件为 rank 5，17:00:46 回报拟合 6/100，甲复查为 9/100。搜秩阶段包待封存验收，全路线待 100 次拟合、载荷对照与复审。[丙搜秩封存任务](drafts/task-C-L05-search-rank5-v1.md)
+
+L05 搜秩包 56ea118 已验。300 键复算得 rank 5，作者补图同为五因子，原曲线未获得。正式拟合复查为 56/100，四轴载荷待件。[搜秩签收与入口补证](review/C-L05-search-56ea118.md)
