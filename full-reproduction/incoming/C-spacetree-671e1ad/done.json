@@ -1,0 +1,19 @@
+{
+  "section": "AT10-BRA-5-FO-1_2",
+  "seed": 0,
+  "scvi_epochs": 8,
+  "gat_epochs": 30,
+  "rna": 3638,
+  "spots": 3885,
+  "genes": 21623,
+  "edges": 119600,
+  "labels": [
+    "0",
+    "1",
+    "2",
+    "4",
+    "3",
+    "diploid"
+  ],
+  "max_rss_bytes": 1031028736
+}

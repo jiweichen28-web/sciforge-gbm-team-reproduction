@@ -1,0 +1,22 @@
+{
+  "scvi_epochs": 8,
+  "gat_epochs": 30,
+  "rna": 3638,
+  "spots": 3885,
+  "graph_edges": 119600,
+  "heldout_last_accuracy": 0.8571428656578064,
+  "published_spot_key_overlap": 3884,
+  "published_top_label_agreement": 1431,
+  "input_projection_receipt": "c9fefe988026fccbffda48183ebeb32ba5d64ad819eeceeaf9777423ff449f26",
+  "sha256": {
+    "done.json": "1194833176e6150fa806dc25cd211f1384e5fdca1b04af365a4a825173472223",
+    "public_counts.h5ad": "6dc22a4286734c48e69eba279c6c000fb37ea8abb55ca990b033b81ec39901bf",
+    "resume.log": "aa1241e5ce797bd5132c2de3950e38a91035fc63d7e5c4e23c2328a312e905d3",
+    "epochs.tsv": "98693a5f896c1b3e92238cfd0010ce43953e16222f52fb9aaf04ef0bbfbeb968",
+    "spot_predictions.tsv": "5e0b211f5a2101d06dcfdb278d3b657615fbf7bb48e6f32356e1cd0dbb090cb3",
+    "graph.tsv.gz": "8ff67d661d62dc1920211cd2bf881bc0cd7cc44e99774dfed6fd25e6e180ecbd",
+    "latent.tsv": "6c9358dff7c0c6753a2c52c97270faabe4e8cfbd6913711b1780d44ef00861cd",
+    "gat-checkpoint.pt": "c010500ffd5f8472d3361b45bfef5f1a231a9a6d69e366faf9455ffa0c64a0d9",
+    "scvi-checkpoint/model.pt": "3a45a815fcf8e72f6e09f8728da0ea05435daebf0d519533b618268c929a94b5"
+  }
+}

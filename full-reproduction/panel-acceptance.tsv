@@ -15,7 +15,7 @@ M01	A	Fig. 3a ED4	RNA/ATAC metacell 键、八个标记、全配对维度可支�
 K01	C	Fig. 4a,b,d ED5	AT10 逐核完整键匹配、克隆阈值/联合种子/同部位/混合状态与作者组成核对	AT10 clonality H5AD plus RNA annotations	已验部分	292c83b;49ad417	已有连接与组成，扩展条件以丙回执为准
 K02	C	Fig. 4d ED5	chr17 按位置配对折叠 BAF	Published L0/L1 BAF	已验发布位点层	292c83b	若扩展原始 BAF 列 K02 上游
 K03	C	Fig. 4g ED5	AT10 与 AT15 发布逐点克隆预测对齐到 Visium，定量空间共存、阈值、克隆熵、病理与组织位置	Published clone prediction H5AD, physical/portal key and array coordinates	已验发布点键层	review/C-11fc995.md	AT10 3884/3884；AT15 8374/8380；空间共存、熵和病理定量另验
-K04	C	Fig. 4f–h ED5	AT10 SpaceTree 短训练重跑，复核已发表切片及输入真值覆盖	AT10 published intermediate maps and seed nuclei; scVI 8 and GAT 30 epochs for matched trial; figure section AT10-BRA-5-FO-1_2	待C运行回执	NA	据交接从原 8 epoch scVI latent 接续 GAT；待丙封存并以回执确认
+K04	C	Fig. 4f–h ED5	AT10 SpaceTree 短训练重跑，复核已发表切片及输入真值覆盖	AT10 published intermediate maps and seed nuclei; scVI 8 and GAT 30 epochs for matched trial; figure section AT10-BRA-5-FO-1_2	真实短训已验	review/C-spacetree-671e1ad.md	scVI 8 + GAT 30；3885 预测点全部回查；作者原图与全模型另验
 K05	C	Fig. 4c,e Fig. 5b	AT3 LCM-WGS ROI 键、PyClone 组成/混合、Bray-Curtis 聚类、PairTree 父节点、ROI 与 Visium 状态相关	Published ROI proportion/tree tables; WGS remains controlled	已验发布 ROI 关联层	review/C-11fc995.md	35 ROI，34 共有 ROI；聚类与树结构产物另验；受控 WGS 未重跑
 T01	C	Fig. 5a ED6–7	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序和高多样性克隆子集	Published per-nucleus latent-times; raw spliced/unspliced availability audit	待C运行回执	NA	按端点协议及原始分母验收
 T02	C	ED8	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	已验 AT15 发布投影相关矩阵	review/C-11fc995.md	17 列、4244 点；分区结果另验；Cell2fate 未重训
