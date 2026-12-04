@@ -1,0 +1,11 @@
+{
+  "reference": "/private/var/folders/c_/q6kxs3vx7dd182784l3s3kgw0000gn/T/tmp.BrT2kLgFZN/gate/official32",
+  "reference_sha256": "2d1c0fd1cce7eba7acbeb8516c30665c12a40b0939d28a51b35686544829e4db",
+  "reference_draws": 32,
+  "reference_model_sha256": "c74960dae14871605cbb9c63db759b115bbe1bb1f771942a1d813a560907e5bb",
+  "spatial_epochs": 1,
+  "spots": 48,
+  "genes": 128,
+  "diagnostic": true,
+  "profile": "tiny"
+}

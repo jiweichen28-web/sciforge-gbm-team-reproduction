@@ -1,0 +1,22 @@
+{
+  "profile": "tiny",
+  "diagnostic": true,
+  "model": "/var/folders/c_/q6kxs3vx7dd182784l3s3kgw0000gn/T/tmp.BrT2kLgFZN/gate/reference/model",
+  "model_sha256": "c74960dae14871605cbb9c63db759b115bbe1bb1f771942a1d813a560907e5bb",
+  "signature_sha256": "2d1c0fd1cce7eba7acbeb8516c30665c12a40b0939d28a51b35686544829e4db",
+  "actual_draws": 32,
+  "draw_evidence": "completed official export_posterior in original train.py; frozen reference_samples=32",
+  "batch_size": 10000,
+  "quantile": 0.05,
+  "seed": 0,
+  "reference_epochs": 10,
+  "reference_cells": 96,
+  "genes": 128,
+  "states": [
+    "AC progenitor-like 1",
+    "Ambiguous (oligo.)",
+    "OPC-like 1"
+  ],
+  "origin": "/private/var/folders/c_/q6kxs3vx7dd182784l3s3kgw0000gn/T/tmp.BrT2kLgFZN/gate/reference",
+  "config_sha256": "e95eb07ce7780daa4ddbd65d049722c6cb7397b8e9afa7a0920eb849a9e80c2e"
+}

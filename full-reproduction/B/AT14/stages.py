@@ -114,8 +114,11 @@ def spatial_stage(args):
         raise ValueError("参考输出与空间运行的配置类型不同")
     if args.full_short and (provenance["reference_epochs"] != 3 or provenance["reference_cells"] != 32488):
         raise ValueError("S05 要求本轮全尺寸 3 轮参考")
-    if args.profile == "formal" and provenance["actual_draws"] != 10000:
-        raise ValueError("正式空间拟合要求 10,000 draws 的本轮参考")
+    if args.profile == "formal":
+        from s06_reference import validate
+        validate(src, PUBLISHER.parents[1] / "b-full-runs/AT14/seed-0/reference")
+        if args.epochs != 6000 or args.seed != 0:
+            raise ValueError("S06 requires seed 0 and 6,000 spatial epochs")
     if digest(src/"signature.tsv") != provenance["signature_sha256"]:
         raise ValueError("签名哈希发生变化")
     if digest(Path(provenance["model"])/"model.pt") != provenance["model_sha256"]:
@@ -133,6 +136,10 @@ def spatial_stage(args):
     assert data.obs_names.is_unique and data.obs["sample"].nunique() == 4
     genes = signature.index.intersection(data.var_names)
     data = data[:, genes].copy()
+    if args.profile == "formal":
+        from s06_reference import SECTIONS
+        if data.obs.portal_section.value_counts().to_dict() != SECTIONS or signature.shape[1] != 89:
+            raise ValueError("S06 sections or state count differ")
     check_counts(data)
     Cell2location.setup_anndata(data, batch_key="sample")
     model = Cell2location(data, cell_state_df=signature.loc[genes], N_cells_per_location=30, detection_alpha=200)
@@ -148,7 +155,8 @@ def spatial_stage(args):
         post.loc[use].to_csv(folder/"posterior_q05.tsv.gz", sep="\t")
         write_complete(folder)
     (args.out/"provenance.json").write_text(json.dumps(dict(reference=str(src.resolve()),
-        reference_sha256=provenance["signature_sha256"], spatial_epochs=args.epochs,
+        reference_sha256=provenance["signature_sha256"], reference_draws=provenance["actual_draws"],
+        reference_model_sha256=provenance["model_sha256"], spatial_epochs=args.epochs,
         spots=data.n_obs, genes=len(genes), diagnostic=args.diagnostic, profile=args.profile),indent=2)+"\n")
     write_complete(args.out)
 
