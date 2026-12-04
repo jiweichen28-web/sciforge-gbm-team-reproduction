@@ -1,0 +1,3 @@
+patient	section_range	label	pseudopalisade_n	cellular_n	effect_proportion	unit	source_version	source_row_key
+AT15	all_sections	AT15 全片	26	21522	0.174100036343	百分点	8f0ed5e	0.90|exclusive|relative|hypoxic1|pseudopalisade|cellular|all_sections|20
+AT15	AT15-BRA-4-FO-C3-S33	S33 同片	26	33	0.149202722365	百分点	8f0ed5e	0.90|exclusive|relative|hypoxic1|pseudopalisade|cellular|same_section|20

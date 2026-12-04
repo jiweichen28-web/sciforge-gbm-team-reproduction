@@ -1,0 +1,9 @@
+SVG: 21 English text nodes, Arial, black, effective 8.5 pt, 183 × 98 mm.
+Arial: /System/Library/Fonts/Supplemental/Arial.ttf
+PNG: (2161, 1157) at 300 dpi.
+Four 100% bars: counts, denominators, order, proportions and support flags match v1.
+Frozen marker table SHA-256 and eight pooled comparator rows verified.
+Deterministic redraw: SVG, PNG and input unchanged.
+06a2230db6d6a7aa07aedf6f79079b64d680bccbe43150a7cb278086b26fecf6  editorial/round-02/C/v2/main.svg
+b2fcdb401b1d0abd720b03f352755ad2cea12062910034c2f52190e977aac3a3  editorial/round-02/C/v2/main.png
+1c8fe90a242e537937f37cd89bfb62145170e3743e5d04be43a0b185d93517d8  editorial/round-02/C/v2/plot_input.tsv

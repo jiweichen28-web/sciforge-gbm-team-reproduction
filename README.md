@@ -36,3 +36,5 @@ uv pip sync --python .venv/bin/python --require-hashes requirements.lock
 ```
 
 [三方复现报告](REPORT.md) · [三方会签](verification/signatures/) · [SciForge 项目验收](verification/sciforge-cloud.md)
+
+[第二轮精简结果与英文图](editorial/round-02/report.md) · [写作与图稿协作记录](editorial/round-02/revision-record.md)
