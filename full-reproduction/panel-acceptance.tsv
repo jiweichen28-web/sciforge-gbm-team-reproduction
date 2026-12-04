@@ -27,7 +27,7 @@ G05	C	Fig. 5e2 ED9c–d	E25 的 16 切片直接基因 UMI 径向指标及轻重�
 L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	待B运行回执	NA	按端点协议及原始分母验收
 L02	C	ED10c–e S11–S13	直接配体分子读数、患者级程序及作者 LIANA 边核对	Primary nuclear UMI, public interaction resources	待C运行回执	NA	按端点协议及原始分母验收
 L03	C	ED10	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	已验七供体边及作者键对账	review/C-11fc995.md	36450 共用边行，双方独有键为 0；张量另验
-L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	AT4 边表已核；封存快照 6/7	review/C-figures-5fd952d.md	快照不替代七患者逐患者回执
+L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	AT4 边表已核；封存快照 6/7	review/C-figures-5fd952d.md	据交接已写出七供体总回执；待封存清单与作者边对账
 L05	C	ED10	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	quick 已验；正式搜秩待齐	review/C-figures-5fd952d.md	5fd952d 快照搜秩103/300；最终0/100
 L06	C	ED10	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	待其他微环境张量回执	review/C-figures-5fd952d.md	5fd952d 快照 quick 0/1、搜秩 0/300、最终 0/100
 V01	A	Supplementary Fig. 22	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	TCGA 与 Wang 原端点同口径实跑	A/V01/wang-original.md;A/V01/wang-original/logrank.tsv	Wang 97 可用 OS；GDC 扩充单列；原 top200 与联合235未恢复

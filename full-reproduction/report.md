@@ -6,7 +6,7 @@
 
 在患者内比较相同 metacell 的两种模态，Hypoxic 的 HILPDA 在所有患者中方向一致，Gliosis-like 的 AQP4 则有五位患者呈跨模态反向。类器官独立短训在 Parse 和 Xenium GFP 抽样中的最常见预测不同，与发布标签仅部分重合。模型结果与发布注释的证据层级及关键分母见图件附表。[采用图：RNA–ATAC v2](A/figures-v2/rna-atac/main.svg) · [GBO 独立预测组成](A/figures/gbo-predictions/main.svg) · [GBO 发布标签对账](A/figures/gbo-agreement/main.svg)
 
-TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床终点中未复现。独立 Ivy 组织对照中，假栅栏相关缺氧标记整体升高，支持该标记与组织区域的关联。[生存与 Ivy 图](A/figures/README.md) · [病例级生存补证](A/figures-v2/survival/README.md)
+TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床终点中未复现。独立 Ivy 组织对照中，假栅栏相关缺氧标记整体升高，支持该标记与组织区域的关联。[生存与 Ivy 图](A/figures/README.md) · [病例级生存终审](review/B-survival-bb761cd.md)
 
 ## 类器官边缘与内部
 
@@ -28,7 +28,7 @@ AT3 的 34 个共有 ROI 中，根克隆与 OPC–NPC-like、AC–gliosis–hypo
 
 AT14 的分阶段切换已在公开计数子集验证。参考与空间各 10 epoch，空间四片共 48 点，产出独立后验并接通下游 NMF。诊断 NMF 为 rank 2、10 次重启。正式新后验的候选秩全搜索和固定 rank 16 对照分别待验。32 与 10,000 次抽样的比较只适用于该诊断。正式参考在 MPS 测试出现 Pyro NaN 后继续 CPU，完整输入 S05 和全长度 S06 各自待验。[乙切换诊断](review/B-46e8716.md)
 
-七患者 Gliosis LIANA 的 36,450 条逐患者边与作者键逐供体全部重合，强度秩相关最低为 0.9999999746。其他微环境路线此前已核 AT4，丙本次交接快照报告 6/7。Gliosis 单次 rank 5 quick 到达 500 迭代上限，封存的正式搜索为 103/300，正式拟合为 0/100。两条路线的最终秩、稳定性与作者载荷对账保留至各自完整张量回执验收后补入。[丙阶段回执](review/C-11fc995.md) · [七患者通讯图 v2 复审](review/C-draft-v2-ba5f775.md)
+七患者 Gliosis LIANA 的 36,450 条逐患者边与作者键逐供体全部重合，强度秩相关最低为 0.9999999746。其他微环境路线此前已核 AT4，先前封存快照为 6/7。据最新交接，丙已写出七供体总完成回执，封存清单及作者边对账待验。Gliosis 单次 rank 5 quick 到达 500 迭代上限，封存的正式搜索为 103/300，正式拟合为 0/100。两条路线的最终秩、稳定性与作者载荷对账保留至各自完整张量回执验收后补入。[丙阶段回执](review/C-11fc995.md) · [七患者通讯图 v2 复审](review/C-draft-v2-ba5f775.md)
 
 ## 新增公开输入与复跑
 

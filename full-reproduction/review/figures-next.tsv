@@ -3,6 +3,6 @@ B	1ffe83a	Pathology A–D 与 A 补图	接收	阈值补图通过	复审通过	�
 C	5fd952d	G04/G05 K03/K04 K05	接收	轮廓、径向、克隆、ROI 接收	已审	原封存图	C-figures-5fd952d.md
 C	1918ea5	T01/T02	接收	三反例和高多样性补标通过	复审通过	采用 v2；保留 v1	C-latent-1918ea5.md
 B	7d294b1	A 组成、部位、AT13、Ivy	独立复核通过	四图接收	已审	保留原稿与乙原件	B-review-7d294b1.md
-B	7d294b1	A 生存	冻结风险集复核通过	附条件接收	逐病例补证待乙复核	核严格 Q75、并列、各臂及删失来源	B-review-7d294b1.md
+B	bb761cd	A 生存	病例级入排与原终点核验通过	采用 67b315d 原图	复审通过	TCGA 71/71，Wang 24/24；Fig. S22 联合队列及原 top 200 待核	B-survival-bb761cd.md
 C	e705776	A M01	独立科学复核通过	新版复画与版面通过	复审通过	采用甲 1547025 RNA–ATAC v2；丙逐字节复画并核 AT3 标签与零线	C-rereview-e705776.md
 C	e705776	A G03 两图	冻结运行回执通过	原图复画通过	复审通过	采用 67b315d 两图；丙逐键核验 7296 个 Unknown、1819 个独立参考标签及 9115 行预测；权重由甲回读	C-rereview-e705776.md
