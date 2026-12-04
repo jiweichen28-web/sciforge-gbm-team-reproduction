@@ -22,7 +22,15 @@
 
 ![Hypoxic 1 by pathology and pooling](figures/01-hypoxia-pathology.png)
 
-**Figure 01.** Hypoxic 1 fraction relative to cellular tumour for three pathological regions under two weighting schemes.
+**Figure 01.** Hypoxic 1 share relative to cellular tumour under pooled and equal-patient weighting. The second panel compares core spots with same-section controls within 250 µm.
+
+![Pseudopalisade marker differences](figures/02-pseudopalisade-umi.png)
+
+**Figure 02.** AT15 pseudopalisade minus cellular tumour marker counts per 10,000 UMIs. The expanded panel excludes VEGFA (+52.40) to show smaller differences, including ANXA2 (−0.029).
+
+![Patient-level Xenium marker contrasts](figures/03-xenium.png)
+
+**Figure 03.** Same-site patient contrasts relative to AC-progenitor-like cells. The 315-plex panel covers eight patients; the 460-plex panel covers AT6. Absent targets are labelled.
 
 ![Matched RNA and ATAC contrasts](figures/04-rna-atac.png)
 
@@ -34,13 +42,29 @@
 
 ## Organoids and extended evidence
 
-**Engrafted organoids independently supported radial organization of malignant states.** Hypoxic labels were shifted inward in 38 of 40 sections and Proliferative labels outward in all 40. E30 D7-S8-A1 reversed the hypoxic direction. In E25, direct HILPDA counts were more internal in 15 of 16 sections and OLIG1 counts more external in all 16. All 45 post-engraftment state fractions matched the publication when calculated among labelled positive cells (Fig. 09).
+**Engrafted organoids independently supported radial organization of malignant states.** Hypoxic labels were shifted inward in 38 of 40 sections and Proliferative labels outward in all 40 (Fig. 07). E30 D7-S8-A1 reversed the hypoxic direction. In E25, direct HILPDA counts were more internal in 15 of 16 sections and OLIG1 counts more external in all 16 (Figs. 07–08). All 45 post-engraftment state fractions matched the publication when calculated among labelled positive cells (Fig. 09).
+
+![Organoid radial label contrasts](figures/07-organoid-labels.png)
+
+**Figure 07.** Radial differences between published state labels and other cells by organoid section.
+
+![Organoid radial transcript contrasts](figures/08-organoid-counts.png)
+
+**Figure 08.** Untrimmed HILPDA and OLIG1 count correlations with radial position in E25.
 
 ![Organoid state fractions](figures/09-organoid-proportions.png)
 
 **Figure 09.** Published and recomputed state fractions among labelled positive cells in the five post-engraftment groups (45 group–state pairs). Baseline groups are tabulated separately in the [Day 0 appendix table](fig5d-day0.tsv).
 
-**Gliosis-associated tensor structure was recovered, while the survival association depended on cohort.** Independent rank selection gave five gliosis-associated factors, all matched to the authors' displayed loadings across donor, ligand–receptor, source and target axes. Expression of SPP1 and CD44 in the respective cell populations was detected in all seven donors. The survival difference observed in TCGA was not reproduced with the published Wang CPTAC endpoints (Fig. S07).
+**Gliosis-associated tensor structure was recovered, while the survival association depended on cohort.** Independent rank selection gave five gliosis-associated factors, all matched to the authors' displayed loadings across donor, ligand–receptor, source and target axes (Fig. 05). Expression of SPP1 and CD44 in the respective cell populations was detected in all seven donors (Fig. 06). The survival difference observed in TCGA was not reproduced with the published Wang CPTAC endpoints (Fig. S07).
+
+![Gliosis factor correspondence](figures/05-gliosis-tensor.png)
+
+**Figure 05.** Five paired gliosis factors across the four author loading axes.
+
+![Observed donor SPP1 and CD44 expression](figures/06-spp1-cd44.png)
+
+**Figure 06.** Source and target UMI counts and detection fractions by donor.
 
 **The strongest evidence is for spatial state organization and coexistence within selected inferred clones.** Figure 10 aligns these conclusions with the observed measurements and separates them from the inferred ordering and signalling.
 
@@ -168,7 +192,7 @@ The [figure data and analysis keys](figure-sources.tsv) cover each standalone fi
 | [S03](figures/S03-at3-roi.png) | Inferred clone and state correlations across 34 shared AT3 regions. |
 | [S04](figures/S04-at10-clones.png) | Supported coarse states in concordantly assigned AT10 clone nuclei at FO-1 and FO-2. |
 | [S05](figures/S05-pseudotime.png) | Median latent-time differences in 90 patient–clone–site strata containing both states. |
-| [S06](figures/S06-pseudopalisade.png) | Independent B and C results at exclusive overlap ≥0.90 across AT15 sections and within S33. Labels show valid target and reference counts before the minimum-count rule. The harmonized mask reproduces C’s counts and effects. |
+| [S06](figures/S06-pseudopalisade.png) | Independent B and C results at exclusive overlap ≥0.90 across AT15 sections and within S33. The original B strict mask and independent C recomputation differ at the overlap boundary. The harmonized tolerance reproduces C’s counts and effects. |
 | [S08](figures/S08-sensitivity.png) | Effects of pathology overlap and minimum spot count on both pooling estimates. |
 
 The factor results cover the gliosis tensor; the AT14 analysis covers posterior abundance and ordering in one patient.

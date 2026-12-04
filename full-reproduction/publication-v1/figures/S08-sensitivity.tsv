@@ -1,19 +1,16 @@
-region	threshold	rule	scope	minimum	n_patients	n1	n2	pooled	equal	positive	negative_patients
-pseudopalisade	0.75	exclusive	all_sections	5	3	43	42513	0.2259780197986021	0.4405871654451928	3	NA
-pseudopalisade	0.75	exclusive	all_sections	10	1	30	21689	0.15499898084525096	0.15499898084525096	1	NA
-pseudopalisade	0.75	exclusive	all_sections	20	1	30	21689	0.15499898084525096	0.15499898084525096	1	NA
-pseudopalisade	0.9	exclusive	all_sections	5	2	31	34285	0.16577306527810576	0.3280707907172742	2	NA
-pseudopalisade	0.9	exclusive	all_sections	10	1	26	21522	0.17410003634319512	0.17410003634319512	1	NA
-pseudopalisade	0.9	exclusive	all_sections	20	1	26	21522	0.17410003634319512	0.17410003634319512	1	NA
-necrosis	0.75	exclusive	all_sections	5	4	10779	61479	-0.05429014547019785	0.27424500128419255	3	AT10
-necrosis	0.75	exclusive	all_sections	10	4	10779	61479	-0.05429014547019785	0.27424500128419255	3	AT10
-necrosis	0.75	exclusive	all_sections	20	4	10779	61479	-0.05429014547019785	0.27424500128419255	3	AT10
-necrosis	0.9	exclusive	all_sections	5	4	10515	60738	-0.055575969780010476	0.2747757659031815	3	AT10
-necrosis	0.9	exclusive	all_sections	10	4	10515	60738	-0.055575969780010476	0.2747757659031815	3	AT10
-necrosis	0.9	exclusive	all_sections	20	4	10515	60738	-0.055575969780010476	0.2747757659031815	3	AT10
-perinecrotic	0.75	exclusive	all_sections	5	4	2571	61479	0.03070386084294588	0.2904458218925867	4	NA
-perinecrotic	0.75	exclusive	all_sections	10	4	2571	61479	0.03070386084294588	0.2904458218925867	4	NA
-perinecrotic	0.75	exclusive	all_sections	20	4	2571	61479	0.03070386084294588	0.2904458218925867	4	NA
-perinecrotic	0.9	exclusive	all_sections	5	4	2235	60738	0.018063544310518848	0.2934056226942549	4	NA
-perinecrotic	0.9	exclusive	all_sections	10	4	2235	60738	0.018063544310518848	0.2934056226942549	4	NA
-perinecrotic	0.9	exclusive	all_sections	20	4	2235	60738	0.018063544310518848	0.2934056226942549	4	NA
+source_path	source_line	region	threshold	rule	scope	minimum	n_patients	n1	n2	pooled	equal	positive	negative_patients	positive_n	positive_patients	cohort_n	plot_x	panel	evidence	metric	first	second	n_original	n1_original	n2_original	positive_original	tie_original	negative_original	counterexamples_original	pooled_original	equal_original	same_section_pairs_original	n_revised	n1_revised	n2_revised	positive_revised	tie_revised	negative_revised	counterexamples_revised	pooled_revised	equal_revised	same_section_pairs_revised	plot_y
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	2	pseudopalisade	0.75	exclusive	all_sections	5	3.0	43.0	42513.0	0.2259780197986021	0.4405871654451928	3.0	NA	3.0	AT15 | AT3 | AT4	12.0	4.55	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	3	pseudopalisade	0.75	exclusive	all_sections	10	1.0	30.0	21689.0	0.15499898084525096	0.15499898084525096	1.0	NA	1.0	AT15	12.0	9.55	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	4	pseudopalisade	0.75	exclusive	all_sections	20	1.0	30.0	21689.0	0.15499898084525096	0.15499898084525096	1.0	NA	1.0	AT15	12.0	19.55	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	5	pseudopalisade	0.9	exclusive	all_sections	5	2.0	31.0	34285.0	0.16577306527810576	0.3280707907172742	2.0	NA	2.0	AT15 | AT4	12.0	5.0	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	6	pseudopalisade	0.9	exclusive	all_sections	10	1.0	26.0	21522.0	0.17410003634319512	0.17410003634319512	1.0	NA	1.0	AT15	12.0	10.0	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	7	pseudopalisade	0.9	exclusive	all_sections	20	1.0	26.0	21522.0	0.17410003634319512	0.17410003634319512	1.0	NA	1.0	AT15	12.0	20.0	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	8	pseudopalisade	0.9	exclusive	same_section	5	1.0	26.0	33.0	0.14920272236453627	0.14920272236453627	1.0	NA	1.0	AT15	12.0	5.45	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	9	pseudopalisade	0.9	exclusive	same_section	10	1.0	26.0	33.0	0.14920272236453627	0.14920272236453627	1.0	NA	1.0	AT15	12.0	10.45	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+full-reproduction/B/figures-267db5c-v2/support_input.tsv	10	pseudopalisade	0.9	exclusive	same_section	20	1.0	26.0	33.0	0.14920272236453627	0.14920272236453627	1.0	NA	1.0	AT15	12.0	20.45	A	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+roles/B/peer_review/hypoxic1_sensitivity.tsv	58	NA	0.75	exclusive	all_sections	20	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	B	relative	hypoxic1	pseudopalisade	cellular	1.0	30.0	14602.0	1.0	0.0	0.0	NA	0.160158333986	0.160158333986	5.0	1.0	30.0	21689.0	1.0	0.0	0.0	NA	0.154998980845	0.154998980845	2.0	0.0
+roles/B/peer_review/hypoxic1_sensitivity.tsv	64	NA	0.75	exclusive	all_sections	20	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	B	relative	hypoxic1	necrosis	cellular	4.0	5897.0	39712.0	3.0	0.0	1.0	AT10	-0.0645269378836	0.244632573708	15.0	4.0	10779.0	61479.0	3.0	0.0	1.0	AT10	-0.0542901454702	0.274245001284	15.0	-32.85351467542
+roles/B/peer_review/hypoxic1_sensitivity.tsv	70	NA	0.75	exclusive	all_sections	20	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	B	relative	hypoxic1	perinecrotic	cellular	4.0	2007.0	39712.0	4.0	0.0	0.0	NA	0.0366034560074	0.27062567227	16.0	4.0	2571.0	61479.0	4.0	0.0	0.0	NA	0.0307038608429	0.290445821893	16.0	-25.97419610501
+roles/B/peer_review/hypoxic1_sensitivity.tsv	130	NA	0.9	exclusive	all_sections	20	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	B	relative	hypoxic1	pseudopalisade	cellular	1.0	26.0	14435.0	1.0	0.0	0.0	NA	0.179414398663	0.179414398663	1.0	1.0	26.0	21522.0	1.0	0.0	0.0	NA	0.174100036343	0.174100036343	1.0	0.0
+roles/B/peer_review/hypoxic1_sensitivity.tsv	136	NA	0.9	exclusive	all_sections	20	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	B	relative	hypoxic1	necrosis	cellular	4.0	5619.0	38951.0	3.0	0.0	1.0	AT10	-0.0683860722705	0.237901686552	14.0	4.0	10515.0	60738.0	3.0	0.0	1.0	AT10	-0.05557596978	0.274775765903	15.0	-33.0351735683
+roles/B/peer_review/hypoxic1_sensitivity.tsv	142	NA	0.9	exclusive	all_sections	20	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	B	relative	hypoxic1	perinecrotic	cellular	4.0	1659.0	38951.0	4.0	0.0	0.0	NA	0.0208927960238	0.272474255769	15.0	4.0	2235.0	60738.0	4.0	0.0	0.0	NA	0.0180635443105	0.293405622694	16.0	-27.53420783835
