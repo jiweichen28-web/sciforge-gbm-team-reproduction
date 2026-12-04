@@ -20,8 +20,8 @@ K05	C	Fig. 4c,e Fig. 5b	AT3 LCM-WGS ROI 键、PyClone 组成/混合、Bray-Curti
 T01	C	Fig. 5a ED6–7	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序和高多样性克隆子集	Published per-nucleus latent-times; raw spliced/unspliced availability audit	待C运行回执	NA	按端点协议及原始分母验收
 T02	C	ED8	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	待C运行回执	NA	按端点协议及原始分母验收
 G01	A	Fig. 5d ED9e	类器官时间/细胞系/样本状态组成、GFP+ 变化和作者图对账	Published Parse/Xenium GBO processed inputs	发布状态组成及分细胞系时间已实跑	A/G01/time-check/gfp_time_state.tsv;A/G01/publisher-obs/audit.json	GFP 以 49 个发布样本所选细胞为分母；全细胞 GFP 阳性率与作者图对账另验
-G02	A	Fig. 5d	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	发布 Parse Day0 完整细胞键已核并重算	A/G02/output/audit.json;A/G02/output/baseline_by_batch.tsv	28,764 个唯一键；原始表达与 QC 复跑另验
-G03	A	Fig. 5d	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	有 Day0 注释键；待三模态表达输入	A/G02/output/audit.json	有部分键和发布注释，没有训练计数与完整三模态键，未训练
+G02	A	Fig. 5d	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	发布 Parse Day0 完整细胞键已核并重算	A/G02/output/audit.json;A/G02/output/baseline_by_batch.tsv;A/G02/output/cell_keys.tsv.gz	28,764 个唯一键；原始表达与 QC 复跑另验
+G03	A	Fig. 5d	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	两模态表达门槛已实查；三模态未训	A/G03/README.md;A/G03/output/feature_overlap.tsv;A/G03/output/depth_sensitivity.tsv	待 Parse counts、完整 Xenium 训练切片及作者版参考；短训和全文分列
 G04	C	Fig. 5e ED9c–d	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	待C运行回执	NA	按端点协议及原始分母验收
 G05	C	Fig. 5e2 ED9c–d	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	待C运行回执	NA	按端点协议及原始分母验收
 L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	待B运行回执	NA	按端点协议及原始分母验收

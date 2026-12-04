@@ -1,3 +1,5 @@
 observed_utc	endpoint	source	observation	acceptance
 2026-12-04T05:14:24+00:00	S06	../B/data/cache/b-full-runs/AT14/seed-0/reference/lightning/version_0/metrics.csv	实际记录 2 个 epoch，最后日志 epoch 索引 1、step 7	正式参考拟合进行中；空间及新后验 NMF 无回执
 2026-12-04T05:14:24+00:00	L03	../C/full-reproduction/C/liana-gliosis/run.log	AT4 日志已写入 5763 边；AT5 日志已写入 11541 边；AT6 日志已写入 5138 边	逐供体运行中；无七患者完整回执
+2026-12-04T05:18:17+00:00	S06	../B/data/cache/b-full-runs/AT14/seed-0/reference/lightning/version_0/metrics.csv	2 个 epoch 记录，最后索引 1	参考小笔诊断待乙独立回执；正式参考及四片全训分别验收
+2026-12-04T05:18:17+00:00	L03	../C/full-reproduction/C/liana-gliosis/run.log	AT4:5763;AT5:11541;AT6:5138;AT10:4427;AT12:1762;AT14:3832;AT15:3987	逐供体边数快照；合并产物、配置与完整覆盖待验

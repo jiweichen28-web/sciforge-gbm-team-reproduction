@@ -45,7 +45,7 @@ T01	C	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序
 T02	C	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	ED8	未认领完整计算	NA	已分工;待实际运行回执	T02	C10
 G01	A	类器官时间/细胞系/样本状态组成、GFP+ 变化和作者图对账	Published Parse/Xenium GBO processed inputs	Fig. 5d ED9e	未认领完整计算	NA	发布状态组成及分细胞系时间已实跑；GFP 以 49 个发布样本所选细胞为分母；全细胞 GFP 阳性率与作者图对账另验	G01	A07
 G02	A	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	Fig. 5d	未认领完整计算	NA	发布 Parse Day0 完整细胞键已核并重算；28,764 个唯一键；原始表达与 QC 复跑另验	G02	A07
-G03	A	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	Fig. 5d	未认领完整计算	NA	有 Day0 注释键；待三模态表达输入；有部分键和发布注释，没有训练计数与完整三模态键，未训练	G03	A07
+G03	A	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	Fig. 5d	未认领完整计算	NA	六片 Xenium 与本地 atlas 表达交集已核；待 Parse counts、完整切片及作者版训练输入	G03	A07
 G04	C	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	Fig. 5e ED9c–d	未认领完整计算	NA	已分工;待实际运行回执	G04	C11
 G05	C	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	Fig. 5e2 ED9c–d	未认领完整计算	NA	已分工;待实际运行回执	G05	C11
 L01	B	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	ED10a,b	未认领完整计算	NA	已分工;待实际运行回执	L01	B04
