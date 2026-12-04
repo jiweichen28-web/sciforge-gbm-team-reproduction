@@ -1,0 +1,54 @@
+version: 1
+spatial:
+  primary_overlap: 0.90
+  overlap_sensitivity: [0.75, 0.90]
+  minimum_spots_per_patient_region: 20
+  minimum_spots_per_section_region: 5
+  regions:
+    cellular: Cellular tumor
+    necrosis: Necrosis
+    perinecrotic: Perinecrotic zone
+    pseudopalisade: Pseudopalisading cells around necrosis
+    leading_grey: Leading edge (grey matter)
+    infiltrating_grey: Infiltrating tumor (grey matter)
+    leading_white: Leading edge (white matter)
+    infiltrating_white: Infiltrating tumor (white matter)
+  states:
+    hypoxic1: Hypoxic 1 (cell state)
+    gliosis: Gliosis-like
+    ac_gliosis1: AC-gliosis-like 1
+    ac_prog1: AC progenitor-like 1
+    ac_prog2: AC progenitor-like 2
+    opc_npc1: OPC-NPC-like 1
+  marker_genes: [HILPDA, BNIP3L, VEGFA, AKAP12, ANXA2, AQP4, SLC1A3, ALDH1L1]
+  contrasts:
+    - [hypoxic1, pseudopalisade, cellular]
+    - [hypoxic1, necrosis, cellular]
+    - [hypoxic1, perinecrotic, cellular]
+    - [hypoxic1, pseudopalisade, necrosis]
+    - [hypoxic1, pseudopalisade, perinecrotic]
+    - [gliosis, perinecrotic, cellular]
+    - [gliosis, perinecrotic, pseudopalisade]
+    - [ac_gliosis1, perinecrotic, cellular]
+    - [ac_prog, cellular, perinecrotic]
+    - [ac_prog, cellular, necrosis]
+    - [ac_prog, cellular, pseudopalisade]
+    - [tm_hypoxia, pseudopalisade, cellular]
+    - [tm_gliosis, perinecrotic, cellular]
+    - [tm_dev_ac, cellular, necrosis]
+    - [tm_dev_opc, infiltrating_grey, cellular]
+    - [tm_dev_opc, leading_grey, cellular]
+    - [tm_dev_opc, leading_white, cellular]
+    - [marker_hypoxia, pseudopalisade, cellular]
+    - [marker_hypoxia, necrosis, cellular]
+    - [marker_gliosis, perinecrotic, cellular]
+    - [marker_ac, cellular, perinecrotic]
+clone:
+  patient: AT10
+  primary_probability_strictly_above: 0.90
+  probability_sensitivity: [0.80, 0.90, 0.95]
+  support_minimum_nuclei: 10
+  support_minimum_fraction: 0.03
+pseudopalisade_sensitivity:
+  minimum_spots_per_patient_region: [5, 10, 20]
+  label_rules: [exclusive, author_overlap]
