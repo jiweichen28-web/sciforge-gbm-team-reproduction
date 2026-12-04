@@ -1,0 +1,3 @@
+# C publication handoff v1
+
+Own 05–08 and S03–S05 under the shared figure index. Independently recalculate S06 pseudopalisade Hypoxic 1 from pinned source keys using the frozen comparison rules. Send B the actual numerator/denominator table, overall and within-section contrasts, explicit formula and differences. Use reviewed results, carry patient and sample denominators, and distinguish module loadings and observed expression from inferred communication. Return standalone PDF, editable-text SVG, PNG at 300 dpi or higher, exact plotted TSV, scripts, source paths and keys, and SHA-256. Follow the typography and sizing in the figure index. Return concise English captions. Keep existing Other calculation running.
