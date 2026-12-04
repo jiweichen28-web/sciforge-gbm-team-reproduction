@@ -1,0 +1,36 @@
+{
+  "pid": 78847,
+  "argv": [
+    "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-env/bin/python",
+    "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/AT14/run_300_03e4b0f.py"
+  ],
+  "seed": 0,
+  "reference_sha256": "8169aced2b5854430476020036b8c68ada3bf03aaa1fbddd0bc9d279de02051d",
+  "reference_draws": 32,
+  "spatial_epochs": 300,
+  "sections": {
+    "AT14-BRA-4-FO-2_1": 3534,
+    "AT14-BRA-4-FO-2_2": 3192,
+    "AT14-BRA-4-FO-4_1": 2746,
+    "AT14-BRA-4-FO-4_2": 3915
+  },
+  "samples": {
+    "AT14-BRA-4-FO-2_1": "spaceranger130_count_46880_GBM_SPA13619450_GRCh38-2020-A",
+    "AT14-BRA-4-FO-2_2": "spaceranger130_count_46880_GBM_SPA13619452_GRCh38-2020-A",
+    "AT14-BRA-4-FO-4_1": "spaceranger130_count_46880_GBM_SPA13619451_GRCh38-2020-A",
+    "AT14-BRA-4-FO-4_2": "spaceranger130_count_46880_GBM_SPA13619453_GRCh38-2020-A"
+  },
+  "spots": 13387,
+  "genes": 12338,
+  "states": 89,
+  "optimizer_lr": 0.002,
+  "batch_size": 3347,
+  "N_cells_per_location": 30,
+  "detection_alpha": 200,
+  "train_size": 1,
+  "fit_device": "cpu",
+  "export_mode": "q05 quantile",
+  "export_batch_size": 1024,
+  "output": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/joint-spatial-300-03e4b0f",
+  "from_scratch": true
+}

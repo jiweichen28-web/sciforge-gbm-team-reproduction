@@ -1,0 +1,17 @@
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/config.json: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/joint-spatial-300-03e4b0f/input-gene-keys.tsv: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/joint-spatial-300-03e4b0f/input-spot-keys.tsv: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/joint-spatial-300-03e4b0f/input-state-keys.tsv: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/joint-spatial-early-protected/epoch=309-step=1240.ckpt: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/reference-official32-v3/provenance.json: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/reference-official32-v3/signature.tsv: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/data/cache/b-full-runs/AT14/seed-0/reference/model/model.pt: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/AT14/run_300_03e4b0f.py: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/AT14/s06_reference.py: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/AT14/stages.py: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/AT14/train.py: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/incoming/task-B-S06-AT14-300-03e4b0f.md: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/sciforge-gbm-team-reproduction/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-2_1.h5ad: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/sciforge-gbm-team-reproduction/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-2_2.h5ad: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/sciforge-gbm-team-reproduction/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-4_1.h5ad: OK
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/sciforge-gbm-team-reproduction/data/cache/public_sources/unpacked/visium/anndata/AT14-BRA-4-FO-4_2.h5ad: OK

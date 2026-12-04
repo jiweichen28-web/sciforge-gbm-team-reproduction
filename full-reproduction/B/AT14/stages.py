@@ -104,7 +104,7 @@ def ref_stage(args):
     write_complete(args.out)
 
 
-def spatial_stage(args):
+def spatial_stage(args, *, authorized_epochs=6000, on_input=None):
     src = args.reference
     provenance = json.loads((src/"provenance.json").read_text())
     if not (src/"COMPLETE").exists() or provenance["diagnostic"] != args.diagnostic:
@@ -117,8 +117,8 @@ def spatial_stage(args):
     if args.profile == "formal":
         from s06_reference import validate
         validate(src, PUBLISHER.parents[1] / "b-full-runs/AT14/seed-0/reference")
-        if args.epochs != 6000 or args.seed != 0:
-            raise ValueError("S06 requires seed 0 and 6,000 spatial epochs")
+        if args.epochs != authorized_epochs or args.seed != 0:
+            raise ValueError(f"This S06 entry requires seed 0 and {authorized_epochs} spatial epochs")
     if digest(src/"signature.tsv") != provenance["signature_sha256"]:
         raise ValueError("签名哈希发生变化")
     if digest(Path(provenance["model"])/"model.pt") != provenance["model_sha256"]:
@@ -141,6 +141,8 @@ def spatial_stage(args):
         if data.obs.portal_section.value_counts().to_dict() != SECTIONS or signature.shape[1] != 89:
             raise ValueError("S06 sections or state count differ")
     check_counts(data)
+    if on_input is not None:
+        on_input(data, signature, provenance)
     Cell2location.setup_anndata(data, batch_key="sample")
     model = Cell2location(data, cell_state_df=signature.loc[genes], N_cells_per_location=30, detection_alpha=200)
     fit(model, args.out, args.epochs, math.ceil(data.n_obs/4), .002)
