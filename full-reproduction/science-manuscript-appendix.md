@@ -19,7 +19,7 @@
 | 路线 | 预留位置 | 到件后待验 |
 |---|---|---|
 | 乙 S03，发布丰度十二人独立重估 | `incoming/B-S03-formal-<提交>/` | 全患者候选秩、每秩十次、因子稳定性和发表 rank 16 对账。现有 AT14/AT3 CoLocated 仅作已验 rank 16 对照，实际导出 init_10 与请求 init_1 分列。 |
-| 乙 S06，AT14 正式空间模型 | `incoming/B-S06-formal-<提交>/` | 原 400 轮模型及官方 32 draws q05，四片 6000 轮、后验及下游 NMF。同一模型的 10,000 draws 签名另交对照，注明未增加空间拟合。S05 的 35 轮训练实测 44.66 分钟，6000 轮 126.06 小时是情景外推。 |
+| 乙 S06，AT14 四片精确 300 | `incoming/B-S06-formal-<提交>/` | 完整模型、逐轮记录、四片 q05 和对应 SHA。以同参考、同轨迹的 40→300 核对排序、原丰度和反例，310 为原轨迹辅助。NMF 限于已验收的 rank 16 对照及其实际覆盖。10,000 draws 签名按原回执单列。 |
 | 丙 L05、L06，正式张量共用锁 | `incoming/C-L05-formal-<提交>/`、`incoming/C-L06-formal-<提交>/` | 各 300 次搜秩及选秩后 100 次拟合、稳定性、掩码及作者载荷。Gliosis 用原官方执行器，Other 用已审 COO 路线，凭共用锁和唯一写者回执验收。 |
 
 [乙 S03](review/B-CoLocated-3d6b87c.md) · [乙 S06](review/B-S06-dc14f5e.md) · [丙共用锁裁定](review/C-Other-lock-791c47d.md)
@@ -51,3 +51,5 @@ L05 最终验收任务已发丙。甲派发前只读复查为 91/100；四轴载
 L05 bd9fabb 全路线复审通过，已纳入共同正文。Other 单写者与等待进程的只读核验见[四轴复审记录](review/C-L05-final-bd9fabb.md)。
 
 乙 6d22385 的参考、接力和守门预检及丙 dd3304d 清理回执已签收。S03／S06 正式结果与 L06 产出继续按各自回执验收。[乙预检](review/B-formal-preflight-6d22385.md) · [丙单写者交接](review/C-lock-handoff-dd3304d.md)
+
+[空间收尾与签发条件](review/S06-closeout-scope.md)
