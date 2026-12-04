@@ -72,7 +72,7 @@ def tensor():
         ax.set(xlabel="Author loading", ylabel="Refitted loading")
         ax.set_aspect("equal", adjustable="box")
         panel(ax, label, f"{axis} ({len(load)} keys)")
-    axs[0, 0].legend(ncol=2, loc="upper left")
+    fig.legend(*axs[0, 0].get_legend_handles_labels(), ncol=5, loc="outside upper center")
     return fig, pd.concat(rows)
 
 
