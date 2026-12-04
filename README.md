@@ -34,3 +34,5 @@ uv pip sync --python .venv/bin/python --require-hashes requirements.lock
 .venv/bin/python roles/B/peer_review/rerun_c.py
 .venv/bin/python roles/C/review/reconcile.py
 ```
+
+[三方复现报告](REPORT.md) · [三方会签](verification/signatures/) · [SciForge 项目验收](verification/sciforge-cloud.md)
