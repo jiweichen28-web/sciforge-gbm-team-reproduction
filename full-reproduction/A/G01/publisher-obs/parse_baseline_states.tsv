@@ -1,0 +1,17 @@
+study	sample_name	predictions	n	denominator	fraction
+parse_data	E25 baseline	Gliosis-like	3	15963	0.00018793459875963165
+parse_data	E25 baseline	Hypoxic	30	15963	0.0018793459875963165
+parse_data	E25 baseline	NPC-neuronal-like	1	15963	6.264486625321055e-05
+parse_data	E25 baseline	OPC-NPC-like	12	15963	0.0007517383950385266
+parse_data	E25 baseline	OPC-like	10854	15963	0.6799473783123473
+parse_data	E25 baseline	OPC-neuronal-like	3426	15963	0.21462131178349933
+parse_data	E25 baseline	Proliferative	1637	15963	0.10254964605650567
+parse_data	E30 baseine	AC-gliosis-like	3346	12801	0.26138582923209125
+parse_data	E30 baseine	AC-progenitor-like	382	12801	0.029841418639168817
+parse_data	E30 baseine	Gliosis-like	2	12801	0.0001562377939223498
+parse_data	E30 baseine	Hypoxic	5	12801	0.00039059448480587456
+parse_data	E30 baseine	NPC-neuronal-like	78	12801	0.006093273962971643
+parse_data	E30 baseine	OPC-NPC-like	827	12801	0.06460432778689165
+parse_data	E30 baseine	OPC-like	917	12801	0.0716350285133974
+parse_data	E30 baseine	OPC-neuronal-like	2	12801	0.0001562377939223498
+parse_data	E30 baseine	Proliferative	7242	12801	0.5657370517928287

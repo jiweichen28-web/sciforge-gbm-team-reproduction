@@ -11,6 +11,6 @@ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python full-reproduction/A/A0
 shasum -a 256 -c full-reproduction/A/A05/run.sha256
 ```
 
-本工作区缓存实查只有八标记投影，未见两个完整 metacell H5AD 或 GBM 单核 UMI 包。来源清单的 cached 记录指向此前公开源采集状态，当前 A 工作区未收到相应完整文件。峰文件与 GBO 整合 H5AD 在清单标为 partial。Xenium 已有 S-BIAD2898 项目与文件目录，可定位公开分子文件，当前缓存未见其载荷。Ivy GAP GSE107559 和 TCGA-GBM STAR counts／TCGA-CDR 尚待匹配队列文件、版本和基因集。受控 EGA 与微活检 WGS 单列权限。各项到件前保留待运行状态。
+公开输入已通过 `data/cache/public_sources/` 到件。两个完整配对 H5AD、58 GB 发布 snRNA H5AD、Ivy 三文件、GDC 283 个已验证 STAR 文件和 TCGA-CDR 均已有独立实跑；97 张公开 Visium H5AD 的目录计数已核。近期新增 GBO 发布 obs 类别与编码。结果、证据边界和命令见 [公开数据实跑](public-run.md)及[到件后续跑](source-update.md)。待到件或未跑的工作见面板验收表。
 
 甲分配 S01–S02、S10、S12、M01、G01–G03、V01。G03 的 ref-cap 12 短训与全输入模型分列。V01 固定删失 OS、纳排、模块基因覆盖、分组与敏感性后运行 KM 和 log-rank。共享主机上小型核对可并行，大训练按实际内存峰值排队。
