@@ -6,7 +6,7 @@
 
 在患者内比较相同 metacell 的两种模态，Hypoxic 的 HILPDA 在所有患者中方向一致，Gliosis-like 的 AQP4 则有五位患者呈跨模态反向。类器官独立短训在 Parse 和 Xenium GFP 抽样中的最常见预测不同，与发布标签仅部分重合。模型结果与发布注释的证据层级及关键分母见图件附表。[配对与类器官图](A/figures/README.md) · [RNA–ATAC v2 与 GBO 补证](A/figures-v2/README.md)
 
-TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床终点中未复现。独立 Ivy 组织对照中，假栅栏相关缺氧标记整体升高，支持该标记与组织区域的关联。[生存与 Ivy 图](A/figures/README.md)
+TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床终点中未复现。独立 Ivy 组织对照中，假栅栏相关缺氧标记整体升高，支持该标记与组织区域的关联。[生存与 Ivy 图](A/figures/README.md) · [病例级生存补证](A/figures-v2/survival/README.md)
 
 ## 类器官边缘与内部
 

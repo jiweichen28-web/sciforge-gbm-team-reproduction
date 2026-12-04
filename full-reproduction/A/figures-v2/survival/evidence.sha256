@@ -1,0 +1,12 @@
+9181b807bdf43a16b01acc2e6113177d2c43c26e309709012e6c6a6b7a8dd752  full-reproduction/A/figures-v2/survival/README.md
+b8954cdf22860f413f68acc9bd787c61f62d9351ffdf516f7ef72f7ca509dcdb  full-reproduction/A/figures-v2/survival/audit.py
+a0aa2678b1cae25366caaea7474ba46d146153230af800e3512ccc54017464e7  full-reproduction/A/figures-v2/survival/cases.tsv
+34f058ab1625debf5845b8ac367a96a9a553f6469cf7f8df708304bc5ef4c4a7  full-reproduction/A/figures-v2/survival/summary.tsv
+d185a5a7d37576c982915a3590f571510e8d217bc4c1992b4663f9a7d9197062  full-reproduction/A/V01/table-s10/scores.tsv
+36b482a876c823baa75a99c9d763a6e205a0cb67ed546639bd299d5b1b96fe5f  full-reproduction/A/V01/wang-original/endpoint_join.tsv
+222d53f19ba0e091d80f413b0a71d2b6a6f7e64e342c6eced2e367da7ebd27cf  full-reproduction/A/V01/wang-original/km.tsv
+02b0a27c850d88d5865315d8462212edcfaffffd2dd34f5e7314886be399350a  full-reproduction/A/V01/wang-original/logrank.tsv
+e4835fd4ffbf279368e9f33cf61274d98603684a6d693d4dbdc04cf6bbf9a4b8  full-reproduction/A/V01/run.py
+3fc5bb0251d4e5b5818939653363886598aa2968bb60fcfe8715d4eddbf74dcd  full-reproduction/A/figures/survival/input.tsv
+e220c6ec050b964f6b400ba364772c587ca4020511fe46654d280b974cce8ee6  full-reproduction/A/figures/survival/main.svg
+edbbd2cf1fd5070da868f70a9342cd47ece99cdce9bbdf5e9f01c30cf428541d  full-reproduction/A/figures/survival/main.png
