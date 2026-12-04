@@ -2,7 +2,7 @@
 
 **Regional state heterogeneity and coexistence within selected inferred clones were reproduced, alongside direct molecular evidence for hypoxia-associated organization in tumour tissue and engrafted organoids.** Pathology contrasts and the survival association were sensitive to weighting or cohort. The proposed direction of state transitions and intercellular signalling remain model-based inferences.
 
-**The study design allowed regional, genetic and molecular explanations of heterogeneity to be tested together.** In *A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity* (*Nature* **660**, 244–254 (2026)), Grant de Jong and colleagues combined multiregion sampling of 12 glioblastomas with transcriptional, epigenomic and genomic profiling, spatial transcriptomics, pathology and organoid engraftment. They proposed a trajectory from developmental-like states towards glial injury responses and hypoxia, associated with distinct tissue regions and recurring across subclones. Three research entities used a versioned state dictionary to align labels. A recomputed nuclear composition and reviewed cross-modal evidence, B evaluated spatial pathology, and C analysed clones, latent time, organoids and communication. [Nature article](https://www.nature.com/articles/s41586-026-11234-8) · [Public data portal](https://www.gbmspace.org/) · [Author code](https://github.com/BayraktarLab/GBM_space_paper)
+**The study design allowed regional, genetic and molecular explanations of heterogeneity to be tested together.** In *A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity* (*Nature* **660**, 244–254 (2026)), Grant de Jong and colleagues combined multiregion sampling of 12 glioblastomas with transcriptional, epigenomic and genomic profiling, spatial transcriptomics, pathology and organoid engraftment. They proposed a trajectory from developmental-like states towards glial injury responses and hypoxia, associated with distinct tissue regions and recurring across subclones. Three research entities used a versioned state dictionary to align labels. A recomputed nuclear composition and reviewed cross-modal evidence, B evaluated spatial pathology, and C analysed clones, latent time, organoids and communication. B and C each delivered their analyses, written results and figures. A reviewed those contributions and assembled them into the joint manuscript. [Nature article](https://www.nature.com/articles/s41586-026-11234-8) · [Public data portal](https://www.gbmspace.org/) · [Author code](https://github.com/BayraktarLab/GBM_space_paper)
 
 ## Regional composition and genetic structure
 
@@ -30,7 +30,7 @@
 
 ![Patient-level Xenium marker contrasts](figures/03-xenium.png)
 
-**Figure 03.** Same-site patient contrasts relative to AC-progenitor-like cells. The 315-plex panel covers eight patients; the 460-plex panel covers AT6. Absent targets are labelled.
+**Figure 03.** Same-site patient contrasts relative to AC-progenitor-like cells. The 315-plex panel covers eight patients. The 460-plex panel covers AT6. Absent targets are labelled.
 
 ![Matched RNA and ATAC contrasts](figures/04-rna-atac.png)
 
@@ -122,7 +122,7 @@
 | Perinecrotic | AT3 | 92 / 7,686 | +61.65 | +1.57 | +18.57 |
 | Perinecrotic | AT4 | 113 / 12,763 | +47.51 | +3.18 | +23.28 |
 
-**Independent pseudopalisade estimates agreed in direction, with a numerical-boundary difference in eligibility.** At 0.90 exclusive overlap, B discarded coverages outside [0,1]; C used finite values when applying the threshold. Values just above 1 explain the denominator discrepancy. Clipping within 10⁻¹² of the physical bounds reproduced C’s memberships. The within-section rule required five valid spots per arm per section; both scopes required at least 20 per arm per patient. The arm numerator is the sum of spot-level Hypoxic 1 fractions and the denominator is the number of valid spots.
+**Independent pseudopalisade estimates agreed in direction, with a numerical-boundary difference in eligibility.** At 0.90 exclusive overlap, B discarded coverages outside [0,1]. C used finite values when applying the threshold. Values just above 1 explain the denominator discrepancy. Clipping within 10⁻¹² of the physical bounds reproduced C’s memberships. The within-section rule required five valid spots per arm per section. Both scopes required at least 20 per arm per patient. The arm numerator is the sum of spot-level Hypoxic 1 fractions and the denominator is the number of valid spots.
 
 | Scope | Mask | Pseudopalisade sum / spots | Cellular tumour sum / spots | Difference (pp) |
 |---|---|---:|---:|---:|
@@ -208,12 +208,6 @@ The [figure data and analysis keys](figure-sources.tsv) cover each standalone fi
 
 | Figure | Comparison and denominator |
 |---|---|
-| [02](figures/02-pseudopalisade-umi.png) | AT15 marker contrasts in pseudopalisades and cellular tumour per 10,000 total UMIs. |
-| [03](figures/03-xenium.png) | Three markers in Hypoxic versus AC-progenitor-like cells from matched sites in eight patients. |
-| [05](figures/05-gliosis-tensor.png) | Five paired gliosis factors across four loading axes, with one point per shared axis key and factor. |
-| [06](figures/06-spp1-cd44.png) | Total observed UMIs and fraction of cells with detection in the source and target populations for seven donors. |
-| [07](figures/07-organoid-labels.png) | Radial position differences for published labelled states relative to other cells, by section. |
-| [08](figures/08-organoid-counts.png) | Untrimmed HILPDA and OLIG1 count correlations with radial position, retaining individual organoid and section keys. |
 | [S02](figures/S02-rna-visium.png) | Same-site and off-site Jensen–Shannon distances for directed within-patient comparisons. |
 | [S03](figures/S03-at3-roi.png) | Spearman correlations between inferred clone and state fractions across 34 matched AT3 regions. |
 | [S04](figures/S04-at10-clones.png) | Four AT10 sites, with states marked by support among concordantly assigned malignant nuclei at clone probability >0.90. Support requires ten nuclei and a 3% fraction. |
