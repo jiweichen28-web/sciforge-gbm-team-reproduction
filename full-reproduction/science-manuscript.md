@@ -39,3 +39,11 @@ AT10 的公开配对位点中，chr17 p 臂和 q 臂的平均折叠 BAF 的 L1�
 ## S22｜生存差异在外部发表队列中未复现
 
 同口径的 NPC-OPC-like 1 对 Gliosis-hypoxia 比较在 TCGA-CDR 为每组 71 人，log-rank **p=0.040**；在 Wang CPTAC 原临床端点为每组 24 人，**p=0.493**。换用同病例的 GDC 端点，结果仍为 **p=0.518**。97 名可分析 Wang 患者中，8 人的事件状态、19 人的天数在两套记录间不同。扩围明确了端点替换对该外部队列结论的影响范围。论文联合 n=235 的确切纳排和原 top 200 尚待恢复。[原端点与替换对照](A/V01/wang-original.md) · [生存图终审](review/B-survival-bb761cd.md)
+
+## 哪些复现、哪些变、哪些仍无法重算
+
+**复现。** 公开逐核标签支持同患者不同取样部位的状态组成差异，AT10 的同部位推定克隆 1、2 各有多种达标状态。类器官 Fig. 5d 的 45 项阳性群内组成与发布值一致，Gliosis 的 36,450 条供体边与作者键全部重合。独立张量搜秩选到 rank 5，与作者补图显示的五个因子一致。[科学证据索引](panel-acceptance.tsv) · [Gliosis 搜秩复验](review/C-L05-portable-a49c6e3.md)
+
+**有变化。** 严格病理条件下假栅栏仅 AT15 可比，坏死核心的 Hypoxic 1 方向随点合并和患者等权而反转。去除交叠基因后，Gliosis-like 的缺氧正向患者由 12/12 降至 9/12。Wang 原临床端点未复现 TCGA 的生存差异。Other 在共有边上的秩排序接近，但两版各有独有键。[病理](review/B-endpoints-48e2252.md) · [基因程序](review/C-review-6f68d16.md) · [生存](A/V01/wang-original.md) · [通讯](review/C-communication-dd248d2.md)
+
+**仍无法重算。** 受控 WGS 的读段级变异复算、Cell2fate 的独立全训及 S22 的论文联合队列原口径缺少相应公开输入。作者 Gliosis 逐秩损失曲线和可重算的原拐点未取得。四条正式计算的实测与验收进度另载附录，完成件按回执更新。[证据与回执附录](science-manuscript-appendix.md)
