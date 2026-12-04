@@ -142,8 +142,10 @@ def fit(data):
 if __name__=="__main__":
     if (HERE/"done.json").is_file():
         sys.exit(0)
-    data=input_data()
-    while psutil.cpu_percent(interval=2)>78 or psutil.virtual_memory().available<6*1024**3:
+    counts=HERE/"public_counts.h5ad"
+    data=ad.read_h5ad(counts) if counts.is_file() else input_data()
+    assert set(data.obs.source)=={"scRNA","visium"} and data.obs_names.is_unique
+    while (HERE.parent / "pause-trials").exists() or psutil.virtual_memory().available < 3 * 1024**3:
         print("Waiting for host headroom before scVI",flush=True)
         time.sleep(30)
     fit(data)

@@ -64,8 +64,10 @@ def prepare():
 
 if __name__=="__main__":
     OUT.mkdir(exist_ok=True)
+    if (OUT/"done.json").is_file():
+        raise SystemExit(0)
     data=ad.read_h5ad(OUT/"counts.h5ad") if (OUT/"counts.h5ad").exists() else prepare()
-    while psutil.cpu_percent(interval=2)>78 or psutil.virtual_memory().available<6*1024**3:
+    while (HERE.parent / "pause-trials").exists() or psutil.virtual_memory().available < 3 * 1024**3:
         print("Waiting for host headroom before scANVI",flush=True)
         time.sleep(30)
     torch.set_num_threads(1)
