@@ -21,3 +21,5 @@ r=full-reproduction/A
 - V01 读取 GDC 原始 STAR counts 并逐文件核对 manifest SHA，与 TCGA-CDR 按病例键连接，283 例有效 OS，227 个死亡事件。固定四个 Hypoxic 标记，取 log1p 每万计数平均，输出 KM、log-rank、中位数和上四分位分组及逐基因省略敏感性。论文方法使用 TCGA＋CPTAC、每轨迹模块 top 200；本地到件只含 TCGA 与 CDR，尚未固定作者轨迹模块列表和 CPTAC 联合队列。当前 p 值只用于 TCGA 标记敏感性。
 
 `panel-acceptance.tsv` 按协调清单编号记实际状态。模型未运行、未结束及描述性子层均保留相应状态。
+
+扩围新增的冻结缓存与后勤准备脚本见 [源清单](../public-input-sources.tsv) 和 [复跑附录](../public-input-replay.md)。
