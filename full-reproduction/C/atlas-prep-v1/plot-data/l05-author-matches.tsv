@@ -1,0 +1,21 @@
+axis	recomputed_factor	author_factor	axis_only_author_factor	axis_only_changes	cosine	valid_axes	rank_spearman	top5_overlap	recomputed_top	author_top
+Contexts	1	1	1	False	0.9999999997743777	4	1.0	5	AT10 | AT15 | AT5 | AT6 | AT4	AT10 | AT15 | AT5 | AT6 | AT4
+Contexts	2	2	2	False	0.9999999998227515	4	1.0	5	AT10 | AT6 | AT15 | AT4 | AT5	AT10 | AT6 | AT15 | AT4 | AT5
+Contexts	3	3	3	False	0.999999999733992	4	1.0	5	AT14 | AT15 | AT12 | AT10 | AT5	AT14 | AT15 | AT12 | AT10 | AT5
+Contexts	4	4	4	False	0.9999999999498373	4	1.0	5	AT5 | AT12 | AT10 | AT14 | AT4	AT5 | AT12 | AT10 | AT14 | AT4
+Contexts	5	5	5	False	0.9999999997112542	4	1.0	5	AT4 | AT6 | AT14 | AT12 | AT10	AT4 | AT6 | AT14 | AT12 | AT10
+Ligand-Receptor Pairs	1	1	1	False	0.9999999980117729	4	0.9999998519624258	5	SDC2^PTPRJ | ANGPTL4^CDH11 | ANGPTL4^ITGA5_ITGB1 | WNT5A^RYK | PDGFA^PDGFRB	SDC2^PTPRJ | ANGPTL4^CDH11 | ANGPTL4^ITGA5_ITGB1 | WNT5A^RYK | PDGFA^PDGFRB
+Ligand-Receptor Pairs	2	2	2	False	0.999999999296486	4	0.9999874722422277	5	GDF11^ACVR1B_ACVR2B | CALM3^PDE1A | MFGE8^PDGFRB | GDF11^ACVR1B_ACVR2A | MFGE8^ITGB3	GDF11^ACVR1B_ACVR2B | CALM3^PDE1A | MFGE8^PDGFRB | GDF11^ACVR1B_ACVR2A | MFGE8^ITGB3
+Ligand-Receptor Pairs	3	3	3	False	0.9999999990647135	4	0.999997242796472	5	NFASC^CNTN1_CNTNAP1 | GDF11^ACVR2B_TGFBR1 | TLN1^ITGB3 | CALCB^TSHR | GDF11^ACVR1B_ACVR2B	NFASC^CNTN1_CNTNAP1 | GDF11^ACVR2B_TGFBR1 | TLN1^ITGB3 | CALCB^TSHR | GDF11^ACVR1B_ACVR2B
+Ligand-Receptor Pairs	4	4	4	False	0.9999999980040072	4	0.99999940784958	5	GAS6^AXL | IL15RA^AXL | ADAM15^ITGA5 | FN1^IL17RC | PROS1^AXL	GAS6^AXL | IL15RA^AXL | ADAM15^ITGA5 | FN1^IL17RC | PROS1^AXL
+Ligand-Receptor Pairs	5	5	5	False	0.9999999939583794	4	0.9999992598119029	5	CALM3^KCNQ1 | MIF^EGFR | GSTP1^EGFR | CEACAM1^EGFR | GNAI2^EGFR	CALM3^KCNQ1 | MIF^EGFR | GSTP1^EGFR | CEACAM1^EGFR | GNAI2^EGFR
+Sender Cells	1	1	1	False	0.9999999999959519	4	1.0	4	Naïve T cells | T reg | Angiogenic TAMs | Stress-response TAMs	Naïve T cells | T reg | Angiogenic TAMs | Stress-response TAMs
+Sender Cells	2	2	2	False	0.9999999999950477	4	1.0	4	Stress-response TAMs | Angiogenic TAMs | Naïve T cells | T reg	Stress-response TAMs | Angiogenic TAMs | Naïve T cells | T reg
+Sender Cells	3	3	3	False	0.9999999998269781	4	1.0	4	Stress-response TAMs | Angiogenic TAMs | T reg | Naïve T cells	Stress-response TAMs | Angiogenic TAMs | T reg | Naïve T cells
+Sender Cells	4	4	4	False	0.9999999999823539	4	1.0	4	Stress-response TAMs | Angiogenic TAMs | Naïve T cells | T reg	Stress-response TAMs | Angiogenic TAMs | Naïve T cells | T reg
+Sender Cells	5	5	5	False	0.99999999993074	4	1.0	4	T reg | Naïve T cells | Angiogenic TAMs | Stress-response TAMs	T reg | Naïve T cells | Angiogenic TAMs | Stress-response TAMs
+Receiver Cells	1	1	1	False	0.9999999999944899	4	1.0	3	AC-gliosis-like 1 | Gliosis-like | Hypoxic 1	AC-gliosis-like 1 | Gliosis-like | Hypoxic 1
+Receiver Cells	2	2	2	False	0.999999999999787	4	1.0	3	AC-gliosis-like 1 | Gliosis-like | Hypoxic 1	AC-gliosis-like 1 | Gliosis-like | Hypoxic 1
+Receiver Cells	3	3	3	False	0.9999999999956909	4	1.0	3	AC-gliosis-like 1 | Gliosis-like | Hypoxic 1	AC-gliosis-like 1 | Gliosis-like | Hypoxic 1
+Receiver Cells	4	4	4	False	0.9999999999989132	4	1.0	3	AC-gliosis-like 1 | Hypoxic 1 | Gliosis-like	AC-gliosis-like 1 | Hypoxic 1 | Gliosis-like
+Receiver Cells	5	5	5	False	0.9999999999957182	4	1.0	3	Gliosis-like | Hypoxic 1 | AC-gliosis-like 1	Gliosis-like | Hypoxic 1 | AC-gliosis-like 1

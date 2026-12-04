@@ -1,0 +1,7 @@
+threshold	rule	scope	minimum	model	patient_n	patients	n_pseudopalisade	n_cellular	patient_equal_ratio_delta	patient_equal_abundance_delta	delta_percentage_points
+0.9	exclusive	all_sections	20	B	1	AT15	26	14435	0.17941439866266543	2.4783730415862557	17.941439866266542
+0.9	exclusive	all_sections	20	C	1	AT15	26	21522	0.17410003634319512	2.3514983544358516	17.410003634319512
+0.9	exclusive	all_sections	20	tolerant	1	AT15	26	21522	0.17410003634319512	2.3514983544358516	17.410003634319512
+0.9	exclusive	same_section	20	B	0	NA	0	0	NA	NA	NA
+0.9	exclusive	same_section	20	C	1	AT15	26	33	0.14920272236453627	1.517528206526807	14.920272236453627
+0.9	exclusive	same_section	20	tolerant	1	AT15	26	33	0.14920272236453627	1.517528206526807	14.920272236453627
