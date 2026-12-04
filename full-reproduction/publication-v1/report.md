@@ -1,14 +1,14 @@
 # Spatial organization and malignant cell states in glioblastoma
 
-**Regional state heterogeneity and coexistence within selected inferred clones were reproduced.** The association between hypoxia and tissue pathology was reproducible within defined comparisons, with its magnitude and sometimes its direction depending on the denominator. The direction of cell-state transitions and communication between cell populations remain model-based inferences. These distinctions also hold when tumour sections are compared with engrafted organoids.
+**Regional state heterogeneity and coexistence within selected inferred clones were reproduced, alongside direct molecular evidence for hypoxia-associated organization in tumour tissue and engrafted organoids.** Pathology contrasts and the survival association were sensitive to weighting or cohort. The proposed direction of state transitions and intercellular signalling remain model-based inferences.
 
-**The study design allowed regional, genetic and molecular explanations of heterogeneity to be tested together.** Grant de Jong and colleagues combined multiregion sampling of 12 glioblastomas with transcriptional, epigenomic and genomic profiling, spatial transcriptomics, pathology and organoid engraftment. They proposed a trajectory from developmental-like states towards glial injury responses and hypoxia, associated with distinct tissue regions and recurring across subclones. Three research entities used a versioned state dictionary to align labels. A recomputed nuclear composition and reviewed cross-modal evidence, B evaluated spatial pathology, and C analysed clones, latent time, organoids and communication. Independent result tables were sealed before cross-checking and integration. [Nature article](https://www.nature.com/articles/s41586-026-11234-8) · [Public data portal](https://www.gbmspace.org/) · [Author code](https://github.com/BayraktarLab/GBM_space_paper)
+**The study design allowed regional, genetic and molecular explanations of heterogeneity to be tested together.** In *A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity* (*Nature* **660**, 244–254 (2026)), Grant de Jong and colleagues combined multiregion sampling of 12 glioblastomas with transcriptional, epigenomic and genomic profiling, spatial transcriptomics, pathology and organoid engraftment. They proposed a trajectory from developmental-like states towards glial injury responses and hypoxia, associated with distinct tissue regions and recurring across subclones. Three research entities used a versioned state dictionary to align labels. A recomputed nuclear composition and reviewed cross-modal evidence, B evaluated spatial pathology, and C analysed clones, latent time, organoids and communication. [Nature article](https://www.nature.com/articles/s41586-026-11234-8) · [Public data portal](https://www.gbmspace.org/) · [Author code](https://github.com/BayraktarLab/GBM_space_paper)
 
 ## Regional composition and genetic structure
 
-**Malignant state composition varied across sites in all 12 patients.** The median of each patient's median site-pair total variation was 32.78 percentage points for coarse states and 42.61 for fine states. Nine patients changed dominant coarse state across sites. Eight still did after requiring 100 malignant nuclei per site, with AT13 losing its switch after exclusion of a 16-nucleus site. RNA and published Visium profiles were closer within the same site than across sites in 109 of 164 directed within-patient comparisons. AT13 FO-4 RNA was closer to FO-3 Visium than to its own site.
+**Dominant malignant states changed across sites in 8 of 12 patients even after excluding sites with fewer than 100 malignant nuclei.** AT13 lost its coarse-state switch after its 16-nucleus site was excluded (Fig. S01).
 
-**Genetic structure was associated with state composition, and individual inferred clones could contain several states.** Across 34 AT3 regions of interest the root clone was positively associated with OPC–NPC-like abundance and negatively associated with AC–gliosis–hypoxia abundance. A terminal clone showed the reverse pattern and clone 3 had near-zero correlations. AT10 clones 1 and 2 each supported multiple malignant states separately in FO-1 and FO-2. Clones 3 and 4 failed to support two states under the same-site restriction. These are cross-sectional observations within specific inferred clones.
+**Genetic structure was associated with state composition, and individual inferred clones could contain several states.** Across 34 AT3 regions of interest the root clone was positively associated with OPC–NPC-like abundance and negatively associated with AC–gliosis–hypoxia abundance. A terminal clone showed the reverse pattern and clone 3 had near-zero correlations. AT10 clones 1 and 2 each supported multiple malignant states separately in FO-1 and FO-2. Clones 3 and 4 failed to support two states under the same-site restriction.
 
 **Published latent time favoured the proposed developmental-to-injury ordering, with identifiable exceptions.** Gliosis–hypoxia was later than developmental-like states in 87 of 90 patient–clone–site strata containing both groups. Only two of four AT5 strata supported that direction. The spliced and unspliced measurements needed for independent trajectory fitting were unavailable.
 
@@ -16,7 +16,7 @@
 
 **Perinecrotic enrichment was more stable to pooling than enrichment in the necrotic core.** Among four evaluable patients, the Hypoxic 1 share of the six-state abundance was higher in perinecrotic tissue than in cellular tumour under both weighting schemes (Fig. 01). Only AT15 met the strict pseudopalisade comparison criteria, where enrichment was 17.41 percentage points overall and 14.92 within one section. In the necrotic core the difference changed from −5.56 points with pooled spots to +27.48 with equal patient weighting.
 
-**Direct measurements supported several hypoxia markers, with differences between assays and contrasts.** AT15 pseudopalisades had 52.40 more VEGFA UMIs per 10,000 total UMIs than cellular tumour, while ANXA2 was lower. In a separate within-site cell-type comparison using Xenium, HILPDA, BNIP3L and VEGFA were higher in Hypoxic than in AC-progenitor-like cells in eight of eight evaluable patients. HILPDA agreed in the matched RNA and ATAC analyses in all 12 patients. Gliosis-like AQP4 had opposite RNA and ATAC effects in five patients (Fig. 04).
+**Direct measurements supported several hypoxia markers, with differences between assays and contrasts.** AT15 pseudopalisades had 52.40 more VEGFA UMIs per 10,000 total UMIs than cellular tumour, while ANXA2 was lower. In a separate within-site cell-type comparison using Xenium, HILPDA, BNIP3L and VEGFA were higher in Hypoxic than in AC-progenitor-like cells in eight of eight evaluable patients (Figs. 02–03). HILPDA agreed in the matched RNA and ATAC analyses in all 12 patients. Gliosis-like AQP4 had opposite RNA and ATAC effects in five patients (Fig. 04).
 
 **Against the published layer, the exact 300-epoch fit lowered mean absolute error in all eight section–state comparisons with the 35-epoch fit, improved Hypoxic 1 ranking in all four sections while its mean abundance remained low, and reduced Hypoxic 2 rank agreement in both FO-4 sections (Fig. 11).** The 35→300 comparison changed both reference and spatial training. The same-reference 40→300 contrast showed the same directional pattern.
 
@@ -34,15 +34,15 @@
 
 ## Organoids and extended evidence
 
-**Engrafted organoids independently supported radial organization of malignant states.** Hypoxic labels were shifted inward in 38 of 40 sections and Proliferative labels outward in all 40. E30 D7-S8-A1 reversed the hypoxic direction. In E25, direct HILPDA counts were more internal in 15 of 16 sections and OLIG1 counts more external in all 16. All 45 post-engraftment state fractions matched the publication when calculated among labelled positive cells (Fig. 09). These cross-sectional comparisons leave individual cell histories unresolved.
+**Engrafted organoids independently supported radial organization of malignant states.** Hypoxic labels were shifted inward in 38 of 40 sections and Proliferative labels outward in all 40. E30 D7-S8-A1 reversed the hypoxic direction. In E25, direct HILPDA counts were more internal in 15 of 16 sections and OLIG1 counts more external in all 16. All 45 post-engraftment state fractions matched the publication when calculated among labelled positive cells (Fig. 09).
 
 ![Organoid state fractions](figures/09-organoid-proportions.png)
 
 **Figure 09.** Published and recomputed state fractions among labelled positive cells in the five post-engraftment groups (45 group–state pairs). Baseline groups are tabulated separately in the [Day 0 appendix table](fig5d-day0.tsv).
 
-**Gliosis-associated tensor structure was recovered, while the survival association depended on cohort.** Independent rank selection gave five gliosis-associated factors, all matched to the authors' displayed loadings across donor, ligand–receptor, source and target axes. Expression of SPP1 and CD44 in the respective cell populations was detected in all seven donors. This supports expression of both partners. The survival difference observed in TCGA was not reproduced with the published Wang CPTAC endpoints (Fig. S07).
+**Gliosis-associated tensor structure was recovered, while the survival association depended on cohort.** Independent rank selection gave five gliosis-associated factors, all matched to the authors' displayed loadings across donor, ligand–receptor, source and target axes. Expression of SPP1 and CD44 in the respective cell populations was detected in all seven donors. The survival difference observed in TCGA was not reproduced with the published Wang CPTAC endpoints (Fig. S07).
 
-**The strongest evidence is for spatial state organization and coexistence within selected inferred clones.** Recounts test published labels and assignments, direct counts provide a molecular measurement, and refits test recovery from public count matrices (Fig. 10). None supplies a longitudinal observation of a cell changing state.
+**The strongest evidence is for spatial state organization and coexistence within selected inferred clones.** Figure 10 aligns these conclusions with the observed measurements and separates them from the inferred ordering and signalling.
 
 ![Evidence by observation and claim](figures/10-evidence.png)
 
@@ -52,13 +52,62 @@
 
 **The regional analysis counted 1,025,329 nuclei from 155 libraries and 57 sites.** Among them, 657,275 were malignant. Coarse and fine composition were computed at each site using malignant nuclei as denominator. The site-pair total variation was half the sum of absolute differences in state fractions. Each patient contributed one median per resolution to the cross-patient summary. The RNA–Visium comparison used 49 matched sites and the states shared by each comparison. AT13 FO-4 gave Jensen–Shannon distances of 0.753 to its own Visium site and 0.452 to FO-3.
 
+| Regional result | Denominator | Estimate |
+|---|---|---:|
+| Coarse median total variation | 12 patient-specific medians across 166 site pairs | 32.78 pp |
+| Fine median total variation | Same two-stage median | 42.61 pp |
+| Coarse dominant-state switch, all sites | Patients with eligible pairs | 9/12 |
+| Coarse switch, ≥100 malignant nuclei per site | 12 patients, 161 site pairs | 8/12 |
+| RNA–Visium agreement favouring same site | 164 directed contrasts across 49 matched sites | 109/164 |
+
 ![Composition and nuclear depth by site](figures/S01-composition.png)
 
 **Figure S01.** Patient medians of pairwise total variation, site depth, and dominant-state switches before and after excluding sites with fewer than 100 malignant nuclei. A circle marks at least one switching pair and a cross marks none. AT13 lost its coarse-state switch after the 16-nucleus site was excluded.
 
 **The same-site clone result depended on support and sampling.** AT10 clones 1 and 2 supported seven and five coarse states among 537 and 182 eligible nuclei at FO-1, and four and five states among 731 and 399 nuclei at FO-2. A state needed at least ten nuclei and a 3% fraction. For AT3, the root-clone correlations were +0.603 for OPC–NPC-like and −0.660 for AC–gliosis–hypoxia. The terminal-clone correlations were −0.608 and +0.637. In the latent-time comparison, AT5 clone at5_2 at FO-1 had a median gliosis–hypoxia minus developmental difference of −0.10827, with 102 and 452 nuclei respectively.
 
+### Clone and latent-time strata
+
+| Patient and site | Inferred clone | Eligible nuclei | Supported coarse states |
+|---|---:|---:|---:|
+| AT10 FO-1 | 1 | 537 | 7 |
+| AT10 FO-1 | 2 | 182 | 5 |
+| AT10 FO-2 | 1 | 731 | 4 |
+| AT10 FO-2 | 2 | 399 | 5 |
+
+| Patient, clone and site | Developmental nuclei | Gliosis–hypoxia nuclei | Median latent-time difference |
+|---|---:|---:|---:|
+| AT5 at5_2 FO-1 | 452 | 102 | −0.10827 |
+| AT5 at5_2 FO-4 | 12 | 3 | −0.02186 |
+| AT15 at15_3 FO-D2 | 12 | 13 | −0.02308 |
+
+### Pathology weighting and independent denominator checks
+
 **Pathological effect sizes depended on the unit of analysis.** The strict AT15 pseudopalisade contrast used 26 target and 21,522 reference spots across sections, and 26 and 33 within S33. The perinecrotic Hypoxic 1 differences were +1.81 and +29.34 percentage points for pooled spots and equal patient weights. Three of four patients showed positive core effects, with AT10 negative. Direct marker rates used positive-depth spots and summed UMIs. Xenium cell-type contrasts were matched by sampling site and did not register cells to Visium pathology masks.
+
+**Leave-one-patient-out results distinguish within-patient direction from pooling effects.** Relative to cellular tumour, the four-patient core comparison included 10,515 core and 60,738 reference spots. The table recalculates the pooled contrast using the remaining spot counts and the patient-equal contrast using the remaining patient differences.
+
+| Region | Patient omitted | Region / reference spots for omitted patient | Patient contrast (pp) | Pooled contrast after omission (pp) | Equal-patient contrast after omission (pp) |
+|---|---|---:|---:|---:|---:|
+| Necrosis | AT10 | 1,173 / 18,767 | -0.59 | -9.57 | +36.83 |
+| Necrosis | AT15 | 9,160 / 21,522 | +3.12 | -4.69 | +35.60 |
+| Necrosis | AT3 | 111 / 7,686 | +59.88 | -3.19 | +16.68 |
+| Necrosis | AT4 | 71 / 12,763 | +47.50 | -1.28 | +20.80 |
+| Perinecrotic | AT10 | 638 / 18,767 | +3.30 | +0.71 | +38.02 |
+| Perinecrotic | AT15 | 1,392 / 21,522 | +4.91 | +7.25 | +37.48 |
+| Perinecrotic | AT3 | 92 / 7,686 | +61.65 | +1.57 | +18.57 |
+| Perinecrotic | AT4 | 113 / 12,763 | +47.51 | +3.18 | +23.28 |
+
+**Independent pseudopalisade estimates agreed in direction, with a numerical-boundary difference in eligibility.** At 0.90 exclusive overlap, B discarded coverages outside [0,1]; C used finite values when applying the threshold. Values just above 1 explain the denominator discrepancy. Clipping within 10⁻¹² of the physical bounds reproduced C’s memberships. The within-section rule required five valid spots per arm per section; both scopes required at least 20 per arm per patient. The arm numerator is the sum of spot-level Hypoxic 1 fractions and the denominator is the number of valid spots.
+
+| Scope | Mask | Pseudopalisade sum / spots | Cellular tumour sum / spots | Difference (pp) |
+|---|---|---:|---:|---:|
+| All AT15 sections | B strict | 5.36509 / 26 | 388.81103 / 14,435 | +17.94 |
+| All AT15 sections | C finite and harmonized | 5.36509 / 26 | 694.07719 / 21,522 | +17.41 |
+| AT15 S33 | B strict | 5.36509 / 26 | 0.09470 / 4 | Ineligible |
+| AT15 S33 | C finite and harmonized | 5.36509 / 26 | 1.88585 / 33 | +14.92 |
+
+Removing AT15 leaves no eligible patient. The [patient](appendix-bc-patients.tsv), [section](appendix-bc-sections.tsv) and [changed-spot](appendix-bc-spot-keys.tsv.gz) tables provide the audit keys behind Fig. S06.
 
 **The AT14 refit comparison preserved four section keys and 89 states.** The same-reference contrast used seed 0 and a 400-epoch reference with 32 draws. The 35-epoch spatial model used a different, three-epoch reference. The 310-epoch checkpoint came from the earlier spatial trajectory and supplies supplemental evidence. The exact 300 comparison is restricted to posterior abundance and ordering. Its four sections contained 13,387 aligned tissue spots.
 
@@ -88,7 +137,7 @@ Both the reference signature and the spatial training budget differ between fits
 
 **Organoid positivity and state composition used different denominators.** The 40-section public table contained 52,940 labelled positive cells among 915,398 cells. The 45 state fractions used positive cells within each post-engraftment group. The 16-section molecular comparison was restricted to E25 and used direct transcript counts. Original image segmentation and EGFP classification were outside the independent reanalysis.
 
-**The gliosis match concerns displayed loadings.** Five factors paired one to one across four axes, with the minimum best-fit axis cosine exceeding 0.99999999. A different restart changed the highest-ranked ligand–receptor label for one matched factor from SDC2–PTPRJ to PDGFC–PDGFRB. Author CP weights were unavailable. The report's factor conclusions are limited to the gliosis tensor and do not establish factor recovery for Other or rank selection across all patients.
+**The gliosis match concerns displayed loadings.** Five factors paired one to one across four axes, with the minimum best-fit axis cosine exceeding 0.99999999. A different restart changed the highest-ranked ligand–receptor label for one matched factor from SDC2–PTPRJ to PDGFC–PDGFRB. Author CP weights were unavailable.
 
 **The survival comparison used separate cohorts and endpoint definitions.** There were 71 patients per group in TCGA and 24 per group in the Wang published-endpoint comparison. Log-rank P values were 0.040 and 0.493. Substituting GDC endpoints for the same Wang cohort gave P = 0.518. The exact inclusion rules for the paper's joint cohort were unavailable.
 
@@ -119,5 +168,7 @@ The [figure data and analysis keys](figure-sources.tsv) cover each standalone fi
 | [S03](figures/S03-at3-roi.png) | Inferred clone and state correlations across 34 shared AT3 regions. |
 | [S04](figures/S04-at10-clones.png) | Supported coarse states in concordantly assigned AT10 clone nuclei at FO-1 and FO-2. |
 | [S05](figures/S05-pseudotime.png) | Median latent-time differences in 90 patient–clone–site strata containing both states. |
-| [S06](figures/S06-pseudopalisade.png) | B's pseudopalisade result and A's independent spot-level recount, with identical target and reference denominators. |
+| [S06](figures/S06-pseudopalisade.png) | Independent B and C results and the harmonized mask for AT15 across sections and within S33. |
 | [S08](figures/S08-sensitivity.png) | Effects of pathology overlap and minimum spot count on both pooling estimates. |
+
+The factor results cover the gliosis tensor; the AT14 analysis covers posterior abundance and ordering in one patient.

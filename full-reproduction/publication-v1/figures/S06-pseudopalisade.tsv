@@ -1,3 +1,13 @@
-scope	target_spots	reference_spots	target_fraction_sum	reference_fraction_sum	B_difference	A_recount_difference	discrepancy_pp
-all_sections	26	21522	5.365092110953138	694.0771875115022	0.17410003634319512	0.17410003634319512	0.0
-same_section	26	33	5.365092110953138	1.8858501489492863	0.14920272236453627	0.14920272236453627	0.0
+scope	model	exclude_AT15	patient_n	spot_n_pseudopalisade	spot_n_cellular	patient_equal_delta_pp
+all_sections	B_strict	False	1	26	14435	17.941439866266542
+all_sections	B_strict	True	0	0	0	NA
+all_sections	C_finite	False	1	26	21522	17.410003634319512
+all_sections	C_finite	True	0	0	0	NA
+all_sections	tolerant	False	1	26	21522	17.410003634319512
+all_sections	tolerant	True	0	0	0	NA
+same_section	B_strict	False	0	0	0	NA
+same_section	B_strict	True	0	0	0	NA
+same_section	C_finite	False	1	26	33	14.920272236453627
+same_section	C_finite	True	0	0	0	NA
+same_section	tolerant	False	1	26	33	14.920272236453627
+same_section	tolerant	True	0	0	0	NA

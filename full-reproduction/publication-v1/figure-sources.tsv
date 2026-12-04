@@ -17,8 +17,8 @@ S02	full-reproduction/incoming/B-183mm-e8b40cc/full-reproduction/B/site-figures-
 S03	full-reproduction/incoming/C-figures-5fd952d/full-reproduction/C/special/K05_roi_correlations.tsv	clone	plot_reviewed.py
 S04	handoff/incoming/C-sealed/tables/clone_composition.tsv	probability_gt; site; selection; clone; level; state	plot_reviewed.py
 S05	full-reproduction/incoming/C-figures-5fd952d/full-reproduction/C/figures-v1/t01_unique_nuclear_site.tsv	patient; Patient_Clone; site_id; state	plot_reviewed.py
-S06	full-reproduction/incoming/B-site-validation-48e2252/S08-L01-spots.tsv.gz	section; spot_id	plot_reviewed.py
-S06	full-reproduction/incoming/B-figures-55e97aa/full-reproduction/B/figures-267db5c-v1/pseudopalisade.tsv	scope; threshold; rule; minimum	plot_reviewed.py
 S07	full-reproduction/A/figures-v2/survival/cases.tsv	cohort; case_key_sha256	plot_A.py
 S07	full-reproduction/A/figures-v2/survival/summary.tsv	cohort	plot_A.py
 S08	full-reproduction/incoming/B-figures-55e97aa/full-reproduction/B/spatial/publisher_pathology_contrasts.tsv	region; threshold; rule; scope; minimum	plot_reviewed.py
+S06	full-reproduction/incoming/C-publication-00e5afc/full-reproduction/C/publication-4468d2a/S06-independent/patient-equal.tsv	scope; model; exclude_AT15	plot_S06.py
+S06	full-reproduction/incoming/B-publication-4468d2a-0053053/figures/S06-pseudopalisade.tsv	scope; model; section	plot_S06.py

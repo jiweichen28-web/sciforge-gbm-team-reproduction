@@ -148,29 +148,3 @@ for ax, field in zip(axes, ["pooled","equal"]):
            xlabel="Minimum valid spots per region", ylabel="Hypoxic 1 difference (pp)")
 axes[1].legend(fontsize=8)
 save(fig, "S08-sensitivity", sens)
-
-# Independent lead-author recount from the frozen spot-level projection.
-spots = read(I/"B-site-validation-48e2252/S08-L01-spots.tsv.gz")
-assert not spots.duplicated(["section","spot_id"]).any()
-overlap = spots.filter(regex="^overlap_").ge(.9)
-usable = overlap.sum(axis=1).eq(1) & spots.six_state_sum.gt(0) & spots.patient.eq("AT15")
-source = read(B/"figures-267db5c-v1/pseudopalisade.tsv").set_index("scope")
-recount = []
-for scope, mask in (("all_sections", usable), ("same_section", usable & spots.section.str.endswith("S33"))):
-    arm = [spots[mask & overlap[f"overlap_{key}"]] for key in ("pseudopalisade","cellular")]
-    reference = source.loc[scope]
-    counts = [len(frame) for frame in arm]
-    assert counts == [reference.n1,reference.n2], (scope, counts)
-    sums = [(frame.state_hypoxic1 / frame.six_state_sum).sum() for frame in arm]
-    diff = sums[0]/counts[0] - sums[1]/counts[1]
-    assert np.isclose(diff,reference.equal,rtol=1e-12,atol=1e-12)
-    recount.append((scope,*counts,*sums,reference.equal,diff,100*(diff-reference.equal)))
-table = pd.DataFrame(recount,columns=["scope","target_spots","reference_spots","target_fraction_sum",
-                             "reference_fraction_sum","B_difference","A_recount_difference","discrepancy_pp"])
-fig, ax = figure(2.5)
-for i, (field,label) in enumerate([("B_difference","B result"),("A_recount_difference","A independent calculation")]):
-    ax.scatter(np.arange(2)+(i-.5)*.12,100*table[field],marker="os"[i],color=COLORS[i],label=label)
-ax.set_xticks(range(2), ["Across sections","Within S33"])
-ax.set(ylabel="Hypoxic 1 fraction difference (pp)", ylim=(0,22))
-ax.legend()
-save(fig, "S06-pseudopalisade", table)
