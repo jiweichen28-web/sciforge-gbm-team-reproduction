@@ -1,0 +1,23 @@
+{
+  "clones": 26791,
+  "rna_full": 1025329,
+  "samples": 265,
+  "sample_strata": {
+    "high_nonseed": 72,
+    "high_seed": 63,
+    "low_nonseed": 71,
+    "low_seed": 6,
+    "matched_tme": 41,
+    "rna_only": 12
+  },
+  "join": {
+    "both": 26791,
+    "left_only": 0,
+    "right_only": 59192
+  },
+  "matched_by_status": {
+    "Malignant": 19643,
+    "TME": 7148
+  },
+  "composition_rows_checked": 9990
+}
