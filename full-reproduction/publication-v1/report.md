@@ -26,7 +26,7 @@
 
 ![Matched RNA and ATAC contrasts](figures/04-rna-atac.png)
 
-**Figure 04.** Patient-level RNA expression and ATAC gene-score differences for HILPDA and AQP4 in native assay units.
+**Figure 04.** Patient-level RNA expression and ATAC gene-score differences for HILPDA and AQP4. Separate panels retain each assay’s native units and scale.
 
 ![AT14 same-reference comparison](figures/11-at14.png)
 
@@ -38,7 +38,7 @@
 
 ![Organoid state fractions](figures/09-organoid-proportions.png)
 
-**Figure 09.** Published and recomputed state fractions among labelled positive cells in the post-engraftment groups.
+**Figure 09.** Published and recomputed state fractions among labelled positive cells in the five post-engraftment groups (45 group–state pairs). Baseline groups are tabulated separately in the [Day 0 appendix table](fig5d-day0.tsv).
 
 **Gliosis-associated tensor structure was recovered, while the survival association depended on cohort.** Independent rank selection gave five gliosis-associated factors, all matched to the authors' displayed loadings across donor, ligand–receptor, source and target axes. Expression of SPP1 and CD44 in the respective cell populations was detected in all seven donors. This supports expression of both partners. The survival difference observed in TCGA was not reproduced with the published Wang CPTAC endpoints (Fig. S07).
 
@@ -46,7 +46,7 @@
 
 ![Evidence by observation and claim](figures/10-evidence.png)
 
-**Figure 10.** Measurement layers and the scope of the corresponding comparisons.
+**Figure 10.** Claim-level judgments distinguish the measurement layer from its source and scope. A, B and C refer to the independent research entities described above.
 
 ## Appendix
 
@@ -54,7 +54,7 @@
 
 ![Composition and nuclear depth by site](figures/S01-composition.png)
 
-**Figure S01.** Patient medians of pairwise total variation by resolution, with malignant nucleus depth at each sampled site.
+**Figure S01.** Patient medians of pairwise total variation, site depth, and dominant-state switches before and after excluding sites with fewer than 100 malignant nuclei. A circle marks at least one switching pair and a cross marks none. AT13 lost its coarse-state switch after the 16-nucleus site was excluded.
 
 **The same-site clone result depended on support and sampling.** AT10 clones 1 and 2 supported seven and five coarse states among 537 and 182 eligible nuclei at FO-1, and four and five states among 731 and 399 nuclei at FO-2. A state needed at least ten nuclei and a 3% fraction. For AT3, the root-clone correlations were +0.603 for OPC–NPC-like and −0.660 for AC–gliosis–hypoxia. The terminal-clone correlations were −0.608 and +0.637. In the latent-time comparison, AT5 clone at5_2 at FO-1 had a median gliosis–hypoxia minus developmental difference of −0.10827, with 102 and 452 nuclei respectively.
 
@@ -94,7 +94,14 @@ Both the reference signature and the spatial training budget differ between fits
 
 ![Survival by state module and cohort](figures/S07-survival.png)
 
-**Figure S07.** Kaplan–Meier estimates for NPC–OPC-like 1 and Gliosis–hypoxia, with cohort-specific log-rank tests.
+**Figure S07.** Kaplan–Meier estimates for NPC–OPC-like 1 and Gliosis–hypoxia, with cohort-specific log-rank tests. Numbers at risk are shown below.
+
+| Cohort | State module | Day 0 | Day 250 | Day 500 | Day 750 | Day 1,000 |
+|---|---|---:|---:|---:|---:|---:|
+| TCGA-CDR | NPC–OPC-like 1 | 71 | 50 | 23 | 13 | 8 |
+| TCGA-CDR | Gliosis–hypoxia | 71 | 36 | 15 | 9 | 5 |
+| Wang published | NPC–OPC-like 1 | 24 | 19 | 12 | 6 | 1 |
+| Wang published | Gliosis–hypoxia | 24 | 19 | 11 | 6 | 2 |
 
 ### Supplementary figure guide
 
