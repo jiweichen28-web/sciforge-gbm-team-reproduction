@@ -1,0 +1,15 @@
+2026-12-04T12:08:34+08:00
+,clusterA,clusterB,clusters,mean,std,weight
+118,Dev-like (AC),Dev-like (OPC),"Dev-like (AC), Dev-like (OPC)",109.99889558166822,99.73223613842083,7.398051798770423
+119,Dev-like (AC),Gliosis,"Dev-like (AC), Gliosis",186.47115005464698,185.54807070641638,4.826483880944839
+121,Dev-like (AC),Gliosis transition,"Dev-like (AC), Gliosis transition",176.80572578568723,239.8848734795092,5.090332883737732
+123,Dev-like (AC),Grey matter,"Dev-like (AC), Grey matter",255.954473884409,340.4156328981832,3.516250317259338
+125,Dev-like (AC),Hypoxic 1 (niche),"Dev-like (AC), Hypoxic 1 (niche)",238.76443091767126,204.09448709456646,3.7694056712757624
+,index,histopath_feature,proportion,r,p
+0,Hypoxic 1 (cell state),Cellular tumor,0.23534646790009317,0.144005746717004,0.0
+1,Gliosis-like,Cellular tumor,0.21744353541935701,0.18626177909309355,0.0
+2,AC-gliosis-like 1,Cellular tumor,0.17497188420511486,0.278140846641916,0.0
+3,AC progenitor-like 1,Cellular tumor,0.0677321540951432,0.2020023392840589,0.0
+4,AC progenitor-like 2,Cellular tumor,0.247728833985646,0.29518990733930545,0.0
+5,OPC-NPC-like 1,Cellular tumor,0.056777124394645745,0.25137510385560524,0.0
+42,Hypoxic 1 (cell state),Necrosis,0.19012242704762414,-0.0273076209359498,1.448179632876435e-20
