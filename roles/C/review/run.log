@@ -1,0 +1,6 @@
+B section: 388 frozen rows matched
+C section: 388 frozen rows matched
+B patient: 288 frozen rows matched
+C patient: 288 frozen rows matched
+B patient-equal: 24 frozen summary rows matched
+Tolerance and C agree for every section and patient across both cutoffs and both label rules.
