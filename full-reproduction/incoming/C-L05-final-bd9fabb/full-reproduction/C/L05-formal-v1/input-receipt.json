@@ -1,0 +1,33 @@
+{
+  "config_sha": "4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a",
+  "entries": 57708,
+  "nice": 12,
+  "observed": 22982,
+  "runtime_threadpools": [
+    {
+      "architecture": "armv8",
+      "filepath": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/environment/.venv/lib/python3.12/site-packages/numpy/.dylibs/libopenblas64_.0.dylib",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.23.dev"
+    },
+    {
+      "filepath": "/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/environment/.venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "scheduler_script_sha": "165b4e13e222ba8451931683385e3e33ab2477a797b66ec7cb60e7d7c0a2bf76",
+  "shape": [
+    7,
+    687,
+    4,
+    3
+  ]
+}

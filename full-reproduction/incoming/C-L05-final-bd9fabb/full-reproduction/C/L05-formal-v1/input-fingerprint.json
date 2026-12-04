@@ -1,0 +1,17 @@
+{
+  "config_sha256": "4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a",
+  "axes_sha256": "6c0bf7711e26032268c7b91290897958f8671ab38e550253f4531dfdd7140190",
+  "archive_sha256": "70a36bcc3ab70e361dc580b3482107e5a9dd3dc0e498fec05e3beadb08201b31",
+  "shape": [
+    7,
+    687,
+    4,
+    3
+  ],
+  "tensor_dtype": "float64",
+  "mask_dtype": "int64",
+  "observed": 22982,
+  "entries": 57708,
+  "tensor_array_sha256": "b48e1fc00b3fabb9bbd777f62a72ca8b44d002e696a1a4b7fa9eaa873fd1cf39",
+  "mask_array_sha256": "aca4170ae1405babf8bef117a5e192d6b11736bc86e9799c6b71a733228b80cb"
+}

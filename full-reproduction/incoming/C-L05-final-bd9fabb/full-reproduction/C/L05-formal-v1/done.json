@@ -1,0 +1,21 @@
+{
+  "best": {
+    "checkpoint": "checkpoints/final/rank-05/012.npz",
+    "config_sha": "4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a",
+    "iterations": 500,
+    "last_error_change": 0.0004857913976012984,
+    "loss": 0.3767650673989653,
+    "peak_rss_bytes": 378290176,
+    "phase": "final",
+    "process_threads": 3,
+    "rank": 5,
+    "seconds": 18.43936379207298,
+    "seed": 12,
+    "sha256": "85ed14e849329d14a188ee2c701086d5db66a1a33996296f2a846a081a44e35f",
+    "stop": "iteration_limit"
+  },
+  "config_sha": "4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a",
+  "final": 100,
+  "rank": 5,
+  "search": 300
+}
