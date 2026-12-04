@@ -1,0 +1,10 @@
+	path = (submitted by launchctl[45352])
+	state = running
+		cd "$1"; export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMBA_NUM_THREADS=1 PYTHONUNBUFFERED=1 MPLBACKEND=Agg; /usr/bin/time -l /usr/bin/nice -n 12 full-reproduction/C/environment/.venv/bin/python full-reproduction/C/run_tensor.py gliosis --dedicated
+	stdout path = /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/tensor-gliosis/resume-start.log
+	stderr path = /Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/C/full-reproduction/C/tensor-gliosis/resume-error.log
+	runs = 2
+	pid = 95708
+	last exit code = 0
+		state = active
+		state = active
