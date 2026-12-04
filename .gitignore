@@ -3,3 +3,5 @@ data/cache/
 __pycache__/
 .DS_Store
 original/full_runs/.report.lock
+
+/handoff/incoming/
