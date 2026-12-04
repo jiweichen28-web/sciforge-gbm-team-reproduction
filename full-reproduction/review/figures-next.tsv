@@ -6,5 +6,5 @@ B	7d294b1	A 组成、部位、AT13、Ivy	独立复核通过	四图接收	已审	
 B	bb761cd	A 生存	病例级入排与原终点核验通过	采用 67b315d 原图	复审通过	TCGA 71/71，Wang 24/24；Fig. S22 联合队列及原 top 200 待核	B-survival-bb761cd.md
 C	e705776	A M01	独立科学复核通过	新版复画与版面通过	复审通过	采用甲 1547025 RNA–ATAC v2；丙逐字节复画并核 AT3 标签与零线	C-rereview-e705776.md
 C	e705776	A G03 两图	冻结运行回执通过	原图复画通过	复审通过	采用 67b315d 两图；丙逐键核验 7296 个 Unknown、1819 个独立参考标签及 9115 行预测；权重由甲回读	C-rereview-e705776.md
-B	dd618a4	S11 Xenium	直接分子、同部位配对及留一通过	矢量通过；待 Arial 版	待乙微修	纯黑 Arial、固定 PDF 元数据、明确缺靶与 460 分母	B-s11-dd618a4.md
-B	9f020c3	S04 / S08 / L01	科学与复画接收	患者内面板、近零补图及分母	版面视觉待核	三 PDF／PNG 逐字节复画；源尺寸 8.5 pt；缩版见回执	B-figures-9f020c3.md
+B	8d955c1	S11 Xenium	原科学验收沿用	PNG 与矢量视觉通过	177.8 mm 版位接收	9 pt；双面板分母及七条缺靶已验	B-manuscript-figure-review.md
+B	9f020c3	S04 / S08 / L01	科学与复画接收	当前成品视觉已查	S04/L01 稿件字号返修	183 mm 实际字号≥8 pt；S08 如统一版心查间距	B-manuscript-figure-review.md

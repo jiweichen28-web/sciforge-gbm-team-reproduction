@@ -8,3 +8,5 @@
 - **S08。** 覆盖 97 片、343,799 个组织内点，55 个零 UMI、5,084 个六状态零丰度、六状态缺失为 0。17 个有效差值逐条回算一致。全尺度 VEGFA +52.39844／万 UMI，近零补图标注 ANXA2 −0.02877／万 UMI。假栅栏只有 AT15，坏死周边四人。[返修图](../incoming/B-figure-v2-9f020c3/full-reproduction/B/site-figures-d6cd5b0/review/S08-markers.pdf)
 - **L01。** 原配对效应表逐字节一致。12 个状态的假栅栏、坏死核心及坏死周边分别有 12、48、48 个患者×状态效应。乙的图注保留 87 片、12 标签相对分母、八区 ≥0.90 排他及每臂 ≥20 个髓系正分母点，并指向丙的原丰度层。[返修图](../incoming/B-figure-v2-9f020c3/full-reproduction/B/site-figures-d6cd5b0/review/L01-myeloid.pdf) · [图注](../incoming/B-figure-v2-9f020c3/full-reproduction/B/site-figures-d6cd5b0/captions.md)
 - **S05。** 四片补证与冻结 S08 覆盖表的原行逐字节一致。逐片点数为 3,534、3,192、2,746、3,915，四行均记录全部八区缺列，包括 Cellular tumor 对照。与 fa85ddc 的原 H5AD 和 560 条 NA 核对一致，合并签收。[逐片覆盖补表](../incoming/B-figure-v2-9f020c3/full-reproduction/B/site-figures-d6cd5b0/S05-AT14-pathology-coverage.tsv) · [全尺寸签收](B-S05-fa85ddc.md)
+
+后续已通过 PNG 和可搜索 PDF 完成现版检查，183 mm 稿件字号返修及 S11 终审见[版面审阅](B-manuscript-figure-review.md)。

@@ -2,14 +2,14 @@ id	owner	panel	endpoint	input_or_protocol	actual_state	evidence	remaining_or_acc
 S01	A	Fig. 1d ED1 S2–S6	逐核粗细状态、患者/取样部位/文库组成、发布版本比对与状态覆盖	RNA portal annotations	发布 H5AD 标签全量对账	A/S01/output/audit.json	当前发布与冻结投影逐核一致；额外发布版本另验
 S02	A	Fig. 1 and S5–S6	单核原始 UMI、基因程序与病例/部位内匹配 pseudobulk	GBM_space_snRNA	冻结整数矩阵后 S5 患者与同部位效应已验	review/C-review-6f68d16.md	3,600 条，最大绝对差 4.44e−16；矩阵构建与受控层另计
 S03	B	Fig. 2b,d ED2	12 患者的 NMF 候选秩全遍历、因子稳定性和与发表载荷的对齐	Visium portal posterior; independently check rank 16	AT14/AT3 CoLocated rank16 已验；十二人独立重估在跑	review/B-CoLocated-3d6b87c.md	init_1 与实际 init_10 分列；37 状态发表因子匹配；独立生产沿原队列
-S04	B	Fig. 2–3	逐切片和逐患者空间龛距离、状态顺序、邻接、RNA–Visium 同部位组成和患者内一致性	Visium and RNA processed files	49 同部位及 12 患者方向已验	review/B-figures-9f020c3.md	164 有向比较中109同部位更近；物理切片距离另列；返修图复画通过，版面视觉待核
+S04	B	Fig. 2–3	逐切片和逐患者空间龛距离、状态顺序、邻接、RNA–Visium 同部位组成和患者内一致性	Visium and RNA processed files	49 同部位及 12 患者方向已验	review/B-figures-9f020c3.md	164 有向比较中109同部位更近；物理切片距离另列；返修图复画通过，183 mm 稿件字号待返修
 S05	B	Fig. 2–3	AT14 公布单核与 Visium 计数进行短训练对照和四切片 cell2location	AT14 32488 nuclei; 13387 spots; posterior and NMF; short 3/3 or 3/35 epochs	四片全尺寸短跑已验	review/B-S05-fa85ddc.md	13,387 同点、89 状态，八组 Spearman 提升、七组 MAE 下降；四片病理覆盖缺失；与 S06 分列
 S06	B	Fig. 2–3	AT14 四片全长度 cell2location、参考与空间后验、下游 NMF 和受硬件限制的真实运行日志	Reference 400 epochs, spatial 6000 epochs, reference sample target 32 for matched run; document publication settings separately	dc14f5e 接续流程已签收，正式产出待验	review/B-S06-dc14f5e.md	唯一 v3 等待者已核；32 q05→四片6000；同模型10000仅导出，均待正式回执
 S07	B	Fig. 3 ED3–4	Visium 坏死核心/周边/假栅栏的原汇总核对、患者等权/合并点/同片/逐一排除与范围口径敏感性	Visium pathology overlaps, abundance and explicit labels	乙阶段主口径已核	incoming/B-3792f96/spatial/publisher_pathology_contrasts.tsv	发布丰度层；额外汇总对照单列
-S08	B	Fig. 3 ED3–4	病理分区直接标记、UMI 深度与六状态分母诊断	Visium spot gene counts/portal projection	97 片逐点深度、标记及分母已验	review/B-figures-9f020c3.md	55 零 UMI、5084 零丰度、0 六状态缺失；返修图复画通过，版面视觉待核
+S08	B	Fig. 3 ED3–4	病理分区直接标记、UMI 深度与六状态分母诊断	Visium spot gene counts/portal projection	97 片逐点深度、标记及分母已验	review/B-figures-9f020c3.md	55 零 UMI、5084 零丰度、0 六状态缺失；返修图复画通过，现版视觉已查，统一版心时复核
 S09	B	Fig. 3 ED3–4	坏死核心权重分解与近邻匹配复验	Visium point coordinates and pathology	已验近邻与 250 µm 敏感性	review/B-figures-55e97aa.md	逐点距离及对照复用已核；病理图 A 阈值补图已复审
 S10	A	Fig. 3 ED3–4	Ivy GAP 匹配组织区验证	GEO GSE107559	Ivy 外部公开程序投影已落盘	A/endpoint-extension/README.md	10 肿瘤跨区；CTpan 8；原作者 Ivy 评分对象未确认；待乙互审
-S11	B	Fig. 3 ED3–4	315/460-plex Xenium 直接分子计数、组织位置、分细胞类别、同病例样本配对及逐一排除	BioStudies S-BIAD2898 raw published files	18 对象直接分子及留一已验	review/B-s11-dd618a4.md	315 八患者；460 一患者；逐片病理配准均缺；正式图待字体微修
+S11	B	Fig. 3 ED3–4	315/460-plex Xenium 直接分子计数、组织位置、分细胞类别、同病例样本配对及逐一排除	BioStudies S-BIAD2898 raw published files	18 对象直接分子及留一已验	review/B-s11-dd618a4.md	315 八患者；460 一患者；逐片病理配准均缺；正式图待字体微修；8d955c1 Arial 9 pt／177.8 mm 图版已验
 S12	A	Fig. 3 ED3–4	单核发育/胶质反应/缺氧状态轴、程序交叠、全核直接计数与分部位验证	Published label metadata and primary UMI	S5 去交叠敏感性与八标记计数已验	review/C-review-6f68d16.md	Gliosis-like 缺氧患者 12/12→9/12；AC-gliosis-like 同部位中位差转负，含具名反例；3,944 条八标记对照；S10 另计
 M01	A	Fig. 3a ED4	RNA/ATAC metacell 键、八个标记、全配对维度可支持的基因方向、患者级一致性与部位覆盖	Paired metacell RNA/ATAC h5ad	全配对矩阵及 57 部位已核	A/M01/output/audit.json;A/M01/site-check/audit.json	发布矩阵层；原始峰及训练分列 A06
 K01	C	Fig. 4a,b,d ED5	AT10 逐核完整键匹配、克隆阈值/联合种子/同部位/混合状态与作者组成核对	AT10 clonality H5AD plus RNA annotations	已验部分	292c83b;49ad417	已有连接与组成，扩展条件以丙回执为准
@@ -24,7 +24,7 @@ G02	A	Fig. 5d	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published D
 G03	A	Fig. 5d	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	三模态3+3短训已回读，与全发布键逐条对账	A/G03/short-run/audit.json;A/G03/full-key-check/public_key_coverage.tsv;A/G03/full-key-check/main.pdf	主图只用独立短训预测；论文全量50+10及phase另验
 G04	C	Fig. 5e ED9c–d	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	已验 40 片发布状态径向复算	review/C-figures-5fd952d.md	40/40 两种包络；按发布状态，对照 E25 直接 UMI
 G05	C	Fig. 5e2 ED9c–d	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	已验 E25 16 片直接 UMI	review/C-figures-5fd952d.md	16/16；两包络与剪尾敏感性；P90 SERPINE1 仅一片
-L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	乙相对份额及丙原丰度已验	review/B-figures-9f020c3.md	乙87片12标签；丙97片13标签；同掩码反例见原科学回执；返修图复画通过，版面视觉待核
+L01	B	ED10a,b	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	乙相对份额及丙原丰度已验	review/B-figures-9f020c3.md	乙87片12标签；丙97片13标签；同掩码反例见原科学回执；返修图复画通过，183 mm 稿件字号待返修
 L02	C	ED10c–e S11–S13	直接配体分子读数、患者级程序及作者 LIANA 边核对	Primary nuclear UMI, public interaction resources	七供体四边两端直接 UMI 已核	review/C-communication-dd248d2.md	AT12 两项源端缺记录分别登记；表达不等同边输出
 L03	C	ED10	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	已验七供体边及作者键对账	review/C-11fc995.md	36450 共用边行，双方独有键为 0；张量另验
 L04	C	ED10	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	Other 七供体及作者边键已核	review/C-communication-dd248d2.md	共有792048；仅新算110020；仅作者77658；张量另验
