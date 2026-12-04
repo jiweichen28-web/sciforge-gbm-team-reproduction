@@ -1,6 +1,6 @@
 # 扩围报告｜组织证据与模型阶段
 
-[共同科学正文 v1（阶段稿）](science-manuscript.md) · [已审图拟排](review/manuscript-layout.md) · [待回执附录](science-manuscript-appendix.md)
+[共同科学正文 v2（阶段稿）](science-manuscript.md) · [已审图拟排](review/manuscript-layout.md) · [待回执附录](science-manuscript-appendix.md)
 
 ## 逐核状态、配对信号与跨队列验证
 

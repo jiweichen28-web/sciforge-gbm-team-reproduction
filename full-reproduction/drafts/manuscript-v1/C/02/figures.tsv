@@ -1,0 +1,11 @@
+id	paper_panel	svg	png	insertion_width_mm	font_pt_at_insertion	seal	review	caption
+A-M01	Fig.3a; ED4（Fig.1 状态背景）	full-reproduction/incoming/A-figures-67b315d/full-reproduction/A/figures-v2/rna-atac/main.svg	full-reproduction/incoming/A-figures-67b315d/full-reproduction/A/figures-v2/rna-atac/main.png	162	9	甲1547025	丙e705776；C已复画	每点一患者；坐标为目标状态减其他恶性状态的平均 RNA 表达和 ATAC 基因评分，共12人。
+A-K01	Fig.4a,b,d; ED5	editorial/round-02/figures/clones.svg	NA	待甲实际版位	待甲实际版位	甲49ad417；丙292c83b	甲库已审；C收到拟排索引，图字节待转交	AT10 同部位一致种子的克隆状态组成；条为部位×克隆组，分母为该组全部入选核。
+C-LR	ED10c–e	full-reproduction/C/draft-v2/main.svg	full-reproduction/C/draft-v2/main.png	183	8.5	ba5f775	267db5c	四条 Gliosis 预测边、七位供体；圆点为已输出边，颜色为 −log10 供体内边秩分数，原分数越小越靠前。×为合格但未输出，短横为不合格；两端各至少5核且符合论文分组才合格。
+C-clones	Fig.4f–h; ED5	full-reproduction/C/figures-v1/clone-space.svg	full-reproduction/C/figures-v1/clone-space.png	183	8.5	5fd952d	6710d9e	上为两片发布最高分克隆（AT10 3,884点，AT15 8,374点）；下为独立 AT10 短训的3,885点六类概率，其中3,884点与发布图共有。
+C-ROI	Fig.4c,e; Fig.5b	full-reproduction/C/figures-v1/at3-roi.svg	full-reproduction/C/figures-v1/at3-roi.png	183	8.5	5fd952d	6710d9e	左为35个发布 LCM ROI 的组成核验所用的发布 PairTree 拓扑；每 ROI 有3–6个占比至少5%的成分。右为34个匹配 ROI 的克隆与状态相关。
+C-latent	Fig.5a; ED6–8	full-reproduction/C/figures-v2/latent-time.svg	full-reproduction/C/figures-v2/latent-time.png	183	8.5	1918ea5	f0d32f8	上图每点为同患者、同克隆、同部位的一个双状态层（90层），差值为 gliosis–hypoxia 减 developmental 的中位潜时；标注 at15_3 / FO-D2 和 at5_2 / FO-1、FO-4。下图为单片4,244点的17个发布模块与病理相关。
+C-hulls	Fig.5e; ED9c,d	full-reproduction/C/figures-v1/gbo-outlines.svg	full-reproduction/C/figures-v1/gbo-outlines.png	183	8.5	5fd952d	6710d9e	40张切片的72个器官区域轮廓；两种曲线对应0.05与0.15的凹包。
+C-radial	Fig.5e; ED9c,d	full-reproduction/C/figures-v1/gbo-radial.svg	full-reproduction/C/figures-v1/gbo-radial.png	183	8.5	5fd952d	6710d9e	左为40片发布状态径向秩差，右为16片 E25 UMI 与径向秩相关，仅纳入发布 engrafted 阳性细胞。正值为偏内，点为切片，黑竖线为中位数。
+C-L05	ED10	NA	NA	待到件	待到件	NA	正式回执待齐	Gliosis 正式搜秩、选秩后拟合、四轴载荷及稳定性待交。
+C-L06	ED10	NA	NA	待到件	待到件	NA	正式回执待齐	Other 正式搜秩、选秩后拟合、四轴载荷及稳定性待交。

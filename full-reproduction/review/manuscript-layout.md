@@ -13,3 +13,13 @@
 | S22 生存 | [生存图](../A/figures/survival/main.svg) | 两队列分别比较 NPC-OPC-like 1 与 Gliosis-hypoxia，使用各自临床端点。 |
 
 [原图验收表](figures-next.tsv) · [共同正文](../science-manuscript.md) · [正式结果预留位置](../science-manuscript-appendix.md)
+
+## 返修采用的图注 v2
+
+- **S04。** 左为 49 个同部位距离，中为同部位状态份额。右图每点为一位患者的平均差，按另一取样部位减同部位计算。
+- **病理及人数补图。** AT15 全片及 S33 同片对照的假栅栏／细胞性肿瘤点数分别为 26／21,522、26／33。坏死核心比较包含点合并与患者等权，250 µm 配对允许参照复用。Ivy 单基因为同肿瘤 CTpan 减 CT，量纲为 log2(FPKM+1)。[支持人数补图](../incoming/B-figures-55e97aa/full-reproduction/B/figures-267db5c-v2/support.pdf)
+- **S08 与 S11。** S08 用每臂有效点的总 UMI 计算每万 UMI 的患者率差。S11 每点为患者的每万转录本配对差，空行标示缺靶。460-plex 仅 AT6，排除后无估计。
+- **K01、K04、K05。** K01 每条为一个部位×克隆组，以组内全部入选核为分母。K04 短训预测 3,885 点，与发布图共有 3,884 点。AT3 的组成核验为 35 个公开 ROI，相关计算为 34 个匹配 ROI。
+- **潜时与径向。** 每点为同患者、克隆、部位的一层，潜时差方向为 gliosis–hypoxia 减 developmental。负向为 at5_2 的 FO-1、FO-4 和 at15_3 的 FO-D2。径向正值表示偏内，直接 UMI 仅纳入 E25 的发布 engrafted 阳性细胞。[潜时反例完整键](../incoming/C-figures-5fd952d/full-reproduction/C/figures-v2/t01-exception-keys.tsv)
+- **ED10。** L01 每点为患者份额差（百分点），逐点分母为 12 标签发布丰度之和。87 片按八区排他、覆盖 ≥0.90、每臂 ≥20 个正分母点入组。通讯图颜色对应 −log10 秩分数，原分数越小越靠前。叉表示合格未输出，短横表示不合格，菱形表示精确零秩分数（若有）。
+- **S05 补图候选。** 四片 13,387 个同点上比较发布丰度与两次独立空间短训的 q05，两次共用 3 轮、32 draws 参考。[Hypoxic 1](../incoming/B-S05-fa85ddc/full-reproduction/B/S05-267db5c/hypoxic-1.pdf) · [Hypoxic 2](../incoming/B-S05-fa85ddc/full-reproduction/B/S05-267db5c/hypoxic-2.pdf)
