@@ -4,6 +4,8 @@
 
 患者的主导恶性状态不同，同一患者的取样部位也可呈现不同组成。排除低核数部位后，仍有 8 位患者发生主导粗状态切换。AT13 的表观切换依赖一个仅有 16 个恶性核的部位。[患者组成、部位差异及 AT13 图](A/figures/README.md)
 
+从冻结的单核整数 UMI 矩阵按患者和同部位聚合，使用作者 Table S5 定义的程序，胶质与缺氧程序共享 7 个基因（Jaccard 7/46）。移除交叠后，Gliosis-like 的缺氧正向由 12/12 降至 9/12 位患者，同部位由 40/54 降至 37/54。AC-gliosis-like 的同部位中位差由 +0.15136 转为 −0.06941，正向从 34/54 降至 25/54。AT10-BRA-5-FO-4 的 36 个目标核对 12,198 个参照核，效应从 +0.18001 转为 −0.57880。全列表和去交叠结果说明跨程序信号对基因集合定义敏感。效应是聚合关联，逐核共表达与发育转变需要其他证据。[S02/S12 独立复核](review/C-review-6f68d16.md)
+
 在患者内比较相同 metacell 的两种模态，Hypoxic 的 HILPDA 在所有患者中方向一致，Gliosis-like 的 AQP4 则有五位患者呈跨模态反向。类器官独立短训在 Parse 和 Xenium GFP 抽样中的最常见预测不同，与发布标签仅部分重合。模型结果与发布注释的证据层级及关键分母见图件附表。[采用图：RNA–ATAC v2](A/figures-v2/rna-atac/main.svg) · [GBO 独立预测组成](A/figures/gbo-predictions/main.svg) · [GBO 发布标签对账](A/figures/gbo-agreement/main.svg)
 
 TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床终点中未复现。独立 Ivy 组织对照中，假栅栏相关缺氧标记整体升高，支持该标记与组织区域的关联。[生存与 Ivy 图](A/figures/README.md) · [病例级生存终审](review/B-survival-bb761cd.md)
@@ -11,6 +13,8 @@ TCGA 的 NPC-OPC-like 1 与 Gliosis-hypoxia 生存差异在 Wang CPTAC 原临床
 RNA 逐核组成与 Visium 发布丰度在同一取样部位仍有明显差异，49 个共同部位的 Jensen–Shannon 距离中位数为 0.543。将同一 RNA 部位分别配对同部位和同患者另一 Visium 部位，12 位患者的平均距离均以同部位更小。比较以取样部位为单位，物理切片配准另行核对。[S04 组成与患者内对照](review/B-endpoints-48e2252.md)
 
 ## 类器官边缘与内部
+
+40 片公开 Xenium 表的 915,398 个完整细胞键均在 49 批发布整合对象中，状态标签逐一一致。整合对象的 321,390 个额外记录中，200,565 个在共有 40 批，120,825 个来自另九批（八个 E25 D28 和一个 E25 D14 MOI 0.5）。独立计算表内阳性率时，分母为 40 片公开表的全部细胞，其中 52,940 个标为阳性。作者 Fig. 5d 的分母为各组阳性细胞，五个移植后组各九状态，独立复算的 45 项组成比例均与发布版一致。[G01 批次、分母与作者比例对账](review/C-review-6f68d16.md)
 
 40 片 Xenium 的发布状态径向对照中，Hypoxic 在 38/40 片偏内，Gliosis-like 在 40/40 片偏内，Proliferative 在 40/40 片偏外。E25 的 16 片 GFP 阳性细胞提供直接分子对照，HILPDA 与 AQP4 各有 15/16 片偏内，OLIG1 在 16/16 片偏外。两类读数共同支持部分缺氧和胶质相关信号偏向内部。直接 UMI 的结论限于 E25。SERPINE1 在未剪尾时有 14/16 片偏内，P90 剪尾后只有一片可估。[径向图与证据范围](review/C-figures-5fd952d.md)
 
