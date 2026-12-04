@@ -1,0 +1,18 @@
+sources.sha256 13 verified
+output.sha256 27 verified
+rna-atac (162, 73) 33 editable Arial 9 pt, 0 rasters (1913, 862) (299.9994, 299.9994)
+gbo-predictions (166, 51) 15 editable Arial 9 pt, 0 rasters (1960, 602) (299.9994, 299.9994)
+gbo-agreement (125, 52) 13 editable Arial 9 pt, 0 rasters (1476, 614) (299.9994, 299.9994)
+M01 source rna_metacell_scdori_11_03_24.h5ad 8709b95d9e3abb062d48467efad3af647287db27de4cf8e7119a38b31e3d7b7f
+M01 source genescore_metacell_scdori_11_03_24.h5ad 20dfaac3bc9d7ac045cf06ca9ff70c8e8e85fa6595fa1d2b126270d1110d0764
+M01 max absolute delta deviation {'rna_delta': 0.0, 'atac_delta': 0.0}
+AQP4 [('AT10', '--'), ('AT11', '-+'), ('AT12', '--'), ('AT13', '--'), ('AT14', '--'), ('AT15', '-+'), ('AT3', '--'), ('AT4', '++'), ('AT5', '-+'), ('AT6', '-+'), ('AT7', '--'), ('AT9', '-+')]
+HILPDA [('AT10', '++'), ('AT11', '++'), ('AT12', '++'), ('AT13', '++'), ('AT14', '++'), ('AT15', '++'), ('AT3', '++'), ('AT4', '++'), ('AT5', '++'), ('AT6', '++'), ('AT7', '++'), ('AT9', '++')]
+RNA–ATAC raw dimensions and exact intersection verified 9464 12
+G03 public input {'GBM-space': 16, 'parse_data': 8, 'xenium_GFP_data': 49} unique rows 9115 UMI 14148834
+G03 predictions top five ['OPC-like', 'Proliferative', 'Hypoxic', 'AC-progenitor-like', 'OPC-NPC-like']
+parse_data n 1024 leading Proliferative 402 displayed {'OPC-like': 224, 'Proliferative': 402, 'Hypoxic': 0, 'AC-progenitor-like': 0, 'OPC-NPC-like': 197} Other 201
+xenium_GFP_data n 6272 leading OPC-like 1437 displayed {'OPC-like': 1437, 'Proliferative': 748, 'Hypoxic': 1000, 'AC-progenitor-like': 897, 'OPC-NPC-like': 623} Other 1567
+GBM-space 1590 / 1819 87.410665%
+parse_data 677 / 1024 66.113281%
+xenium_GFP_data 3483 / 6272 55.532526%
