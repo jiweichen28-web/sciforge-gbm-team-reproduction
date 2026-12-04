@@ -1,0 +1,460 @@
+signalling_label	cell_status	site_id	sample	annotation_granular	n
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	AC progenitor-like 1	107
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	AC progenitor-like 1	122
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	AC progenitor-like 1	575
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	AC progenitor-like 1	608
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	AC progenitor-like 1	602
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	AC progenitor-like 1	507
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	AC progenitor-like 1	329
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	AC progenitor-like 1	479
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	AC progenitor-like 1	237
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	AC progenitor-like 1	406
+AC progenitor-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	AC progenitor-like 1	352
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	AC progenitor-like 2	36
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	AC progenitor-like 2	33
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	AC progenitor-like 2	106
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	AC progenitor-like 2	95
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	AC progenitor-like 2	100
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	AC progenitor-like 2	518
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	AC progenitor-like 2	413
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	AC progenitor-like 2	544
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	AC progenitor-like 2	373
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	AC progenitor-like 2	510
+AC progenitor-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	AC progenitor-like 2	525
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	AC progenitor-like 3	4
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	AC progenitor-like 3	4
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	AC progenitor-like 3	3
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	AC progenitor-like 3	2
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	AC progenitor-like 3	12
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	AC progenitor-like 3	14
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	AC progenitor-like 3	14
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	AC progenitor-like 3	5
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	AC progenitor-like 3	8
+AC progenitor-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	AC progenitor-like 3	4
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	AC progenitor-like 4	15
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	AC progenitor-like 4	14
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	AC progenitor-like 4	68
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	AC progenitor-like 4	67
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	AC progenitor-like 4	80
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	AC progenitor-like 4	31
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	AC progenitor-like 4	26
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	AC progenitor-like 4	46
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	AC progenitor-like 4	24
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	AC progenitor-like 4	33
+AC progenitor-like 4	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	AC progenitor-like 4	29
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	AC-gliosis-like 2	5
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	AC-gliosis-like 2	1
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	AC-gliosis-like 2	3
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	AC-gliosis-like 2	9
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	AC-gliosis-like 2	5
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	AC-gliosis-like 2	7
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	AC-gliosis-like 2	7
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	AC-gliosis-like 2	3
+AC-gliosis-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	AC-gliosis-like 2	9
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	AC-gliosis-like 3	3
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	AC-gliosis-like 3	4
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	AC-gliosis-like 3	6
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	AC-gliosis-like 3	5
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	AC-gliosis-like 3	8
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	AC-gliosis-like 3	6
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	AC-gliosis-like 3	8
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	AC-gliosis-like 3	8
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	AC-gliosis-like 3	8
+AC-gliosis-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	AC-gliosis-like 3	15
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Anti-inflammatory TAMs	1
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Anti-inflammatory TAMs	2
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Anti-inflammatory TAMs	6
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Anti-inflammatory TAMs	4
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Anti-inflammatory TAMs	7
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Anti-inflammatory TAMs	5
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Anti-inflammatory TAMs	3
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Anti-inflammatory TAMs	5
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Anti-inflammatory TAMs	22
+Anti-inflammatory TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Anti-inflammatory TAMs	13
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Astrocyte-like TAMs	6
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Astrocyte-like TAMs	9
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Astrocyte-like TAMs	10
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Astrocyte-like TAMs	11
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Astrocyte-like TAMs	7
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Astrocyte-like TAMs	31
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Astrocyte-like TAMs	96
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Astrocyte-like TAMs	21
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Astrocyte-like TAMs	186
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Astrocyte-like TAMs	15
+Astrocyte-like TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Astrocyte-like TAMs	137
+CD4+ TEM cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	CD4+ TEM cells	10
+CD4+ TEM cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	CD4+ TEM cells	12
+CD4+ TEM cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	CD4+ TEM cells	6
+CD4+ TEM cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	CD4+ TEM cells	7
+CD4+ TEM cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	CD4+ TEM cells	8
+CD4+ TEM cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	CD4+ TEM cells	10
+CD4+ TEM cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	CD4+ TEM cells	18
+CD4+ TEM cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	CD4+ TEM cells	20
+CD4+ TEM cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	CD4+ TEM cells	40
+CD4+ TEM cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	CD4+ TEM cells	44
+CD4+ TEM cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	CD4+ TEM cells	46
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	CD8+ T cells (cytotoxic)	5
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	CD8+ T cells (cytotoxic)	7
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	CD8+ T cells (cytotoxic)	7
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	CD8+ T cells (cytotoxic)	6
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	CD8+ T cells (cytotoxic)	11
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	CD8+ T cells (cytotoxic)	8
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	CD8+ T cells (cytotoxic)	9
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	CD8+ T cells (cytotoxic)	17
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	CD8+ T cells (cytotoxic)	19
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	CD8+ T cells (cytotoxic)	30
+CD8+ T cells (cytotoxic)	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	CD8+ T cells (cytotoxic)	23
+Dendritic cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Dendritic cells	1
+Dendritic cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Dendritic cells	1
+Dendritic cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Dendritic cells	1
+Dendritic cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Dendritic cells	1
+Dendritic cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Dendritic cells	1
+Dendritic cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Dendritic cells	3
+Dendritic cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Dendritic cells	1
+Dendritic cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Dendritic cells	6
+Dendritic cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Dendritic cells	6
+Endothelial cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Endothelial (CNA-associated)	2
+Endothelial cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Endothelial (arteriole)	2
+Endothelial cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Endothelial (capillary)	4
+Endothelial cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Endothelial (venule)	3
+Endothelial cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Endothelial (arteriole)	1
+Endothelial cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Endothelial (capillary)	4
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Endothelial (CNA-associated)	1
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Endothelial (Other)	1
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Endothelial (capillary)	3
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Endothelial (CNA-associated)	4
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Endothelial (arteriole)	1
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Endothelial (capillary)	2
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Endothelial (venule)	2
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Endothelial (Other)	1
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Endothelial (capillary)	2
+Endothelial cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Endothelial (venule)	1
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Endothelial (CNA-associated)	3
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Endothelial (Other)	2
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Endothelial (capillary)	1
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Endothelial (CNA-associated)	3
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Endothelial (arteriole)	1
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Endothelial (capillary)	2
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Endothelial (arteriole)	2
+Endothelial cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Endothelial (capillary)	4
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Endothelial (CNA-associated)	2
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Endothelial (Other)	1
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Endothelial (arteriole)	2
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Endothelial (capillary)	1
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Endothelial (CNA-associated)	2
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Endothelial (Other)	7
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Endothelial (arteriole)	3
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Endothelial (capillary)	2
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Endothelial (CNA-associated)	4
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Endothelial (Other)	3
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Endothelial (arteriole)	3
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Endothelial (capillary)	10
+Endothelial cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Endothelial (venule)	1
+Interferon TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Interferon TAMs	662
+Interferon TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_991f0df24352b0df6818032b0e88eb88	Interferon TAMs	1
+Interferon TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Interferon TAMs	706
+Interferon TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Interferon TAMs	20
+Interferon TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Interferon TAMs	20
+Interferon TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Interferon TAMs	27
+Interferon TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Interferon TAMs	410
+Interferon TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Interferon TAMs	294
+Interferon TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Interferon TAMs	452
+Interferon TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Interferon TAMs	88
+Interferon TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Interferon TAMs	198
+Interferon TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Interferon TAMs	139
+Monocytes	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Monocytes	1
+Monocytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Monocytes	10
+Monocytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Monocytes	4
+Monocytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Monocytes	4
+Monocytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Monocytes	1
+Monocytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Monocytes	11
+Monocytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Monocytes	3
+NK cells 1	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	NK cells 1	2
+NK cells 1	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	NK cells 1	6
+NK cells 1	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	NK cells 1	4
+NK cells 1	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	NK cells 1	1
+NK cells 1	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	NK cells 1	2
+NK cells 1	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	NK cells 1	6
+NK cells 1	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	NK cells 1	3
+NK cells 1	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	NK cells 1	5
+NK cells 1	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	NK cells 1	5
+NK cells 1	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	NK cells 1	12
+NK cells 1	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	NK cells 1	10
+NK cells 2	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	NK cells 2	4
+NK cells 2	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	NK cells 2	3
+NK cells 2	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	NK cells 2	1
+NK cells 2	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	NK cells 2	2
+NK cells 2	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	NK cells 2	1
+NK cells 2	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	NK cells 2	4
+NK cells 2	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	NK cells 2	6
+NK cells 2	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	NK cells 2	4
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	NPC-neuronal-like 1	1
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	NPC-neuronal-like 1	5
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	NPC-neuronal-like 1	8
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	NPC-neuronal-like 1	2
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	NPC-neuronal-like 1	3
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	NPC-neuronal-like 1	25
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	NPC-neuronal-like 1	14
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	NPC-neuronal-like 1	31
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	NPC-neuronal-like 1	13
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	NPC-neuronal-like 1	20
+NPC-neuronal-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	NPC-neuronal-like 1	19
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	NPC-neuronal-like 2	1
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	NPC-neuronal-like 2	2
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	NPC-neuronal-like 2	2
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	NPC-neuronal-like 2	2
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	NPC-neuronal-like 2	2
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	NPC-neuronal-like 2	2
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	NPC-neuronal-like 2	3
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	NPC-neuronal-like 2	2
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	NPC-neuronal-like 2	5
+NPC-neuronal-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	NPC-neuronal-like 2	1
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	NPC-neuronal-like 3	46
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	NPC-neuronal-like 3	57
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	NPC-neuronal-like 3	121
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	NPC-neuronal-like 3	91
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	NPC-neuronal-like 3	142
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	NPC-neuronal-like 3	281
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	NPC-neuronal-like 3	214
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	NPC-neuronal-like 3	295
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	NPC-neuronal-like 3	152
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	NPC-neuronal-like 3	203
+NPC-neuronal-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	NPC-neuronal-like 3	225
+NPC-neuronal-like 5	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	NPC-neuronal-like 5	1
+NPC-neuronal-like 5	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	NPC-neuronal-like 5	3
+NPC-neuronal-like 5	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	NPC-neuronal-like 5	4
+NPC-neuronal-like 5	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	NPC-neuronal-like 5	6
+NPC-neuronal-like 5	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	NPC-neuronal-like 5	2
+NPC-neuronal-like 5	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	NPC-neuronal-like 5	4
+Naïve T cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Naïve T cells	4
+Naïve T cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Naïve T cells	4
+Naïve T cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Naïve T cells	5
+Naïve T cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Naïve T cells	5
+Naïve T cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Naïve T cells	3
+Naïve T cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Naïve T cells	2
+Naïve T cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Naïve T cells	1
+Naïve T cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Naïve T cells	2
+Naïve T cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Naïve T cells	8
+Naïve T cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Naïve T cells	9
+Naïve T cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Naïve T cells	9
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-NPC-like 1	97
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-NPC-like 1	116
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-NPC-like 1	206
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-NPC-like 1	224
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-NPC-like 1	211
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-NPC-like 1	261
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-NPC-like 1	207
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-NPC-like 1	267
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-NPC-like 1	265
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-NPC-like 1	270
+OPC-NPC-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-NPC-like 1	282
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-NPC-like 2	4
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-NPC-like 2	3
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-NPC-like 2	10
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-NPC-like 2	20
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-NPC-like 2	20
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-NPC-like 2	22
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-NPC-like 2	15
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-NPC-like 2	14
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-NPC-like 2	7
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-NPC-like 2	11
+OPC-NPC-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-NPC-like 2	14
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-NPC-like 3	46
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-NPC-like 3	56
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-NPC-like 3	38
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-NPC-like 3	49
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-NPC-like 3	31
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-NPC-like 3	64
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-NPC-like 3	53
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-NPC-like 3	72
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-NPC-like 3	66
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-NPC-like 3	53
+OPC-NPC-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-NPC-like 3	77
+OPC-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-like 1	35
+OPC-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_991f0df24352b0df6818032b0e88eb88	OPC-like 1	1
+OPC-like 1	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-like 1	36
+OPC-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-like 1	169
+OPC-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-like 1	129
+OPC-like 1	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-like 1	143
+OPC-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-like 1	297
+OPC-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-like 1	320
+OPC-like 1	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-like 1	314
+OPC-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-like 1	504
+OPC-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-like 1	165
+OPC-like 1	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-like 1	546
+OPC-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-like 2	334
+OPC-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_991f0df24352b0df6818032b0e88eb88	OPC-like 2	2
+OPC-like 2	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-like 2	353
+OPC-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-like 2	1001
+OPC-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-like 2	1082
+OPC-like 2	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-like 2	1061
+OPC-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-like 2	2235
+OPC-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-like 2	1781
+OPC-like 2	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-like 2	2530
+OPC-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-like 2	808
+OPC-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-like 2	1193
+OPC-like 2	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-like 2	1107
+OPC-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-like 3	7
+OPC-like 3	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-like 3	13
+OPC-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-like 3	17
+OPC-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-like 3	19
+OPC-like 3	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-like 3	14
+OPC-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-like 3	19
+OPC-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-like 3	22
+OPC-like 3	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-like 3	33
+OPC-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-like 3	14
+OPC-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-like 3	11
+OPC-like 3	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-like 3	21
+OPC-like 4	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-like 4	32
+OPC-like 4	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-like 4	44
+OPC-like 4	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-like 4	50
+OPC-like 4	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-like 4	49
+OPC-like 4	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-like 4	47
+OPC-like 4	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-like 4	292
+OPC-like 4	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-like 4	253
+OPC-like 4	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-like 4	298
+OPC-like 4	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-like 4	99
+OPC-like 4	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-like 4	165
+OPC-like 4	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-like 4	151
+OPC-like 5	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-like 5	6
+OPC-like 5	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-like 5	6
+OPC-like 5	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-like 5	4
+OPC-like 5	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-like 5	5
+OPC-like 5	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-like 5	2
+OPC-like 5	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-like 5	5
+OPC-like 5	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-like 5	5
+OPC-like 5	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-like 5	6
+OPC-like 5	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-like 5	6
+OPC-like 5	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-like 5	13
+OPC-like 5	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-like 5	14
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	OPC-neuronal-like	20
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	OPC-neuronal-like	15
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	OPC-neuronal-like	8
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	OPC-neuronal-like	9
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	OPC-neuronal-like	12
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	OPC-neuronal-like	20
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	OPC-neuronal-like	18
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	OPC-neuronal-like	18
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	OPC-neuronal-like	21
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	OPC-neuronal-like	36
+OPC-neuronal-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	OPC-neuronal-like	30
+Pericytes	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Pericytes 2	53
+Pericytes	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Pericytes 1	2
+Pericytes	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Pericytes 1	4
+Pericytes	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Pericytes 1	5
+Pericytes	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Pericytes 2	1
+Pericytes	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Pericytes 1	7
+Pericytes	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Pericytes 2	1
+Pericytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Pericytes 1	3
+Pericytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Pericytes 2	2
+Pericytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Pericytes 1	4
+Pericytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Pericytes 1	5
+Pericytes	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Pericytes 2	2
+Pericytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Pericytes 1	8
+Pericytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Pericytes 2	1
+Pericytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Pericytes 1	9
+Pericytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Pericytes 2	2
+Pericytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Pericytes 1	10
+Pericytes	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Pericytes 2	3
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Pro-inflammatory TAMs	123
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_991f0df24352b0df6818032b0e88eb88	Pro-inflammatory TAMs	1
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Pro-inflammatory TAMs	133
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Pro-inflammatory TAMs	160
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Pro-inflammatory TAMs	170
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Pro-inflammatory TAMs	168
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Pro-inflammatory TAMs	175
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Pro-inflammatory TAMs	134
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Pro-inflammatory TAMs	219
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Pro-inflammatory TAMs	322
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Pro-inflammatory TAMs	435
+Pro-inflammatory TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Pro-inflammatory TAMs	491
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Proliferative AC-OPC-like	216
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Proliferative AC-OPC-like	277
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Proliferative AC-OPC-like	629
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Proliferative AC-OPC-like	621
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Proliferative AC-OPC-like	648
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Proliferative AC-OPC-like	504
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Proliferative AC-OPC-like	367
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Proliferative AC-OPC-like	552
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Proliferative AC-OPC-like	216
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Proliferative AC-OPC-like	350
+Proliferative AC-OPC-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Proliferative AC-OPC-like	283
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Proliferative NPC-OPC-like	10
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Proliferative NPC-OPC-like	17
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Proliferative NPC-OPC-like	62
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Proliferative NPC-OPC-like	65
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Proliferative NPC-OPC-like	55
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Proliferative NPC-OPC-like	109
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Proliferative NPC-OPC-like	97
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Proliferative NPC-OPC-like	135
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Proliferative NPC-OPC-like	33
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Proliferative NPC-OPC-like	58
+Proliferative NPC-OPC-like	Malignant	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Proliferative NPC-OPC-like	56
+Proliferative T cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Proliferative T cells	2
+Proliferative T cells	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Proliferative T cells	6
+Proliferative T cells	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Proliferative T cells	1
+Proliferative T cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Proliferative T cells	2
+Proliferative T cells	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Proliferative T cells	1
+Proliferative T cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Proliferative T cells	2
+Proliferative T cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Proliferative T cells	1
+Proliferative T cells	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Proliferative T cells	3
+Proliferative TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Proliferative TAMs	58
+Proliferative TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Proliferative TAMs	82
+Proliferative TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Proliferative TAMs	9
+Proliferative TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Proliferative TAMs	10
+Proliferative TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Proliferative TAMs	15
+Proliferative TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Proliferative TAMs	18
+Proliferative TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Proliferative TAMs	15
+Proliferative TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Proliferative TAMs	26
+Proliferative TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Proliferative TAMs	47
+Proliferative TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Proliferative TAMs	85
+Proliferative TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Proliferative TAMs	86
+RTN1+ TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	RTN1+ TAMs	5
+RTN1+ TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	RTN1+ TAMs	4
+RTN1+ TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	RTN1+ TAMs	8
+RTN1+ TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	RTN1+ TAMs	2
+RTN1+ TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	RTN1+ TAMs	1
+RTN1+ TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	RTN1+ TAMs	17
+RTN1+ TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	RTN1+ TAMs	29
+RTN1+ TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	RTN1+ TAMs	22
+Resident BAM TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Resident BAM TAMs	2
+Resident BAM TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Resident BAM TAMs	2
+Resident BAM TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Resident BAM TAMs	17
+Resident BAM TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Resident BAM TAMs	11
+Resident BAM TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Resident BAM TAMs	26
+Resident BAM TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Resident BAM TAMs	12
+Resident BAM TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Resident BAM TAMs	13
+Resident BAM TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Resident BAM TAMs	13
+Resident BAM TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Resident BAM TAMs	23
+Resident BAM TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Resident BAM TAMs	26
+Resident BAM TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Resident BAM TAMs	31
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	Resident-TAMs	120
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	Resident-TAMs	141
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	Resident-TAMs	56
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	Resident-TAMs	84
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	Resident-TAMs	55
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	Resident-TAMs	20
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	Resident-TAMs	4
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	Resident-TAMs	21
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	Resident-TAMs	10
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	Resident-TAMs	29
+Resident-Microglia TAMs	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	Resident-TAMs	34
+T reg	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	T reg	1
+T reg	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	T reg	1
+T reg	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	T reg	1
+T reg	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	T reg	4
+T reg	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	T reg	3
+T reg	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	T reg	3
+T reg	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	T reg	6
+T reg	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	T reg	2
+VLMC	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_13ac0f1f951fc15d0a8a8bb22fbe5763	VLMC	2
+VLMC	TME	AT4-BRA-5-FO-1	cellranger-arc201_count_b69767a2c1d13eff063a2247f78c80ba	VLMC	1
+VLMC	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_6c1c4ef665d26d73c101a91e0682ea40	VLMC	2
+VLMC	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_ac46c42e2fc6f9e5135a023d725cdb21	VLMC	2
+VLMC	TME	AT4-BRA-5-FO-2	cellranger-arc201_count_b1070a46158ff53a1c58c90270c040fd	VLMC	3
+VLMC	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_6e71c80210b6a7e73d4c1e6603c3e5c8	VLMC	1
+VLMC	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_e7ffb41b50cba2c725fbcd35d5dce194	VLMC	2
+VLMC	TME	AT4-BRA-5-FO-3	cellranger-arc201_count_f3226e31e91824c160a771b83d9b4dba	VLMC	1
+VLMC	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_1a342f0181385393feda95cbde963e2f	VLMC	4
+VLMC	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cd950aa769293d2903f4017021d3f480	VLMC	5
+VLMC	TME	AT4-BRA-5-FO-4	cellranger-arc201_count_cddaf6ebfaa922adacdf394bfb68cec3	VLMC	3

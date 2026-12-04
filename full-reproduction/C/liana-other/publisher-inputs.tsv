@@ -1,0 +1,5 @@
+file	origin	version	bytes	sha256	provenance
+GBM_space_snRNA.tar.gz	https://gbmspace.cog.sanger.ac.uk/GBM_space_snRNA.tar.gz	portal snapshot 2026-12-03; GBM_space_snRNA	11267030957	282d5c7d06aad2ccd2a0f734278fdea3352f1dbf743884815860e115f1f4bf29	publisher cache; frozen source checksum verified
+41586_2026_11234_MOESM5_ESM.xlsx	https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11234-8/MediaObjects/41586_2026_11234_MOESM5_ESM.xlsx	Nature final supplement	342479	00cd290d9301dfd7c87509ce89377404aeeb143a3f3351d3e3f7bbeef10288bd	publisher cache; frozen source checksum verified
+author_code.tar.gz	https://github.com/BayraktarLab/GBM_space_paper	75049439e7ee24ab4c10e5a807a3cadb5bddade0	156736645	353057babe22d27b531e9a69116d94d22621f5a53872b4917a084d120d9f10be	publisher cache; frozen source checksum verified
+paper.pdf	https://www.nature.com/articles/s41586-026-11234-8.pdf	10.1038/s41586-026-11234-8	33434642	bb9a913839058c8a6df5c1779a2a9a1a0118724f1d5e92e3ac215450a0c53881	publisher cache; frozen source checksum verified

@@ -1,0 +1,421 @@
+source	target	source_n	target_n	eligible
+Anti-inflammatory TAMs	AC progenitor-like 1	68	4324	True
+Anti-inflammatory TAMs	AC progenitor-like 2	68	3253	True
+Anti-inflammatory TAMs	AC progenitor-like 3	68	70	True
+Anti-inflammatory TAMs	AC progenitor-like 4	68	433	True
+Anti-inflammatory TAMs	AC-gliosis-like 2	68	49	True
+Anti-inflammatory TAMs	AC-gliosis-like 3	68	71	True
+Anti-inflammatory TAMs	NPC-neuronal-like 1	68	141	True
+Anti-inflammatory TAMs	NPC-neuronal-like 2	68	22	True
+Anti-inflammatory TAMs	NPC-neuronal-like 3	68	1827	True
+Anti-inflammatory TAMs	NPC-neuronal-like 5	68	20	True
+Anti-inflammatory TAMs	OPC-NPC-like 1	68	2406	True
+Anti-inflammatory TAMs	OPC-NPC-like 2	68	140	True
+Anti-inflammatory TAMs	OPC-NPC-like 3	68	605	True
+Anti-inflammatory TAMs	OPC-like 1	68	2659	True
+Anti-inflammatory TAMs	OPC-like 2	68	13487	True
+Anti-inflammatory TAMs	OPC-like 3	68	190	True
+Anti-inflammatory TAMs	OPC-like 4	68	1480	True
+Anti-inflammatory TAMs	OPC-like 5	68	72	True
+Anti-inflammatory TAMs	OPC-neuronal-like	68	207	True
+Anti-inflammatory TAMs	Proliferative AC-OPC-like	68	4663	True
+Anti-inflammatory TAMs	Proliferative NPC-OPC-like	68	697	True
+Astrocyte-like TAMs	AC progenitor-like 1	529	4324	True
+Astrocyte-like TAMs	AC progenitor-like 2	529	3253	True
+Astrocyte-like TAMs	AC progenitor-like 3	529	70	True
+Astrocyte-like TAMs	AC progenitor-like 4	529	433	True
+Astrocyte-like TAMs	AC-gliosis-like 2	529	49	True
+Astrocyte-like TAMs	AC-gliosis-like 3	529	71	True
+Astrocyte-like TAMs	NPC-neuronal-like 1	529	141	True
+Astrocyte-like TAMs	NPC-neuronal-like 2	529	22	True
+Astrocyte-like TAMs	NPC-neuronal-like 3	529	1827	True
+Astrocyte-like TAMs	NPC-neuronal-like 5	529	20	True
+Astrocyte-like TAMs	OPC-NPC-like 1	529	2406	True
+Astrocyte-like TAMs	OPC-NPC-like 2	529	140	True
+Astrocyte-like TAMs	OPC-NPC-like 3	529	605	True
+Astrocyte-like TAMs	OPC-like 1	529	2659	True
+Astrocyte-like TAMs	OPC-like 2	529	13487	True
+Astrocyte-like TAMs	OPC-like 3	529	190	True
+Astrocyte-like TAMs	OPC-like 4	529	1480	True
+Astrocyte-like TAMs	OPC-like 5	529	72	True
+Astrocyte-like TAMs	OPC-neuronal-like	529	207	True
+Astrocyte-like TAMs	Proliferative AC-OPC-like	529	4663	True
+Astrocyte-like TAMs	Proliferative NPC-OPC-like	529	697	True
+CD4+ TEM cells	AC progenitor-like 1	221	4324	True
+CD4+ TEM cells	AC progenitor-like 2	221	3253	True
+CD4+ TEM cells	AC progenitor-like 3	221	70	True
+CD4+ TEM cells	AC progenitor-like 4	221	433	True
+CD4+ TEM cells	AC-gliosis-like 2	221	49	True
+CD4+ TEM cells	AC-gliosis-like 3	221	71	True
+CD4+ TEM cells	NPC-neuronal-like 1	221	141	True
+CD4+ TEM cells	NPC-neuronal-like 2	221	22	True
+CD4+ TEM cells	NPC-neuronal-like 3	221	1827	True
+CD4+ TEM cells	NPC-neuronal-like 5	221	20	True
+CD4+ TEM cells	OPC-NPC-like 1	221	2406	True
+CD4+ TEM cells	OPC-NPC-like 2	221	140	True
+CD4+ TEM cells	OPC-NPC-like 3	221	605	True
+CD4+ TEM cells	OPC-like 1	221	2659	True
+CD4+ TEM cells	OPC-like 2	221	13487	True
+CD4+ TEM cells	OPC-like 3	221	190	True
+CD4+ TEM cells	OPC-like 4	221	1480	True
+CD4+ TEM cells	OPC-like 5	221	72	True
+CD4+ TEM cells	OPC-neuronal-like	221	207	True
+CD4+ TEM cells	Proliferative AC-OPC-like	221	4663	True
+CD4+ TEM cells	Proliferative NPC-OPC-like	221	697	True
+CD8+ T cells (cytotoxic)	AC progenitor-like 1	142	4324	True
+CD8+ T cells (cytotoxic)	AC progenitor-like 2	142	3253	True
+CD8+ T cells (cytotoxic)	AC progenitor-like 3	142	70	True
+CD8+ T cells (cytotoxic)	AC progenitor-like 4	142	433	True
+CD8+ T cells (cytotoxic)	AC-gliosis-like 2	142	49	True
+CD8+ T cells (cytotoxic)	AC-gliosis-like 3	142	71	True
+CD8+ T cells (cytotoxic)	NPC-neuronal-like 1	142	141	True
+CD8+ T cells (cytotoxic)	NPC-neuronal-like 2	142	22	True
+CD8+ T cells (cytotoxic)	NPC-neuronal-like 3	142	1827	True
+CD8+ T cells (cytotoxic)	NPC-neuronal-like 5	142	20	True
+CD8+ T cells (cytotoxic)	OPC-NPC-like 1	142	2406	True
+CD8+ T cells (cytotoxic)	OPC-NPC-like 2	142	140	True
+CD8+ T cells (cytotoxic)	OPC-NPC-like 3	142	605	True
+CD8+ T cells (cytotoxic)	OPC-like 1	142	2659	True
+CD8+ T cells (cytotoxic)	OPC-like 2	142	13487	True
+CD8+ T cells (cytotoxic)	OPC-like 3	142	190	True
+CD8+ T cells (cytotoxic)	OPC-like 4	142	1480	True
+CD8+ T cells (cytotoxic)	OPC-like 5	142	72	True
+CD8+ T cells (cytotoxic)	OPC-neuronal-like	142	207	True
+CD8+ T cells (cytotoxic)	Proliferative AC-OPC-like	142	4663	True
+CD8+ T cells (cytotoxic)	Proliferative NPC-OPC-like	142	697	True
+Dendritic cells	AC progenitor-like 1	21	4324	True
+Dendritic cells	AC progenitor-like 2	21	3253	True
+Dendritic cells	AC progenitor-like 3	21	70	True
+Dendritic cells	AC progenitor-like 4	21	433	True
+Dendritic cells	AC-gliosis-like 2	21	49	True
+Dendritic cells	AC-gliosis-like 3	21	71	True
+Dendritic cells	NPC-neuronal-like 1	21	141	True
+Dendritic cells	NPC-neuronal-like 2	21	22	True
+Dendritic cells	NPC-neuronal-like 3	21	1827	True
+Dendritic cells	NPC-neuronal-like 5	21	20	True
+Dendritic cells	OPC-NPC-like 1	21	2406	True
+Dendritic cells	OPC-NPC-like 2	21	140	True
+Dendritic cells	OPC-NPC-like 3	21	605	True
+Dendritic cells	OPC-like 1	21	2659	True
+Dendritic cells	OPC-like 2	21	13487	True
+Dendritic cells	OPC-like 3	21	190	True
+Dendritic cells	OPC-like 4	21	1480	True
+Dendritic cells	OPC-like 5	21	72	True
+Dendritic cells	OPC-neuronal-like	21	207	True
+Dendritic cells	Proliferative AC-OPC-like	21	4663	True
+Dendritic cells	Proliferative NPC-OPC-like	21	697	True
+Endothelial cells	AC progenitor-like 1	93	4324	True
+Endothelial cells	AC progenitor-like 2	93	3253	True
+Endothelial cells	AC progenitor-like 3	93	70	True
+Endothelial cells	AC progenitor-like 4	93	433	True
+Endothelial cells	AC-gliosis-like 2	93	49	True
+Endothelial cells	AC-gliosis-like 3	93	71	True
+Endothelial cells	NPC-neuronal-like 1	93	141	True
+Endothelial cells	NPC-neuronal-like 2	93	22	True
+Endothelial cells	NPC-neuronal-like 3	93	1827	True
+Endothelial cells	NPC-neuronal-like 5	93	20	True
+Endothelial cells	OPC-NPC-like 1	93	2406	True
+Endothelial cells	OPC-NPC-like 2	93	140	True
+Endothelial cells	OPC-NPC-like 3	93	605	True
+Endothelial cells	OPC-like 1	93	2659	True
+Endothelial cells	OPC-like 2	93	13487	True
+Endothelial cells	OPC-like 3	93	190	True
+Endothelial cells	OPC-like 4	93	1480	True
+Endothelial cells	OPC-like 5	93	72	True
+Endothelial cells	OPC-neuronal-like	93	207	True
+Endothelial cells	Proliferative AC-OPC-like	93	4663	True
+Endothelial cells	Proliferative NPC-OPC-like	93	697	True
+Interferon TAMs	AC progenitor-like 1	3017	4324	True
+Interferon TAMs	AC progenitor-like 2	3017	3253	True
+Interferon TAMs	AC progenitor-like 3	3017	70	True
+Interferon TAMs	AC progenitor-like 4	3017	433	True
+Interferon TAMs	AC-gliosis-like 2	3017	49	True
+Interferon TAMs	AC-gliosis-like 3	3017	71	True
+Interferon TAMs	NPC-neuronal-like 1	3017	141	True
+Interferon TAMs	NPC-neuronal-like 2	3017	22	True
+Interferon TAMs	NPC-neuronal-like 3	3017	1827	True
+Interferon TAMs	NPC-neuronal-like 5	3017	20	True
+Interferon TAMs	OPC-NPC-like 1	3017	2406	True
+Interferon TAMs	OPC-NPC-like 2	3017	140	True
+Interferon TAMs	OPC-NPC-like 3	3017	605	True
+Interferon TAMs	OPC-like 1	3017	2659	True
+Interferon TAMs	OPC-like 2	3017	13487	True
+Interferon TAMs	OPC-like 3	3017	190	True
+Interferon TAMs	OPC-like 4	3017	1480	True
+Interferon TAMs	OPC-like 5	3017	72	True
+Interferon TAMs	OPC-neuronal-like	3017	207	True
+Interferon TAMs	Proliferative AC-OPC-like	3017	4663	True
+Interferon TAMs	Proliferative NPC-OPC-like	3017	697	True
+Monocytes	AC progenitor-like 1	34	4324	True
+Monocytes	AC progenitor-like 2	34	3253	True
+Monocytes	AC progenitor-like 3	34	70	True
+Monocytes	AC progenitor-like 4	34	433	True
+Monocytes	AC-gliosis-like 2	34	49	True
+Monocytes	AC-gliosis-like 3	34	71	True
+Monocytes	NPC-neuronal-like 1	34	141	True
+Monocytes	NPC-neuronal-like 2	34	22	True
+Monocytes	NPC-neuronal-like 3	34	1827	True
+Monocytes	NPC-neuronal-like 5	34	20	True
+Monocytes	OPC-NPC-like 1	34	2406	True
+Monocytes	OPC-NPC-like 2	34	140	True
+Monocytes	OPC-NPC-like 3	34	605	True
+Monocytes	OPC-like 1	34	2659	True
+Monocytes	OPC-like 2	34	13487	True
+Monocytes	OPC-like 3	34	190	True
+Monocytes	OPC-like 4	34	1480	True
+Monocytes	OPC-like 5	34	72	True
+Monocytes	OPC-neuronal-like	34	207	True
+Monocytes	Proliferative AC-OPC-like	34	4663	True
+Monocytes	Proliferative NPC-OPC-like	34	697	True
+NK cells 1	AC progenitor-like 1	56	4324	True
+NK cells 1	AC progenitor-like 2	56	3253	True
+NK cells 1	AC progenitor-like 3	56	70	True
+NK cells 1	AC progenitor-like 4	56	433	True
+NK cells 1	AC-gliosis-like 2	56	49	True
+NK cells 1	AC-gliosis-like 3	56	71	True
+NK cells 1	NPC-neuronal-like 1	56	141	True
+NK cells 1	NPC-neuronal-like 2	56	22	True
+NK cells 1	NPC-neuronal-like 3	56	1827	True
+NK cells 1	NPC-neuronal-like 5	56	20	True
+NK cells 1	OPC-NPC-like 1	56	2406	True
+NK cells 1	OPC-NPC-like 2	56	140	True
+NK cells 1	OPC-NPC-like 3	56	605	True
+NK cells 1	OPC-like 1	56	2659	True
+NK cells 1	OPC-like 2	56	13487	True
+NK cells 1	OPC-like 3	56	190	True
+NK cells 1	OPC-like 4	56	1480	True
+NK cells 1	OPC-like 5	56	72	True
+NK cells 1	OPC-neuronal-like	56	207	True
+NK cells 1	Proliferative AC-OPC-like	56	4663	True
+NK cells 1	Proliferative NPC-OPC-like	56	697	True
+NK cells 2	AC progenitor-like 1	25	4324	True
+NK cells 2	AC progenitor-like 2	25	3253	True
+NK cells 2	AC progenitor-like 3	25	70	True
+NK cells 2	AC progenitor-like 4	25	433	True
+NK cells 2	AC-gliosis-like 2	25	49	True
+NK cells 2	AC-gliosis-like 3	25	71	True
+NK cells 2	NPC-neuronal-like 1	25	141	True
+NK cells 2	NPC-neuronal-like 2	25	22	True
+NK cells 2	NPC-neuronal-like 3	25	1827	True
+NK cells 2	NPC-neuronal-like 5	25	20	True
+NK cells 2	OPC-NPC-like 1	25	2406	True
+NK cells 2	OPC-NPC-like 2	25	140	True
+NK cells 2	OPC-NPC-like 3	25	605	True
+NK cells 2	OPC-like 1	25	2659	True
+NK cells 2	OPC-like 2	25	13487	True
+NK cells 2	OPC-like 3	25	190	True
+NK cells 2	OPC-like 4	25	1480	True
+NK cells 2	OPC-like 5	25	72	True
+NK cells 2	OPC-neuronal-like	25	207	True
+NK cells 2	Proliferative AC-OPC-like	25	4663	True
+NK cells 2	Proliferative NPC-OPC-like	25	697	True
+Naïve T cells	AC progenitor-like 1	52	4324	True
+Naïve T cells	AC progenitor-like 2	52	3253	True
+Naïve T cells	AC progenitor-like 3	52	70	True
+Naïve T cells	AC progenitor-like 4	52	433	True
+Naïve T cells	AC-gliosis-like 2	52	49	True
+Naïve T cells	AC-gliosis-like 3	52	71	True
+Naïve T cells	NPC-neuronal-like 1	52	141	True
+Naïve T cells	NPC-neuronal-like 2	52	22	True
+Naïve T cells	NPC-neuronal-like 3	52	1827	True
+Naïve T cells	NPC-neuronal-like 5	52	20	True
+Naïve T cells	OPC-NPC-like 1	52	2406	True
+Naïve T cells	OPC-NPC-like 2	52	140	True
+Naïve T cells	OPC-NPC-like 3	52	605	True
+Naïve T cells	OPC-like 1	52	2659	True
+Naïve T cells	OPC-like 2	52	13487	True
+Naïve T cells	OPC-like 3	52	190	True
+Naïve T cells	OPC-like 4	52	1480	True
+Naïve T cells	OPC-like 5	52	72	True
+Naïve T cells	OPC-neuronal-like	52	207	True
+Naïve T cells	Proliferative AC-OPC-like	52	4663	True
+Naïve T cells	Proliferative NPC-OPC-like	52	697	True
+Pericytes	AC progenitor-like 1	122	4324	True
+Pericytes	AC progenitor-like 2	122	3253	True
+Pericytes	AC progenitor-like 3	122	70	True
+Pericytes	AC progenitor-like 4	122	433	True
+Pericytes	AC-gliosis-like 2	122	49	True
+Pericytes	AC-gliosis-like 3	122	71	True
+Pericytes	NPC-neuronal-like 1	122	141	True
+Pericytes	NPC-neuronal-like 2	122	22	True
+Pericytes	NPC-neuronal-like 3	122	1827	True
+Pericytes	NPC-neuronal-like 5	122	20	True
+Pericytes	OPC-NPC-like 1	122	2406	True
+Pericytes	OPC-NPC-like 2	122	140	True
+Pericytes	OPC-NPC-like 3	122	605	True
+Pericytes	OPC-like 1	122	2659	True
+Pericytes	OPC-like 2	122	13487	True
+Pericytes	OPC-like 3	122	190	True
+Pericytes	OPC-like 4	122	1480	True
+Pericytes	OPC-like 5	122	72	True
+Pericytes	OPC-neuronal-like	122	207	True
+Pericytes	Proliferative AC-OPC-like	122	4663	True
+Pericytes	Proliferative NPC-OPC-like	122	697	True
+Pro-inflammatory TAMs	AC progenitor-like 1	2531	4324	True
+Pro-inflammatory TAMs	AC progenitor-like 2	2531	3253	True
+Pro-inflammatory TAMs	AC progenitor-like 3	2531	70	True
+Pro-inflammatory TAMs	AC progenitor-like 4	2531	433	True
+Pro-inflammatory TAMs	AC-gliosis-like 2	2531	49	True
+Pro-inflammatory TAMs	AC-gliosis-like 3	2531	71	True
+Pro-inflammatory TAMs	NPC-neuronal-like 1	2531	141	True
+Pro-inflammatory TAMs	NPC-neuronal-like 2	2531	22	True
+Pro-inflammatory TAMs	NPC-neuronal-like 3	2531	1827	True
+Pro-inflammatory TAMs	NPC-neuronal-like 5	2531	20	True
+Pro-inflammatory TAMs	OPC-NPC-like 1	2531	2406	True
+Pro-inflammatory TAMs	OPC-NPC-like 2	2531	140	True
+Pro-inflammatory TAMs	OPC-NPC-like 3	2531	605	True
+Pro-inflammatory TAMs	OPC-like 1	2531	2659	True
+Pro-inflammatory TAMs	OPC-like 2	2531	13487	True
+Pro-inflammatory TAMs	OPC-like 3	2531	190	True
+Pro-inflammatory TAMs	OPC-like 4	2531	1480	True
+Pro-inflammatory TAMs	OPC-like 5	2531	72	True
+Pro-inflammatory TAMs	OPC-neuronal-like	2531	207	True
+Pro-inflammatory TAMs	Proliferative AC-OPC-like	2531	4663	True
+Pro-inflammatory TAMs	Proliferative NPC-OPC-like	2531	697	True
+Proliferative T cells	AC progenitor-like 1	18	4324	True
+Proliferative T cells	AC progenitor-like 2	18	3253	True
+Proliferative T cells	AC progenitor-like 3	18	70	True
+Proliferative T cells	AC progenitor-like 4	18	433	True
+Proliferative T cells	AC-gliosis-like 2	18	49	True
+Proliferative T cells	AC-gliosis-like 3	18	71	True
+Proliferative T cells	NPC-neuronal-like 1	18	141	True
+Proliferative T cells	NPC-neuronal-like 2	18	22	True
+Proliferative T cells	NPC-neuronal-like 3	18	1827	True
+Proliferative T cells	NPC-neuronal-like 5	18	20	True
+Proliferative T cells	OPC-NPC-like 1	18	2406	True
+Proliferative T cells	OPC-NPC-like 2	18	140	True
+Proliferative T cells	OPC-NPC-like 3	18	605	True
+Proliferative T cells	OPC-like 1	18	2659	True
+Proliferative T cells	OPC-like 2	18	13487	True
+Proliferative T cells	OPC-like 3	18	190	True
+Proliferative T cells	OPC-like 4	18	1480	True
+Proliferative T cells	OPC-like 5	18	72	True
+Proliferative T cells	OPC-neuronal-like	18	207	True
+Proliferative T cells	Proliferative AC-OPC-like	18	4663	True
+Proliferative T cells	Proliferative NPC-OPC-like	18	697	True
+Proliferative TAMs	AC progenitor-like 1	451	4324	True
+Proliferative TAMs	AC progenitor-like 2	451	3253	True
+Proliferative TAMs	AC progenitor-like 3	451	70	True
+Proliferative TAMs	AC progenitor-like 4	451	433	True
+Proliferative TAMs	AC-gliosis-like 2	451	49	True
+Proliferative TAMs	AC-gliosis-like 3	451	71	True
+Proliferative TAMs	NPC-neuronal-like 1	451	141	True
+Proliferative TAMs	NPC-neuronal-like 2	451	22	True
+Proliferative TAMs	NPC-neuronal-like 3	451	1827	True
+Proliferative TAMs	NPC-neuronal-like 5	451	20	True
+Proliferative TAMs	OPC-NPC-like 1	451	2406	True
+Proliferative TAMs	OPC-NPC-like 2	451	140	True
+Proliferative TAMs	OPC-NPC-like 3	451	605	True
+Proliferative TAMs	OPC-like 1	451	2659	True
+Proliferative TAMs	OPC-like 2	451	13487	True
+Proliferative TAMs	OPC-like 3	451	190	True
+Proliferative TAMs	OPC-like 4	451	1480	True
+Proliferative TAMs	OPC-like 5	451	72	True
+Proliferative TAMs	OPC-neuronal-like	451	207	True
+Proliferative TAMs	Proliferative AC-OPC-like	451	4663	True
+Proliferative TAMs	Proliferative NPC-OPC-like	451	697	True
+RTN1+ TAMs	AC progenitor-like 1	88	4324	True
+RTN1+ TAMs	AC progenitor-like 2	88	3253	True
+RTN1+ TAMs	AC progenitor-like 3	88	70	True
+RTN1+ TAMs	AC progenitor-like 4	88	433	True
+RTN1+ TAMs	AC-gliosis-like 2	88	49	True
+RTN1+ TAMs	AC-gliosis-like 3	88	71	True
+RTN1+ TAMs	NPC-neuronal-like 1	88	141	True
+RTN1+ TAMs	NPC-neuronal-like 2	88	22	True
+RTN1+ TAMs	NPC-neuronal-like 3	88	1827	True
+RTN1+ TAMs	NPC-neuronal-like 5	88	20	True
+RTN1+ TAMs	OPC-NPC-like 1	88	2406	True
+RTN1+ TAMs	OPC-NPC-like 2	88	140	True
+RTN1+ TAMs	OPC-NPC-like 3	88	605	True
+RTN1+ TAMs	OPC-like 1	88	2659	True
+RTN1+ TAMs	OPC-like 2	88	13487	True
+RTN1+ TAMs	OPC-like 3	88	190	True
+RTN1+ TAMs	OPC-like 4	88	1480	True
+RTN1+ TAMs	OPC-like 5	88	72	True
+RTN1+ TAMs	OPC-neuronal-like	88	207	True
+RTN1+ TAMs	Proliferative AC-OPC-like	88	4663	True
+RTN1+ TAMs	Proliferative NPC-OPC-like	88	697	True
+Resident BAM TAMs	AC progenitor-like 1	176	4324	True
+Resident BAM TAMs	AC progenitor-like 2	176	3253	True
+Resident BAM TAMs	AC progenitor-like 3	176	70	True
+Resident BAM TAMs	AC progenitor-like 4	176	433	True
+Resident BAM TAMs	AC-gliosis-like 2	176	49	True
+Resident BAM TAMs	AC-gliosis-like 3	176	71	True
+Resident BAM TAMs	NPC-neuronal-like 1	176	141	True
+Resident BAM TAMs	NPC-neuronal-like 2	176	22	True
+Resident BAM TAMs	NPC-neuronal-like 3	176	1827	True
+Resident BAM TAMs	NPC-neuronal-like 5	176	20	True
+Resident BAM TAMs	OPC-NPC-like 1	176	2406	True
+Resident BAM TAMs	OPC-NPC-like 2	176	140	True
+Resident BAM TAMs	OPC-NPC-like 3	176	605	True
+Resident BAM TAMs	OPC-like 1	176	2659	True
+Resident BAM TAMs	OPC-like 2	176	13487	True
+Resident BAM TAMs	OPC-like 3	176	190	True
+Resident BAM TAMs	OPC-like 4	176	1480	True
+Resident BAM TAMs	OPC-like 5	176	72	True
+Resident BAM TAMs	OPC-neuronal-like	176	207	True
+Resident BAM TAMs	Proliferative AC-OPC-like	176	4663	True
+Resident BAM TAMs	Proliferative NPC-OPC-like	176	697	True
+Resident-Microglia TAMs	AC progenitor-like 1	574	4324	True
+Resident-Microglia TAMs	AC progenitor-like 2	574	3253	True
+Resident-Microglia TAMs	AC progenitor-like 3	574	70	True
+Resident-Microglia TAMs	AC progenitor-like 4	574	433	True
+Resident-Microglia TAMs	AC-gliosis-like 2	574	49	True
+Resident-Microglia TAMs	AC-gliosis-like 3	574	71	True
+Resident-Microglia TAMs	NPC-neuronal-like 1	574	141	True
+Resident-Microglia TAMs	NPC-neuronal-like 2	574	22	True
+Resident-Microglia TAMs	NPC-neuronal-like 3	574	1827	True
+Resident-Microglia TAMs	NPC-neuronal-like 5	574	20	True
+Resident-Microglia TAMs	OPC-NPC-like 1	574	2406	True
+Resident-Microglia TAMs	OPC-NPC-like 2	574	140	True
+Resident-Microglia TAMs	OPC-NPC-like 3	574	605	True
+Resident-Microglia TAMs	OPC-like 1	574	2659	True
+Resident-Microglia TAMs	OPC-like 2	574	13487	True
+Resident-Microglia TAMs	OPC-like 3	574	190	True
+Resident-Microglia TAMs	OPC-like 4	574	1480	True
+Resident-Microglia TAMs	OPC-like 5	574	72	True
+Resident-Microglia TAMs	OPC-neuronal-like	574	207	True
+Resident-Microglia TAMs	Proliferative AC-OPC-like	574	4663	True
+Resident-Microglia TAMs	Proliferative NPC-OPC-like	574	697	True
+T reg	AC progenitor-like 1	21	4324	True
+T reg	AC progenitor-like 2	21	3253	True
+T reg	AC progenitor-like 3	21	70	True
+T reg	AC progenitor-like 4	21	433	True
+T reg	AC-gliosis-like 2	21	49	True
+T reg	AC-gliosis-like 3	21	71	True
+T reg	NPC-neuronal-like 1	21	141	True
+T reg	NPC-neuronal-like 2	21	22	True
+T reg	NPC-neuronal-like 3	21	1827	True
+T reg	NPC-neuronal-like 5	21	20	True
+T reg	OPC-NPC-like 1	21	2406	True
+T reg	OPC-NPC-like 2	21	140	True
+T reg	OPC-NPC-like 3	21	605	True
+T reg	OPC-like 1	21	2659	True
+T reg	OPC-like 2	21	13487	True
+T reg	OPC-like 3	21	190	True
+T reg	OPC-like 4	21	1480	True
+T reg	OPC-like 5	21	72	True
+T reg	OPC-neuronal-like	21	207	True
+T reg	Proliferative AC-OPC-like	21	4663	True
+T reg	Proliferative NPC-OPC-like	21	697	True
+VLMC	AC progenitor-like 1	26	4324	True
+VLMC	AC progenitor-like 2	26	3253	True
+VLMC	AC progenitor-like 3	26	70	True
+VLMC	AC progenitor-like 4	26	433	True
+VLMC	AC-gliosis-like 2	26	49	True
+VLMC	AC-gliosis-like 3	26	71	True
+VLMC	NPC-neuronal-like 1	26	141	True
+VLMC	NPC-neuronal-like 2	26	22	True
+VLMC	NPC-neuronal-like 3	26	1827	True
+VLMC	NPC-neuronal-like 5	26	20	True
+VLMC	OPC-NPC-like 1	26	2406	True
+VLMC	OPC-NPC-like 2	26	140	True
+VLMC	OPC-NPC-like 3	26	605	True
+VLMC	OPC-like 1	26	2659	True
+VLMC	OPC-like 2	26	13487	True
+VLMC	OPC-like 3	26	190	True
+VLMC	OPC-like 4	26	1480	True
+VLMC	OPC-like 5	26	72	True
+VLMC	OPC-neuronal-like	26	207	True
+VLMC	Proliferative AC-OPC-like	26	4663	True
+VLMC	Proliferative NPC-OPC-like	26	697	True

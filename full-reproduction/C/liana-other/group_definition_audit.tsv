@@ -1,0 +1,277 @@
+donor	role	state	in_published_table	in_public_script
+AT4	source	Anti-inflammatory TAMs	True	True
+AT4	source	Astrocyte-like TAMs	True	True
+AT4	source	CD4+ TEM cells	True	True
+AT4	source	CD8+ T cells (cytotoxic)	True	True
+AT4	source	Dendritic cells	True	True
+AT4	source	Endothelial cells	True	True
+AT4	source	Interferon TAMs	True	True
+AT4	source	Monocytes	True	True
+AT4	source	NK cells 1	True	True
+AT4	source	NK cells 2	True	True
+AT4	source	Naïve T cells	True	True
+AT4	source	Pericytes	True	True
+AT4	source	Pro-inflammatory TAMs	True	True
+AT4	source	Proliferative T cells	True	True
+AT4	source	Proliferative TAMs	True	True
+AT4	source	RTN1+ TAMs	True	True
+AT4	source	Resident BAM TAMs	True	True
+AT4	source	Resident-Microglia TAMs	True	True
+AT4	source	T reg	True	True
+AT4	source	VLMC	True	True
+AT4	target	AC progenitor-like 1	True	True
+AT4	target	AC progenitor-like 2	True	True
+AT4	target	AC progenitor-like 3	True	True
+AT4	target	AC progenitor-like 4	True	True
+AT4	target	AC-gliosis-like 2	True	True
+AT4	target	AC-gliosis-like 3	True	True
+AT4	target	NPC-neuronal-like 1	True	True
+AT4	target	NPC-neuronal-like 2	True	True
+AT4	target	NPC-neuronal-like 3	True	True
+AT4	target	NPC-neuronal-like 5	True	True
+AT4	target	OPC-NPC-like 1	True	True
+AT4	target	OPC-NPC-like 2	True	True
+AT4	target	OPC-NPC-like 3	True	True
+AT4	target	OPC-like 1	True	True
+AT4	target	OPC-like 2	True	True
+AT4	target	OPC-like 3	True	True
+AT4	target	OPC-like 4	True	True
+AT4	target	OPC-like 5	True	True
+AT4	target	OPC-neuronal-like	True	True
+AT4	target	Proliferative AC-OPC-like	True	True
+AT4	target	Proliferative NPC-OPC-like	True	True
+AT5	source	Anti-inflammatory TAMs	True	True
+AT5	source	Astrocyte-like TAMs	True	True
+AT5	source	CD4+ TEM cells	True	True
+AT5	source	CD8+ T cells (cytotoxic)	True	True
+AT5	source	Dendritic cells	True	True
+AT5	source	Endothelial cells	True	True
+AT5	source	Interferon TAMs	True	True
+AT5	source	Monocytes	True	True
+AT5	source	NK cells 1	True	True
+AT5	source	NK cells 2	True	True
+AT5	source	Naïve T cells	True	True
+AT5	source	Pericytes	True	True
+AT5	source	Pro-inflammatory TAMs	True	True
+AT5	source	Proliferative T cells	True	True
+AT5	source	Proliferative TAMs	True	True
+AT5	source	RTN1+ TAMs	True	True
+AT5	source	Resident BAM TAMs	True	True
+AT5	source	Resident-Microglia TAMs	True	True
+AT5	source	T reg	True	True
+AT5	source	VLMC	True	True
+AT5	target	AC progenitor-like 2	True	True
+AT5	target	AC-gliosis-like 2	True	True
+AT5	target	AC-gliosis-like 3	True	True
+AT5	target	NPC-neuronal-like 3	True	True
+AT5	target	NPC-neuronal-like 4	True	True
+AT5	target	NPC-neuronal-like 5	True	True
+AT5	target	OPC-NPC-like 1	True	True
+AT5	target	OPC-NPC-like 2	True	True
+AT5	target	OPC-NPC-like 3	True	True
+AT5	target	OPC-like 2	True	True
+AT5	target	OPC-like 3	True	True
+AT5	target	OPC-like 4	True	True
+AT5	target	Proliferative AC-OPC-like	True	True
+AT5	target	Proliferative NPC-OPC-like	True	True
+AT5	target	Proliferative nIPC-like	True	True
+AT6	source	Anti-inflammatory TAMs	True	True
+AT6	source	Astrocyte-like TAMs	True	True
+AT6	source	CD4+ TEM cells	True	True
+AT6	source	CD8+ T cells (cytotoxic)	True	True
+AT6	source	Dendritic cells	True	True
+AT6	source	Endothelial cells	True	True
+AT6	source	Interferon TAMs	True	True
+AT6	source	Monocytes	True	True
+AT6	source	NK cells 1	True	True
+AT6	source	NK cells 2	True	True
+AT6	source	Naïve T cells	True	True
+AT6	source	Pericytes	True	True
+AT6	source	Pro-inflammatory TAMs	True	True
+AT6	source	Proliferative T cells	True	True
+AT6	source	Proliferative TAMs	True	True
+AT6	source	RTN1+ TAMs	True	True
+AT6	source	Resident BAM TAMs	True	True
+AT6	source	Resident-Microglia TAMs	True	True
+AT6	source	T reg	True	True
+AT6	source	VLMC	True	True
+AT6	target	AC progenitor-like 1	True	True
+AT6	target	AC progenitor-like 2	True	True
+AT6	target	AC progenitor-like 3	True	True
+AT6	target	AC progenitor-like 4	True	True
+AT6	target	AC-gliosis-like 3	True	True
+AT6	target	AC-gliosis-like 4	True	True
+AT6	target	NPC-neuronal-like 2	True	True
+AT6	target	NPC-neuronal-like 3	True	True
+AT6	target	NPC-neuronal-like 4	True	True
+AT6	target	NPC-neuronal-like 5	True	True
+AT6	target	OPC-NPC-like 1	True	True
+AT6	target	OPC-NPC-like 2	True	True
+AT6	target	OPC-NPC-like 3	True	True
+AT6	target	OPC-like 1	True	True
+AT6	target	OPC-like 2	True	True
+AT6	target	OPC-like 3	True	True
+AT6	target	OPC-like 4	True	True
+AT6	target	OPC-neuronal-like	True	True
+AT6	target	Proliferative AC-OPC-like	True	True
+AT6	target	Proliferative NPC-OPC-like	True	True
+AT6	target	Proliferative nIPC-like	True	True
+AT10	source	Anti-inflammatory TAMs	True	True
+AT10	source	Astrocyte-like TAMs	True	True
+AT10	source	CD4+ TEM cells	True	True
+AT10	source	CD8+ T cells (cytotoxic)	True	True
+AT10	source	Dendritic cells	True	True
+AT10	source	Endothelial cells	True	True
+AT10	source	Interferon TAMs	True	True
+AT10	source	Monocytes	True	True
+AT10	source	NK cells 1	True	True
+AT10	source	NK cells 2	True	True
+AT10	source	Naïve T cells	True	True
+AT10	source	Pericytes	True	True
+AT10	source	Pro-inflammatory TAMs	True	True
+AT10	source	Proliferative T cells	True	True
+AT10	source	Proliferative TAMs	True	True
+AT10	source	RTN1+ TAMs	True	True
+AT10	source	Resident BAM TAMs	True	True
+AT10	source	Resident-Microglia TAMs	True	True
+AT10	source	T reg	True	True
+AT10	source	VLMC	True	True
+AT10	target	AC progenitor-like 2	True	True
+AT10	target	AC progenitor-like 4	True	True
+AT10	target	AC-gliosis-like 3	True	True
+AT10	target	NPC-neuronal-like 2	True	True
+AT10	target	NPC-neuronal-like 4	True	True
+AT10	target	OPC-NPC-like 1	True	True
+AT10	target	OPC-NPC-like 2	True	True
+AT10	target	OPC-NPC-like 3	True	True
+AT10	target	OPC-like 1	True	True
+AT10	target	OPC-like 2	True	True
+AT10	target	OPC-like 3	True	True
+AT10	target	OPC-like 4	True	True
+AT10	target	OPC-like 5	True	True
+AT10	target	Proliferative AC-OPC-like	True	True
+AT10	target	Proliferative NPC-OPC-like	True	True
+AT12	source	Anti-inflammatory TAMs	True	True
+AT12	source	Astrocyte-like TAMs	True	True
+AT12	source	CD4+ TEM cells	True	True
+AT12	source	CD8+ T cells (cytotoxic)	True	True
+AT12	source	Dendritic cells	True	True
+AT12	source	Endothelial cells	True	True
+AT12	source	Interferon TAMs	True	True
+AT12	source	Monocytes	True	True
+AT12	source	NK cells 1	True	True
+AT12	source	NK cells 2	True	True
+AT12	source	Naïve T cells	True	True
+AT12	source	Pericytes	True	True
+AT12	source	Pro-inflammatory TAMs	True	True
+AT12	source	Proliferative T cells	True	True
+AT12	source	Proliferative TAMs	True	True
+AT12	source	RTN1+ TAMs	True	True
+AT12	source	Resident BAM TAMs	True	True
+AT12	source	Resident-Microglia TAMs	True	True
+AT12	source	T reg	True	True
+AT12	source	VLMC	True	True
+AT12	target	AC progenitor-like 1	True	True
+AT12	target	AC progenitor-like 2	True	True
+AT12	target	AC progenitor-like 3	True	True
+AT12	target	AC progenitor-like 4	True	True
+AT12	target	AC-gliosis-like 3	True	True
+AT12	target	Hypoxic 2	True	True
+AT12	target	NPC-neuronal-like 1	True	True
+AT12	target	NPC-neuronal-like 2	True	True
+AT12	target	NPC-neuronal-like 3	True	True
+AT12	target	NPC-neuronal-like 4	True	True
+AT12	target	NPC-neuronal-like 5	True	True
+AT12	target	OPC-NPC-like 1	True	True
+AT12	target	OPC-NPC-like 3	True	True
+AT12	target	OPC-like 1	True	True
+AT12	target	OPC-like 2	True	True
+AT12	target	OPC-like 3	True	True
+AT12	target	OPC-neuronal-like	True	True
+AT12	target	Proliferative AC-OPC-like	True	True
+AT12	target	Proliferative NPC-OPC-like	True	True
+AT14	source	Anti-inflammatory TAMs	True	True
+AT14	source	Astrocyte-like TAMs	True	True
+AT14	source	CD4+ TEM cells	True	True
+AT14	source	CD8+ T cells (cytotoxic)	True	True
+AT14	source	Dendritic cells	True	True
+AT14	source	Endothelial cells	True	True
+AT14	source	Interferon TAMs	True	True
+AT14	source	Monocytes	True	True
+AT14	source	NK cells 1	True	True
+AT14	source	NK cells 2	True	True
+AT14	source	Naïve T cells	True	True
+AT14	source	Pericytes	True	True
+AT14	source	Pro-inflammatory TAMs	True	True
+AT14	source	Proliferative T cells	True	True
+AT14	source	Proliferative TAMs	True	True
+AT14	source	RTN1+ TAMs	True	True
+AT14	source	Resident BAM TAMs	True	True
+AT14	source	Resident-Microglia TAMs	True	True
+AT14	source	T reg	True	True
+AT14	source	VLMC	True	True
+AT14	target	AC progenitor-like 1	True	True
+AT14	target	AC progenitor-like 2	True	True
+AT14	target	AC progenitor-like 4	True	True
+AT14	target	AC-gliosis-like 1	True	True
+AT14	target	AC-gliosis-like 2	True	True
+AT14	target	AC-gliosis-like 3	True	True
+AT14	target	Hypoxic 2	True	True
+AT14	target	NPC-neuronal-like 1	True	True
+AT14	target	NPC-neuronal-like 2	True	True
+AT14	target	NPC-neuronal-like 3	True	True
+AT14	target	NPC-neuronal-like 4	True	True
+AT14	target	NPC-neuronal-like 5	True	True
+AT14	target	OPC-NPC-like 1	True	True
+AT14	target	OPC-NPC-like 2	True	True
+AT14	target	OPC-NPC-like 3	True	True
+AT14	target	OPC-like 1	True	True
+AT14	target	OPC-like 2	True	True
+AT14	target	OPC-like 3	True	True
+AT14	target	OPC-like 4	True	True
+AT14	target	OPC-neuronal-like	True	True
+AT14	target	Proliferative AC-OPC-like	True	True
+AT14	target	Proliferative NPC-OPC-like	True	True
+AT14	target	Proliferative nIPC-like	True	True
+AT15	source	Anti-inflammatory TAMs	True	True
+AT15	source	Astrocyte-like TAMs	True	True
+AT15	source	CD4+ TEM cells	True	True
+AT15	source	CD8+ T cells (cytotoxic)	True	True
+AT15	source	Dendritic cells	True	True
+AT15	source	Endothelial cells	True	True
+AT15	source	Interferon TAMs	True	True
+AT15	source	Monocytes	True	True
+AT15	source	NK cells 1	True	True
+AT15	source	NK cells 2	True	True
+AT15	source	Naïve T cells	True	True
+AT15	source	Pericytes	True	True
+AT15	source	Pro-inflammatory TAMs	True	True
+AT15	source	Proliferative T cells	True	True
+AT15	source	Proliferative TAMs	True	True
+AT15	source	RTN1+ TAMs	True	True
+AT15	source	Resident BAM TAMs	True	True
+AT15	source	Resident-Microglia TAMs	True	True
+AT15	source	T reg	True	True
+AT15	source	VLMC	True	True
+AT15	target	AC progenitor-like 1	True	True
+AT15	target	AC progenitor-like 2	True	True
+AT15	target	AC progenitor-like 3	True	True
+AT15	target	AC progenitor-like 4	True	True
+AT15	target	AC-gliosis-like 1	True	True
+AT15	target	AC-gliosis-like 2	True	True
+AT15	target	AC-gliosis-like 3	True	True
+AT15	target	Hypoxic 2	True	True
+AT15	target	NPC-neuronal-like 3	True	True
+AT15	target	NPC-neuronal-like 4	True	True
+AT15	target	NPC-neuronal-like 5	True	True
+AT15	target	OPC-NPC-like 1	True	True
+AT15	target	OPC-NPC-like 2	True	True
+AT15	target	OPC-NPC-like 3	True	True
+AT15	target	OPC-like 1	True	True
+AT15	target	OPC-like 2	True	True
+AT15	target	OPC-like 3	True	True
+AT15	target	OPC-like 4	True	True
+AT15	target	OPC-like 5	True	True
+AT15	target	Proliferative AC-OPC-like	True	True
+AT15	target	Proliferative NPC-OPC-like	True	True
+AT15	target	Proliferative nIPC-like	True	True
