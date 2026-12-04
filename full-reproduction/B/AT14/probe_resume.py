@@ -33,10 +33,11 @@ def main():
     check_counts(data)
     Cell2location.setup_anndata(data, batch_key="sample")
     model = Cell2location(data, cell_state_df=sig.loc[data.var_names], N_cells_per_location=30, detection_alpha=200)
-    options = checkpoint_args(model, args.out/"checkpoints", 5, args.resume)
+    batch_size = math.ceil(data.n_obs/4)
+    options = checkpoint_args(model, args.out/"checkpoints", 5, args.resume, batch_size=batch_size)
     (args.out/"epoch.tsv").write_text("epoch\tmetrics_json\n")
     options["callbacks"].insert(0, EpochTrace(args.out))
-    model.train(max_epochs=args.epochs, batch_size=math.ceil(data.n_obs/4), train_size=1, lr=.002,
+    model.train(max_epochs=args.epochs, batch_size=batch_size, train_size=1, lr=.002,
                 accelerator="cpu", device=1, enable_progress_bar=False, default_root_dir=args.out, **options)
     model.history["elbo_train"].to_csv(args.out/"elbo.tsv", sep="\t")
     post = model.export_posterior(data, use_quantiles=True, add_to_obsm=["q05"],

@@ -1,0 +1,18 @@
+{
+  "first_five_elbo_exact": true,
+  "last_five_elbo_exact": false,
+  "last_five_elbo_max_abs": 273.865234375,
+  "q05_exact": false,
+  "q05_max_abs": 0.14856299999999933,
+  "optimizer_parameter_names_match": true,
+  "optimizer_parameters_exact": 0,
+  "optimizer_parameters_reference": 34,
+  "pyro_parameters_exact": false,
+  "torch_rng_exact": false,
+  "numpy_rng_exact": true,
+  "python_rng_exact": true,
+  "optimizer_global_steps": [
+    40,
+    40
+  ]
+}

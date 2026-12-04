@@ -95,13 +95,13 @@ class ResumeRunner(TrainRunner):
         super().__init__(*args, **kwargs)
 
 
-def checkpoint_args(model, out, every, resume=None):
+def checkpoint_args(model, out, every, resume=None, *, batch_size):
     out.mkdir(parents=True, exist_ok=True)
     if resume:
         # Lightning 先恢复 module，再回调 on_load_checkpoint；预注册惰性 guide。
         cpu, numpy_state, python_state = torch.get_rng_state(), np.random.get_state(), random.getstate()
         try:
-            batch = next(iter(model._make_data_loader(adata=model.adata, batch_size=1, shuffle=False)))
+            batch = next(iter(model._make_data_loader(adata=model.adata, batch_size=batch_size, shuffle=False)))
             args, kwargs = model.module._get_fn_args_from_batch(batch)
             model.module.guide(*args, **kwargs)
         finally:
