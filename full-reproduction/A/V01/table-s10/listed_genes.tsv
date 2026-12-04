@@ -1,0 +1,1369 @@
+module	annotation	listed_position	gene	gdc_present
+0	Cycling	1	NCAPG	True
+0	Cycling	2	POLQ	True
+0	Cycling	3	WDR62	True
+0	Cycling	4	CENPI	True
+0	Cycling	5	CCDC150	True
+0	Cycling	6	MELK	True
+0	Cycling	7	C21orf58	True
+0	Cycling	8	KIF15	True
+0	Cycling	9	PBK	True
+0	Cycling	10	DIAPH3	True
+0	Cycling	11	CEP152	True
+0	Cycling	12	CIP2A	True
+0	Cycling	13	ESPL1	True
+0	Cycling	14	ESCO2	True
+0	Cycling	15	NEIL3	True
+0	Cycling	16	STIL	True
+0	Cycling	17	FANCD2	True
+0	Cycling	18	MYBL1	True
+0	Cycling	19	NCAPG2	True
+0	Cycling	20	KIF18B	True
+0	Cycling	21	AURKB	True
+0	Cycling	22	TACC3	True
+0	Cycling	23	KNL1	True
+0	Cycling	24	BRCA2	True
+0	Cycling	25	RRM2	True
+0	Cycling	26	KIF23	True
+0	Cycling	27	KIF24	True
+0	Cycling	28	GTSE1	True
+0	Cycling	29	E2F7	True
+0	Cycling	30	MKI67	True
+0	Cycling	31	KIF4A	True
+0	Cycling	32	RTKN2	True
+0	Cycling	33	PARPBP	True
+0	Cycling	34	NUSAP1	True
+0	Cycling	35	CENPK	True
+0	Cycling	36	NCAPH	True
+0	Cycling	37	CDC25C	True
+0	Cycling	38	FANCI	True
+0	Cycling	39	ASF1B	True
+0	Cycling	40	NDC80	True
+0	Cycling	41	SPC25	True
+0	Cycling	42	PRR11	True
+0	Cycling	43	NUF2	True
+0	Cycling	44	TPX2	True
+0	Cycling	45	BRIP1	True
+0	Cycling	46	BUB1B	True
+0	Cycling	47	KIF11	True
+0	Cycling	48	CKAP2L	True
+0	Cycling	49	TOP2A	True
+0	Cycling	50	SMC4	True
+0	Cycling	51	PRC1	True
+0	Cycling	52	ANLN	True
+0	Cycling	53	SHCBP1	True
+0	Cycling	54	ECT2	True
+0	Cycling	55	ATAD2	True
+0	Cycling	56	MIS18BP1	True
+0	Cycling	57	XRCC2	True
+0	Cycling	58	KIFC1	True
+0	Cycling	59	PCLAF	True
+0	Cycling	60	ZNF367	True
+0	Cycling	61	CDCA8	True
+0	Cycling	62	SMC2	True
+0	Cycling	63	CLSPN	True
+0	Cycling	64	KIF2C	True
+0	Cycling	65	BRCA1	True
+0	Cycling	66	KIF14	True
+0	Cycling	67	TTK	True
+0	Cycling	68	DLGAP5	True
+0	Cycling	69	FAM111B	True
+0	Cycling	70	BUB1	True
+0	Cycling	71	MIR924HG	True
+0	Cycling	72	BIRC5	True
+0	Cycling	73	CDCA2	True
+0	Cycling	74	CENPU	True
+0	Cycling	75	LIN9	True
+0	Cycling	76	IQGAP3	True
+0	Cycling	77	PIMREG	True
+0	Cycling	78	CENPE	True
+0	Cycling	79	OIP5	True
+0	Cycling	80	CDK1	True
+0	Cycling	81	APOLD1	True
+0	Cycling	82	DEPDC1	True
+0	Cycling	83	DEPDC1B	True
+0	Cycling	84	CEP55	True
+0	Cycling	85	MYBL2	True
+0	Cycling	86	SKA3	True
+0	Cycling	87	UBE2T	True
+0	Cycling	88	CENPF	True
+0	Cycling	89	RACGAP1	True
+0	Cycling	90	MCM10	True
+0	Cycling	91	EXO1	True
+0	Cycling	92	HMMR	True
+0	Cycling	93	ASPM	True
+0	Cycling	94	KIF18A	True
+0	Cycling	95	SGO1	True
+0	Cycling	96	CHAF1A	True
+0	Cycling	97	DTL	True
+0	Cycling	98	FANCA	True
+0	Cycling	99	CEP128	True
+0	Cycling	100	NOSTRIN	True
+0	Cycling	101	AC073529.1	True
+0	Cycling	102	ARHGAP11B	True
+0	Cycling	103	WDR76	True
+0	Cycling	104	CCDC18	True
+0	Cycling	105	HELLS	True
+0	Cycling	106	KNTC1	True
+0	Cycling	107	CCNB1	True
+0	Cycling	108	MMS22L	True
+0	Cycling	109	UBE2C	True
+0	Cycling	110	VRK1	True
+0	Cycling	111	CIT	True
+0	Cycling	112	FANCB	True
+0	Cycling	113	HJURP	True
+0	Cycling	114	KIF20B	True
+0	Cycling	115	CCNE2	True
+0	Cycling	116	SGO2	True
+0	Cycling	117	TROAP	True
+0	Cycling	118	AURKA	True
+0	Cycling	119	CHEK1	True
+0	Cycling	120	MSH5	True
+0	Cycling	121	PTTG1	True
+0	Cycling	122	SNHG31	True
+0	Cycling	123	FBXO43	True
+0	Cycling	124	RFC3	True
+0	Cycling	125	PLK4	True
+0	Cycling	126	FOXM1	True
+0	Cycling	127	CCNF	True
+0	Cycling	128	WDHD1	True
+0	Cycling	129	DBF4B	True
+0	Cycling	130	LMNB1	True
+0	Cycling	131	CHEK2	True
+0	Cycling	132	EZH2	True
+0	Cycling	133	ARHGAP11A	True
+0	Cycling	134	RAD51AP1	True
+0	Cycling	135	KIF20A	True
+0	Cycling	136	ARHGAP19	True
+0	Cycling	137	HMGB2	True
+0	Cycling	138	CDKN3	True
+0	Cycling	139	POLE2	True
+0	Cycling	140	BORA	True
+0	Cycling	141	CKAP2	True
+0	Cycling	142	UHRF1	True
+0	Cycling	143	GAS2L3	True
+0	Cycling	144	POLA2	True
+0	Cycling	145	CEP135	True
+0	Cycling	146	TMPO	True
+0	Cycling	147	ABHD3	True
+0	Cycling	148	ZGRF1	True
+0	Cycling	149	CDC45	True
+0	Cycling	150	AC011447.3	True
+0	Cycling	151	ATAD5	True
+0	Cycling	152	ORC6	True
+0	Cycling	153	KPNA2	True
+0	Cycling	154	PIF1	True
+0	Cycling	155	UBE2S	True
+0	Cycling	156	NEURL1B	True
+0	Cycling	157	WEE1	True
+0	Cycling	158	LINC01572	True
+0	Cycling	159	MCM8	True
+0	Cycling	160	CKS2	True
+0	Cycling	161	SPC24	True
+0	Cycling	162	DBF4	True
+0	Cycling	163	DNA2	True
+0	Cycling	164	NCAPD2	True
+0	Cycling	165	LIG1	True
+0	Cycling	166	NMU	True
+0	Cycling	167	CDC20	True
+0	Cycling	168	GINS1	True
+0	Cycling	169	FAM83D	True
+0	Cycling	170	RBL1	True
+0	Cycling	171	FBLN7	True
+0	Cycling	172	POLA1	True
+0	Cycling	173	RFWD3	True
+0	Cycling	174	CENPP	True
+0	Cycling	175	AC008543.1	True
+0	Cycling	176	OPRD1	True
+0	Cycling	177	DHFR	True
+0	Cycling	178	LMO7	True
+0	Cycling	179	TBC1D31	True
+0	Cycling	180	IKBIP	True
+0	Cycling	181	E2F1	True
+0	Cycling	182	MXD3	True
+0	Cycling	183	DIO2	True
+0	Cycling	184	ERI2	True
+0	Cycling	185	ZNF730	True
+0	Cycling	186	MND1	True
+0	Cycling	187	HMGN2	True
+0	Cycling	188	RAD54L	True
+0	Cycling	189	REXO5	True
+0	Cycling	190	PLK1	True
+0	Cycling	191	RAD18	True
+0	Cycling	192	PRIM2	True
+0	Cycling	193	GRM8	True
+1	NPC-neuronal-like 1	1	CUX2	True
+1	NPC-neuronal-like 1	2	CDH18	True
+1	NPC-neuronal-like 1	3	LINC00639	True
+1	NPC-neuronal-like 1	4	SYT1	True
+1	NPC-neuronal-like 1	5	OLFM3	True
+1	NPC-neuronal-like 1	6	LINC02144	True
+1	NPC-neuronal-like 1	7	NYAP2	True
+1	NPC-neuronal-like 1	8	SYNPR	True
+1	NPC-neuronal-like 1	9	RAPGEF5	True
+1	NPC-neuronal-like 1	10	CNTN5	True
+1	NPC-neuronal-like 1	11	AC006296.3	True
+1	NPC-neuronal-like 1	12	CARMIL1	True
+1	NPC-neuronal-like 1	13	HRK	True
+1	NPC-neuronal-like 1	14	AC092819.3	True
+1	NPC-neuronal-like 1	15	AC090403.1	True
+1	NPC-neuronal-like 1	16	CNTNAP5	True
+1	NPC-neuronal-like 1	17	TOX	True
+1	NPC-neuronal-like 1	18	CLVS1	True
+1	NPC-neuronal-like 1	19	CRIM1	True
+1	NPC-neuronal-like 1	20	EFNA5	True
+1	NPC-neuronal-like 1	21	TPK1	True
+1	NPC-neuronal-like 1	22	CNR1	True
+1	NPC-neuronal-like 1	23	VWC2L	True
+1	NPC-neuronal-like 1	24	THRB	True
+1	NPC-neuronal-like 1	25	LINC00581	True
+1	NPC-neuronal-like 1	26	HS3ST5	True
+1	NPC-neuronal-like 1	27	GALNT18	True
+1	NPC-neuronal-like 1	28	PLCB1	True
+1	NPC-neuronal-like 1	29	LINC01102	True
+1	NPC-neuronal-like 1	30	AC006299.1	True
+1	NPC-neuronal-like 1	31	UNC13C	True
+1	NPC-neuronal-like 1	32	EBF3	True
+1	NPC-neuronal-like 1	33	TRPC4	True
+1	NPC-neuronal-like 1	34	CACNA2D3	True
+1	NPC-neuronal-like 1	35	CELF4	True
+1	NPC-neuronal-like 1	36	GRIP2	True
+1	NPC-neuronal-like 1	37	FRAS1	True
+1	NPC-neuronal-like 1	38	EPHA3	True
+1	NPC-neuronal-like 1	39	SRRM4	True
+1	NPC-neuronal-like 1	40	KLRD1	True
+1	NPC-neuronal-like 1	41	ZNF536	True
+1	NPC-neuronal-like 1	42	RND3	True
+1	NPC-neuronal-like 1	43	NRG1	True
+1	NPC-neuronal-like 1	44	AC008269.1	True
+1	NPC-neuronal-like 1	45	SLIT1	True
+1	NPC-neuronal-like 1	46	GABRB2	True
+1	NPC-neuronal-like 1	47	NFIA-AS2	True
+1	NPC-neuronal-like 1	48	NNAT	True
+1	NPC-neuronal-like 1	49	SVEP1	True
+1	NPC-neuronal-like 1	50	ROBO3	True
+1	NPC-neuronal-like 1	51	STMN2	True
+1	NPC-neuronal-like 1	52	NOX4	True
+1	NPC-neuronal-like 1	53	AC004879.1	True
+1	NPC-neuronal-like 1	54	COL12A1	True
+1	NPC-neuronal-like 1	55	ERBB4	True
+1	NPC-neuronal-like 1	56	MAML3	True
+1	NPC-neuronal-like 1	57	PTPRC	True
+1	NPC-neuronal-like 1	58	CNDP1	True
+1	NPC-neuronal-like 1	59	SLC17A6	True
+1	NPC-neuronal-like 1	60	PARM1	True
+1	NPC-neuronal-like 1	61	KCNJ6	True
+1	NPC-neuronal-like 1	62	LINC01619	True
+1	NPC-neuronal-like 1	63	GRIN3A	True
+1	NPC-neuronal-like 1	64	ABCA13	True
+1	NPC-neuronal-like 1	65	CDH4	True
+1	NPC-neuronal-like 1	66	VWC2	True
+2	Gliosis-hypoxia	1	NDRG1	True
+2	Gliosis-hypoxia	2	AKAP12	True
+2	Gliosis-hypoxia	3	ANGPTL4	True
+2	Gliosis-hypoxia	4	BHLHE40	True
+2	Gliosis-hypoxia	5	MET	True
+2	Gliosis-hypoxia	6	EPAS1	True
+2	Gliosis-hypoxia	7	PFKP	True
+2	Gliosis-hypoxia	8	CAV1	True
+2	Gliosis-hypoxia	9	SLC2A3	True
+2	Gliosis-hypoxia	10	VEGFA	True
+2	Gliosis-hypoxia	11	BACE2	True
+2	Gliosis-hypoxia	12	HILPDA	True
+2	Gliosis-hypoxia	13	ANKRD33B	True
+2	Gliosis-hypoxia	14	COL5A1	True
+2	Gliosis-hypoxia	15	EGLN3	True
+2	Gliosis-hypoxia	16	HMOX1	True
+2	Gliosis-hypoxia	17	SERPINE1	True
+2	Gliosis-hypoxia	18	PTGS2	True
+2	Gliosis-hypoxia	19	MYOF	True
+2	Gliosis-hypoxia	20	LUCAT1	True
+2	Gliosis-hypoxia	21	SLC39A14	True
+2	Gliosis-hypoxia	22	ATF3	True
+2	Gliosis-hypoxia	23	PPP1R3C	True
+2	Gliosis-hypoxia	24	LGALS3	True
+2	Gliosis-hypoxia	25	CA12	True
+2	Gliosis-hypoxia	26	FOSL2	True
+2	Gliosis-hypoxia	27	SLC2A1	True
+2	Gliosis-hypoxia	28	HK2	True
+2	Gliosis-hypoxia	29	ARSJ	True
+2	Gliosis-hypoxia	30	AMPD3	True
+2	Gliosis-hypoxia	31	SLC6A6	True
+2	Gliosis-hypoxia	32	ADAMTS9-AS2	True
+2	Gliosis-hypoxia	33	CCN1	True
+2	Gliosis-hypoxia	34	PRELID2	True
+2	Gliosis-hypoxia	35	SPOCD1	True
+2	Gliosis-hypoxia	36	YBX3	True
+2	Gliosis-hypoxia	37	PLOD2	True
+2	Gliosis-hypoxia	38	ANXA2	True
+2	Gliosis-hypoxia	39	SPNS2	True
+2	Gliosis-hypoxia	40	IGFBP3	True
+2	Gliosis-hypoxia	41	NAMPT	True
+2	Gliosis-hypoxia	42	LOX	True
+2	Gliosis-hypoxia	43	AC021851.2	True
+2	Gliosis-hypoxia	44	RBM47	True
+2	Gliosis-hypoxia	45	GBP2	True
+2	Gliosis-hypoxia	46	C6orf141	True
+2	Gliosis-hypoxia	47	KLF5	True
+2	Gliosis-hypoxia	48	BAG3	True
+2	Gliosis-hypoxia	49	ICAM1	True
+2	Gliosis-hypoxia	50	FBXO32	True
+2	Gliosis-hypoxia	51	KLF6	True
+2	Gliosis-hypoxia	52	EMP1	True
+2	Gliosis-hypoxia	53	GBE1	True
+2	Gliosis-hypoxia	54	DUSP1	True
+2	Gliosis-hypoxia	55	CHI3L1	True
+2	Gliosis-hypoxia	56	MIR222HG	True
+2	Gliosis-hypoxia	57	ERRFI1	True
+2	Gliosis-hypoxia	58	PYGL	True
+2	Gliosis-hypoxia	59	PDK1	True
+2	Gliosis-hypoxia	60	ERO1A	True
+2	Gliosis-hypoxia	61	LOXL2	True
+2	Gliosis-hypoxia	62	APLN	True
+2	Gliosis-hypoxia	63	P3H2	True
+2	Gliosis-hypoxia	64	GEM	True
+2	Gliosis-hypoxia	65	HSPH1	True
+2	Gliosis-hypoxia	66	SRPX2	True
+2	Gliosis-hypoxia	67	PTX3	True
+2	Gliosis-hypoxia	68	CXCL10	True
+2	Gliosis-hypoxia	69	DNAJB1	True
+2	Gliosis-hypoxia	70	COL6A2	True
+2	Gliosis-hypoxia	71	TGFBR2	True
+2	Gliosis-hypoxia	72	RGS2	True
+2	Gliosis-hypoxia	73	BIRC3	True
+2	Gliosis-hypoxia	74	S100A10	True
+2	Gliosis-hypoxia	75	ADAM12	True
+2	Gliosis-hypoxia	76	NFATC2	True
+2	Gliosis-hypoxia	77	BNC2	True
+2	Gliosis-hypoxia	78	CD44	True
+2	Gliosis-hypoxia	79	RRAD	True
+2	Gliosis-hypoxia	80	ITGA5	True
+2	Gliosis-hypoxia	81	VLDLR-AS1	True
+2	Gliosis-hypoxia	82	NPAS2	True
+2	Gliosis-hypoxia	83	AL390957.1	True
+3	AC-gliosis-like 2	1	CFAP54	True
+3	AC-gliosis-like 2	2	BBOX1	True
+3	AC-gliosis-like 2	3	SERPINA3	True
+3	AC-gliosis-like 2	4	WDR49	True
+3	AC-gliosis-like 2	5	FAM189A2	True
+3	AC-gliosis-like 2	6	GFAP	True
+3	AC-gliosis-like 2	7	AC012405.1	True
+3	AC-gliosis-like 2	8	ITPKB	True
+3	AC-gliosis-like 2	9	LINC01094	True
+3	AC-gliosis-like 2	10	ANOS1	True
+3	AC-gliosis-like 2	11	IGFBP7	True
+3	AC-gliosis-like 2	12	GEM	True
+3	AC-gliosis-like 2	13	MAOB	True
+3	AC-gliosis-like 2	14	DNAH7	True
+3	AC-gliosis-like 2	15	F3	True
+3	AC-gliosis-like 2	16	AQP1	True
+3	AC-gliosis-like 2	17	ABCC3	True
+3	AC-gliosis-like 2	18	ITGB4	True
+3	AC-gliosis-like 2	19	CD44	True
+3	AC-gliosis-like 2	20	CFI	True
+3	AC-gliosis-like 2	21	AQP4	True
+3	AC-gliosis-like 2	22	GBP2	True
+3	AC-gliosis-like 2	23	CFAP43	True
+3	AC-gliosis-like 2	24	ID3	True
+3	AC-gliosis-like 2	25	SERPINI2	True
+3	AC-gliosis-like 2	26	TCTEX1D1	True
+3	AC-gliosis-like 2	27	FAM107A	True
+3	AC-gliosis-like 2	28	ARHGAP29	True
+3	AC-gliosis-like 2	29	RPE65	True
+3	AC-gliosis-like 2	30	GYG2	True
+3	AC-gliosis-like 2	31	KCNN3	True
+3	AC-gliosis-like 2	32	PPIL6	True
+3	AC-gliosis-like 2	33	ANXA1	True
+3	AC-gliosis-like 2	34	ZFP36	True
+3	AC-gliosis-like 2	35	PRDM16	True
+3	AC-gliosis-like 2	36	LIX1	True
+3	AC-gliosis-like 2	37	CLU	True
+3	AC-gliosis-like 2	38	COLEC12	True
+3	AC-gliosis-like 2	39	EFHC2	True
+3	AC-gliosis-like 2	40	TGFB2	True
+3	AC-gliosis-like 2	41	NEBL	True
+3	AC-gliosis-like 2	42	COL8A1	True
+3	AC-gliosis-like 2	43	RFTN1	True
+3	AC-gliosis-like 2	44	CD38	True
+3	AC-gliosis-like 2	45	IQUB	True
+3	AC-gliosis-like 2	46	HRH1	True
+3	AC-gliosis-like 2	47	GBP1	True
+3	AC-gliosis-like 2	48	KIAA0040	True
+3	AC-gliosis-like 2	49	SERPING1	True
+3	AC-gliosis-like 2	50	GLIS3	True
+3	AC-gliosis-like 2	51	ZBBX	True
+3	AC-gliosis-like 2	52	DRC1	True
+3	AC-gliosis-like 2	53	RASL12	True
+3	AC-gliosis-like 2	54	NFATC2	True
+3	AC-gliosis-like 2	55	WDR78	False
+3	AC-gliosis-like 2	56	TC2N	True
+3	AC-gliosis-like 2	57	RHPN2	True
+3	AC-gliosis-like 2	58	FHAD1	True
+3	AC-gliosis-like 2	59	OSMR	True
+3	AC-gliosis-like 2	60	CFAP70	True
+3	AC-gliosis-like 2	61	EVA1C	True
+3	AC-gliosis-like 2	62	STUM	True
+3	AC-gliosis-like 2	63	AC103923.1	True
+3	AC-gliosis-like 2	64	COL28A1	True
+3	AC-gliosis-like 2	65	FSIP1	True
+3	AC-gliosis-like 2	66	CCN1	True
+3	AC-gliosis-like 2	67	GPC4	True
+3	AC-gliosis-like 2	68	GALNT15	True
+3	AC-gliosis-like 2	69	ADGRV1	True
+3	AC-gliosis-like 2	70	ALDH1L1	True
+3	AC-gliosis-like 2	71	LHFPL6	True
+3	AC-gliosis-like 2	72	CFAP221	True
+3	AC-gliosis-like 2	73	C4orf47	True
+3	AC-gliosis-like 2	74	DAAM2	True
+3	AC-gliosis-like 2	75	SPATA17	True
+3	AC-gliosis-like 2	76	VWA3A	True
+3	AC-gliosis-like 2	77	LPAR1	True
+3	AC-gliosis-like 2	78	CD109	True
+3	AC-gliosis-like 2	79	ELL2	True
+3	AC-gliosis-like 2	80	ASAP3	True
+3	AC-gliosis-like 2	81	SCN7A	True
+3	AC-gliosis-like 2	82	DCDC1	True
+3	AC-gliosis-like 2	83	EMP1	True
+3	AC-gliosis-like 2	84	EDNRB	True
+3	AC-gliosis-like 2	85	C3	True
+3	AC-gliosis-like 2	86	LRRC2	True
+4	NPC-OPC-like 2	1	CA10	True
+4	NPC-OPC-like 2	2	PPP1R14C	True
+4	NPC-OPC-like 2	3	SHISA9	True
+4	NPC-OPC-like 2	4	RPH3A	True
+4	NPC-OPC-like 2	5	SLC22A3	True
+4	NPC-OPC-like 2	6	KCNIP1	True
+4	NPC-OPC-like 2	7	GRM7	True
+4	NPC-OPC-like 2	8	CDH7	True
+4	NPC-OPC-like 2	9	DAB1	True
+4	NPC-OPC-like 2	10	PLEKHH2	True
+4	NPC-OPC-like 2	11	DGKI	True
+4	NPC-OPC-like 2	12	ERICH3	True
+4	NPC-OPC-like 2	13	ZNF804B	True
+4	NPC-OPC-like 2	14	CHD5	True
+4	NPC-OPC-like 2	15	POSTN	True
+4	NPC-OPC-like 2	16	CACNA1G	True
+4	NPC-OPC-like 2	17	TMEM132C	True
+4	NPC-OPC-like 2	18	VAT1L	True
+4	NPC-OPC-like 2	19	AL356108.1	True
+4	NPC-OPC-like 2	20	LINC02397	True
+4	NPC-OPC-like 2	21	KCNJ3	True
+4	NPC-OPC-like 2	22	RIT2	True
+4	NPC-OPC-like 2	23	SHISA6	True
+4	NPC-OPC-like 2	24	CSPG5	True
+4	NPC-OPC-like 2	25	AC064875.1	True
+4	NPC-OPC-like 2	26	NALCN	True
+4	NPC-OPC-like 2	27	CSMD3	True
+4	NPC-OPC-like 2	28	NELL1	True
+4	NPC-OPC-like 2	29	XYLT1	True
+4	NPC-OPC-like 2	30	CACNA1E	True
+4	NPC-OPC-like 2	31	ARHGAP42	True
+4	NPC-OPC-like 2	32	SLCO3A1	True
+4	NPC-OPC-like 2	33	KCTD8	True
+4	NPC-OPC-like 2	34	SPRY4	True
+4	NPC-OPC-like 2	35	MAP3K1	True
+4	NPC-OPC-like 2	36	GABBR2	True
+4	NPC-OPC-like 2	37	UNC5D	True
+4	NPC-OPC-like 2	38	EDIL3	True
+4	NPC-OPC-like 2	39	TMEM130	True
+4	NPC-OPC-like 2	40	NAALAD2	True
+4	NPC-OPC-like 2	41	TMEM196	True
+4	NPC-OPC-like 2	42	BMP6	True
+4	NPC-OPC-like 2	43	SPRY4-AS1	True
+4	NPC-OPC-like 2	44	LINC01299	True
+4	NPC-OPC-like 2	45	AL513323.1	True
+4	NPC-OPC-like 2	46	CAMK2B	True
+4	NPC-OPC-like 2	47	HCRTR2	True
+4	NPC-OPC-like 2	48	PRMT8	True
+4	NPC-OPC-like 2	49	DLGAP2	True
+4	NPC-OPC-like 2	50	GNG7	True
+4	NPC-OPC-like 2	51	UNC13C	True
+4	NPC-OPC-like 2	52	CACNA1D	True
+4	NPC-OPC-like 2	53	GHR	True
+4	NPC-OPC-like 2	54	CDH18	True
+4	NPC-OPC-like 2	55	LINGO2	True
+4	NPC-OPC-like 2	56	PDGFRA	True
+4	NPC-OPC-like 2	57	RIMS1	True
+4	NPC-OPC-like 2	58	SYN3	True
+4	NPC-OPC-like 2	59	PLPPR5	True
+4	NPC-OPC-like 2	60	MAP7	True
+4	NPC-OPC-like 2	61	AC092958.1	True
+4	NPC-OPC-like 2	62	MYO5C	True
+4	NPC-OPC-like 2	63	RGS7	True
+4	NPC-OPC-like 2	64	PLPPR4	True
+4	NPC-OPC-like 2	65	CDH8	True
+4	NPC-OPC-like 2	66	PDE1C	True
+4	NPC-OPC-like 2	67	COTL1	True
+4	NPC-OPC-like 2	68	AC068308.1	True
+4	NPC-OPC-like 2	69	PRDM6	True
+4	NPC-OPC-like 2	70	CPNE4	True
+4	NPC-OPC-like 2	71	SV2B	True
+4	NPC-OPC-like 2	72	SUSD4	True
+4	NPC-OPC-like 2	73	SEMA5A	True
+4	NPC-OPC-like 2	74	CLEC2L	True
+4	NPC-OPC-like 2	75	KSR2	True
+4	NPC-OPC-like 2	76	ADCY8	True
+4	NPC-OPC-like 2	77	PLD5	True
+5	AC-gliosis-like 1	1	IL1RAP	True
+5	AC-gliosis-like 1	2	LZTS1	True
+5	AC-gliosis-like 1	3	SERPINE1	True
+5	AC-gliosis-like 1	4	CYTOR	True
+5	AC-gliosis-like 1	5	PCOLCE2	True
+5	AC-gliosis-like 1	6	TIMP1	True
+5	AC-gliosis-like 1	7	RGS6	True
+5	AC-gliosis-like 1	8	WWTR1	True
+5	AC-gliosis-like 1	9	CNTNAP3B	True
+5	AC-gliosis-like 1	10	CHSY3	True
+5	AC-gliosis-like 1	11	EPHA3	True
+5	AC-gliosis-like 1	12	SNED1	True
+5	AC-gliosis-like 1	13	TGFBR2	True
+5	AC-gliosis-like 1	14	ITGA3	True
+5	AC-gliosis-like 1	15	LEF1	True
+5	AC-gliosis-like 1	16	A2M	True
+5	AC-gliosis-like 1	17	ARHGAP6	True
+5	AC-gliosis-like 1	18	LAMB1	True
+5	AC-gliosis-like 1	19	PLXNA4	True
+5	AC-gliosis-like 1	20	C6orf141	True
+5	AC-gliosis-like 1	21	ADAMTS14	True
+5	AC-gliosis-like 1	22	MRC2	True
+5	AC-gliosis-like 1	23	RBPMS	True
+5	AC-gliosis-like 1	24	MIR4435-2HG	True
+5	AC-gliosis-like 1	25	SMOC2	True
+5	AC-gliosis-like 1	26	CPNE4	True
+5	AC-gliosis-like 1	27	TSHZ2	True
+5	AC-gliosis-like 1	28	CDH6	True
+5	AC-gliosis-like 1	29	RUNX2	True
+5	AC-gliosis-like 1	30	COL22A1	True
+5	AC-gliosis-like 1	31	CCDC80	True
+5	AC-gliosis-like 1	32	GRIN2B	True
+5	AC-gliosis-like 1	33	VGF	True
+5	AC-gliosis-like 1	34	ELMOD1	True
+5	AC-gliosis-like 1	35	BACE2	True
+5	AC-gliosis-like 1	36	RAP1GAP2	True
+5	AC-gliosis-like 1	37	CXCL14	True
+5	AC-gliosis-like 1	38	KIAA1217	True
+5	AC-gliosis-like 1	39	RDH10	True
+5	AC-gliosis-like 1	40	LINC02742	True
+5	AC-gliosis-like 1	41	ADAM12	True
+5	AC-gliosis-like 1	42	CHI3L1	True
+5	AC-gliosis-like 1	43	SYT6	True
+5	AC-gliosis-like 1	44	TRPM8	True
+5	AC-gliosis-like 1	45	COL19A1	True
+5	AC-gliosis-like 1	46	MAOB	True
+5	AC-gliosis-like 1	47	VAT1L	True
+5	AC-gliosis-like 1	48	CD44	True
+5	AC-gliosis-like 1	49	IL6R	True
+5	AC-gliosis-like 1	50	SYNJ2	True
+5	AC-gliosis-like 1	51	HIVEP3	True
+5	AC-gliosis-like 1	52	SPP1	True
+5	AC-gliosis-like 1	53	SPOCD1	True
+5	AC-gliosis-like 1	54	FAM78B	True
+5	AC-gliosis-like 1	55	ST8SIA5	True
+5	AC-gliosis-like 1	56	FBN2	True
+5	AC-gliosis-like 1	57	CADPS	True
+5	AC-gliosis-like 1	58	PLAT	True
+5	AC-gliosis-like 1	59	RTN1	True
+5	AC-gliosis-like 1	60	SCG2	True
+5	AC-gliosis-like 1	61	C1R	True
+5	AC-gliosis-like 1	62	ALPK2	True
+5	AC-gliosis-like 1	63	FRAS1	True
+5	AC-gliosis-like 1	64	SDC2	True
+5	AC-gliosis-like 1	65	HGF	True
+5	AC-gliosis-like 1	66	KLF5	True
+5	AC-gliosis-like 1	67	SYTL5	True
+5	AC-gliosis-like 1	68	GFPT2	True
+6	NPC-neuronal-like 2	1	CACNA1E	True
+6	NPC-neuronal-like 2	2	ANO4	True
+6	NPC-neuronal-like 2	3	MARCH4	False
+6	NPC-neuronal-like 2	4	PDE1A	True
+6	NPC-neuronal-like 2	5	GRIN2B	True
+6	NPC-neuronal-like 2	6	VWDE	True
+6	NPC-neuronal-like 2	7	DSCAML1	True
+6	NPC-neuronal-like 2	8	TOX	True
+6	NPC-neuronal-like 2	9	PRSS12	True
+6	NPC-neuronal-like 2	10	PPP1R16B	True
+6	NPC-neuronal-like 2	11	DLX6-AS1	True
+6	NPC-neuronal-like 2	12	FA2H	True
+6	NPC-neuronal-like 2	13	SMPD3	True
+6	NPC-neuronal-like 2	14	GPR17	True
+6	NPC-neuronal-like 2	15	SH3RF3	True
+6	NPC-neuronal-like 2	16	GLRA3	True
+6	NPC-neuronal-like 2	17	DCX	True
+6	NPC-neuronal-like 2	18	PAK3	True
+6	NPC-neuronal-like 2	19	FERMT1	True
+6	NPC-neuronal-like 2	20	KCNC2	True
+6	NPC-neuronal-like 2	21	MYRF	True
+6	NPC-neuronal-like 2	22	AL391840.1	True
+6	NPC-neuronal-like 2	23	RASGEF1B	True
+6	NPC-neuronal-like 2	24	NDST4	True
+6	NPC-neuronal-like 2	25	HRK	True
+6	NPC-neuronal-like 2	26	DYNC1I1	True
+6	NPC-neuronal-like 2	27	AL512308.1	True
+6	NPC-neuronal-like 2	28	ROBO1	True
+6	NPC-neuronal-like 2	29	DACH2	True
+6	NPC-neuronal-like 2	30	CEMIP2	True
+6	NPC-neuronal-like 2	31	SPHKAP	True
+6	NPC-neuronal-like 2	32	GRAMD1B	True
+6	NPC-neuronal-like 2	33	DACH1	True
+6	NPC-neuronal-like 2	34	NELL2	True
+6	NPC-neuronal-like 2	35	BRINP2	True
+6	NPC-neuronal-like 2	36	UNC5D	True
+6	NPC-neuronal-like 2	37	SILC1	True
+6	NPC-neuronal-like 2	38	COL18A1	True
+6	NPC-neuronal-like 2	39	EPHA5	True
+6	NPC-neuronal-like 2	40	ACVR1C	True
+6	NPC-neuronal-like 2	41	EBF3	True
+6	NPC-neuronal-like 2	42	VWC2L	True
+6	NPC-neuronal-like 2	43	LINC02378	True
+6	NPC-neuronal-like 2	44	DGCR9	False
+6	NPC-neuronal-like 2	45	DLL1	True
+6	NPC-neuronal-like 2	46	ST18	True
+6	NPC-neuronal-like 2	47	LINC01619	True
+6	NPC-neuronal-like 2	48	SDK2	True
+6	NPC-neuronal-like 2	49	SHROOM4	True
+6	NPC-neuronal-like 2	50	KLHL35	True
+6	NPC-neuronal-like 2	51	HECW1	True
+6	NPC-neuronal-like 2	52	LINC01170	True
+6	NPC-neuronal-like 2	53	BRINP1	True
+6	NPC-neuronal-like 2	54	CRB1	True
+6	NPC-neuronal-like 2	55	OPCML	True
+6	NPC-neuronal-like 2	56	MIAT	True
+6	NPC-neuronal-like 2	57	MYRIP	True
+6	NPC-neuronal-like 2	58	HUNK	True
+6	NPC-neuronal-like 2	59	NYAP2	True
+6	NPC-neuronal-like 2	60	VIPR2	True
+6	NPC-neuronal-like 2	61	SNAP25-AS1	True
+6	NPC-neuronal-like 2	62	ANGPTL2	True
+6	NPC-neuronal-like 2	63	PAK5	True
+6	NPC-neuronal-like 2	64	SHD	True
+6	NPC-neuronal-like 2	65	CDH13	True
+6	NPC-neuronal-like 2	66	NOS1	True
+6	NPC-neuronal-like 2	67	EBF2	True
+6	NPC-neuronal-like 2	68	CLMP	True
+6	NPC-neuronal-like 2	69	FSTL4	True
+6	NPC-neuronal-like 2	70	RND3	True
+6	NPC-neuronal-like 2	71	MYT1L	True
+6	NPC-neuronal-like 2	72	CLSTN2	True
+6	NPC-neuronal-like 2	73	CADPS	True
+6	NPC-neuronal-like 2	74	REPS2	True
+6	NPC-neuronal-like 2	75	RBFOX1	True
+6	NPC-neuronal-like 2	76	ADAMTS19	True
+6	NPC-neuronal-like 2	77	ZNF536	True
+7	NPC-OPC-like 1	1	DLL3	True
+7	NPC-OPC-like 1	2	COL20A1	True
+7	NPC-OPC-like 1	3	PCDH15	True
+7	NPC-OPC-like 1	4	RAB27B	True
+7	NPC-OPC-like 1	5	HIP1	True
+7	NPC-OPC-like 1	6	ELMO1	True
+7	NPC-OPC-like 1	7	KIF13A	True
+7	NPC-OPC-like 1	8	MEGF11	True
+7	NPC-OPC-like 1	9	TMEM132C	True
+7	NPC-OPC-like 1	10	COL4A3	True
+7	NPC-OPC-like 1	11	LUZP2	True
+7	NPC-OPC-like 1	12	CALCRL	True
+7	NPC-OPC-like 1	13	PLA2G4A	True
+7	NPC-OPC-like 1	14	OR4N2	True
+7	NPC-OPC-like 1	15	AL353784.1	True
+7	NPC-OPC-like 1	16	CCDC26	True
+7	NPC-OPC-like 1	17	CHST9	True
+7	NPC-OPC-like 1	18	CDH20	True
+7	NPC-OPC-like 1	19	SLC24A3	True
+7	NPC-OPC-like 1	20	VIPR2	True
+7	NPC-OPC-like 1	21	GLCCI1	True
+7	NPC-OPC-like 1	22	TNR	True
+7	NPC-OPC-like 1	23	DISC1	True
+7	NPC-OPC-like 1	24	HS6ST2	True
+7	NPC-OPC-like 1	25	ASCL1	True
+7	NPC-OPC-like 1	26	AC023480.1	True
+7	NPC-OPC-like 1	27	SMOC1	True
+7	NPC-OPC-like 1	28	MYO5C	True
+7	NPC-OPC-like 1	29	CDH10	True
+7	NPC-OPC-like 1	30	LRRN1	True
+7	NPC-OPC-like 1	31	ATP10B	True
+7	NPC-OPC-like 1	32	LINC02397	True
+7	NPC-OPC-like 1	33	NKD1	True
+7	NPC-OPC-like 1	34	CSPG4	True
+7	NPC-OPC-like 1	35	DLL1	True
+7	NPC-OPC-like 1	36	ST6GAL2	True
+7	NPC-OPC-like 1	37	EGFR	True
+7	NPC-OPC-like 1	38	GSG1L	True
+7	NPC-OPC-like 1	39	AC003991.1	True
+7	NPC-OPC-like 1	40	SOX9-AS1	True
+7	NPC-OPC-like 1	41	DOCK10	True
+7	NPC-OPC-like 1	42	BCAN	True
+7	NPC-OPC-like 1	43	MIR181A2HG	True
+7	NPC-OPC-like 1	44	TRPC4	True
+7	NPC-OPC-like 1	45	AC004852.2	True
+7	NPC-OPC-like 1	46	IGSF9B	True
+7	NPC-OPC-like 1	47	RGCC	True
+7	NPC-OPC-like 1	48	AC117464.1	True
+7	NPC-OPC-like 1	49	AC092958.1	True
+7	NPC-OPC-like 1	50	EPN2	True
+7	NPC-OPC-like 1	51	FERMT1	True
+7	NPC-OPC-like 1	52	AFAP1L2	True
+7	NPC-OPC-like 1	53	LINC01505	True
+7	NPC-OPC-like 1	54	ADAMTS17	True
+7	NPC-OPC-like 1	55	MEGF10	True
+7	NPC-OPC-like 1	56	EYA1	True
+7	NPC-OPC-like 1	57	MDGA2	True
+7	NPC-OPC-like 1	58	OTOGL	True
+7	NPC-OPC-like 1	59	AC068308.1	True
+7	NPC-OPC-like 1	60	LRRC7	True
+7	NPC-OPC-like 1	61	LINC01322	True
+7	NPC-OPC-like 1	62	KCNIP3	True
+7	NPC-OPC-like 1	63	EPCAM-DT	True
+7	NPC-OPC-like 1	64	LRRC4C	True
+7	NPC-OPC-like 1	65	AC007402.1	True
+7	NPC-OPC-like 1	66	CA10	True
+7	NPC-OPC-like 1	67	SCD5	True
+7	NPC-OPC-like 1	68	LHFPL3	True
+7	NPC-OPC-like 1	69	SPHKAP	True
+7	NPC-OPC-like 1	70	ZCCHC24	True
+7	NPC-OPC-like 1	71	PRR5L	True
+7	NPC-OPC-like 1	72	LHFPL3-AS1	True
+7	NPC-OPC-like 1	73	KAT2B	True
+7	NPC-OPC-like 1	74	PDGFRA	True
+7	NPC-OPC-like 1	75	ARPP21	True
+7	NPC-OPC-like 1	76	PLAAT1	True
+7	NPC-OPC-like 1	77	COL4A4	True
+7	NPC-OPC-like 1	78	ETV1	True
+7	NPC-OPC-like 1	79	RAPGEF4	True
+7	NPC-OPC-like 1	80	USP43	True
+7	NPC-OPC-like 1	81	AL110292.1	True
+7	NPC-OPC-like 1	82	AC087854.1	True
+7	NPC-OPC-like 1	83	AC119674.1	True
+7	NPC-OPC-like 1	84	LINC00689	True
+7	NPC-OPC-like 1	85	TNK2	True
+7	NPC-OPC-like 1	86	SOX10	True
+7	NPC-OPC-like 1	87	C1QL1	True
+7	NPC-OPC-like 1	88	LINC01748	True
+7	NPC-OPC-like 1	89	ATP13A5	True
+7	NPC-OPC-like 1	90	DIPK1A	True
+7	NPC-OPC-like 1	91	SEMA3E	True
+7	NPC-OPC-like 1	92	FAM110B	True
+7	NPC-OPC-like 1	93	MYT1	True
+7	NPC-OPC-like 1	94	REPS2	True
+7	NPC-OPC-like 1	95	NCALD	True
+7	NPC-OPC-like 1	96	UGT8	True
+7	NPC-OPC-like 1	97	PTCH1	True
+7	NPC-OPC-like 1	98	DIRAS2	True
+7	NPC-OPC-like 1	99	MTSS1	True
+7	NPC-OPC-like 1	100	MAP3K1	True
+7	NPC-OPC-like 1	101	ERBB3	True
+7	NPC-OPC-like 1	102	GDPD1	True
+7	NPC-OPC-like 1	103	BX284613.2	True
+7	NPC-OPC-like 1	104	SLC8A3	True
+7	NPC-OPC-like 1	105	ALCAM	True
+7	NPC-OPC-like 1	106	AC013265.1	True
+7	NPC-OPC-like 1	107	ILDR2	True
+7	NPC-OPC-like 1	108	DBI	True
+7	NPC-OPC-like 1	109	GRID2	True
+7	NPC-OPC-like 1	110	SCN3A	True
+7	NPC-OPC-like 1	111	KLRC2	True
+7	NPC-OPC-like 1	112	GALNT10	True
+7	NPC-OPC-like 1	113	PLPPR1	True
+7	NPC-OPC-like 1	114	LIN28B	True
+7	NPC-OPC-like 1	115	POLR2F	True
+7	NPC-OPC-like 1	116	CSPG5	True
+7	NPC-OPC-like 1	117	AC114689.3	True
+7	NPC-OPC-like 1	118	AQP4-AS1	True
+7	NPC-OPC-like 1	119	CSMD3	True
+7	NPC-OPC-like 1	120	ATRNL1	True
+7	NPC-OPC-like 1	121	PAPPA	True
+7	NPC-OPC-like 1	122	VCAN	True
+7	NPC-OPC-like 1	123	CCND1	True
+7	NPC-OPC-like 1	124	AL512308.1	True
+7	NPC-OPC-like 1	125	VCAN-AS1	True
+7	NPC-OPC-like 1	126	RFTN2	True
+7	NPC-OPC-like 1	127	SLIT1	True
+7	NPC-OPC-like 1	128	THSD4	True
+7	NPC-OPC-like 1	129	NXPH1	True
+7	NPC-OPC-like 1	130	ANO3	True
+7	NPC-OPC-like 1	131	GRIK3	True
+7	NPC-OPC-like 1	132	SOX13	True
+7	NPC-OPC-like 1	133	CHST11	True
+7	NPC-OPC-like 1	134	MIR9-3HG	True
+7	NPC-OPC-like 1	135	DOCK9	True
+7	NPC-OPC-like 1	136	NPPA	True
+7	NPC-OPC-like 1	137	AC024588.1	True
+7	NPC-OPC-like 1	138	METRN	True
+8	AC-NPC-OPC-like 1	1	DOCK8	True
+8	AC-NPC-OPC-like 1	2	FRAS1	True
+8	AC-NPC-OPC-like 1	3	IKZF1	True
+8	AC-NPC-OPC-like 1	4	LEKR1	True
+8	AC-NPC-OPC-like 1	5	VWC2	True
+8	AC-NPC-OPC-like 1	6	NRG3	True
+8	AC-NPC-OPC-like 1	7	MSR1	True
+8	AC-NPC-OPC-like 1	8	LINC01725	True
+8	AC-NPC-OPC-like 1	9	COL14A1	True
+8	AC-NPC-OPC-like 1	10	RNF144B	True
+8	AC-NPC-OPC-like 1	11	PCDH11X	True
+8	AC-NPC-OPC-like 1	12	LNCAROD	True
+8	AC-NPC-OPC-like 1	13	HMGA2	True
+8	AC-NPC-OPC-like 1	14	AC009522.1	True
+8	AC-NPC-OPC-like 1	15	PTCHD4	True
+8	AC-NPC-OPC-like 1	16	SYT1	True
+8	AC-NPC-OPC-like 1	17	ADAM28	True
+8	AC-NPC-OPC-like 1	18	PURPL	True
+8	AC-NPC-OPC-like 1	19	RBFOX1	True
+8	AC-NPC-OPC-like 1	20	IL7R	True
+8	AC-NPC-OPC-like 1	21	AP000446.1	True
+8	AC-NPC-OPC-like 1	22	ADAMTS18	True
+8	AC-NPC-OPC-like 1	23	TTC29	True
+8	AC-NPC-OPC-like 1	24	FMN1	True
+8	AC-NPC-OPC-like 1	25	APCDD1L-DT	True
+8	AC-NPC-OPC-like 1	26	AC007262.2	True
+8	AC-NPC-OPC-like 1	27	SYK	True
+8	AC-NPC-OPC-like 1	28	PTPRT	True
+8	AC-NPC-OPC-like 1	29	PRKG1	True
+8	AC-NPC-OPC-like 1	30	AC011287.1	True
+8	AC-NPC-OPC-like 1	31	ERVMER61-1	False
+8	AC-NPC-OPC-like 1	32	SPHKAP	True
+8	AC-NPC-OPC-like 1	33	ZNF385B	True
+8	AC-NPC-OPC-like 1	34	POU6F2	True
+8	AC-NPC-OPC-like 1	35	LINC02832	True
+8	AC-NPC-OPC-like 1	36	IL15	True
+8	AC-NPC-OPC-like 1	37	AL158064.1	True
+8	AC-NPC-OPC-like 1	38	ABI3BP	True
+8	AC-NPC-OPC-like 1	39	PTPRR	True
+8	AC-NPC-OPC-like 1	40	MLIP	True
+8	AC-NPC-OPC-like 1	41	LINC01182	True
+8	AC-NPC-OPC-like 1	42	UFL1-AS1	True
+8	AC-NPC-OPC-like 1	43	AC004830.2	True
+8	AC-NPC-OPC-like 1	44	VSTM2A	True
+8	AC-NPC-OPC-like 1	45	AC079465.1	True
+8	AC-NPC-OPC-like 1	46	C8orf37-AS1	True
+8	AC-NPC-OPC-like 1	47	VSTM2A-OT1	True
+8	AC-NPC-OPC-like 1	48	ITGAX	True
+8	AC-NPC-OPC-like 1	49	AC025580.2	True
+8	AC-NPC-OPC-like 1	50	USH2A	True
+8	AC-NPC-OPC-like 1	51	SPATA48	True
+8	AC-NPC-OPC-like 1	52	NR2F2-AS1	True
+8	AC-NPC-OPC-like 1	53	POSTN	True
+8	AC-NPC-OPC-like 1	54	LINC01562	True
+8	AC-NPC-OPC-like 1	55	REN	True
+8	AC-NPC-OPC-like 1	56	AC008014.1	True
+8	AC-NPC-OPC-like 1	57	AC073114.1	True
+8	AC-NPC-OPC-like 1	58	NDST3	True
+8	AC-NPC-OPC-like 1	59	SLIT2	True
+8	AC-NPC-OPC-like 1	60	MSH4	True
+8	AC-NPC-OPC-like 1	61	C9orf153	True
+8	AC-NPC-OPC-like 1	62	ANKRD30BL	True
+8	AC-NPC-OPC-like 1	63	LINC01445	True
+8	AC-NPC-OPC-like 1	64	THEMIS	True
+8	AC-NPC-OPC-like 1	65	THSD7B	True
+8	AC-NPC-OPC-like 1	66	DAAM2	True
+8	AC-NPC-OPC-like 1	67	AC008571.2	True
+8	AC-NPC-OPC-like 1	68	AL390957.1	True
+8	AC-NPC-OPC-like 1	69	GRM4	True
+8	AC-NPC-OPC-like 1	70	LINC01239	True
+8	AC-NPC-OPC-like 1	71	LRRC69	True
+8	AC-NPC-OPC-like 1	72	ABCB4	True
+8	AC-NPC-OPC-like 1	73	AC012405.1	True
+8	AC-NPC-OPC-like 1	74	STPG2	True
+8	AC-NPC-OPC-like 1	75	CDH12	True
+8	AC-NPC-OPC-like 1	76	AC021851.2	True
+8	AC-NPC-OPC-like 1	77	PKIB	True
+8	AC-NPC-OPC-like 1	78	LURAP1L-AS1	True
+8	AC-NPC-OPC-like 1	79	AC079380.1	True
+8	AC-NPC-OPC-like 1	80	AC005999.2	True
+8	AC-NPC-OPC-like 1	81	NLRP9	True
+8	AC-NPC-OPC-like 1	82	ANPEP	True
+8	AC-NPC-OPC-like 1	83	TMEM182	True
+8	AC-NPC-OPC-like 1	84	ZMAT4	True
+8	AC-NPC-OPC-like 1	85	STAC	True
+8	AC-NPC-OPC-like 1	86	DLX6-AS1	True
+8	AC-NPC-OPC-like 1	87	ZPLD1	True
+8	AC-NPC-OPC-like 1	88	AC012085.2	True
+9	AC-progenitor-like	1	COL28A1	True
+9	AC-progenitor-like	2	SPON1	True
+9	AC-progenitor-like	3	CPNE5	True
+9	AC-progenitor-like	4	ALDH1L1	True
+9	AC-progenitor-like	5	PTPRT	True
+9	AC-progenitor-like	6	RGMA	True
+9	AC-progenitor-like	7	ACSBG1	True
+9	AC-progenitor-like	8	AC005162.3	False
+9	AC-progenitor-like	9	CCN4	True
+9	AC-progenitor-like	10	AC002460.2	True
+9	AC-progenitor-like	11	SLC6A11	True
+9	AC-progenitor-like	12	SLC1A3	True
+9	AC-progenitor-like	13	ATP1A2	True
+9	AC-progenitor-like	14	TFCP2L1	True
+9	AC-progenitor-like	15	HOPX	True
+9	AC-progenitor-like	16	KCNN3	True
+9	AC-progenitor-like	17	EDNRB	True
+9	AC-progenitor-like	18	ARHGAP18	True
+9	AC-progenitor-like	19	AL355306.2	True
+9	AC-progenitor-like	20	LDB2	True
+9	AC-progenitor-like	21	ENTPD1	True
+9	AC-progenitor-like	22	AQP4	True
+9	AC-progenitor-like	23	PPARGC1A	True
+9	AC-progenitor-like	24	SLCO1C1	True
+9	AC-progenitor-like	25	KCNJ16	True
+9	AC-progenitor-like	26	SHROOM3	True
+9	AC-progenitor-like	27	EEPD1	True
+9	AC-progenitor-like	28	SLC4A4	True
+9	AC-progenitor-like	29	HIF3A	True
+9	AC-progenitor-like	30	ADGRV1	True
+9	AC-progenitor-like	31	ADAMTS8	True
+9	AC-progenitor-like	32	AC117464.1	True
+9	AC-progenitor-like	33	RYR3	True
+9	AC-progenitor-like	34	SLC25A18	True
+9	AC-progenitor-like	35	MYOM1	True
+9	AC-progenitor-like	36	HCG22	True
+9	AC-progenitor-like	37	IFI44L	True
+9	AC-progenitor-like	38	CST3	True
+9	AC-progenitor-like	39	SLC14A1	True
+9	AC-progenitor-like	40	AC012405.1	True
+9	AC-progenitor-like	41	MEOX2	True
+9	AC-progenitor-like	42	NPL	True
+9	AC-progenitor-like	43	FAM189A2	True
+9	AC-progenitor-like	44	CD38	True
+9	AC-progenitor-like	45	AGMO	True
+9	AC-progenitor-like	46	PPP1R1C	True
+9	AC-progenitor-like	47	CTXND1	True
+9	AC-progenitor-like	48	AIF1L	True
+9	AC-progenitor-like	49	IQCA1	True
+9	AC-progenitor-like	50	NKAIN4	True
+9	AC-progenitor-like	51	LRRC3B	True
+9	AC-progenitor-like	52	SLC24A4	True
+9	AC-progenitor-like	53	ATP13A4	True
+9	AC-progenitor-like	54	ARHGAP26	True
+9	AC-progenitor-like	55	AGT	True
+9	AC-progenitor-like	56	ACKR3	True
+9	AC-progenitor-like	57	CA2	True
+9	AC-progenitor-like	58	TTYH1	True
+9	AC-progenitor-like	59	FAT3	True
+9	AC-progenitor-like	60	RGCC	True
+9	AC-progenitor-like	61	PDE7B	True
+9	AC-progenitor-like	62	LINC00299	True
+9	AC-progenitor-like	63	AC077690.1	True
+9	AC-progenitor-like	64	RIPOR2	True
+9	AC-progenitor-like	65	COL23A1	True
+9	AC-progenitor-like	66	LINC01965	True
+9	AC-progenitor-like	67	LIFR	True
+9	AC-progenitor-like	68	IL33	True
+9	AC-progenitor-like	69	VEPH1	True
+9	AC-progenitor-like	70	GRAMD2B	True
+9	AC-progenitor-like	71	GINS3	True
+9	AC-progenitor-like	72	FGFR2	True
+9	AC-progenitor-like	73	ID4	True
+9	AC-progenitor-like	74	ANOS1	True
+9	AC-progenitor-like	75	GABRB1	True
+9	AC-progenitor-like	76	WIPF3	True
+9	AC-progenitor-like	77	EDNRA	True
+9	AC-progenitor-like	78	MYBPC1	True
+9	AC-progenitor-like	79	HIVEP3	True
+9	AC-progenitor-like	80	GPR37L1	True
+9	AC-progenitor-like	81	CDH20	True
+9	AC-progenitor-like	82	SLA	True
+9	AC-progenitor-like	83	AC007364.1	False
+9	AC-progenitor-like	84	PDGFRB	True
+9	AC-progenitor-like	85	TRPM3	True
+9	AC-progenitor-like	86	TRMT9B	True
+9	AC-progenitor-like	87	PAPSS2	True
+9	AC-progenitor-like	88	TP63	True
+9	AC-progenitor-like	89	LURAP1L	True
+9	AC-progenitor-like	90	MARVELD3	True
+9	AC-progenitor-like	91	MAOA	True
+9	AC-progenitor-like	92	SCN7A	True
+9	AC-progenitor-like	93	TNFRSF11B	True
+9	AC-progenitor-like	94	HEPACAM	True
+9	AC-progenitor-like	95	CHODL	True
+9	AC-progenitor-like	96	RUBCNL	True
+9	AC-progenitor-like	97	KIAA0040	True
+9	AC-progenitor-like	98	ENKUR	True
+9	AC-progenitor-like	99	PDGFD	True
+9	AC-progenitor-like	100	MLC1	True
+9	AC-progenitor-like	101	CHST15	True
+9	AC-progenitor-like	102	ITGB4	True
+9	AC-progenitor-like	103	LINC01727	True
+9	AC-progenitor-like	104	BBOX1	True
+9	AC-progenitor-like	105	ADAMTS5	True
+9	AC-progenitor-like	106	NTRK2	True
+9	AC-progenitor-like	107	GREB1L	True
+9	AC-progenitor-like	108	LAMA2	True
+9	AC-progenitor-like	109	TENT5A	True
+9	AC-progenitor-like	110	ANGPT1	True
+9	AC-progenitor-like	111	RANBP3L	True
+9	AC-progenitor-like	112	RASSF4	True
+9	AC-progenitor-like	113	AC015983.2	True
+9	AC-progenitor-like	114	DCHS2	True
+9	AC-progenitor-like	115	ETNPPL	True
+9	AC-progenitor-like	116	AC007402.1	True
+9	AC-progenitor-like	117	RASL12	True
+9	AC-progenitor-like	118	AC079848.2	True
+9	AC-progenitor-like	119	SLCO1A2	True
+9	AC-progenitor-like	120	ALK	True
+9	AC-progenitor-like	121	OBI1-AS1	True
+9	AC-progenitor-like	122	MASP1	True
+9	AC-progenitor-like	123	AC009879.4	True
+9	AC-progenitor-like	124	AQP1	True
+9	AC-progenitor-like	125	EYA2	True
+9	AC-progenitor-like	126	GFAP	True
+9	AC-progenitor-like	127	KCNJ6	True
+9	AC-progenitor-like	128	THBS2	True
+9	AC-progenitor-like	129	MGAT4C	True
+9	AC-progenitor-like	130	DAAM2	True
+9	AC-progenitor-like	131	LIX1	True
+9	AC-progenitor-like	132	WDR49	True
+9	AC-progenitor-like	133	ABCA13	True
+9	AC-progenitor-like	134	AC007262.2	True
+9	AC-progenitor-like	135	KIAA1211L	False
+9	AC-progenitor-like	136	AC234582.1	True
+9	AC-progenitor-like	137	AL139383.1	True
+10	NPC-neuronal-like 3	1	ST8SIA5	True
+10	NPC-neuronal-like 3	2	KITLG	True
+10	NPC-neuronal-like 3	3	DLX6	True
+10	NPC-neuronal-like 3	4	DLX6-AS1	True
+10	NPC-neuronal-like 3	5	MAN2A1	True
+10	NPC-neuronal-like 3	6	CASC15	True
+10	NPC-neuronal-like 3	7	PDZRN3	True
+10	NPC-neuronal-like 3	8	LINC01550	True
+10	NPC-neuronal-like 3	9	STC1	True
+10	NPC-neuronal-like 3	10	ARX	True
+10	NPC-neuronal-like 3	11	MCUB	True
+10	NPC-neuronal-like 3	12	TPGS2	True
+10	NPC-neuronal-like 3	13	DACH2	True
+10	NPC-neuronal-like 3	14	RFTN2	True
+10	NPC-neuronal-like 3	15	TMTC2	True
+10	NPC-neuronal-like 3	16	LAMP5	True
+10	NPC-neuronal-like 3	17	PID1	True
+10	NPC-neuronal-like 3	18	EPHA7	True
+10	NPC-neuronal-like 3	19	ST8SIA4	True
+10	NPC-neuronal-like 3	20	SOX5	True
+10	NPC-neuronal-like 3	21	KCNH8	True
+10	NPC-neuronal-like 3	22	PLS3	True
+10	NPC-neuronal-like 3	23	CA8	True
+10	NPC-neuronal-like 3	24	DLX5	True
+10	NPC-neuronal-like 3	25	ABTB2	True
+10	NPC-neuronal-like 3	26	MEIS2	True
+10	NPC-neuronal-like 3	27	TLE1	True
+10	NPC-neuronal-like 3	28	TENM1	True
+10	NPC-neuronal-like 3	29	SLIT3	True
+10	NPC-neuronal-like 3	30	MIR181A1HG	True
+10	NPC-neuronal-like 3	31	PBX1	True
+10	NPC-neuronal-like 3	32	AC090241.2	True
+10	NPC-neuronal-like 3	33	EPCAM-DT	True
+10	NPC-neuronal-like 3	34	BCL11A	True
+10	NPC-neuronal-like 3	35	GRIN3A	True
+10	NPC-neuronal-like 3	36	FCGBP	True
+10	NPC-neuronal-like 3	37	CLVS2	True
+10	NPC-neuronal-like 3	38	SLAIN1	True
+10	NPC-neuronal-like 3	39	LRGUK	True
+10	NPC-neuronal-like 3	40	LRTM1	True
+10	NPC-neuronal-like 3	41	PRKCA	True
+10	NPC-neuronal-like 3	42	RAPGEF5	True
+10	NPC-neuronal-like 3	43	GRK5	True
+10	NPC-neuronal-like 3	44	AC109492.1	True
+10	NPC-neuronal-like 3	45	IGF2BP2	True
+10	NPC-neuronal-like 3	46	PCP4	True
+10	NPC-neuronal-like 3	47	BEND7	True
+10	NPC-neuronal-like 3	48	SIPA1L2	True
+10	NPC-neuronal-like 3	49	KIAA1328	True
+10	NPC-neuronal-like 3	50	AC022075.1	False
+10	NPC-neuronal-like 3	51	LINC00535	True
+10	NPC-neuronal-like 3	52	PPFIBP1	True
+10	NPC-neuronal-like 3	53	CDCA7	True
+10	NPC-neuronal-like 3	54	C15orf41	False
+10	NPC-neuronal-like 3	55	MAP3K20	True
+10	NPC-neuronal-like 3	56	AC006296.3	True
+10	NPC-neuronal-like 3	57	ELOVL6	True
+10	NPC-neuronal-like 3	58	SOX1-OT	True
+10	NPC-neuronal-like 3	59	CEMIP2	True
+10	NPC-neuronal-like 3	60	CDK18	True
+10	NPC-neuronal-like 3	61	FLRT2	True
+10	NPC-neuronal-like 3	62	SULF1	True
+10	NPC-neuronal-like 3	63	ESRRG	True
+10	NPC-neuronal-like 3	64	HIST1H2BD	False
+10	NPC-neuronal-like 3	65	RNF220	True
+10	NPC-neuronal-like 3	66	KCNMB2	True
+10	NPC-neuronal-like 3	67	GPC4	True
+10	NPC-neuronal-like 3	68	FAM149A	True
+10	NPC-neuronal-like 3	69	AC116049.2	False
+10	NPC-neuronal-like 3	70	PHF21B	True
+10	NPC-neuronal-like 3	71	SPOCK1	True
+10	NPC-neuronal-like 3	72	ADAMTS9-AS2	True
+10	NPC-neuronal-like 3	73	NXN	True
+10	NPC-neuronal-like 3	74	CERS6	True
+10	NPC-neuronal-like 3	75	SSBP2	True
+10	NPC-neuronal-like 3	76	LINC01551	True
+10	NPC-neuronal-like 3	77	AC005162.3	False
+10	NPC-neuronal-like 3	78	BVES	True
+10	NPC-neuronal-like 3	79	PIP5K1B	True
+10	NPC-neuronal-like 3	80	PTCH1	True
+10	NPC-neuronal-like 3	81	LINC02487	True
+10	NPC-neuronal-like 3	82	GAS2L3	True
+10	NPC-neuronal-like 3	83	TOX	True
+10	NPC-neuronal-like 3	84	PLCB1	True
+10	NPC-neuronal-like 3	85	LMO3	True
+10	NPC-neuronal-like 3	86	ADAM28	True
+10	NPC-neuronal-like 3	87	WNK2	True
+10	NPC-neuronal-like 3	88	PNRC1	True
+10	NPC-neuronal-like 3	89	SOX2-OT	True
+10	NPC-neuronal-like 3	90	ZNF618	True
+10	NPC-neuronal-like 3	91	BCL11B	True
+10	NPC-neuronal-like 3	92	ADAMTS9	True
+10	NPC-neuronal-like 3	93	DCX	True
+10	NPC-neuronal-like 3	94	IL1RAPL1	True
+10	NPC-neuronal-like 3	95	LINC00326	True
+10	NPC-neuronal-like 3	96	NHS	True
+10	NPC-neuronal-like 3	97	KLF7	True
+10	NPC-neuronal-like 3	98	LINC01949	True
+10	NPC-neuronal-like 3	99	DLX1	True
+10	NPC-neuronal-like 3	100	AC117453.1	True
+10	NPC-neuronal-like 3	101	SDK2	True
+10	NPC-neuronal-like 3	102	AL078602.1	True
+10	NPC-neuronal-like 3	103	TSHZ3	True
+10	NPC-neuronal-like 3	104	TUBB3	True
+10	NPC-neuronal-like 3	105	CRYBG3	True
+10	NPC-neuronal-like 3	106	LINC00639	True
+10	NPC-neuronal-like 3	107	AP002026.1	True
+10	NPC-neuronal-like 3	108	DCC	True
+10	NPC-neuronal-like 3	109	CADM1	True
+10	NPC-neuronal-like 3	110	HRK	True
+10	NPC-neuronal-like 3	111	AP1S2	True
+10	NPC-neuronal-like 3	112	MYCBP2-AS1	True
+10	NPC-neuronal-like 3	113	KCTD1	True
+10	NPC-neuronal-like 3	114	COX6A1	True
+10	NPC-neuronal-like 3	115	FABP7	True
+10	NPC-neuronal-like 3	116	ARL4D	True
+10	NPC-neuronal-like 3	117	AC125613.1	True
+10	NPC-neuronal-like 3	118	CPLX2	True
+10	NPC-neuronal-like 3	119	MYCBP2	True
+10	NPC-neuronal-like 3	120	MIR2052HG	True
+10	NPC-neuronal-like 3	121	HIST1H4H	False
+10	NPC-neuronal-like 3	122	LINC02144	True
+10	NPC-neuronal-like 3	123	POT1-AS1	True
+10	NPC-neuronal-like 3	124	RGS8	True
+10	NPC-neuronal-like 3	125	AC017053.1	True
+10	NPC-neuronal-like 3	126	TOX3	True
+10	NPC-neuronal-like 3	127	CDH22	True
+10	NPC-neuronal-like 3	128	KALRN	True
+10	NPC-neuronal-like 3	129	HMGN2	True
+10	NPC-neuronal-like 3	130	LINC01376	True
+10	NPC-neuronal-like 3	131	CNGA3	True
+10	NPC-neuronal-like 3	132	CELF4	True
+10	NPC-neuronal-like 3	133	GAD2	True
+10	NPC-neuronal-like 3	134	OSBPL10	True
+10	NPC-neuronal-like 3	135	NNAT	True
+10	NPC-neuronal-like 3	136	ALPL	True
+10	NPC-neuronal-like 3	137	AL158038.1	True
+10	NPC-neuronal-like 3	138	NMNAT3	True
+10	NPC-neuronal-like 3	139	TET1	True
+10	NPC-neuronal-like 3	140	B3GAT2	True
+10	NPC-neuronal-like 3	141	L3MBTL4	True
+10	NPC-neuronal-like 3	142	GLI2	True
+10	NPC-neuronal-like 3	143	TMEM65	True
+10	NPC-neuronal-like 3	144	RMST	True
+10	NPC-neuronal-like 3	145	DAPK2	True
+10	NPC-neuronal-like 3	146	LINC00299	True
+10	NPC-neuronal-like 3	147	TOX2	True
+10	NPC-neuronal-like 3	148	GNG2	True
+11	OPC-like	1	AC110285.1	True
+11	OPC-like	2	P2RX7	True
+11	OPC-like	3	MYRF	True
+11	OPC-like	4	BCAS1	True
+11	OPC-like	5	MOG	True
+11	OPC-like	6	PPP1R16B	True
+11	OPC-like	7	ENPP6	True
+11	OPC-like	8	AC008080.4	True
+11	OPC-like	9	ADAM33	True
+11	OPC-like	10	CLDN11	True
+11	OPC-like	11	MBP	True
+11	OPC-like	12	PLD1	True
+11	OPC-like	13	PLP1	True
+11	OPC-like	14	SEMA4D	True
+11	OPC-like	15	PKP4	True
+11	OPC-like	16	COL18A1	True
+11	OPC-like	17	APCDD1	True
+11	OPC-like	18	AATK	True
+11	OPC-like	19	PTGDS	True
+11	OPC-like	20	TNS3	True
+11	OPC-like	21	AC069209.2	True
+11	OPC-like	22	GPR17	True
+11	OPC-like	23	TAF4B	True
+11	OPC-like	24	CCDC148	True
+11	OPC-like	25	RASGEF1B	True
+11	OPC-like	26	CD22	True
+11	OPC-like	27	TMEM108	True
+11	OPC-like	28	BMPER	True
+11	OPC-like	29	UGT8	True
+11	OPC-like	30	GLRA3	True
+11	OPC-like	31	ACAN	True
+11	OPC-like	32	SIRT2	True
+11	OPC-like	33	TNS2	True
+11	OPC-like	34	KCNS3	True
+11	OPC-like	35	CDK18	True
+11	OPC-like	36	ADRA1A	True
+11	OPC-like	37	TUBB4A	True
+11	OPC-like	38	CADM2	True
+11	OPC-like	39	MOB3B	True
+11	OPC-like	40	TF	True
+11	OPC-like	41	UST	True
+11	OPC-like	42	SPNS2	True
+11	OPC-like	43	FGF12	True
+11	OPC-like	44	FLACC1	True
+11	OPC-like	45	DCT	True
+11	OPC-like	46	SEMA5B	True
+11	OPC-like	47	SRCIN1	True
+11	OPC-like	48	ST18	True
+11	OPC-like	49	TCF7L2	True
+11	OPC-like	50	FAM83D	True
+11	OPC-like	51	FA2H	True
+11	OPC-like	52	GPC3	True
+11	OPC-like	53	LINC01447	True
+11	OPC-like	54	FERMT1	True
+11	OPC-like	55	NFASC	True
+11	OPC-like	56	KIF21B	True
+11	OPC-like	57	TMEM163	True
+11	OPC-like	58	SH3RF3	True
+11	OPC-like	59	PKP4-AS1	True
+11	OPC-like	60	SHROOM4	True
+11	OPC-like	61	FAM13C	True
+11	OPC-like	62	FAM151B	True
+11	OPC-like	63	DNAH10	True
+11	OPC-like	64	PADI2	True
+11	OPC-like	65	LINC01170	True
+11	OPC-like	66	AC044781.1	True
+11	OPC-like	67	LCNL1	True
+11	OPC-like	68	SLC7A14-AS1	True
+11	OPC-like	69	CRB1	True
+11	OPC-like	70	AL139383.1	True
+11	OPC-like	71	PRICKLE1	True
+11	OPC-like	72	MAG	True
+11	OPC-like	73	KAZN	True
+11	OPC-like	74	SERINC5	True
+11	OPC-like	75	AC107223.1	True
+11	OPC-like	76	OPCML	True
+11	OPC-like	77	FRMD4B	True
+11	OPC-like	78	TMEFF2	True
+11	OPC-like	79	DOCK6	True
+11	OPC-like	80	ADAMTS14	True
+11	OPC-like	81	TMEM235	True
+11	OPC-like	82	RPL32	True
+11	OPC-like	83	TMCC3	True
+11	OPC-like	84	AL512308.1	True
+11	OPC-like	85	NOS1	True
+11	OPC-like	86	CNP	True
+11	OPC-like	87	REPS2	True
+11	OPC-like	88	ARPP21	True
+11	OPC-like	89	EYS	True
+11	OPC-like	90	HIST1H2AC	False
+11	OPC-like	91	PRKG2	True
+11	OPC-like	92	GFPT2	True
+11	OPC-like	93	ZNF536	True
+11	OPC-like	94	SLC44A1	True
+11	OPC-like	95	PRDX1	True
+11	OPC-like	96	CHST15	True
+11	OPC-like	97	C10orf90	True
+11	OPC-like	98	SGCD	True
+11	OPC-like	99	AC012636.1	False
+11	OPC-like	100	CCER2	True
+11	OPC-like	101	LIMS2	True
+11	OPC-like	102	SEMA3E	True
+11	OPC-like	103	RNF125	True
+11	OPC-like	104	ANGPTL2	True
+11	OPC-like	105	GALNT13	True
+11	OPC-like	106	AMPD3	True
+11	OPC-like	107	ENOX2	True
+11	OPC-like	108	TMTC4	True
+11	OPC-like	109	ISG15	True
+11	OPC-like	110	THBS1	True
+11	OPC-like	111	LSAMP-AS1	True
+11	OPC-like	112	FRMD5	True
+11	OPC-like	113	PRSS12	True
+11	OPC-like	114	PPFIBP1	True
+11	OPC-like	115	SOX8	True
+11	OPC-like	116	RASGEF1C	True
+11	OPC-like	117	SLC7A14	True
+11	OPC-like	118	SOX6	True
+11	OPC-like	119	PKD1L1	True
+11	OPC-like	120	FAM102A	True
+11	OPC-like	121	GINS3	True
+11	OPC-like	122	TFEB	True
+11	OPC-like	123	AL391840.1	True
+11	OPC-like	124	DYRK2	True
+11	OPC-like	125	TMTC1	True
+11	OPC-like	126	IL17D	True
+11	OPC-like	127	BRINP1	True
+11	OPC-like	128	BRINP2	True
+11	OPC-like	129	SERPINB9	True
+11	OPC-like	130	CCDC26	True
+11	OPC-like	131	CADM2-AS1	True
+11	OPC-like	132	C7orf31	True
+11	OPC-like	133	VEPH1	True
+11	OPC-like	134	AL360091.3	True
+11	OPC-like	135	NPAS1	True
+11	OPC-like	136	MACROD2	True
+11	OPC-like	137	TRG-AS1	True
+11	OPC-like	138	P2RX4	True
+11	OPC-like	139	DIPK1C	True
+11	OPC-like	140	MAT2A	True
+11	OPC-like	141	AL353759.1	True
+11	OPC-like	142	RNF122	True
+11	OPC-like	143	APOD	True
+11	OPC-like	144	EPB41L2	True
+11	OPC-like	145	RPS5	True
+11	OPC-like	146	ACTG1	True
+11	OPC-like	147	RPS25	True
+11	OPC-like	148	THBS2	True
+11	OPC-like	149	IGSF9B	True
+11	OPC-like	150	FDFT1	True
+11	OPC-like	151	ADAMTSL1	True
+11	OPC-like	152	COX7B	True
+11	OPC-like	153	RPS23	True
+11	OPC-like	154	RPS27	True
+11	OPC-like	155	ITPR2	True
+11	OPC-like	156	PPP2R2B	True
+11	OPC-like	157	TLL1	True
+11	OPC-like	158	CPED1	True
+11	OPC-like	159	PARD3B	True
+11	OPC-like	160	CPM	True
+11	OPC-like	161	RHBDL2	True
+11	OPC-like	162	HEATR5A	True
+11	OPC-like	163	MAN1C1	True
+11	OPC-like	164	ZEB2	True
+11	OPC-like	165	TM7SF3	True
+11	OPC-like	166	LSAMP	True
+11	OPC-like	167	POLB	True
+11	OPC-like	168	RAPGEF1	True
+11	OPC-like	169	AL136114.1	True
+11	OPC-like	170	TRAK2	True
+11	OPC-like	171	SOX10	True
+11	OPC-like	172	SNRPD2	True
+11	OPC-like	173	KANK2	True
+11	OPC-like	174	NME2	True
+11	OPC-like	175	ZNF469	True
+11	OPC-like	176	PRKCE	True
+11	OPC-like	177	IFI6	True
+11	OPC-like	178	GNG2	True
+11	OPC-like	179	ANO3	True
+11	OPC-like	180	FGD3	True
+11	OPC-like	181	ONECUT2	True
+11	OPC-like	182	SHANK2	True
+11	OPC-like	183	TNK2	True
+11	OPC-like	184	SLC2A13	True
+11	OPC-like	185	RPS18	True
+11	OPC-like	186	NTN1	True
+11	OPC-like	187	CDKN1C	True
+11	OPC-like	188	EPHB1	True
+11	OPC-like	189	CADM1	True
+11	OPC-like	190	RPL28	True
+11	OPC-like	191	SLC1A1	True
+11	OPC-like	192	RPL35A	True
+11	OPC-like	193	RPL35	True
+11	OPC-like	194	GNAI1	True
+11	OPC-like	195	RALYL	True
+11	OPC-like	196	SEMA3D	True
+11	OPC-like	197	ERBB3	True
+11	OPC-like	198	DSCAML1	True
+11	OPC-like	199	SHLD1	True
+11	OPC-like	200	DACH2	True
+11	OPC-like	201	RRAS2	True
+11	OPC-like	202	PODN	True
+11	OPC-like	203	ATCAY	True
+11	OPC-like	204	DSCAM	True
+11	OPC-like	205	SYNDIG1	True
+11	OPC-like	206	VCAN-AS1	True
+11	OPC-like	207	OTOGL	True

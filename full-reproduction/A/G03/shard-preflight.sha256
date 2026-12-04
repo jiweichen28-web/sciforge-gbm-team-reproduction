@@ -1,0 +1,5 @@
+8b102679ff092c1746db39fd3a4bc5869c58e9782a6355c0b8daf8e793aa0de3  full-reproduction/A/G03/train_sample.py
+186a98a7a7b0aedbdf556c5ecc97c33cf307045e5df58e4ad3525bef0a76d69f  full-reproduction/A/G03/sample-requirements.txt
+c0cd1ed0e35fa92207d06ab120c219d4b2bd9bff6e9a49ae8d36f2cb94eeebb7  full-reproduction/A/G03/shard-preflight/audit.json
+945c80ef5873cafb7e59769d667351b610d16121e07e8fe3ea694738497c1754  full-reproduction/A/G03/shard-preflight/coverage.tsv
+da405de2062b379e418248986d101627cc150562e354a9b68c71ad05fa1def2d  full-reproduction/A/G03/shard-preflight/inputs.tsv

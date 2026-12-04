@@ -1,0 +1,1 @@
+{"cells": 4096, "features": 5100, "batches": 32, "counts_umi": 6408739, "seed": 0, "scvi_epochs_requested": 3, "scanvi_epochs_requested": 3, "observed_batches": {"GBM-space": 0, "parse_data": 8, "xenium_GFP_data": 24}, "includes_phase_covariate": false, "training_complete": false}

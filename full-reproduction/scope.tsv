@@ -45,7 +45,7 @@ T01	C	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序
 T02	C	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	ED8	未认领完整计算	NA	已分工;待实际运行回执	T02	C10
 G01	A	类器官时间/细胞系/样本状态组成、GFP+ 变化和作者图对账	Published Parse/Xenium GBO processed inputs	Fig. 5d ED9e	未认领完整计算	NA	发布状态组成及分细胞系时间已实跑；GFP 以 49 个发布样本所选细胞为分母；全细胞 GFP 阳性率与作者图对账另验	G01	A07
 G02	A	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	Fig. 5d	未认领完整计算	NA	发布 Parse Day0 完整细胞键已核并重算；28,764 个唯一键；原始表达与 QC 复跑另验	G02	A07
-G03	A	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	Fig. 5d	未认领完整计算	NA	六片 Xenium 与本地 atlas 表达交集已核；待 Parse counts、完整切片及作者版训练输入	G03	A07
+G03	A	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	Fig. 5d	未认领完整计算	NA	发布 counts 分片已逐个验收；等待完整三模态以短训	G03	A07
 G04	C	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	Fig. 5e ED9c–d	未认领完整计算	NA	已分工;待实际运行回执	G04	C11
 G05	C	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	Fig. 5e2 ED9c–d	未认领完整计算	NA	已分工;待实际运行回执	G05	C11
 L01	B	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	ED10a,b	未认领完整计算	NA	已分工;待实际运行回执	L01	B04
@@ -54,4 +54,4 @@ L03	C	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Public se
 L04	C	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	ED10	未认领完整计算	NA	已分工;待实际运行回执	L04	C02
 L05	C	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	ED10	未认领完整计算	NA	已分工;待实际运行回执	L05	C03
 L06	C	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	ED10	未认领完整计算	NA	已分工;待实际运行回执	L06	C04
-V01	A	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	Supplementary Fig. 22	未认领完整计算	NA	TCGA 标记与双端点敏感性已实跑;待作者 top200 轨迹模块与 CPTAC；仅 TCGA	V01	A08
+V01	A	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	Supplementary Fig. 22	未认领完整计算	NA	Table S10 分队列 75 分位已跑；原 top200 和联合235 未恢复	V01	A08

@@ -1,0 +1,13 @@
+module	annotation	listed_n	unique_n	gdc_present	nonzero_any_case	missing_n
+0	Cycling	193	193	193	193	0
+1	NPC-neuronal-like 1	66	66	66	66	0
+2	Gliosis-hypoxia	83	83	83	83	0
+3	AC-gliosis-like 2	86	86	85	85	1
+4	NPC-OPC-like 2	77	77	77	77	0
+5	AC-gliosis-like 1	68	68	68	68	0
+6	NPC-neuronal-like 2	77	77	75	75	2
+7	NPC-OPC-like 1	138	138	138	138	0
+8	AC-NPC-OPC-like 1	88	88	87	87	1
+9	AC-progenitor-like	137	137	134	133	3
+10	NPC-neuronal-like 3	148	148	142	142	6
+11	OPC-like	207	207	205	205	2

@@ -14,3 +14,17 @@
 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python full-reproduction/A/G03/expression_gate.py data/cache/public_sources/xenium full-reproduction/A/G01/output/inputs.tsv full-reproduction/A/S02/output --out full-reproduction/A/G03/output
 shasum -a 256 -c full-reproduction/A/G03/run.sha256
 ```
+
+## 公开 counts 子集到件
+
+已建立独立的 `train_sample.py`，验证每片 H5AD 和相邻 JSON 的 SHA、原始行号、矩阵维度、整数计数及 study/batch；H5AD 的 X 是发布 `layers/counts` 的子集。冻结预检快照含 8 个 Parse、24 个 Xenium、0 个 atlas 批次，共 4,096 个细胞、5,100 个特征。完整 16/8/49 计数批次通过检查后才执行三模态短训。参考标签按完整 cell_id 与本地独立发布 snRNA 对照，query 设 Unknown。发布预测只用于模型拟合后的对照。此批分片未携带 phase，预定短训仅用 study 作额外协变量，显式与论文设置分开。脚本默认 3+3 epochs、CPU 单线程、批大小 256，输出拟合历史、模型和逐核预测。到件预检尚无训练结果。
+
+```sh
+uv venv --python .venv/bin/python data/cache/a-g03-env
+uv pip sync --python data/cache/a-g03-env/bin/python full-reproduction/A/G03/sample-requirements.txt
+r=full-reproduction/A/G03
+src=data/cache/public_sources
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 data/cache/a-g03-env/bin/python -B "$r/train_sample.py" "$src/GBO_published_counts_sample" "$src/unpacked/snrna/GBM_space_snRNA.h5ad" --inventory "$r/shard-preflight/inputs.tsv" --out "$r/shard-preflight" --check-only
+```
+
+完整清单到齐后移除 `--inventory` 和 `--check-only` 并指定新输出目录。需记录实际 epoch、检查点与运行回执后才验收短训。
