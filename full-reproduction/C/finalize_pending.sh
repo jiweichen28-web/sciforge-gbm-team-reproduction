@@ -7,7 +7,7 @@ py="$base/environment/.venv/bin/python"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 export MPLBACKEND=Agg PYTHONUNBUFFERED=1 MPLCONFIGDIR="$PWD/$base/environment/mpl"
 while :; do
-    python3 "$base/status.py" > "$base/live-receipt.tmp"
+    "$py" "$base/status.py" > "$base/live-receipt.tmp"
     mv "$base/live-receipt.tmp" "$base/live-receipt.tsv"
     for route in gliosis other; do
         edge="$base/liana-$route"

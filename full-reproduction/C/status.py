@@ -51,7 +51,14 @@ for route in ["gliosis","other"]:
         fits = receipts(tensor,f"checkpoints/{phase}/rank-*/*.json","fit")
         writer.writerow([tensor.name,phase,len(fits),n,
                          f"{sum(r['iterations'] for r in fits)} recorded iterations"])
-sections = list((HERE/"gbo").glob("sections/*/done.json"))
-valid = [p for p in sections if digest(p.parent/"cells.tsv.gz") == json.loads(p.read_text())["cells_sha"]]
-writer.writerow(["gbo","Xenium sections",len(valid),40,"G04: section receipts"])
-writer.writerow(["gbo","E25 UMI sections",sum(json.loads(p.read_text())["e25"] for p in valid),16,"G05: section receipts"])
+verified = {}
+for pattern in ["sections/*/done.json", "verified-sections/*/done.json"]:
+    for path in (HERE/"gbo").glob(pattern):
+        row = json.loads(path.read_text())
+        artifact = path.parent/"cells.tsv.gz"
+        if not artifact.is_file() or digest(artifact) != row["cells_sha"]:
+            continue
+        source = row["source_url"].split("/")[-1] if "source_url" in row else row["config"]["source"].split("/")[-1]
+        verified[source] = verified.get(source, False) or row["e25"]
+writer.writerow(["gbo","Xenium sections",len(verified),40,"G04: unique CRC/local or Range section receipts"])
+writer.writerow(["gbo","E25 UMI sections",sum(verified.values()),16,"G05: unique section receipts"])

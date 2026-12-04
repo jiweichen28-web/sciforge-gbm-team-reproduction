@@ -1,0 +1,10 @@
+{
+  "specimen": "AT410-BRA-5-ORG-E30-D7-S78-D2",
+  "archive": "AT410-BRA-5-ORG-E30-D7-S78-D2.geometry.zip",
+  "source_url": "https://ftp.ebi.ac.uk/biostudies/fire/S-BIAD/898/S-BIAD2898/Files/5101-plex-GBO/output-XETG00272__0082677__AT410-BRA-5-ORG-E30-MOI0_25-D7-S78-D2__20260311__143535.zarr.zip",
+  "zip_sha": "640a15bc0962aae95f1190eab944dfb01547998272ad91c2cb2a5384bf7d1661",
+  "crc_members": 68,
+  "cells": 18157,
+  "cells_sha": "9d18c449b380208cf0a60672fc9e83519f88b59397b692a06e63fc97b85a1347",
+  "e25": false
+}

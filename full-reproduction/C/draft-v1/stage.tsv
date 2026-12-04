@@ -1,0 +1,11 @@
+stage	phase	verified	required	fact
+liana-gliosis	patient	7	7	88069 nuclei; 36450 edges
+tensor-gliosis	quick	1	1	500 recorded iterations
+tensor-gliosis	search	25	300	11802 recorded iterations
+tensor-gliosis	final	0	100	0 recorded iterations
+liana-other	patient	2	7	81116 nuclei; 259957 edges
+tensor-other	quick	0	1	0 recorded iterations
+tensor-other	search	0	300	0 recorded iterations
+tensor-other	final	0	100	0 recorded iterations
+gbo	Xenium sections	40	40	G04: unique CRC/local or Range section receipts
+gbo	E25 UMI sections	16	16	G05: unique section receipts
