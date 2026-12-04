@@ -1,0 +1,8 @@
+{
+  "paired": 16761,
+  "malignant_pairs": 9464,
+  "patients": 12,
+  "genes": 8,
+  "patient_state_gene_rows": 856,
+  "estimable": 851
+}

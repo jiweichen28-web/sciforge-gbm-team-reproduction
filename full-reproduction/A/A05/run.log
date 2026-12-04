@@ -1,0 +1,3 @@
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/A/full-reproduction/A/A05/run.py:19: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  pd.read_csv(CACHE / f"metacell_{modality}_markers.tsv.gz", sep="\t").set_index(
+{"paired": 16761, "malignant_pairs": 9464, "patients": 12, "genes": 8, "patient_state_gene_rows": 856, "estimable": 851}

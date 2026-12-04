@@ -1,25 +1,57 @@
-id	owner	analysis	public_input_or_method	target	round1_status	round1_evidence	new_run_status
-A01	A	Fig1d逐核构成与跨部位差	GBM_LEAP_annotations_v2.18_12_24	12患者57部位155文库	独立标签重算及封存后对照	f0dd55d:roles/A/independent.sha256	可认领
-A02	A	单核状态扩展与原标注模型	GBM_space_snRNA;author;paper	公开计数至新对象	未运行原模型	NA	待输入配置
-A03	A	Xenium验证与面板覆盖	xenium_catalog;xenium_filelist;对应README	315/460/5101面板按用途核对	未认领	NA	待输入配置
-A04	A	Ivy表达验证	paper;author;公开Ivy数据	按作者区域与样本定义	未认领	NA	待确证版本
-A05	A	RNA–ATAC八标记	公开配对metacell八基因投影	逐键配对和预设对照	丙独立投影重算	292c83b;verification清单	甲可启动扩展
-A06	A	RNA–ATAC全矩阵及峰/多组学模型	rna_metacell_scdori_11_03_24;genescore_metacell_scdori_11_03_24;23_05_23_atac_filtered_peaks;GBM_space_ATAC_filtered_peaks	全矩阵和公开可得的上游方法	未运行	NA	待输入配置
-A07	A	GBO整体分析	EDFig9b_atlas_GBO_integrated;GBO5101 Xenium;author	从公开可得最上游输入生成新对象	未运行	NA	待输入配置
-A08	A	生存	论文与作者方法;公开临床队列	队列纳排终点模型敏感性	未运行	NA	待确证队列
-B01	B	AT14 cell2location	GBM_space_snRNA;spatial_data_visium;author	参考400 epoch;空间6000 epoch;四切片	发布丰度下游复算	乙86a9bf3;8f0ed5e	派单待回执
-B02	B	NMF搜秩与rank16	新空间输入;author	12患者;记录作者搜索及rank16	未运行原模型	NA	派单待回执
-B03	B	Fig2生态位与网络	spatial_data_visium;新NMF对象;author	逐点重建与网络权重	发布丰度相关复算;作者网络部分核对	fdca9f1	派单待回执
-B04	B	Fig3病理与缺氧	spatial_data_visium_selected;新空间丰度	阈值与等权效应;全患者覆盖	公开派生逐点已独立复算	86a9bf3;8f0ed5e;65dd807	可认领已有层;新模型层待跑
-B05	B	Xenium/Ivy空间验证	xenium_catalog;xenium_filelist;paper;author	病理定位与空间聚合	未认领	NA	派单待回执
-C01	C	LIANA路线一	公开UMI;author;LIANA库	七患者边与强度	未运行	NA	派单待回执
-C02	C	LIANA路线二	公开UMI;author;LIANA库	七患者边与强度	未运行	NA	派单待回执
-C03	C	Tensor-cell2cell路线一	本轮C01;作者公开方法	rank1–15各20次;选秩100次;最多500迭代;tol1e-8	未运行	NA	依赖C01
-C04	C	Tensor-cell2cell路线二	本轮C02;作者公开方法	rank1–15各20次;选秩100次;最多500迭代;tol1e-8	未运行	NA	依赖C02
-C05	C	AT10克隆连接及Fig4b	公开克隆标签和逐核标签	按完整核键与支持阈值	独立重算及作者对照	292c83b;49ad417	可认领已有层
-C06	C	克隆判定与空间	公开multiome或WGS;AT10/AT15空间公开源	重新预测与新空间输出分层	已验标签连接;未重训	49ad417	待输入配置
-C07	C	Fig4d等位基因差异	Fig4d_BAF_L0_L1;公开可得上游	逐位点配对;原始遗传重算另记	发布位点表独立重算	292c83b	已有层可认领;上游待权限核验
-C08	C	SpaceTree	paper;author;公开克隆空间源	重建空间对象及训练	未运行	NA	待输入配置
-C09	C	LCM	paper;author;公开可得LCM/微活检源	按原层级重建	未运行	NA	待数据权限核验
-C10	C	潜时	paper;author;公开单核/专项表达	端点根和参数固定后重建	未运行	NA	待输入配置
-C11	C	类器官专项	EDFig9b_atlas_GBO_integrated;公开GBO数据;author	专项表型与空间模型	未运行	NA	待输入配置
+id	owner	analysis	public_input_or_method	target	round1_status	round1_evidence	new_run_status	coverage_ids	source_workstream
+A01	A	Fig1d逐核构成与跨部位差	GBM_LEAP_annotations_v2.18_12_24	12患者57部位155文库	独立标签重算及封存后对照	f0dd55d:roles/A/independent.sha256	可认领	S01	NA
+A02	A	单核状态扩展与原标注模型	GBM_space_snRNA;author;paper	公开计数至新对象	未运行原模型	NA	待输入配置	S02;S12	NA
+A03	A	Xenium验证与面板覆盖	xenium_catalog;xenium_filelist;对应README	315/460/5101面板按用途核对	未认领	NA	待输入配置	NA	NA
+A04	A	Ivy表达验证	paper;author;公开Ivy数据	按作者区域与样本定义	未认领	NA	待确证版本	S10	NA
+A05	A	RNA–ATAC八标记	公开配对metacell八基因投影	逐键配对和预设对照	丙独立投影重算	292c83b;verification清单	已完成八标记投影的患者内状态相关扩展;全矩阵见M01	M01	NA
+A06	A	RNA–ATAC全矩阵及峰/多组学模型	rna_metacell_scdori_11_03_24;genescore_metacell_scdori_11_03_24;23_05_23_atac_filtered_peaks;GBM_space_ATAC_filtered_peaks	全矩阵和公开可得的上游方法	未运行	NA	待输入配置	M01	NA
+A07	A	GBO整体分析	EDFig9b_atlas_GBO_integrated;GBO5101 Xenium;author	从公开可得最上游输入生成新对象	未运行	NA	待输入配置	G01;G02;G03	NA
+A08	A	生存	论文与作者方法;公开临床队列	队列纳排终点模型敏感性	未运行	NA	待确证队列	V01	NA
+B01	B	AT14 cell2location	GBM_space_snRNA;spatial_data_visium;author	参考400 epoch;空间6000 epoch;四切片	发布丰度下游复算	乙86a9bf3;8f0ed5e	派单待回执	S05;S06	NA
+B02	B	NMF搜秩与rank16	新空间输入;author	12患者;记录作者搜索及rank16	未运行原模型	NA	派单待回执	S03	NA
+B03	B	Fig2生态位与网络	spatial_data_visium;新NMF对象;author	逐点重建与网络权重	发布丰度相关复算;作者网络部分核对	fdca9f1	派单待回执	S04	NA
+B04	B	Fig3病理与缺氧	spatial_data_visium_selected;新空间丰度	阈值与等权效应;全患者覆盖	公开派生逐点已独立复算	86a9bf3;8f0ed5e;65dd807	可认领已有层;新模型层待跑	S07;S08;S09;L01	NA
+B05	B	Xenium/Ivy空间验证	xenium_catalog;xenium_filelist;paper;author	病理定位与空间聚合	未认领	NA	派单待回执	S11	NA
+C01	C	LIANA路线一	公开UMI;author;LIANA库	七患者边与强度	未运行	NA	派单待回执	L02;L03	NA
+C02	C	LIANA路线二	公开UMI;author;LIANA库	七患者边与强度	未运行	NA	派单待回执	L04	NA
+C03	C	Tensor-cell2cell路线一	本轮C01;作者公开方法	rank1–15各20次;选秩100次;最多500迭代;tol1e-8	未运行	NA	依赖C01	L05	NA
+C04	C	Tensor-cell2cell路线二	本轮C02;作者公开方法	rank1–15各20次;选秩100次;最多500迭代;tol1e-8	未运行	NA	依赖C02	L06	NA
+C05	C	AT10克隆连接及Fig4b	公开克隆标签和逐核标签	按完整核键与支持阈值	独立重算及作者对照	292c83b;49ad417	可认领已有层	K01	NA
+C06	C	克隆判定与空间	公开multiome或WGS;AT10/AT15空间公开源	重新预测与新空间输出分层	已验标签连接;未重训	49ad417	待输入配置	K03	NA
+C07	C	Fig4d等位基因差异	Fig4d_BAF_L0_L1;公开可得上游	逐位点配对;原始遗传重算另记	发布位点表独立重算	292c83b	已有层可认领;上游待权限核验	K02	NA
+C08	C	SpaceTree	paper;author;公开克隆空间源	重建空间对象及训练	未运行	NA	待输入配置	K04	NA
+C09	C	LCM	paper;author;公开可得LCM/微活检源	按原层级重建	未运行	NA	待数据权限核验	K05	NA
+C10	C	潜时	paper;author;公开单核/专项表达	端点根和参数固定后重建	未运行	NA	待输入配置	T01;T02	NA
+C11	C	类器官专项	EDFig9b_atlas_GBO_integrated;公开GBO数据;author	专项表型与空间模型	未运行	NA	待输入配置	G04;G05	NA
+S01	A	逐核粗细状态、患者/取样部位/文库组成、发布版本比对与状态覆盖	RNA portal annotations	Fig. 1d ED1 S2–S6	逐核构成已重算;发布版本扩展待跑	f0dd55d	认领已跑层;版本扩展待跑	S01	A01
+S02	A	单核原始 UMI、基因程序与病例/部位内匹配 pseudobulk	GBM_space_snRNA	Fig. 1 and S5–S6	未认领完整计算	NA	已分工;待实际运行回执	S02	A02
+S03	B	12 患者的 NMF 候选秩全遍历、因子稳定性和与发表载荷的对齐	Visium portal posterior; independently check rank 16	Fig. 2b,d ED2	未认领完整计算	NA	已分工;待实际运行回执	S03	B02
+S04	B	逐切片和逐患者空间龛距离、状态顺序、邻接、RNA–Visium 同部位组成和患者内一致性	Visium and RNA processed files	Fig. 2–3	未认领完整计算	NA	已分工;待实际运行回执	S04	B03
+S05	B	AT14 公布单核与 Visium 计数进行短训练对照和四切片 cell2location	AT14 32488 nuclei; 13387 spots; posterior and NMF; short 3/3 or 3/35 epochs	Fig. 2–3	未认领完整计算	NA	已分工;待实际运行回执	S05	B01
+S06	B	AT14 四片全长度 cell2location、参考与空间后验、下游 NMF 和受硬件限制的真实运行日志	Reference 400 epochs, spatial 6000 epochs, reference sample target 32 for matched run; document publication settings separately	Fig. 2–3	未认领完整计算	NA	已分工;待实际运行回执	S06	B01
+S07	B	Visium 坏死核心/周边/假栅栏的原汇总核对、患者等权/合并点/同片/逐一排除与范围口径敏感性	Visium pathology overlaps, abundance and explicit labels	Fig. 3 ED3–4	公开派生逐点已独立复算;其他发布对照分列	86a9bf3;8f0ed5e;65dd807	认领已跑层;逐项核查其余覆盖	S07	B04
+S08	B	病理分区直接标记、UMI 深度与六状态分母诊断	Visium spot gene counts/portal projection	Fig. 3 ED3–4	未认领完整计算	NA	已分工;待实际运行回执	S08	B04
+S09	B	坏死核心权重分解与近邻匹配复验	Visium point coordinates and pathology	Fig. 3 ED3–4	未认领完整计算	NA	已分工;待实际运行回执	S09	B04
+S10	A	Ivy GAP 匹配组织区验证	GEO GSE107559	Fig. 3 ED3–4	未认领完整计算	NA	已分工;待实际运行回执	S10	A04
+S11	B	315/460-plex Xenium 直接分子计数、组织位置、分细胞类别、同病例样本配对及逐一排除	BioStudies S-BIAD2898 raw published files	Fig. 3 ED3–4	未认领完整计算	NA	已分工;待实际运行回执	S11	B05
+S12	A	单核发育/胶质反应/缺氧状态轴、程序交叠、全核直接计数与分部位验证	Published label metadata and primary UMI	Fig. 3 ED3–4	未认领完整计算	NA	已分工;待实际运行回执	S12	A02
+M01	A	RNA/ATAC metacell 键、八个标记、全配对维度可支持的基因方向、患者级一致性与部位覆盖	Paired metacell RNA/ATAC h5ad	Fig. 3a ED4	公开八标记投影独立重算;全矩阵待跑	292c83b;A/A05/run.sha256	八标记已跑;甲工作区全h5ad未到位	M01	A06
+K01	C	AT10 逐核完整键匹配、克隆阈值/联合种子/同部位/混合状态与作者组成核对	AT10 clonality H5AD plus RNA annotations	Fig. 4a,b,d ED5	独立标签重算与作者对照	292c83b;49ad417	认领已跑层;扩大阈值分析待核	K01	C05
+K02	C	chr17 按位置配对折叠 BAF	Published L0/L1 BAF	Fig. 4d ED5	发布位点表独立重算	292c83b	认领发布位点层	K02	C07
+K03	C	AT10 与 AT15 发布逐点克隆预测对齐到 Visium，定量空间共存、阈值、克隆熵、病理与组织位置	Published clone prediction H5AD, physical/portal key and array coordinates	Fig. 4g ED5	未认领完整计算	NA	已分工;待实际运行回执	K03	C06
+K04	C	AT10 SpaceTree 短训练重跑，复核已发表切片及输入真值覆盖	AT10 published intermediate maps and seed nuclei; scVI 8 and GAT 30 epochs for matched trial; figure section AT10-BRA-5-FO-1_2	Fig. 4f–h ED5	未认领完整计算	NA	已分工;待实际运行回执	K04	C08
+K05	C	AT3 LCM-WGS ROI 键、PyClone 组成/混合、Bray-Curtis 聚类、PairTree 父节点、ROI 与 Visium 状态相关	Published ROI proportion/tree tables; WGS remains controlled	Fig. 4c,e Fig. 5b	未认领完整计算	NA	已分工;待实际运行回执	K05	C09
+T01	C	发布 Cell2fate 逐核潜时间绑定克隆、联合键、同部位排序和高多样性克隆子集	Published per-nucleus latent-times; raw spliced/unspliced availability audit	Fig. 5a ED6–7	未认领完整计算	NA	已分工;待实际运行回执	T01	C10
+T02	C	Cell2fate 时间模块在 Visium 的空间映射和逐区相关	Published Cell2fate spatial projection	ED8	未认领完整计算	NA	已分工;待实际运行回执	T02	C10
+G01	A	类器官时间/细胞系/样本状态组成、GFP+ 变化和作者图对账	Published Parse/Xenium GBO processed inputs	Fig. 5d ED9e	未认领完整计算	NA	已分工;待实际运行回执	G01	A07
+G02	A	植入前 E25/E30 Day 0 Parse 从逐细胞注释重算	Published Day0 Parse data	Fig. 5d	未认领完整计算	NA	已分工;待实际运行回执	G02	A07
+G03	A	atlas + Xenium + Parse 三模态 scANVI 子集短训，有可用全输入再区分全文模型	Published integrated data or raw exports; previous-scope trial ref-cap 12	Fig. 5d	未认领完整计算	NA	已分工;待实际运行回执	G03	A07
+G04	C	Xenium 类器官 40 切片坐标几何 periphery、径向秩和分细胞状态统计	Published Xenium coordinates and annotation levels	Fig. 5e ED9c–d	未认领完整计算	NA	已分工;待实际运行回执	G04	C11
+G05	C	E25 的 16 切片直接基因 UMI 径向指标及轻重尾敏感性	Public 5101-plex GBO Xenium	Fig. 5e2 ED9c–d	未认领完整计算	NA	已分工;待实际运行回执	G05	C11
+L01	B	髓系状态/组成、空间区域化与血管等类别覆盖（以论文定义为准）	Published myeloid annotations and Visium outputs	ED10a,b	未认领完整计算	NA	已分工;待实际运行回执	L01	B04
+L02	C	直接配体分子读数、患者级程序及作者 LIANA 边核对	Primary nuclear UMI, public interaction resources	ED10c–e S11–S13	未认领完整计算	NA	已分工;待实际运行回执	L02	C01
+L03	C	七患者 Gliosis 条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	ED10	未认领完整计算	NA	已分工;待实际运行回执	L03	C01
+L04	C	七患者其他微环境条件从计数从头重算 LIANA 图与强度	Public seven-patient UMI; paper LIANA details	ED10	未认领完整计算	NA	已分工;待实际运行回执	L04	C02
+L05	C	Gliosis quick rank 5 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L03 edges; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	ED10	未认领完整计算	NA	已分工;待实际运行回执	L05	C03
+L06	C	其他微环境 quick rank 8 试跑和完整掩码张量搜秩、稳定性及匹配作者载荷	Generated L04 magnitude; rank 1–15 x20 restart; chosen rank x100; 500 iterations; tol 1e-8	ED10	未认领完整计算	NA	已分工;待实际运行回执	L06	C04
+V01	A	TCGA GBM 具删失 OS 的 KM/log-rank 与模块表达、分组及基因覆盖敏感性	Public GDC TCGA-GBM STAR counts and Liu TCGA-CDR	Supplementary Fig. 22	未认领完整计算	NA	已分工;待实际运行回执	V01	A08
