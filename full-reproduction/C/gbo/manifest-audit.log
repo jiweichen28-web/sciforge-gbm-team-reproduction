@@ -1,0 +1,8 @@
+                                   sections   cells  radial_cells
+scope               biosample day                                
+counts-and-geometry AT410-E25 14          8  138181        138181
+                              7           8  279765        279765
+geometry            AT410-E30 14          8  192433        192433
+                              28          8  162128        162128
+                              7           8  142891        142891
+Total cells and geometry denominators 915398 915398
