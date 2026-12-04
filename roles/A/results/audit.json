@@ -1,0 +1,15 @@
+{
+  "rows": 1025329,
+  "unique_cell_ids": 1025329,
+  "unique_barcodes": 548404,
+  "repeated_barcode_rows": 476925,
+  "libraries": 155,
+  "missing_required": 0,
+  "duplicate_cell_id_rows": 0,
+  "id_format_mismatch": 0,
+  "patient_site_mismatch": 0,
+  "unmatched_nuclei": 0,
+  "coarse_fine_status_mismatch": 0,
+  "library_count_mismatch": 0,
+  "map_only_libraries": 0
+}
