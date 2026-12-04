@@ -1,0 +1,21 @@
+GEO wells=270, anatomic wells=122, paired tumors=10, tumor-region pairs=33, program effects=396, summary rows=48
+                           tumors  regional_wells  control_wells
+region
+CTmvp-reference-histology       9              25             27
+CTpan-reference-histology       8              24             24
+IT-reference-histology          8              24             24
+LE-reference-histology          8              19             24
+Unpaired tumor-region rows=0; used symbols represented by multiple GEO gene IDs=0
+                   region family         program   variant  tumors  positive      mean    median
+CTpan-reference-histology    S10 Gliosis-hypoxia exclusive       8         8  1.297898  1.256575
+CTpan-reference-histology    S10 Gliosis-hypoxia      full       8         8  1.278120  1.239779
+CTpan-reference-histology    S10  NPC-OPC-like 1 exclusive       8         0 -0.479336 -0.483946
+CTpan-reference-histology    S10  NPC-OPC-like 1      full       8         0 -0.470254 -0.475940
+CTpan-reference-histology    S10        OPC-like exclusive       8         0 -0.252394 -0.246223
+CTpan-reference-histology    S10        OPC-like      full       8         0 -0.251714 -0.245241
+CTpan-reference-histology     S5   developmental exclusive       8         0 -0.294057 -0.325212
+CTpan-reference-histology     S5   developmental      full       8         0 -0.284252 -0.329583
+CTpan-reference-histology     S5         gliosis exclusive       8         0 -0.288993 -0.252142
+CTpan-reference-histology     S5         gliosis      full       8         4  0.024489  0.018993
+CTpan-reference-histology     S5         hypoxia exclusive       8         8  0.608188  0.614308
+CTpan-reference-histology     S5         hypoxia      full       8         8  0.707563  0.746544

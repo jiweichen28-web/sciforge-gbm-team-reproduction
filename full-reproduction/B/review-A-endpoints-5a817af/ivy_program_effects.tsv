@@ -1,0 +1,397 @@
+tumor	region	family	program	variant	region_wells	control_wells	delta
+W1-1-2	CTmvp-reference-histology	S5	gliosis	full	3	3	-0.005891920842980847
+W1-1-2	CTpan-reference-histology	S5	gliosis	full	3	3	0.08387878324713344
+W1-1-2	IT-reference-histology	S5	gliosis	full	3	3	0.06467031219807783
+W1-1-2	LE-reference-histology	S5	gliosis	full	3	3	-0.5128984287775014
+W11-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	-0.07195756546762339
+W11-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	-0.0021900017883589138
+W11-1-1	IT-reference-histology	S5	gliosis	full	2	3	0.2468431393422604
+W11-1-1	LE-reference-histology	S5	gliosis	full	2	3	-0.04886535265752093
+W2-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	-0.43175732237261627
+W2-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	0.25921233041043334
+W2-1-1	IT-reference-histology	S5	gliosis	full	3	3	-0.21731461383461678
+W2-1-1	LE-reference-histology	S5	gliosis	full	2	3	-0.5521206598723564
+W26-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	-0.02056265537590587
+W31-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	0.5879504746318592
+W31-1-1	IT-reference-histology	S5	gliosis	full	3	3	0.9379504751655845
+W31-1-1	LE-reference-histology	S5	gliosis	full	3	3	0.6761820522037882
+W32-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	0.004842959111141102
+W32-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	0.12403997527474772
+W5-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	-0.288320673689725
+W5-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	-0.06706634703139712
+W5-1-1	IT-reference-histology	S5	gliosis	full	3	3	0.04593900294832938
+W5-1-1	LE-reference-histology	S5	gliosis	full	2	3	-0.5235046363425797
+W55-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	-0.821041545399228
+W55-1-1	IT-reference-histology	S5	gliosis	full	3	3	-0.17095693504107273
+W55-1-1	LE-reference-histology	S5	gliosis	full	3	3	-0.43609855082193055
+W8-1-1	CTmvp-reference-histology	S5	gliosis	full	1	3	-0.5874433307070916
+W8-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	-0.2215735945962087
+W8-1-1	IT-reference-histology	S5	gliosis	full	3	3	-0.11699328243028392
+W8-1-1	LE-reference-histology	S5	gliosis	full	3	3	-0.9541190078396338
+W9-1-1	CTmvp-reference-histology	S5	gliosis	full	3	3	0.18881206041497833
+W9-1-1	CTpan-reference-histology	S5	gliosis	full	3	3	0.04017598623274189
+W9-1-1	IT-reference-histology	S5	gliosis	full	4	3	0.11658964451394492
+W9-1-1	LE-reference-histology	S5	gliosis	full	1	3	-0.013367575779862499
+W1-1-2	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	-0.08352430639767482
+W1-1-2	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.23032435171150423
+W1-1-2	IT-reference-histology	S5	gliosis	exclusive	3	3	0.17782030333469923
+W1-1-2	LE-reference-histology	S5	gliosis	exclusive	3	3	-0.27007332067520967
+W11-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	-0.1060423261846748
+W11-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.36908537342308495
+W11-1-1	IT-reference-histology	S5	gliosis	exclusive	2	3	0.026228361533132585
+W11-1-1	LE-reference-histology	S5	gliosis	exclusive	2	3	-0.0008812172781482966
+W2-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	-0.537893459177413
+W2-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.12018097585559698
+W2-1-1	IT-reference-histology	S5	gliosis	exclusive	3	3	-0.05681526179611091
+W2-1-1	LE-reference-histology	S5	gliosis	exclusive	2	3	-0.21168367163456503
+W26-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.27395879177479965
+W31-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	0.5294460468340703
+W31-1-1	IT-reference-histology	S5	gliosis	exclusive	3	3	1.0044135937915848
+W31-1-1	LE-reference-histology	S5	gliosis	exclusive	3	3	0.9178185866915128
+W32-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	0.03410378368766723
+W32-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.19972075264882627
+W5-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	-0.339849410148442
+W5-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.4418371220074969
+W5-1-1	IT-reference-histology	S5	gliosis	exclusive	3	3	0.2037557429698399
+W5-1-1	LE-reference-histology	S5	gliosis	exclusive	2	3	-0.1931674869516081
+W55-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	-0.5742859570056839
+W55-1-1	IT-reference-histology	S5	gliosis	exclusive	3	3	-0.030910082265798975
+W55-1-1	LE-reference-histology	S5	gliosis	exclusive	3	3	-0.12098248565591864
+W8-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	1	3	-0.630343181455253
+W8-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.4520045447291506
+W8-1-1	IT-reference-histology	S5	gliosis	exclusive	3	3	-0.12346592168168256
+W8-1-1	LE-reference-histology	S5	gliosis	exclusive	3	3	-0.5275090859685787
+W9-1-1	CTmvp-reference-histology	S5	gliosis	exclusive	3	3	0.0514049125180126
+W9-1-1	CTpan-reference-histology	S5	gliosis	exclusive	3	3	-0.2248308085768255
+W9-1-1	IT-reference-histology	S5	gliosis	exclusive	4	3	0.1585410267516285
+W9-1-1	LE-reference-histology	S5	gliosis	exclusive	1	3	0.177393588756184
+W1-1-2	CTmvp-reference-histology	S5	hypoxia	full	3	3	0.20493086928150328
+W1-1-2	CTpan-reference-histology	S5	hypoxia	full	3	3	0.7211860445422561
+W1-1-2	IT-reference-histology	S5	hypoxia	full	3	3	0.31355550815952626
+W1-1-2	LE-reference-histology	S5	hypoxia	full	3	3	0.1430835278223525
+W11-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	0.03080710195927218
+W11-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.7549498983336322
+W11-1-1	IT-reference-histology	S5	hypoxia	full	2	3	0.5180368474498376
+W11-1-1	LE-reference-histology	S5	hypoxia	full	2	3	0.61112262532656
+W2-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	0.021432922204728783
+W2-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.95550164281368
+W2-1-1	IT-reference-histology	S5	hypoxia	full	3	3	0.20931599892496
+W2-1-1	LE-reference-histology	S5	hypoxia	full	2	3	-0.06283417523543144
+W26-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.7683420240084214
+W31-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	0.5378246200626525
+W31-1-1	IT-reference-histology	S5	hypoxia	full	3	3	0.5522595895390708
+W31-1-1	LE-reference-histology	S5	hypoxia	full	3	3	0.5628778932263847
+W32-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	-0.042418988192111706
+W32-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.6078821796475059
+W5-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	-0.14809487776657276
+W5-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.7381378890234764
+W5-1-1	IT-reference-histology	S5	hypoxia	full	3	3	-0.1660814729929947
+W5-1-1	LE-reference-histology	S5	hypoxia	full	2	3	-0.4746427775134309
+W55-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	-0.5066605669651927
+W55-1-1	IT-reference-histology	S5	hypoxia	full	3	3	-0.04058279880277793
+W55-1-1	LE-reference-histology	S5	hypoxia	full	3	3	-0.12770912137117824
+W8-1-1	CTmvp-reference-histology	S5	hypoxia	full	1	3	-0.1904044026092792
+W8-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.2622156157758844
+W8-1-1	IT-reference-histology	S5	hypoxia	full	3	3	0.08372467427126713
+W8-1-1	LE-reference-histology	S5	hypoxia	full	3	3	-0.14836654581107073
+W9-1-1	CTmvp-reference-histology	S5	hypoxia	full	3	3	-0.04964973369369301
+W9-1-1	CTpan-reference-histology	S5	hypoxia	full	3	3	0.8522885404059215
+W9-1-1	IT-reference-histology	S5	hypoxia	full	4	3	0.016694416607353504
+W9-1-1	LE-reference-histology	S5	hypoxia	full	1	3	-0.2774509300685817
+W1-1-2	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	0.34321926734313374
+W1-1-2	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.6008520580738121
+W1-1-2	IT-reference-histology	S5	hypoxia	exclusive	3	3	0.3900608992905178
+W1-1-2	LE-reference-histology	S5	hypoxia	exclusive	3	3	0.4509086229779234
+W11-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	0.0040135838471759555
+W11-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.6277639138320331
+W11-1-1	IT-reference-histology	S5	hypoxia	exclusive	2	3	0.3860534625258336
+W11-1-1	LE-reference-histology	S5	hypoxia	exclusive	2	3	0.6258307904487312
+W2-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	0.3205234767561057
+W2-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.8427217866348635
+W2-1-1	IT-reference-histology	S5	hypoxia	exclusive	3	3	0.44877095485772667
+W2-1-1	LE-reference-histology	S5	hypoxia	exclusive	2	3	0.4167104629737151
+W26-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.7801028146017122
+W31-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	0.9347229520055199
+W31-1-1	IT-reference-histology	S5	hypoxia	exclusive	3	3	0.7361616702454539
+W31-1-1	LE-reference-histology	S5	hypoxia	exclusive	3	3	1.1076321961765618
+W32-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	0.21645083756963462
+W32-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.49132304572888097
+W5-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	-0.10673354197036167
+W5-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.5249726200860307
+W5-1-1	IT-reference-histology	S5	hypoxia	exclusive	3	3	-0.10965478975073323
+W5-1-1	LE-reference-histology	S5	hypoxia	exclusive	2	3	-0.1280365638181758
+W55-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	-0.1449509667370143
+W55-1-1	IT-reference-histology	S5	hypoxia	exclusive	3	3	0.16531364686091815
+W55-1-1	LE-reference-histology	S5	hypoxia	exclusive	3	3	0.18929091850069152
+W8-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	1	3	0.01059391168575502
+W8-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.11851047354036873
+W8-1-1	IT-reference-histology	S5	hypoxia	exclusive	3	3	0.14504661536880578
+W8-1-1	LE-reference-histology	S5	hypoxia	exclusive	3	3	0.2599530289521668
+W9-1-1	CTmvp-reference-histology	S5	hypoxia	exclusive	3	3	0.1267710584354358
+W9-1-1	CTpan-reference-histology	S5	hypoxia	exclusive	3	3	0.879260588053262
+W9-1-1	IT-reference-histology	S5	hypoxia	exclusive	4	3	0.10490799829065917
+W9-1-1	LE-reference-histology	S5	hypoxia	exclusive	1	3	-0.15032092455992646
+W1-1-2	CTmvp-reference-histology	S5	developmental	full	3	3	-0.06727814428367468
+W1-1-2	CTpan-reference-histology	S5	developmental	full	3	3	-0.34944888783099964
+W1-1-2	IT-reference-histology	S5	developmental	full	3	3	0.6072988241250697
+W1-1-2	LE-reference-histology	S5	developmental	full	3	3	0.8005038310894306
+W11-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	-0.007130153277686151
+W11-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.16509453769221177
+W11-1-1	IT-reference-histology	S5	developmental	full	2	3	0.16807517042173697
+W11-1-1	LE-reference-histology	S5	developmental	full	2	3	0.5843016931473599
+W2-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	0.0003426945659268192
+W2-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.10989561770457512
+W2-1-1	IT-reference-histology	S5	developmental	full	3	3	0.7480670548740792
+W2-1-1	LE-reference-histology	S5	developmental	full	2	3	0.8806193925585455
+W26-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.3418475897332447
+W31-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	-0.3757375325501615
+W31-1-1	IT-reference-histology	S5	developmental	full	3	3	0.15550388697953163
+W31-1-1	LE-reference-histology	S5	developmental	full	3	3	0.2844020570365327
+W32-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	-0.4619387624463571
+W32-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.35582502745178407
+W5-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	-0.2078237511944011
+W5-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.3425828412359727
+W5-1-1	IT-reference-histology	S5	developmental	full	3	3	0.33844190126448326
+W5-1-1	LE-reference-histology	S5	developmental	full	2	3	0.6944333702693001
+W55-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	-0.2749323596979549
+W55-1-1	IT-reference-histology	S5	developmental	full	3	3	0.31019541566328257
+W55-1-1	LE-reference-histology	S5	developmental	full	3	3	0.5331497892533036
+W8-1-1	CTmvp-reference-histology	S5	developmental	full	1	3	-0.25644348308374154
+W8-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.31731894664178095
+W8-1-1	IT-reference-histology	S5	developmental	full	3	3	0.3748871660787738
+W8-1-1	LE-reference-histology	S5	developmental	full	3	3	0.6975894764278071
+W9-1-1	CTmvp-reference-histology	S5	developmental	full	3	3	-0.353013624473094
+W9-1-1	CTpan-reference-histology	S5	developmental	full	3	3	-0.2920062810379403
+W9-1-1	IT-reference-histology	S5	developmental	full	4	3	0.1990596182797873
+W9-1-1	LE-reference-histology	S5	developmental	full	1	3	0.32322711130396
+W1-1-2	CTmvp-reference-histology	S5	developmental	exclusive	3	3	-0.04822439016997696
+W1-1-2	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.35014438649174756
+W1-1-2	IT-reference-histology	S5	developmental	exclusive	3	3	0.6537267839724407
+W1-1-2	LE-reference-histology	S5	developmental	exclusive	3	3	0.8767332518889315
+W11-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	0.02783811189998225
+W11-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.18695514993482337
+W11-1-1	IT-reference-histology	S5	developmental	exclusive	2	3	0.1735117493482044
+W11-1-1	LE-reference-histology	S5	developmental	exclusive	2	3	0.6863243392466387
+W2-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	0.03445814355273595
+W2-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.14065116156510662
+W2-1-1	IT-reference-histology	S5	developmental	exclusive	3	3	0.8073151581894495
+W2-1-1	LE-reference-histology	S5	developmental	exclusive	2	3	0.9694829485574034
+W26-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.32231646278171994
+W31-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	-0.40988364272422023
+W31-1-1	IT-reference-histology	S5	developmental	exclusive	3	3	0.13554205318149037
+W31-1-1	LE-reference-histology	S5	developmental	exclusive	3	3	0.29671775994478833
+W32-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	-0.45536282282129115
+W32-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.3829131932858233
+W5-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	-0.15695855570888523
+W5-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.358010735787633
+W5-1-1	IT-reference-histology	S5	developmental	exclusive	3	3	0.41914686114041194
+W5-1-1	LE-reference-histology	S5	developmental	exclusive	2	3	0.8390521228923898
+W55-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	-0.18462309514786615
+W55-1-1	IT-reference-histology	S5	developmental	exclusive	3	3	0.357682128399996
+W55-1-1	LE-reference-histology	S5	developmental	exclusive	3	3	0.629630105666852
+W8-1-1	CTmvp-reference-histology	S5	developmental	exclusive	1	3	-0.21699467896886235
+W8-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.3281084507880242
+W8-1-1	IT-reference-histology	S5	developmental	exclusive	3	3	0.41181844508042664
+W8-1-1	LE-reference-histology	S5	developmental	exclusive	3	3	0.8401102770555797
+W9-1-1	CTmvp-reference-histology	S5	developmental	exclusive	3	3	-0.34442516384004734
+W9-1-1	CTpan-reference-histology	S5	developmental	exclusive	3	3	-0.28335605070421344
+W9-1-1	IT-reference-histology	S5	developmental	exclusive	4	3	0.24015423168517874
+W9-1-1	LE-reference-histology	S5	developmental	exclusive	1	3	0.43823177718740336
+W1-1-2	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.31538147700859565
+W1-1-2	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.1485055125836503
+W1-1-2	IT-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.05748660600630664
+W1-1-2	LE-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.48719470017805755
+W11-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.27743997081949134
+W11-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.532073852318011
+W11-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	2	3	0.4345945381904025
+W11-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	2	3	0.13538493368697443
+W2-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.13287762678341458
+W2-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.2805312100603867
+W2-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.2284572221222981
+W2-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	2	3	-0.5490992424114828
+W26-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.2295012121677693
+W31-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.7072567394309044
+W31-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.40947096176617015
+W31-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.37560808781609106
+W32-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.2388322942887559
+W32-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.1378100715382737
+W5-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.26841436799898427
+W5-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.2500575782828165
+W5-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.035844832692822036
+W5-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	2	3	-0.37561264712086856
+W55-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.3643556020795463
+W55-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.3778439727832806
+W55-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.5645129772195124
+W8-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	1	3	0.22588306890163576
+W8-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.9831278461569395
+W8-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.0261285146689434
+W8-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	3	3	-0.630348402261358
+W9-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	full	3	3	0.7092703697161873
+W9-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	full	3	3	1.6633531743498517
+W9-1-1	IT-reference-histology	S10	Gliosis-hypoxia	full	4	3	0.0534040567941846
+W9-1-1	LE-reference-histology	S10	Gliosis-hypoxia	full	1	3	-0.08107195944419388
+W1-1-2	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.3187057944244599
+W1-1-2	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.170215551096921
+W1-1-2	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.06258332807341617
+W1-1-2	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.5080893842388912
+W11-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.2766049263832997
+W11-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.549473392713798
+W11-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	2	3	0.4456152766198864
+W11-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	2	3	0.13191034387964493
+W2-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.12586083770635031
+W2-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.2855287747114446
+W2-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.2477834202923085
+W2-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	2	3	-0.575953748161167
+W26-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.2437332551296878
+W31-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.7136412253561288
+W31-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.41158320431985995
+W31-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.3737053871629326
+W32-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.23806835879241373
+W32-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.1620421547471598
+W5-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.2746629078677787
+W5-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.269416712626626
+W5-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.03126169694111763
+W5-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	2	3	-0.3885472403384991
+W55-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.37213650921456315
+W55-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.3842594599468143
+W55-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.5730449486377602
+W8-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	1	3	0.23081488278224915
+W8-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.9997216569345311
+W8-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.025395100989576945
+W8-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	-0.6528077461170619
+W9-1-1	CTmvp-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	0.7169956843095069
+W9-1-1	CTpan-reference-histology	S10	Gliosis-hypoxia	exclusive	3	3	1.7030531531780166
+W9-1-1	IT-reference-histology	S10	Gliosis-hypoxia	exclusive	4	3	0.05440207076663933
+W9-1-1	LE-reference-histology	S10	Gliosis-hypoxia	exclusive	1	3	-0.07928619811839069
+W1-1-2	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.3261899093301173
+W1-1-2	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.34973268827198795
+W1-1-2	IT-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.2825604810076079
+W1-1-2	LE-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.05442133512337641
+W11-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.41358387081340875
+W11-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.532827632444659
+W11-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	2	3	-0.27980389068430517
+W11-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	2	3	-0.12481415516355956
+W2-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.35740080639494826
+W2-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.34574567273368906
+W2-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.42817119672747744
+W2-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	2	3	0.2858740603901299
+W26-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.5560206243704342
+W31-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.6107815115264423
+W31-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.06366823735964197
+W31-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.3412566305049244
+W32-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.6252828773184144
+W32-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.6468098607843095
+W5-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.31566745148561387
+W5-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.5329893603504163
+W5-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.039650016272416204
+W5-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	2	3	0.032723237357878604
+W55-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.46051877623215526
+W55-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.11451531345603083
+W55-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.1909614667808516
+W8-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	1	3	-0.2972584791660857
+W8-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.3788507019166221
+W8-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.12497549936719646
+W8-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	3	3	0.4514033302775102
+W9-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.49033755791739836
+W9-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	full	3	3	-0.4190515673525914
+W9-1-1	IT-reference-histology	S10	NPC-OPC-like 1	full	4	3	0.03179470071879452
+W9-1-1	LE-reference-histology	S10	NPC-OPC-like 1	full	1	3	-0.02246431074021695
+W1-1-2	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.3300937061055745
+W1-1-2	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.36164598219936234
+W1-1-2	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.2380183309565047
+W1-1-2	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.031722704772168736
+W11-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.4337623926822149
+W11-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.5596027067819942
+W11-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	2	3	-0.3260221964683551
+W11-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	2	3	-0.2279683857193606
+W2-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.3619398151845519
+W2-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.36896266426821245
+W2-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.3899351454492038
+W2-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	2	3	0.20392506276095407
+W26-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.569208016979552
+W31-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.5649020666807749
+W31-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.10114268065665429
+W31-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.3246641698696971
+W32-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.580850656829252
+W32-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.6165573964993155
+W5-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.3213527402344253
+W5-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.5547329300260976
+W5-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.008057408977242482
+W5-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	2	3	-0.06971789876960095
+W55-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.4722675309926984
+W55-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.07672373519594701
+W55-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.13946945669267877
+W8-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	1	3	-0.2774462626225014
+W8-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.39082005581242024
+W8-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.11037139331786609
+W8-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	0.4063871513472024
+W9-1-1	CTmvp-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.4794759345717246
+W9-1-1	CTpan-reference-histology	S10	NPC-OPC-like 1	exclusive	3	3	-0.4131595712119243
+W9-1-1	IT-reference-histology	S10	NPC-OPC-like 1	exclusive	4	3	0.016870419203522027
+W9-1-1	LE-reference-histology	S10	NPC-OPC-like 1	exclusive	1	3	-0.07395889857184854
+W1-1-2	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.05967528922818078
+W1-1-2	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.26911715208181786
+W1-1-2	IT-reference-histology	S10	OPC-like	full	3	3	0.3522865445434316
+W1-1-2	LE-reference-histology	S10	OPC-like	full	3	3	0.3964246532703538
+W11-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	0.01252650785811021
+W11-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.1861477377533478
+W11-1-1	IT-reference-histology	S10	OPC-like	full	2	3	0.04677374581365456
+W11-1-1	LE-reference-histology	S10	OPC-like	full	2	3	0.3610122091171014
+W2-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.014549282438073905
+W2-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.1246256881958969
+W2-1-1	IT-reference-histology	S10	OPC-like	full	3	3	0.4404425175192822
+W2-1-1	LE-reference-histology	S10	OPC-like	full	2	3	0.47906956549480595
+W26-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.2611497284144247
+W31-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.3668057877552931
+W31-1-1	IT-reference-histology	S10	OPC-like	full	3	3	-0.08432507218097707
+W31-1-1	LE-reference-histology	S10	OPC-like	full	3	3	-0.15802429030957071
+W32-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.5311275553953618
+W32-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.4904977193230785
+W5-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.04335170761943977
+W5-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.22933168431261094
+W5-1-1	IT-reference-histology	S10	OPC-like	full	3	3	0.2339813042896254
+W5-1-1	LE-reference-histology	S10	OPC-like	full	2	3	0.46453029862467565
+W55-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.1030995644357027
+W55-1-1	IT-reference-histology	S10	OPC-like	full	3	3	0.14313598648327808
+W55-1-1	LE-reference-histology	S10	OPC-like	full	3	3	0.28564625994109055
+W8-1-1	CTmvp-reference-histology	S10	OPC-like	full	1	3	-0.045338749088990174
+W8-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.13568206208179454
+W8-1-1	IT-reference-histology	S10	OPC-like	full	3	3	0.2354478273712268
+W8-1-1	LE-reference-histology	S10	OPC-like	full	3	3	0.4490312664938079
+W9-1-1	CTmvp-reference-histology	S10	OPC-like	full	3	3	-0.25719955444354603
+W9-1-1	CTpan-reference-histology	S10	OPC-like	full	3	3	-0.31716367318203514
+W9-1-1	IT-reference-histology	S10	OPC-like	full	4	3	0.14551765013826504
+W9-1-1	LE-reference-histology	S10	OPC-like	full	1	3	0.3150372217252496
+W1-1-2	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	-0.04737269973799631
+W1-1-2	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.27839993020976306
+W1-1-2	IT-reference-histology	S10	OPC-like	exclusive	3	3	0.3336057039181584
+W1-1-2	LE-reference-histology	S10	OPC-like	exclusive	3	3	0.37033360558520734
+W11-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	0.025417757368856934
+W11-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.1919753259507162
+W11-1-1	IT-reference-histology	S10	OPC-like	exclusive	2	3	0.04151488992566692
+W11-1-1	LE-reference-histology	S10	OPC-like	exclusive	2	3	0.3341400026587105
+W2-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	0.0006978276760373575
+W2-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.13830169717523094
+W2-1-1	IT-reference-histology	S10	OPC-like	exclusive	3	3	0.4185895100840998
+W2-1-1	LE-reference-histology	S10	OPC-like	exclusive	2	3	0.44472565578370177
+W26-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.2611026923630667
+W31-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	-0.3340009862868827
+W31-1-1	IT-reference-histology	S10	OPC-like	exclusive	3	3	-0.07726733729643032
+W31-1-1	LE-reference-histology	S10	OPC-like	exclusive	3	3	-0.14344136729458754
+W32-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	-0.5085329115791118
+W32-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.4715699060638312
+W5-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	-0.029674822720587014
+W5-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.2313426040388868
+W5-1-1	IT-reference-histology	S10	OPC-like	exclusive	3	3	0.23363672181158363
+W5-1-1	LE-reference-histology	S10	OPC-like	exclusive	2	3	0.4377958567535368
+W55-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	-0.08650758323356555
+W55-1-1	IT-reference-histology	S10	OPC-like	exclusive	3	3	0.12644375247623152
+W55-1-1	LE-reference-histology	S10	OPC-like	exclusive	3	3	0.26837411703998953
+W8-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	1	3	-0.018196887649239307
+W8-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.13284493997456678
+W8-1-1	IT-reference-histology	S10	OPC-like	exclusive	3	3	0.23770418755347988
+W8-1-1	LE-reference-histology	S10	OPC-like	exclusive	3	3	0.4258326190362121
+W9-1-1	CTmvp-reference-histology	S10	OPC-like	exclusive	3	3	-0.24369727549690584
+W9-1-1	CTpan-reference-histology	S10	OPC-like	exclusive	3	3	-0.3136115331694753
+W9-1-1	IT-reference-histology	S10	OPC-like	exclusive	4	3	0.14587536898969666
+W9-1-1	LE-reference-histology	S10	OPC-like	exclusive	1	3	0.31285851699783146
