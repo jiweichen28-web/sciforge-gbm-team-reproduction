@@ -1,0 +1,4 @@
+stage	observed_epochs	epoch_seconds_sum	process_seconds_including_export	sampled_epochs	median_seconds	min_seconds	max_seconds	scenario_epochs	linear_scenario_hours
+reference-3	3	838.276576	969.222	2-3	299.286989	298.647514	299.926464	400	33.254110
+joint-3	3	216.216352	265.180	2-3	75.917061	69.082068	82.752054	NA	NA
+joint-35	35	2679.718157	2730.246	5-35	75.634547	51.054996	117.484894	6000	126.057578

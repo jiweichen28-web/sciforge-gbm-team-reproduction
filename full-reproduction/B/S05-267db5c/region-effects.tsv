@@ -1,0 +1,561 @@
+section	state	metric	cutoff	rule	region	region_label_present	control_label_present	region_selected	control_selected	region_common	control_common	min_5_each	published_region_mean	published_control_mean	published_delta	joint-3_region_mean	joint-3_control_mean	joint-3_delta	joint-35_region_mean	joint-35_control_mean	joint-35_delta	same_direction:published:joint-3	same_direction:published:joint-35	same_direction:joint-3:joint-35
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-2_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 1	six_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_1	Hypoxic 2	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 1	six_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	raw	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.75	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	overlap	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Infiltrating tumor (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (grey matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Leading edge (white matter)	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Perinecrotic zone	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+AT14-BRA-4-FO-4_2	Hypoxic 2	common_state_fraction	0.9	exclusive	Pseudopalisading cells around necrosis	False	False	0	0	0	0	False	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
