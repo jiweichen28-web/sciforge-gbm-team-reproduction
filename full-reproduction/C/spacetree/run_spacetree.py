@@ -1,5 +1,6 @@
 """Fresh AT10 FO-1 scVI/GAT trial from public counts and joint seed labels."""
 import hashlib
+import subprocess
 import json
 import resource
 import sys
@@ -78,7 +79,12 @@ def edges(data, latent):
         weights/=weights.sum(axis=1,keepdims=True)
         rows.extend((int(s),int(t),float(w),name) for t, sources, ws in zip(query,neighbors,weights)
                     for s,w in zip(sources,ws))
-    xy=data.obs.iloc[n:][["array_row","array_col"]].to_numpy()
+    path=HERE.parent/"special/public-selected/anndata_selected"/f"{SECTION}.h5ad"
+    with h5py.File(path) as source:
+        original=read_elem(source["obs"])
+    assert original.index.is_unique
+    xy=original.loc[data.obs_names[n:],["array_row","array_col"]].to_numpy(dtype=float)
+    assert np.isfinite(xy).all()
     neighbors=NearestNeighbors(radius=2,metric="chebyshev").fit(xy).radius_neighbors(xy,return_distance=False)
     for i, nn in enumerate(neighbors):
         for j in nn:
@@ -93,16 +99,30 @@ def fit(data):
     torch.manual_seed(SEED)
     np.random.seed(SEED)
     scvi.settings.seed=SEED
-    scvi.model.SCVI.setup_anndata(data,batch_key="source")
-    model=scvi.model.SCVI(data,n_layers=2,n_latent=30)
-    model.train(max_epochs=8,accelerator="cpu",devices=1,enable_progress_bar=False)
-    model.save(HERE/"scvi-checkpoint",overwrite=True)
-    pd.DataFrame(model.get_latent_representation(),index=data.obs_names).to_csv(HERE/"latent.tsv",sep="\t",index_label="id")
-    latent=PCA(n_components=2,random_state=SEED).fit_transform(model.get_latent_representation())
+    if (HERE/"scvi8.sha256").is_file():
+        subprocess.run(["shasum", "-a", "256", "-c", str(HERE/"scvi8.sha256")], check=True)
+        table=pd.read_csv(HERE/"latent.tsv", sep="\t", index_col=0)
+        assert table.index.equals(data.obs_names) and table.shape == (data.n_obs,30)
+        x_scvi=table.to_numpy()
+        print("Verified scVI 8 checkpoint and latent; resuming at graph construction.", flush=True)
+    else:
+        scvi.model.SCVI.setup_anndata(data,batch_key="source")
+        model=scvi.model.SCVI(data,n_layers=2,n_latent=30)
+        model.train(max_epochs=8,accelerator="cpu",devices=1,enable_progress_bar=False)
+        model.save(HERE/"scvi-checkpoint",overwrite=True)
+        x_scvi=model.get_latent_representation()
+        pd.DataFrame(x_scvi,index=data.obs_names).to_csv(HERE/"latent.tsv",sep="\t",index_label="id")
+    latent=PCA(n_components=2,random_state=SEED).fit_transform(x_scvi)
     df=edges(data,latent)
     df.to_csv(HERE/"graph.tsv.gz",sep="\t",index=False)
     n=int(data.obs.source.eq("scRNA").sum())
-    y, labels=pd.factorize(data.obs.clone.iloc[:n])
+    assert data.obs.source.iloc[:n].eq("scRNA").all() and data.obs.source.iloc[n:].eq("visium").all()
+    with h5py.File(PUB/"Fig4a_AT10_clone_prediction.h5ad") as source:
+        seed_obs=read_elem(source["obs"])
+    assert seed_obs.index.is_unique
+    seed_labels=seed_obs.loc[data.obs_names[:n],"joint_clone"]
+    assert not seed_labels.isna().any() and seed_labels.ne("unmatched").all()
+    y, labels=pd.factorize(seed_labels)
     assert (y>=0).all()
     train, test=train_test_split(np.arange(n),test_size=.25,random_state=SEED,stratify=y)
     node_data=Data(x=torch.tensor(latent,dtype=torch.float32),
