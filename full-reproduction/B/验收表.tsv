@@ -5,3 +5,4 @@ B01/S06	10,000参考 draws 与32对照	诊断通过	AT14/stage-evidence/referenc
 B01/S05	10轮四片联合及后验分表	诊断通过	AT14/stage-evidence/joint_elbo.tsv;AT14/stage-evidence/section_outputs.tsv	48点诊断，四片各12点，严禁替代正式13387点
 B01/S06	四片正式联合6000轮	已排队	AT14/continue_joint_v2.py;AT14/联合拟合预检.md	等待本轮400轮参考并重导出10000 draws
 B02/S03	AT14新后验NMF接力	诊断通过且正式排队	AT14/stage-evidence/nmf_stability.jsonl	rank 2 小诊断10次重启；正式候选秩等待本轮联合空间后验
+B01/S05	32,488核和13,387点的全尺寸短跑	已启动	AT14/S05启动回执.md;AT14/run_s05.py	参考3轮，空间分别3轮和35轮；真实墙钟和后验仍待完成

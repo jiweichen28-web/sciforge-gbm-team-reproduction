@@ -3,6 +3,8 @@ import argparse
 import gc
 import json
 import math
+from datetime import datetime
+import time
 from pathlib import Path
 
 import anndata as ad
@@ -86,8 +88,19 @@ def section(path):
 class EpochTrace(Callback):
     def __init__(self, directory):
         self.path = directory / "epoch.tsv"
+        self.clock = directory / "epoch_wallclock.tsv"
+
+    def on_train_epoch_start(self, trainer, module):
+        self.started = time.monotonic()
+
+    def on_fit_start(self, trainer, module):
+        with self.clock.open("x") as handle:
+            handle.write("epoch\tfinished_at\twall_seconds\n")
 
     def on_train_epoch_end(self, trainer, module):
+        elapsed = time.monotonic() - self.started
+        with self.clock.open("a") as handle:
+            handle.write(f"{trainer.current_epoch + 1}\t{datetime.now().astimezone().isoformat()}\t{elapsed:.6f}\n")
         metrics = {key: float(val.detach().cpu()) for key, val in trainer.callback_metrics.items()}
         with self.path.open("a") as handle:
             handle.write(f"{trainer.current_epoch + 1}\t{json.dumps(metrics)}\n")
@@ -99,8 +112,11 @@ def fit(model, folder, epochs, batch, lr):
     if history.exists():
         history.rename(folder / f"epoch.previous-{history.stat().st_mtime_ns}.tsv")
     history.write_text("epoch\tmetrics_json\n")
+    clock = folder / "epoch_wallclock.tsv"
+    if clock.exists():
+        clock.rename(folder / f"epoch_wallclock.previous-{clock.stat().st_mtime_ns}.tsv")
     checkpoint = ModelCheckpoint(dirpath=folder / "checkpoints", save_last=True, save_top_k=1,
-                                 every_n_epochs=10, save_on_train_epoch_end=True)
+                                 every_n_epochs=min(epochs, 10), save_on_train_epoch_end=True)
     model.train(max_epochs=epochs, batch_size=batch, train_size=1, lr=lr,
                 accelerator="cpu", device=1, enable_progress_bar=False,
                 callbacks=[EpochTrace(folder), checkpoint], enable_checkpointing=True,

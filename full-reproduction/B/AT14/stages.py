@@ -98,7 +98,8 @@ def ref_stage(args):
     model = RegressionModel.load(model_path, adata=data, accelerator="cpu")
     stats = signature_draws(model, data, args.out, args.draws, args.seed)
     stats.update(model=str(model_path), model_sha256=digest(model_path/"model.pt"), diagnostic=args.diagnostic,
-                 signature_sha256=digest(args.out/"signature.tsv"), seed=args.seed)
+                 signature_sha256=digest(args.out/"signature.tsv"), seed=args.seed,
+                 profile=args.profile, reference_epochs=args.epochs, reference_cells=data.n_obs)
     (args.out/"provenance.json").write_text(json.dumps(stats, indent=2)+"\n")
     write_complete(args.out)
 
@@ -108,7 +109,12 @@ def spatial_stage(args):
     provenance = json.loads((src/"provenance.json").read_text())
     if not (src/"COMPLETE").exists() or provenance["diagnostic"] != args.diagnostic:
         raise ValueError("参考层未完成或诊断口径不符")
-    if not args.diagnostic and provenance["actual_draws"] != 10000:
+    previous_profile = provenance.get("profile", "tiny" if provenance["diagnostic"] else "formal")
+    if previous_profile != args.profile:
+        raise ValueError("参考输出与空间运行的配置类型不同")
+    if args.full_short and (provenance["reference_epochs"] != 3 or provenance["reference_cells"] != 32488):
+        raise ValueError("S05 要求本轮全尺寸 3 轮参考")
+    if args.profile == "formal" and provenance["actual_draws"] != 10000:
         raise ValueError("正式空间拟合要求 10,000 draws 的本轮参考")
     if digest(src/"signature.tsv") != provenance["signature_sha256"]:
         raise ValueError("签名哈希发生变化")
@@ -143,7 +149,7 @@ def spatial_stage(args):
         write_complete(folder)
     (args.out/"provenance.json").write_text(json.dumps(dict(reference=str(src.resolve()),
         reference_sha256=provenance["signature_sha256"], spatial_epochs=args.epochs,
-        spots=data.n_obs, genes=len(genes), diagnostic=args.diagnostic),indent=2)+"\n")
+        spots=data.n_obs, genes=len(genes), diagnostic=args.diagnostic, profile=args.profile),indent=2)+"\n")
     write_complete(args.out)
 
 
@@ -159,9 +165,17 @@ def main():
         cmd.add_argument("--out", type=Path, required=True)
         cmd.add_argument("--seed", type=int, default=0)
         cmd.add_argument("--epochs", type=int, default=epochs)
-        cmd.add_argument("--diagnostic", action="store_true")
+        profile = cmd.add_mutually_exclusive_group()
+        profile.add_argument("--diagnostic", action="store_true")
+        profile.add_argument("--full-short", action="store_true")
     args = parser.parse_args()
-    torch.set_num_threads(1 if args.diagnostic else 3)
+    args.profile = "tiny" if args.diagnostic else "full-short" if args.full_short else "formal"
+    if args.full_short:
+        if args.seed != 0 or (args.stage == "reference-only" and (args.epochs != 3 or args.model)):
+            parser.error("S05 参考须种子 0 并独立训练 3 轮")
+        if args.stage == "joint-spatial" and args.epochs not in (3, 35):
+            parser.error("S05 联合空间轮数须为 3 或 35")
+    torch.set_num_threads(1 if args.profile != "formal" else 3)
     scvi.settings.seed = args.seed
     pyro.set_rng_seed(args.seed)
     (ref_stage if args.stage == "reference-only" else spatial_stage)(args)
