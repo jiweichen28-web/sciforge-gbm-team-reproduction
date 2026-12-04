@@ -1,0 +1,12 @@
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/site-figures-9e84652/review/L01-myeloid.png
+  dpiWidth: 300.000
+  dpiHeight: 300.000
+  pixelWidth: 2161
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/site-figures-9e84652/review/S04-rna-visium.png
+  dpiWidth: 300.000
+  dpiHeight: 300.000
+  pixelWidth: 2161
+/Users/cjwylf/Developer/AI/01_SciForge-cloud-collaboration/_worktrees/gbm-team-instances/B/full-reproduction/B/site-figures-9e84652/review/S08-markers.png
+  dpiWidth: 300.000
+  dpiHeight: 300.000
+  pixelWidth: 2161
