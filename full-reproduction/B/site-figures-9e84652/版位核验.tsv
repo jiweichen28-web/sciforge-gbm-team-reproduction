@@ -1,0 +1,4 @@
+figure	placement_width_mm	placement_scale	minimum_text_pt	font	color	text_bounds
+S04-rna-visium	183	1.000	8.5	ArialMT	#000000	pass
+S08-markers	183	1.000	8.5	ArialMT	#000000	pass
+L01-myeloid	183	1.000	8.5	ArialMT	#000000	pass
