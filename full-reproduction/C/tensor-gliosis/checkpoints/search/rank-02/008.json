@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoints/search/rank-02/008.npz",
+  "config_sha": "4e7ede296ea24406d89646e7174646461fff5b19fc7324c36457e5361b551e9a",
+  "iterations": 500,
+  "last_error_change": 0.00035250707456357944,
+  "loss": 0.4418729083643758,
+  "peak_rss_bytes": 378290176,
+  "phase": "search",
+  "process_threads": 3,
+  "rank": 2,
+  "seconds": 17.492834582924843,
+  "seed": 8,
+  "sha256": "8917b60c88a2c35c9f9d295da6c6c78d1844c26124fc5276d8bff59e00fff7a9",
+  "stop": "iteration_limit"
+}

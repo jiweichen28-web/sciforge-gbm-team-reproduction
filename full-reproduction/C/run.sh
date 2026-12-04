@@ -10,7 +10,7 @@ for route in gliosis other; do
     date -u >> "$base/liana-$route/run.log"
     /usr/bin/time -l "$py" "$base/run_liana.py" "$route" >> "$base/liana-$route/run.log" 2>&1
 done
-for route in gliosis other; do
+for route in other; do
     date -u >> "$base/tensor-$route/run.log"
     /usr/bin/time -l "$py" "$base/run_tensor.py" "$route" >> "$base/tensor-$route/run.log" 2>&1
 done

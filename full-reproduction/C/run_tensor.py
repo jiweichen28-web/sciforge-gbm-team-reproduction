@@ -2,6 +2,8 @@
 import csv
 import fcntl
 import json
+import io
+import os
 import resource
 import sys
 import time
@@ -45,18 +47,18 @@ def load(route):
 
 
 def wait_for_resources(entries):
-    """Yield between seeds when the local host is busy or memory headroom is low."""
+    """Wait only for explicit pause or memory headroom; nice limits CPU priority."""
+    strictly_needed = max(2 * 1024**3, entries * 8 * 16)
     delay = False
-    ceiling = 96 if entries < 100_000 else 68
     while True:
-        cpu = psutil.cpu_percent(interval=2)
         free = psutil.virtual_memory().available
-        if cpu < ceiling and free >= 5 * 1024**3 and not (ROOT / "pause-tensor").exists():
+        paused = (ROOT / "pause-tensor").exists()
+        if not paused and free >= strictly_needed:
             return
         if not delay:
-            print(f"Tensor yielding before next seed: CPU={cpu}%, available={free}", flush=True)
+            print(f"Tensor waiting: paused={paused}, available={free}, required={strictly_needed}", flush=True)
             delay = True
-        time.sleep(20)
+        time.sleep(10)
 
 
 def checkpoint(out, obj, config_sha, phase, rank, seed):
@@ -133,19 +135,36 @@ def main():
                   shape=list(obj.tensor.shape), packages={k:version(k) for k in ["liana","cell2cell","tensorly","numpy"]})
     shape = obj.tensor.shape
     assert np.isfinite(obj.tensor).all() and np.max(obj.tensor) > 0
-    with (out / "axes.tsv").open("w") as stream:
-        writer = csv.writer(stream, delimiter="\t")
-        writer.writerow(["axis","index","key"])
-        for i, keys in enumerate(obj.order_names):
-            writer.writerows((i, j, key) for j, key in enumerate(keys))
+    axes = io.StringIO(newline="")
+    writer = csv.writer(axes, delimiter="\t")
+    writer.writerow(["axis", "index", "key"])
+    for i, keys in enumerate(obj.order_names):
+        writer.writerows((i, j, key) for j, key in enumerate(keys))
+    axes_bytes = axes.getvalue().encode()
+    axes_file = out / "axes.tsv"
     tensor_file = out / "tensor.npz"
-    np.savez_compressed(tensor_file, tensor=obj.tensor, mask=np.ones(shape,dtype=np.uint8) if obj.mask is None else obj.mask)
-    config["tensor_sha"] = sha(tensor_file)
-    config["axes_sha"] = sha(out / "axes.tsv")
-    atomic_json(out / "config.json", config)
-    config_sha = sha(out / "config.json")
+    config_path = out / "config.json"
+    mask = np.ones(shape,dtype=np.uint8) if obj.mask is None else obj.mask
+    if config_path.exists():
+        original = json.loads(config_path.read_text())
+        assert axes_file.read_bytes() == axes_bytes
+        assert sha(axes_file) == original["axes_sha"] and sha(tensor_file) == original["tensor_sha"]
+        with np.load(tensor_file, allow_pickle=False) as saved:
+            for key, rebuilt in [("tensor", obj.tensor), ("mask", mask)]:
+                assert saved[key].dtype == rebuilt.dtype and np.array_equal(saved[key], rebuilt)
+        config.update(axes_sha=original["axes_sha"], tensor_sha=original["tensor_sha"])
+        assert all(config[k] == original[k] for k in config if k != "script_sha")
+        assert set(config) == set(original)
+        print("Rebuilt data, mask, axes and fit parameters match; preserving prior seed identity.", flush=True)
+    else:
+        axes_file.write_bytes(axes_bytes)
+        np.savez_compressed(tensor_file, tensor=obj.tensor, mask=mask)
+        config.update(axes_sha=sha(axes_file), tensor_sha=sha(tensor_file))
+        atomic_json(config_path, config)
+    config_sha = sha(config_path)
     atomic_json(out / "input-receipt.json", dict(config_sha=config_sha, shape=list(shape),
-                entries=int(np.prod(shape)), observed=int(np.prod(shape) if obj.mask is None else obj.mask.sum()),
+                entries=int(np.prod(shape)), observed=int(mask.sum()),
+                scheduler_script_sha=sha(Path(__file__)), nice=os.nice(0),
                 runtime_threadpools=threadpool_info()))
     smoke_rank = 5 if route == "gliosis" else 8
     quick = checkpoint(out, obj, config_sha, "quick", smoke_rank, 0)
@@ -169,6 +188,12 @@ def main():
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "gliosis" and "--dedicated" not in sys.argv[2:]:
+        print("Gliosis is assigned to its dedicated worker; supervisor will not write it.")
+        sys.exit(0)
+    priority = os.nice(0)
+    if priority < 12:
+        os.nice(12 - priority)
     with (ROOT / "tensor.lock").open("a+") as lock, threadpool_limits(limits=1):
         fcntl.flock(lock, fcntl.LOCK_EX)
         main()
