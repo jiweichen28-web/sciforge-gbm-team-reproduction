@@ -1,29 +1,43 @@
-donor	edge_id	source	target	ligand	receptor	edge_call	arm	state	gene	n_cells	umis	positive_cells	positive_fraction
-AT10	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	32	624.0	28.0	0.875
-AT10	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1468	1096.0	351.0	0.2391008174386921
-AT10	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	884	28827.0	830.0	0.9389140271493213
-AT10	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1468	1096.0	351.0	0.2391008174386921
-AT12	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	325	1950.0	272.0	0.8369230769230769
-AT12	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	219	209.0	82.0	0.3744292237442922
-AT12	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	557	2766.0	425.0	0.7630161579892281
-AT12	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	219	209.0	82.0	0.3744292237442922
-AT14	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	77	1091.0	76.0	0.987012987012987
-AT14	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	303	291.0	134.0	0.44224422442244227
-AT14	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	182	1848.0	151.0	0.8296703296703297
-AT14	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	303	291.0	134.0	0.44224422442244227
-AT15	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	384	13008.0	345.0	0.8984375
-AT15	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1486	7553.0	982.0	0.6608344549125168
-AT15	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	1173	19064.0	954.0	0.8132992327365729
-AT15	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1486	7553.0	982.0	0.6608344549125168
-AT4	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	110	4617.0	107.0	0.9727272727272728
-AT4	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1049	9392.0	759.0	0.7235462345090562
-AT4	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	546	25429.0	523.0	0.9578754578754579
-AT4	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	1049	9392.0	759.0	0.7235462345090562
-AT5	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	18	332.0	17.0	0.9444444444444444
-AT5	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	443	699.0	160.0	0.3611738148984199
-AT5	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	438	8503.0	385.0	0.8789954337899544
-AT5	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	443	699.0	160.0	0.3611738148984199
-AT6	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	185	4436.0	177.0	0.9567567567567568
-AT6	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	790	2342.0	510.0	0.6455696202531646
-AT6	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	2120	51440.0	1982.0	0.9349056603773584
-AT6	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	target	Gliosis-like	CD44	790	2342.0	510.0	0.6455696202531646
+donor	edge_id	source	target	ligand	receptor	edge_call	arm	state	gene	n_cells	umis	positive_cells	positive_fraction	signal	panel	metric	value	donor_x
+AT10	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	1468	1096	351	0.2391008174386921	CD44 | Gliosis-like	A	umis	1096	2.8300000000000001
+AT12	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	219	209	82	0.37442922374429222	CD44 | Gliosis-like	A	umis	209	3.8300000000000001
+AT14	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	303	291	134	0.44224422442244227	CD44 | Gliosis-like	A	umis	291	4.8300000000000001
+AT15	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	1486	7553	982	0.6608344549125168	CD44 | Gliosis-like	A	umis	7553	5.8300000000000001
+AT4	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	1049	9392	759	0.7235462345090562	CD44 | Gliosis-like	A	umis	9392	-0.17000000000000001
+AT5	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	443	699	160	0.36117381489841988	CD44 | Gliosis-like	A	umis	699	0.82999999999999996
+AT6	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	790	2342	510	0.64556962025316456	CD44 | Gliosis-like	A	umis	2342	1.8300000000000001
+AT10	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	884	28827	830	0.93891402714932126	SPP1 | Angiogenic TAMs	A	umis	28827	3
+AT12	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	557	2766	425	0.76301615798922806	SPP1 | Angiogenic TAMs	A	umis	2766	4
+AT14	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	182	1848	151	0.82967032967032972	SPP1 | Angiogenic TAMs	A	umis	1848	5
+AT15	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	1173	19064	954	0.8132992327365729	SPP1 | Angiogenic TAMs	A	umis	19064	6
+AT4	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	546	25429	523	0.95787545787545791	SPP1 | Angiogenic TAMs	A	umis	25429	0
+AT5	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	438	8503	385	0.87899543378995437	SPP1 | Angiogenic TAMs	A	umis	8503	1
+AT6	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	2120	51440	1982	0.93490566037735845	SPP1 | Angiogenic TAMs	A	umis	51440	2
+AT10	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	32	624	28	0.875	SPP1 | Stress-response TAMs	A	umis	624	3.1699999999999999
+AT12	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	325	1950	272	0.83692307692307688	SPP1 | Stress-response TAMs	A	umis	1950	4.1699999999999999
+AT14	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	77	1091	76	0.98701298701298701	SPP1 | Stress-response TAMs	A	umis	1091	5.1699999999999999
+AT15	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	384	13008	345	0.8984375	SPP1 | Stress-response TAMs	A	umis	13008	6.1699999999999999
+AT4	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	110	4617	107	0.97272727272727277	SPP1 | Stress-response TAMs	A	umis	4617	0.17000000000000001
+AT5	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	18	332	17	0.94444444444444442	SPP1 | Stress-response TAMs	A	umis	332	1.1699999999999999
+AT6	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	185	4436	177	0.95675675675675675	SPP1 | Stress-response TAMs	A	umis	4436	2.1699999999999999
+AT10	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	1468	1096	351	0.2391008174386921	CD44 | Gliosis-like	B	positive_fraction	23.91008174386921	2.8300000000000001
+AT12	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	219	209	82	0.37442922374429222	CD44 | Gliosis-like	B	positive_fraction	37.442922374429223	3.8300000000000001
+AT14	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	303	291	134	0.44224422442244227	CD44 | Gliosis-like	B	positive_fraction	44.224422442244226	4.8300000000000001
+AT15	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	1486	7553	982	0.6608344549125168	CD44 | Gliosis-like	B	positive_fraction	66.08344549125168	5.8300000000000001
+AT4	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	1049	9392	759	0.7235462345090562	CD44 | Gliosis-like	B	positive_fraction	72.354623450905621	-0.17000000000000001
+AT5	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	443	699	160	0.36117381489841988	CD44 | Gliosis-like	B	positive_fraction	36.117381489841989	0.82999999999999996
+AT6	NA	NA	Gliosis-like	SPP1	CD44	NA	target	Gliosis-like	CD44	790	2342	510	0.64556962025316456	CD44 | Gliosis-like	B	positive_fraction	64.556962025316452	1.8300000000000001
+AT10	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	884	28827	830	0.93891402714932126	SPP1 | Angiogenic TAMs	B	positive_fraction	93.891402714932127	3
+AT12	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	557	2766	425	0.76301615798922806	SPP1 | Angiogenic TAMs	B	positive_fraction	76.301615798922811	4
+AT14	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	182	1848	151	0.82967032967032972	SPP1 | Angiogenic TAMs	B	positive_fraction	82.967032967032978	5
+AT15	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	1173	19064	954	0.8132992327365729	SPP1 | Angiogenic TAMs	B	positive_fraction	81.329923273657286	6
+AT4	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	546	25429	523	0.95787545787545791	SPP1 | Angiogenic TAMs	B	positive_fraction	95.787545787545795	0
+AT5	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	438	8503	385	0.87899543378995437	SPP1 | Angiogenic TAMs	B	positive_fraction	87.899543378995432	1
+AT6	2	Angiogenic TAMs	Gliosis-like	SPP1	CD44	emitted	source	Angiogenic TAMs	SPP1	2120	51440	1982	0.93490566037735845	SPP1 | Angiogenic TAMs	B	positive_fraction	93.490566037735846	2
+AT10	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	32	624	28	0.875	SPP1 | Stress-response TAMs	B	positive_fraction	87.5	3.1699999999999999
+AT12	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	325	1950	272	0.83692307692307688	SPP1 | Stress-response TAMs	B	positive_fraction	83.692307692307693	4.1699999999999999
+AT14	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	77	1091	76	0.98701298701298701	SPP1 | Stress-response TAMs	B	positive_fraction	98.701298701298697	5.1699999999999999
+AT15	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	384	13008	345	0.8984375	SPP1 | Stress-response TAMs	B	positive_fraction	89.84375	6.1699999999999999
+AT4	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	110	4617	107	0.97272727272727277	SPP1 | Stress-response TAMs	B	positive_fraction	97.27272727272728	0.17000000000000001
+AT5	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	18	332	17	0.94444444444444442	SPP1 | Stress-response TAMs	B	positive_fraction	94.444444444444443	1.1699999999999999
+AT6	1	Stress-response TAMs	Gliosis-like	SPP1	CD44	emitted	source	Stress-response TAMs	SPP1	185	4436	177	0.95675675675675675	SPP1 | Stress-response TAMs	B	positive_fraction	95.675675675675677	2.1699999999999999

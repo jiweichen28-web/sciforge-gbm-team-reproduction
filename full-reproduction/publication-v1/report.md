@@ -18,7 +18,7 @@
 
 **Direct measurements supported several hypoxia markers, with differences between assays and contrasts.** AT15 pseudopalisades had 52.40 more VEGFA UMIs per 10,000 total UMIs than cellular tumour, while ANXA2 was lower. In a separate within-site cell-type comparison using Xenium, HILPDA, BNIP3L and VEGFA were higher in Hypoxic than in AC-progenitor-like cells in eight of eight evaluable patients (Figs. 02–03). HILPDA agreed in the matched RNA and ATAC analyses in all 12 patients. Gliosis-like AQP4 had opposite RNA and ATAC effects in five patients (Fig. 04).
 
-**Against the published layer, the exact 300-epoch fit lowered mean absolute error in all eight section–state comparisons with the 35-epoch fit, improved Hypoxic 1 ranking in all four sections while its mean abundance remained low, and reduced Hypoxic 2 rank agreement in both FO-4 sections (Fig. 11).** The 35→300 comparison changed both reference and spatial training. The same-reference 40→300 contrast showed the same directional pattern.
+**Against the published layer, the exact 300-epoch fit lowered mean absolute error in all eight section–state comparisons with the 35-epoch fit, improved Hypoxic 1 ranking in all four sections while its mean abundance remained low, and reduced Hypoxic 2 rank agreement in both FO-4 sections (Fig. 11).** The 35→300 comparison changed both reference and spatial training. The same-reference 40→300 contrast showed the same directional pattern. At fixed rank 16 and within the same four AT14 sections, the 300-epoch layer improved average restart agreement and mean agreement with the published Fig. 2b loadings, while the weakest factor match fell.
 
 ![Hypoxic 1 by pathology and pooling](figures/01-hypoxia-pathology.png)
 
@@ -46,11 +46,11 @@
 
 ![Organoid radial label contrasts](figures/07-organoid-labels.png)
 
-**Figure 07.** Radial differences between published state labels and other cells by organoid section.
+**Figure 07.** Each point is a section-level mean inward-rank contrast against other annotated cells. The 40 sections use a hull ratio of 0.05 and require at least ten cells in each group.
 
 ![Organoid radial transcript contrasts](figures/08-organoid-counts.png)
 
-**Figure 08.** Untrimmed HILPDA and OLIG1 count correlations with radial position in E25.
+**Figure 08.** A–B show the percentage of labelled engrafted cells with at least one raw HILPDA or OLIG1 UMI in each of five radial bins, pooled across eight E25 sections per time point. C–F show section-level medians of untrimmed per-organoid Spearman correlations for four markers across 16 sections.
 
 ![Organoid state fractions](figures/09-organoid-proportions.png)
 
@@ -60,11 +60,11 @@
 
 ![Gliosis factor correspondence](figures/05-gliosis-tensor.png)
 
-**Figure 05.** Five paired gliosis factors across the four author loading axes.
+**Figure 05.** Five paired gliosis factors across the author loading axes for seven donors, 687 ligand–receptor pairs, four sender states and three receiver states.
 
 ![Observed donor SPP1 and CD44 expression](figures/06-spp1-cd44.png)
 
-**Figure 06.** Source and target UMI counts and detection fractions by donor.
+**Figure 06.** Summed UMIs and percentages of cells with detected SPP1 in the two TAM groups or CD44 in Gliosis-like cells, across seven donors.
 
 **The strongest evidence is for spatial state organization and coexistence within selected inferred clones.** Figure 10 aligns these conclusions with the observed measurements and separates them from the inferred ordering and signalling.
 
@@ -159,6 +159,32 @@ Both the reference signature and the spatial training budget differ between fits
 | FO-4_1 | 2,746 | 0.669 → 0.788 | −0.183 | 0.517 → 0.418 | 0.222 → 0.132 |
 | FO-4_2 | 3,915 | 0.464 → 0.768 | −0.398 | 0.348 → 0.324 | 0.211 → 0.117 |
 
+### AT14 fixed-rank spatial factors
+
+The three input layers each used rank 16, ten prescribed starts and a 20,000-iteration limit. Restart stability is the average symmetric best-loading correlation over 45 restart pairs. Author agreement uses the predeclared seed 0 with one-to-one factor matching on 37 shared Fig. 2b states.
+
+| Input | Restart correlation | Mean author cosine | Minimum author cosine | Fits at iteration limit |
+|---|---:|---:|---:|---:|
+| Published abundance | 0.974 | 0.932 | 0.585 | 0/10 |
+| 35-epoch posterior | 0.532 | 0.568 | 0.340 | 0/10 |
+| Exact 300-epoch posterior | 0.874 | 0.662 | 0.312 | 4/10 |
+
+The exact-300 seed 0 reached the iteration limit. Its loading comparison is conditional on that budget. The [numerical summary](tables/at14-rank16-summary.tsv), [seed diagnostics](tables/at14-joint-300-fit-diagnostics.tsv), [factor matches](tables/at14-loading-match.tsv) and [analysis script](tables/at14-compare-4ef36fa.py) retain the fit and matching keys.
+
+### Paired RNA and ATAC marker directions
+
+Each entry counts patients with a strictly positive Hypoxic contrast against the other malignant states in both expression and accessibility gene scores. The [patient-level effects](tables/hypoxic-paired-effects.tsv) retain both denominators. Figure 04 also shows AQP4 in Gliosis-like cells, a separate contrast.
+
+| Marker | Patients positive in both modalities |
+|---|---:|
+| HILPDA | 12/12 |
+| VEGFA | 12/12 |
+| NDRG1 | 12/12 |
+| SLC2A1 | 12/12 |
+| BNIP3L | 11/12 |
+| ANXA2 | 10/12 |
+| SERPINE1 | 6/12 |
+
 **Organoid positivity and state composition used different denominators.** The 40-section public table contained 52,940 labelled positive cells among 915,398 cells. The 45 state fractions used positive cells within each post-engraftment group. The 16-section molecular comparison was restricted to E25 and used direct transcript counts. Original image segmentation and EGFP classification were outside the independent reanalysis.
 
 **The gliosis match concerns displayed loadings.** Five factors paired one to one across four axes, with the minimum best-fit axis cosine exceeding 0.99999999. A different restart changed the highest-ranked ligand–receptor label for one matched factor from SDC2–PTPRJ to PDGFC–PDGFRB. Author CP weights were unavailable.
@@ -189,10 +215,10 @@ The [figure data and analysis keys](figure-sources.tsv) cover each standalone fi
 | [07](figures/07-organoid-labels.png) | Radial position differences for published labelled states relative to other cells, by section. |
 | [08](figures/08-organoid-counts.png) | Untrimmed HILPDA and OLIG1 count correlations with radial position, retaining individual organoid and section keys. |
 | [S02](figures/S02-rna-visium.png) | Same-site and off-site Jensen–Shannon distances for directed within-patient comparisons. |
-| [S03](figures/S03-at3-roi.png) | Inferred clone and state correlations across 34 shared AT3 regions. |
-| [S04](figures/S04-at10-clones.png) | Supported coarse states in concordantly assigned AT10 clone nuclei at FO-1 and FO-2. |
-| [S05](figures/S05-pseudotime.png) | Median latent-time differences in 90 patient–clone–site strata containing both states. |
+| [S03](figures/S03-at3-roi.png) | Spearman correlations between inferred clone and state fractions across 34 matched AT3 regions. |
+| [S04](figures/S04-at10-clones.png) | Four AT10 sites, with states marked by support among concordantly assigned malignant nuclei at clone probability >0.90. Support requires ten nuclei and a 3% fraction. |
+| [S05](figures/S05-pseudotime.png) | Median gliosis–hypoxia minus developmental latent time across 90 strata, with both nuclear denominators for the three reversals. |
 | [S06](figures/S06-pseudopalisade.png) | Independent B and C results at exclusive overlap ≥0.90 across AT15 sections and within S33. The original B strict mask and independent C recomputation differ at the overlap boundary. The harmonized tolerance reproduces C’s counts and effects. |
 | [S08](figures/S08-sensitivity.png) | Effects of pathology overlap and minimum spot count on both pooling estimates. |
 
-The factor results cover the gliosis tensor; the AT14 analysis covers posterior abundance and ordering in one patient.
+Factor recovery is evaluated for the gliosis tensor and for the fixed-rank spatial analysis of four sections from one patient, AT14.
