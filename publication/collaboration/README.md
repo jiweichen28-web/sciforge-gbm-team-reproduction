@@ -1,5 +1,7 @@
 # How the three research entities worked together
 
+[科学家反馈、甲的派单、乙丙交回及报告修订的完整记录](scientist-feedback.md)
+
 A led the study, recalculated nuclear state composition, reviewed the clone joins and edited the shared report. B analysed Visium pathology and Xenium expression, then fitted the four AT14 sections. C analysed clone and RNA–ATAC evidence, checked organoid counts and refitted the communication tensor. Each entity used an independent workspace and sealed its results before comparing estimates. The shared inputs and analysis definitions were versioned. [Kickoff](../../handoff/A-kickoff.md) · [Frozen input manifest](../../data/frozen_inputs.tsv) · [Analysis configuration](../../config/analysis.yaml)
 
 | Handoff or review | Evidence exchanged | Effect on the report |

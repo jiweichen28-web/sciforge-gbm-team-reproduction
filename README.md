@@ -1,6 +1,6 @@
 # GBM-Space 三方计算复现
 
-[英文正式报告](publication/report.md) · [独立图件及绘图数据](publication/figure-index.md) · [三方分工、交接与互审记录](publication/collaboration/README.md)
+[英文正式报告](publication/report.md) · [独立图件及绘图数据](publication/figure-index.md) · [三方分工、交接与互审记录](publication/collaboration/README.md) · [科学家反馈如何进入三方任务](publication/collaboration/scientist-feedback.md)
 
 甲负责单核和主持，乙负责空间病理，丙负责克隆与 RNA–ATAC。首轮围绕论文 Fig. 1–4，回答同病例部位异质性、分病理区缺氧状态及同一推定克隆内的状态组成。最终报告依据三个研究实体的独立产出和交叉复核。
 
