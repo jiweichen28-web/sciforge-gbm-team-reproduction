@@ -1,0 +1,5 @@
+format	checks
+SVG	183 x 124 mm, 46 editable Arial black 8.5 pt text nodes, 3 exception labels, no raster objects
+PNG	2161 x 1464 px at 300 dpi
+PDF	Embedded Arial, no raster objects
+Replay	SVG PDF PNG and two lookup TSVs byte-identical
