@@ -1,0 +1,3 @@
+section	source	clone_library	portal_library	clone_n	portal_n	matched	coord_missing	coord_conflict	valid_tissue
+AT10-BRA-5-FO-1_2	EDFig5i_AT10-BRA-5-FO-1_ST_map.h5ad	spaceranger200_count_45730_GBM_SPA13091864_GRCh38-2020-A	spaceranger200_count_45730_GBM_SPA13091864_GRCh38-2020-A	3884	3999	3884	0	0	3884
+AT15-BRA-4-FO-C2-S27	Fig4g_EDFig5h_AT15-BRA-4-FO-C2-S27_ST_map.h5ad	spaceranger201_count_47450_GBM_SPA13740727_GRCh38-2020-A	spaceranger210_count_47450_GBM_SPA13740727_GRCh38-2020-A	8380	9697	8374	0	0	8374

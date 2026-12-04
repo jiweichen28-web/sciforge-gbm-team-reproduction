@@ -1,0 +1,23 @@
+signalling_label	cell_status	site_id	sample	annotation_granular	n
+AC-gliosis-like 1	Malignant	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	AC-gliosis-like 1	609
+AC-gliosis-like 1	Malignant	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	AC-gliosis-like 1	733
+AC-gliosis-like 1	Malignant	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	AC-gliosis-like 1	840
+AC-gliosis-like 1	Malignant	AT14-BRA-4-FO-4	cellranger-arc201_count_bfa9fa0b8a42ddd62c94acebd21ea504	AC-gliosis-like 1	1
+Angiogenic TAMs	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Angiogenic TAMs	63
+Angiogenic TAMs	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Angiogenic TAMs	63
+Angiogenic TAMs	TME	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Angiogenic TAMs	56
+Gliosis-like	Malignant	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Gliosis-like	110
+Gliosis-like	Malignant	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Gliosis-like	168
+Gliosis-like	Malignant	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Gliosis-like	25
+Hypoxic 1	Malignant	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Hypoxic 1	1337
+Hypoxic 1	Malignant	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Hypoxic 1	1457
+Hypoxic 1	Malignant	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Hypoxic 1	109
+Naïve T cells	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Naïve T cells	3
+Naïve T cells	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Naïve T cells	2
+Naïve T cells	TME	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Naïve T cells	9
+Stress-response TAMs	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	Stress-response TAMs	34
+Stress-response TAMs	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	Stress-response TAMs	32
+Stress-response TAMs	TME	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	Stress-response TAMs	11
+T reg	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_9ffa3e51a20e5703d0ee3c020f2de0ae	T reg	1
+T reg	TME	AT14-BRA-4-FO-2	cellranger-arc201_count_fb5164779957be119e12057337a9bd45	T reg	1
+T reg	TME	AT14-BRA-4-FO-4	cellranger-arc201_count_5b4602225e4ea90469b6869056ea2ea0	T reg	5

@@ -1,0 +1,13 @@
+source	target	source_n	target_n	eligible
+Angiogenic TAMs	AC-gliosis-like 1	1173	743	True
+Angiogenic TAMs	Gliosis-like	1173	1486	True
+Angiogenic TAMs	Hypoxic 1	1173	4074	True
+Naïve T cells	AC-gliosis-like 1	49	743	True
+Naïve T cells	Gliosis-like	49	1486	True
+Naïve T cells	Hypoxic 1	49	4074	True
+Stress-response TAMs	AC-gliosis-like 1	384	743	True
+Stress-response TAMs	Gliosis-like	384	1486	True
+Stress-response TAMs	Hypoxic 1	384	4074	True
+T reg	AC-gliosis-like 1	25	743	True
+T reg	Gliosis-like	25	1486	True
+T reg	Hypoxic 1	25	4074	True

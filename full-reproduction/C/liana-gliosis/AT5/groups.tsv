@@ -1,0 +1,109 @@
+signalling_label	cell_status	site_id	sample	annotation_granular	n
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	AC progenitor-like 3	1
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	AC progenitor-like 3	3
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	AC progenitor-like 3	4
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	AC progenitor-like 3	6
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	AC progenitor-like 3	2
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	AC progenitor-like 3	2
+AC progenitor-like 3	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	AC progenitor-like 3	3
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	AC progenitor-like 4	27
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	AC progenitor-like 4	28
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	AC progenitor-like 4	26
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	AC progenitor-like 4	13
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	AC progenitor-like 4	11
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	AC progenitor-like 4	2
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_0f559e5165fa855491042d3ac3811307	AC progenitor-like 4	5
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	AC progenitor-like 4	14
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	AC progenitor-like 4	12
+AC progenitor-like 4	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	AC progenitor-like 4	1
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	AC-gliosis-like 1	30
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	AC-gliosis-like 1	27
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	AC-gliosis-like 1	30
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	AC-gliosis-like 1	34
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	AC-gliosis-like 1	47
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	AC-gliosis-like 1	16
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_0f559e5165fa855491042d3ac3811307	AC-gliosis-like 1	3
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	AC-gliosis-like 1	22
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	AC-gliosis-like 1	14
+AC-gliosis-like 1	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	AC-gliosis-like 1	1
+AC-gliosis-like 2	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	AC-gliosis-like 2	2
+AC-gliosis-like 2	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	AC-gliosis-like 2	1
+AC-gliosis-like 2	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	AC-gliosis-like 2	1
+AC-gliosis-like 2	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	AC-gliosis-like 2	2
+AC-gliosis-like 2	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	AC-gliosis-like 2	1
+AC-gliosis-like 2	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	AC-gliosis-like 2	2
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	AC-gliosis-like 3	8
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	AC-gliosis-like 3	13
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	AC-gliosis-like 3	10
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	AC-gliosis-like 3	5
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	AC-gliosis-like 3	3
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	AC-gliosis-like 3	1
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_0f559e5165fa855491042d3ac3811307	AC-gliosis-like 3	4
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	AC-gliosis-like 3	3
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	AC-gliosis-like 3	3
+AC-gliosis-like 3	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	AC-gliosis-like 3	1
+Angiogenic TAMs	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	Angiogenic TAMs	86
+Angiogenic TAMs	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	Angiogenic TAMs	88
+Angiogenic TAMs	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	Angiogenic TAMs	99
+Angiogenic TAMs	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	Angiogenic TAMs	27
+Angiogenic TAMs	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	Angiogenic TAMs	21
+Angiogenic TAMs	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	Angiogenic TAMs	11
+Angiogenic TAMs	TME	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	Angiogenic TAMs	1
+Angiogenic TAMs	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	Angiogenic TAMs	34
+Angiogenic TAMs	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	Angiogenic TAMs	31
+Angiogenic TAMs	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	Angiogenic TAMs	40
+Gliosis-like	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	Gliosis-like	109
+Gliosis-like	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	Gliosis-like	94
+Gliosis-like	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	Gliosis-like	108
+Gliosis-like	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	Gliosis-like	39
+Gliosis-like	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	Gliosis-like	28
+Gliosis-like	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	Gliosis-like	15
+Gliosis-like	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	Gliosis-like	6
+Gliosis-like	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	Gliosis-like	8
+Gliosis-like	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	Gliosis-like	12
+Gliosis-like	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	Gliosis-like	10
+Gliosis-like	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	Gliosis-like	14
+Hypoxic 1	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	Hypoxic 1	68
+Hypoxic 1	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	Hypoxic 1	89
+Hypoxic 1	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	Hypoxic 1	69
+Hypoxic 1	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	Hypoxic 1	189
+Hypoxic 1	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	Hypoxic 1	150
+Hypoxic 1	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	Hypoxic 1	58
+Hypoxic 1	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_0f559e5165fa855491042d3ac3811307	Hypoxic 1	25
+Hypoxic 1	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	Hypoxic 1	88
+Hypoxic 1	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	Hypoxic 1	95
+Hypoxic 1	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	Hypoxic 1	9
+Hypoxic 1	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	Hypoxic 1	6
+Hypoxic 1	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	Hypoxic 1	8
+Hypoxic 2	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	Hypoxic 2	103
+Hypoxic 2	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	Hypoxic 2	97
+Hypoxic 2	Malignant	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	Hypoxic 2	102
+Hypoxic 2	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	Hypoxic 2	78
+Hypoxic 2	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	Hypoxic 2	93
+Hypoxic 2	Malignant	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	Hypoxic 2	28
+Hypoxic 2	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_0f559e5165fa855491042d3ac3811307	Hypoxic 2	1
+Hypoxic 2	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_79d0e4024d42fb233d07957d1c220eea	Hypoxic 2	6
+Hypoxic 2	Malignant	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	Hypoxic 2	4
+Hypoxic 2	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	Hypoxic 2	15
+Hypoxic 2	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	Hypoxic 2	19
+Hypoxic 2	Malignant	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	Hypoxic 2	18
+Naïve T cells	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_16c1a32f7b406c8f4e6ceaba36d42b2a	Naïve T cells	1
+Naïve T cells	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	Naïve T cells	1
+Naïve T cells	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	Naïve T cells	2
+Naïve T cells	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	Naïve T cells	2
+Naïve T cells	TME	AT5-BRA-5-FO-3	cellranger-arc201_count_dce12ee4fc3c818cb46d26b60d1094d5	Naïve T cells	1
+Naïve T cells	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	Naïve T cells	5
+Naïve T cells	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	Naïve T cells	4
+Naïve T cells	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	Naïve T cells	4
+Stress-response TAMs	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	Stress-response TAMs	1
+Stress-response TAMs	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_e2f50633f2d7cc43dc5c28093c8587d4	Stress-response TAMs	1
+Stress-response TAMs	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	Stress-response TAMs	7
+Stress-response TAMs	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	Stress-response TAMs	2
+Stress-response TAMs	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_590b26c0e38e6de507f3b1bfc49bc3ef	Stress-response TAMs	5
+Stress-response TAMs	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	Stress-response TAMs	2
+T reg	TME	AT5-BRA-5-FO-1	cellranger-arc201_count_2e1d4d231239d2fbefbc41a24363e96b	T reg	1
+T reg	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_3870f30ab56fc96cb0b9cd6fa1687f7e	T reg	2
+T reg	TME	AT5-BRA-5-FO-2	cellranger-arc201_count_52387575f26d1cdfcc49196b9d76615f	T reg	1
+T reg	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_35088382573a1e4e86fb1c063eb62680	T reg	1
+T reg	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_88ff6ff38487485459e4ba1a688057d6	T reg	2
+T reg	TME	AT5-BRA-5-FO-4	cellranger-arc201_count_a9cf165f4c2645a95b4b055da1de2e77	T reg	2

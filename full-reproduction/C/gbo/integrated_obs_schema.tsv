@@ -1,0 +1,6 @@
+	representation
+batch_category	['categories', 'codes']
+cell_id	(2346252,)
+predictions	['categories', 'codes']
+sample_name	['categories', 'codes']
+study	['categories', 'codes']

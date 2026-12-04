@@ -1,0 +1,94 @@
+{
+  "aliases": {
+    "Endothelial (CNA-associated)": "Endothelial cells",
+    "Endothelial (Other)": "Endothelial cells",
+    "Endothelial (arteriole)": "Endothelial cells",
+    "Endothelial (capillary)": "Endothelial cells",
+    "Endothelial (venule)": "Endothelial cells",
+    "Pericytes 1": "Pericytes",
+    "Pericytes 2": "Pericytes",
+    "Resident-TAMs": "Resident-Microglia TAMs"
+  },
+  "author_sha": "7dcf81248ebfcbee2ef2b39c7241f43844f0ae1bbbcd09236d270fd5d4baef7f",
+  "donors": [
+    "AT4",
+    "AT5",
+    "AT6",
+    "AT10",
+    "AT12",
+    "AT14",
+    "AT15"
+  ],
+  "expr_prop": 0.05,
+  "grouping": "publication Tables S11-S12",
+  "matrix": "X",
+  "min_cells": 5,
+  "n_jobs": 2,
+  "n_perms": 1000,
+  "publisher_manifest_sha": "e53ed436bc06586ded8af202cb53cf9776288c592aaf18062ba3b1dcbfeb0a53",
+  "resource_sha": "a8531157a34dbe73a25a5eb930e1d9b024f351b090edac0d6262e7b7811a0e98",
+  "route": "gliosis",
+  "scoring": "public X integer UMI; sum duplicate HGNC symbols; normalize_total to 10000 and natural log1p before LIANA",
+  "script_sha": "1009049b4a353b169819b36cbe170294e34803e54482eea737e21a2a1ce3dc78",
+  "seed": 0,
+  "source": "data/cache/public_sources/unpacked/snrna/GBM_space_snRNA.h5ad",
+  "sources": [
+    "Angiogenic TAMs",
+    "Na\u00efve T cells",
+    "Stress-response TAMs",
+    "T reg"
+  ],
+  "supplement_sha": "00cd290d9301dfd7c87509ce89377404aeeb143a3f3351d3e3f7bbeef10288bd",
+  "targets": {
+    "AT10": [
+      "AC-gliosis-like 1",
+      "Gliosis-like",
+      "Hypoxic 1",
+      "Hypoxic 2"
+    ],
+    "AT12": [
+      "AC-gliosis-like 1",
+      "Gliosis-like",
+      "Hypoxic 1",
+      "OPC-like 1"
+    ],
+    "AT14": [
+      "AC-gliosis-like 1",
+      "Gliosis-like",
+      "Hypoxic 1"
+    ],
+    "AT15": [
+      "AC-gliosis-like 1",
+      "Gliosis-like",
+      "Hypoxic 1"
+    ],
+    "AT4": [
+      "AC-gliosis-like 1",
+      "Gliosis-like",
+      "Hypoxic 1",
+      "Proliferative nIPC-like"
+    ],
+    "AT5": [
+      "AC progenitor-like 3",
+      "AC progenitor-like 4",
+      "AC-gliosis-like 1",
+      "AC-gliosis-like 2",
+      "AC-gliosis-like 3",
+      "Gliosis-like",
+      "Hypoxic 1",
+      "Hypoxic 2"
+    ],
+    "AT6": [
+      "AC-gliosis-like 1",
+      "AC-gliosis-like 2",
+      "Gliosis-like",
+      "Hypoxic 1"
+    ]
+  },
+  "versions": {
+    "anndata": "0.11.4",
+    "liana": "1.2.0",
+    "numpy": "1.26.4",
+    "scanpy": "1.11.5"
+  }
+}

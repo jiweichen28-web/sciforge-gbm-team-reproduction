@@ -1,0 +1,1110 @@
+donor	arm	state	gene	n_cells	umis	positive_cells
+AT15	source	Angiogenic TAMs	A2M	1173	692	310
+AT15	source	Angiogenic TAMs	ACTR2	1173	1155	615
+AT15	source	Angiogenic TAMs	ADAM10	1173	748	462
+AT15	source	Angiogenic TAMs	ADAM17	1173	878	500
+AT15	source	Angiogenic TAMs	ADAM9	1173	1432	660
+AT15	source	Angiogenic TAMs	ADM	1173	1008	431
+AT15	source	Angiogenic TAMs	AFDN	1173	195	135
+AT15	source	Angiogenic TAMs	ALCAM	1173	2443	582
+AT15	source	Angiogenic TAMs	ANGPT2	1173	73	61
+AT15	source	Angiogenic TAMs	ANGPTL4	1173	2707	518
+AT15	source	Angiogenic TAMs	ANOS1	1173	254	157
+AT15	source	Angiogenic TAMs	ANXA1	1173	622	286
+AT15	source	Angiogenic TAMs	APOC1	1173	696	310
+AT15	source	Angiogenic TAMs	APOC2	1173	303	152
+AT15	source	Angiogenic TAMs	APOE	1173	3168	722
+AT15	source	Angiogenic TAMs	APP	1173	951	451
+AT15	source	Angiogenic TAMs	ARF1	1173	333	268
+AT15	source	Angiogenic TAMs	ARF6	1173	74	69
+AT15	source	Angiogenic TAMs	ARPC5	1173	333	255
+AT15	source	Angiogenic TAMs	B2M	1173	1608	673
+AT15	source	Angiogenic TAMs	BSG	1173	159	132
+AT15	source	Angiogenic TAMs	C1QB	1173	399	225
+AT15	source	Angiogenic TAMs	C3	1173	423	243
+AT15	source	Angiogenic TAMs	CALM1	1173	412	273
+AT15	source	Angiogenic TAMs	CALM3	1173	104	94
+AT15	source	Angiogenic TAMs	CALR	1173	313	202
+AT15	source	Angiogenic TAMs	CD14	1173	1245	415
+AT15	source	Angiogenic TAMs	CD47	1173	170	132
+AT15	source	Angiogenic TAMs	CD55	1173	249	167
+AT15	source	Angiogenic TAMs	CD99	1173	441	330
+AT15	source	Angiogenic TAMs	CIRBP	1173	421	321
+AT15	source	Angiogenic TAMs	CKLF	1173	198	140
+AT15	source	Angiogenic TAMs	COL27A1	1173	399	232
+AT15	source	Angiogenic TAMs	COPA	1173	771	473
+AT15	source	Angiogenic TAMs	CXCL16	1173	260	203
+AT15	source	Angiogenic TAMs	CXCL2	1173	290	105
+AT15	source	Angiogenic TAMs	CXCL3	1173	458	117
+AT15	source	Angiogenic TAMs	CXCL8	1173	1216	274
+AT15	source	Angiogenic TAMs	DSCAM	1173	208	72
+AT15	source	Angiogenic TAMs	EDA	1173	252	147
+AT15	source	Angiogenic TAMs	EFNA5	1173	140	80
+AT15	source	Angiogenic TAMs	ENTPD1	1173	496	263
+AT15	source	Angiogenic TAMs	ETV5	1173	278	202
+AT15	source	Angiogenic TAMs	F13A1	1173	153	81
+AT15	source	Angiogenic TAMs	FABP5	1173	334	215
+AT15	source	Angiogenic TAMs	FAM3C	1173	153	114
+AT15	source	Angiogenic TAMs	FARP2	1173	317	237
+AT15	source	Angiogenic TAMs	FGF13	1173	162	74
+AT15	source	Angiogenic TAMs	FN1	1173	280	80
+AT15	source	Angiogenic TAMs	GAS6	1173	85	75
+AT15	source	Angiogenic TAMs	GNAI2	1173	455	334
+AT15	source	Angiogenic TAMs	GNAS	1173	877	540
+AT15	source	Angiogenic TAMs	GPI	1173	859	477
+AT15	source	Angiogenic TAMs	GRN	1173	397	271
+AT15	source	Angiogenic TAMs	GSTO1	1173	240	193
+AT15	source	Angiogenic TAMs	GSTP1	1173	153	131
+AT15	source	Angiogenic TAMs	HBEGF	1173	118	83
+AT15	source	Angiogenic TAMs	HEBP1	1173	68	59
+AT15	source	Angiogenic TAMs	HLA-A	1173	1055	538
+AT15	source	Angiogenic TAMs	HLA-B	1173	918	497
+AT15	source	Angiogenic TAMs	HMGB1	1173	443	285
+AT15	source	Angiogenic TAMs	HSPA1A	1173	1554	197
+AT15	source	Angiogenic TAMs	HSPA8	1173	216	144
+AT15	source	Angiogenic TAMs	IBSP	1173	189	68
+AT15	source	Angiogenic TAMs	ICAM1	1173	199	143
+AT15	source	Angiogenic TAMs	IL16	1173	77	68
+AT15	source	Angiogenic TAMs	IL18	1173	322	195
+AT15	source	Angiogenic TAMs	IL1B	1173	191	62
+AT15	source	Angiogenic TAMs	ITGAV	1173	890	457
+AT15	source	Angiogenic TAMs	ITGB2	1173	375	258
+AT15	source	Angiogenic TAMs	ITGB3BP	1173	275	177
+AT15	source	Angiogenic TAMs	JAG1	1173	185	111
+AT15	source	Angiogenic TAMs	LAMA2	1173	87	62
+AT15	source	Angiogenic TAMs	LAMC1	1173	308	207
+AT15	source	Angiogenic TAMs	LGALS1	1173	544	290
+AT15	source	Angiogenic TAMs	LGALS3	1173	331	220
+AT15	source	Angiogenic TAMs	LGALS8	1173	320	245
+AT15	source	Angiogenic TAMs	LGALS9	1173	130	110
+AT15	source	Angiogenic TAMs	LMAN1	1173	232	175
+AT15	source	Angiogenic TAMs	LPL	1173	229	133
+AT15	source	Angiogenic TAMs	LRIG2	1173	160	133
+AT15	source	Angiogenic TAMs	LRP1B	1173	420	69
+AT15	source	Angiogenic TAMs	LRPAP1	1173	142	123
+AT15	source	Angiogenic TAMs	MAML2	1173	4643	876
+AT15	source	Angiogenic TAMs	MELTF	1173	197	161
+AT15	source	Angiogenic TAMs	MIF	1173	462	278
+AT15	source	Angiogenic TAMs	NAMPT	1173	3580	716
+AT15	source	Angiogenic TAMs	NCAM1	1173	171	70
+AT15	source	Angiogenic TAMs	NECTIN2	1173	342	246
+AT15	source	Angiogenic TAMs	NLGN1	1173	258	60
+AT15	source	Angiogenic TAMs	NRXN1	1173	435	69
+AT15	source	Angiogenic TAMs	NRXN3	1173	351	79
+AT15	source	Angiogenic TAMs	NUCB2	1173	70	63
+AT15	source	Angiogenic TAMs	OMG	1173	89	78
+AT15	source	Angiogenic TAMs	OSM	1173	111	63
+AT15	source	Angiogenic TAMs	P4HB	1173	560	370
+AT15	source	Angiogenic TAMs	PAM	1173	1376	498
+AT15	source	Angiogenic TAMs	PDGFB	1173	377	210
+AT15	source	Angiogenic TAMs	PDGFC	1173	192	120
+AT15	source	Angiogenic TAMs	PKM	1173	1384	671
+AT15	source	Angiogenic TAMs	PLAU	1173	305	144
+AT15	source	Angiogenic TAMs	PLTP	1173	491	288
+AT15	source	Angiogenic TAMs	PROS1	1173	123	84
+AT15	source	Angiogenic TAMs	PSAP	1173	2668	823
+AT15	source	Angiogenic TAMs	PSEN1	1173	794	476
+AT15	source	Angiogenic TAMs	PTDSS1	1173	170	140
+AT15	source	Angiogenic TAMs	PTPN6	1173	130	112
+AT15	source	Angiogenic TAMs	RPS19	1173	525	302
+AT15	source	Angiogenic TAMs	RTN4	1173	1629	693
+AT15	source	Angiogenic TAMs	S100A4	1173	96	70
+AT15	source	Angiogenic TAMs	SDC2	1173	1531	558
+AT15	source	Angiogenic TAMs	SEMA3C	1173	879	266
+AT15	source	Angiogenic TAMs	SEMA4B	1173	139	102
+AT15	source	Angiogenic TAMs	SEMA4C	1173	102	80
+AT15	source	Angiogenic TAMs	SEMA4D	1173	207	164
+AT15	source	Angiogenic TAMs	SEMA5A	1173	184	98
+AT15	source	Angiogenic TAMs	SEMA6B	1173	116	94
+AT15	source	Angiogenic TAMs	SERPINE1	1173	1159	235
+AT15	source	Angiogenic TAMs	SIRPA	1173	576	390
+AT15	source	Angiogenic TAMs	SIRPB2	1173	206	140
+AT15	source	Angiogenic TAMs	SLC6A8	1173	142	98
+AT15	source	Angiogenic TAMs	SPP1	1173	19064	954
+AT15	source	Angiogenic TAMs	SPTAN1	1173	585	351
+AT15	source	Angiogenic TAMs	ST6GAL1	1173	1000	360
+AT15	source	Angiogenic TAMs	TFPI	1173	261	113
+AT15	source	Angiogenic TAMs	TG	1173	311	222
+AT15	source	Angiogenic TAMs	TGFB1	1173	474	315
+AT15	source	Angiogenic TAMs	TGS1	1173	176	141
+AT15	source	Angiogenic TAMs	THBS1	1173	1514	254
+AT15	source	Angiogenic TAMs	TIMP1	1173	355	193
+AT15	source	Angiogenic TAMs	TIMP2	1173	610	397
+AT15	source	Angiogenic TAMs	TLN1	1173	262	225
+AT15	source	Angiogenic TAMs	TNFSF13B	1173	206	151
+AT15	source	Angiogenic TAMs	TXLNA	1173	131	115
+AT15	source	Angiogenic TAMs	VCAN	1173	4438	678
+AT15	source	Angiogenic TAMs	VCL	1173	170	124
+AT15	source	Angiogenic TAMs	VEGFA	1173	1377	558
+AT15	source	Angiogenic TAMs	VEGFB	1173	182	157
+AT15	source	Angiogenic TAMs	VIM	1173	1264	594
+AT15	source	Angiogenic TAMs	WNT2B	1173	265	161
+AT15	source	Angiogenic TAMs	WNT5A	1173	759	370
+AT15	source	Angiogenic TAMs	YBX1	1173	223	184
+AT15	source	Naïve T cells	A2M	49	9	7
+AT15	source	Naïve T cells	ACTR2	49	22	18
+AT15	source	Naïve T cells	ADAM10	49	20	16
+AT15	source	Naïve T cells	ADAM17	49	8	6
+AT15	source	Naïve T cells	ADAM23	49	7	3
+AT15	source	Naïve T cells	AFDN	49	4	3
+AT15	source	Naïve T cells	ANXA1	49	16	13
+AT15	source	Naïve T cells	APOC1	49	4	4
+AT15	source	Naïve T cells	APOE	49	5	3
+AT15	source	Naïve T cells	APP	49	3	3
+AT15	source	Naïve T cells	ARF1	49	4	4
+AT15	source	Naïve T cells	ARF6	49	5	5
+AT15	source	Naïve T cells	ARPC5	49	6	6
+AT15	source	Naïve T cells	B2M	49	140	40
+AT15	source	Naïve T cells	BSG	49	5	5
+AT15	source	Naïve T cells	CALCB	49	8	3
+AT15	source	Naïve T cells	CALM1	49	27	19
+AT15	source	Naïve T cells	CALR	49	5	5
+AT15	source	Naïve T cells	CCL5	49	5	4
+AT15	source	Naïve T cells	CD40LG	49	4	3
+AT15	source	Naïve T cells	CD47	49	21	17
+AT15	source	Naïve T cells	CD55	49	23	16
+AT15	source	Naïve T cells	CD96	49	76	34
+AT15	source	Naïve T cells	CD99	49	14	10
+AT15	source	Naïve T cells	CIRBP	49	14	13
+AT15	source	Naïve T cells	CKLF	49	9	7
+AT15	source	Naïve T cells	COPA	49	10	10
+AT15	source	Naïve T cells	DSCAM	49	4	3
+AT15	source	Naïve T cells	EDA	49	14	8
+AT15	source	Naïve T cells	FAM3C	49	5	5
+AT15	source	Naïve T cells	FARP2	49	6	4
+AT15	source	Naïve T cells	GNAI2	49	9	7
+AT15	source	Naïve T cells	GNAS	49	41	28
+AT15	source	Naïve T cells	GPI	49	5	4
+AT15	source	Naïve T cells	GSTO1	49	4	4
+AT15	source	Naïve T cells	GZMA	49	3	3
+AT15	source	Naïve T cells	HLA-A	49	79	32
+AT15	source	Naïve T cells	HLA-B	49	66	29
+AT15	source	Naïve T cells	HMGB1	49	23	13
+AT15	source	Naïve T cells	HSPA1A	49	11	6
+AT15	source	Naïve T cells	HSPA8	49	11	9
+AT15	source	Naïve T cells	IL15RA	49	5	3
+AT15	source	Naïve T cells	IL16	49	6	5
+AT15	source	Naïve T cells	ITGAV	49	5	5
+AT15	source	Naïve T cells	ITGB2	49	7	7
+AT15	source	Naïve T cells	ITGB3BP	49	5	4
+AT15	source	Naïve T cells	JAML	49	7	5
+AT15	source	Naïve T cells	LGALS8	49	5	5
+AT15	source	Naïve T cells	LMAN1	49	6	4
+AT15	source	Naïve T cells	LRIG1	49	15	11
+AT15	source	Naïve T cells	LRIG2	49	4	4
+AT15	source	Naïve T cells	LTB	49	16	12
+AT15	source	Naïve T cells	LTBP3	49	5	5
+AT15	source	Naïve T cells	MAML2	49	144	35
+AT15	source	Naïve T cells	MIF	49	20	6
+AT15	source	Naïve T cells	NCAM1	49	4	4
+AT15	source	Naïve T cells	NELL2	49	18	13
+AT15	source	Naïve T cells	NRXN1	49	7	3
+AT15	source	Naïve T cells	NRXN3	49	6	3
+AT15	source	Naïve T cells	NUCB2	49	6	5
+AT15	source	Naïve T cells	P4HB	49	5	4
+AT15	source	Naïve T cells	PAM	49	16	11
+AT15	source	Naïve T cells	PKM	49	6	5
+AT15	source	Naïve T cells	PSAP	49	7	7
+AT15	source	Naïve T cells	PSEN1	49	16	12
+AT15	source	Naïve T cells	PTDSS1	49	5	5
+AT15	source	Naïve T cells	PTPN6	49	3	3
+AT15	source	Naïve T cells	RPS19	49	89	22
+AT15	source	Naïve T cells	RTN4	49	7	7
+AT15	source	Naïve T cells	S100A4	49	15	7
+AT15	source	Naïve T cells	SELL	49	18	10
+AT15	source	Naïve T cells	SEMA4D	49	42	24
+AT15	source	Naïve T cells	SPP1	49	9	9
+AT15	source	Naïve T cells	SPTAN1	49	18	16
+AT15	source	Naïve T cells	ST6GAL1	49	38	24
+AT15	source	Naïve T cells	TG	49	5	5
+AT15	source	Naïve T cells	TGFB1	49	13	9
+AT15	source	Naïve T cells	TGS1	49	5	3
+AT15	source	Naïve T cells	TIGIT	49	4	3
+AT15	source	Naïve T cells	TLN1	49	10	10
+AT15	source	Naïve T cells	TXLNA	49	4	4
+AT15	source	Naïve T cells	VCL	49	5	5
+AT15	source	Naïve T cells	VEGFB	49	4	4
+AT15	source	Naïve T cells	VIM	49	18	13
+AT15	source	Naïve T cells	YBX1	49	9	9
+AT15	source	Stress-response TAMs	A2M	384	197	107
+AT15	source	Stress-response TAMs	ACTR2	384	231	136
+AT15	source	Stress-response TAMs	ADAM10	384	244	149
+AT15	source	Stress-response TAMs	ADAM17	384	333	163
+AT15	source	Stress-response TAMs	ADAM9	384	503	237
+AT15	source	Stress-response TAMs	ADM	384	729	246
+AT15	source	Stress-response TAMs	AFDN	384	60	51
+AT15	source	Stress-response TAMs	AGTRAP	384	21	21
+AT15	source	Stress-response TAMs	ALCAM	384	402	158
+AT15	source	Stress-response TAMs	ANGPTL4	384	188	104
+AT15	source	Stress-response TAMs	ANOS1	384	71	52
+AT15	source	Stress-response TAMs	ANXA1	384	499	155
+AT15	source	Stress-response TAMs	APOC1	384	324	138
+AT15	source	Stress-response TAMs	APOC2	384	135	60
+AT15	source	Stress-response TAMs	APOE	384	1410	252
+AT15	source	Stress-response TAMs	APP	384	553	170
+AT15	source	Stress-response TAMs	ARF1	384	139	102
+AT15	source	Stress-response TAMs	ARF6	384	43	37
+AT15	source	Stress-response TAMs	ARPC5	384	151	111
+AT15	source	Stress-response TAMs	B2M	384	1328	308
+AT15	source	Stress-response TAMs	BSG	384	62	52
+AT15	source	Stress-response TAMs	C1QB	384	187	104
+AT15	source	Stress-response TAMs	C3	384	175	104
+AT15	source	Stress-response TAMs	CALM1	384	144	98
+AT15	source	Stress-response TAMs	CALM3	384	42	35
+AT15	source	Stress-response TAMs	CALR	384	173	111
+AT15	source	Stress-response TAMs	CD14	384	227	99
+AT15	source	Stress-response TAMs	CD47	384	70	53
+AT15	source	Stress-response TAMs	CD55	384	100	60
+AT15	source	Stress-response TAMs	CD99	384	166	110
+AT15	source	Stress-response TAMs	CIRBP	384	80	72
+AT15	source	Stress-response TAMs	CKLF	384	44	35
+AT15	source	Stress-response TAMs	COL27A1	384	147	92
+AT15	source	Stress-response TAMs	COPA	384	260	155
+AT15	source	Stress-response TAMs	CSF1	384	72	35
+AT15	source	Stress-response TAMs	CXCL16	384	124	90
+AT15	source	Stress-response TAMs	CXCL8	384	544	135
+AT15	source	Stress-response TAMs	DSCAM	384	25	20
+AT15	source	Stress-response TAMs	EDA	384	34	21
+AT15	source	Stress-response TAMs	ENTPD1	384	37	27
+AT15	source	Stress-response TAMs	ETV5	384	54	41
+AT15	source	Stress-response TAMs	F13A1	384	34	23
+AT15	source	Stress-response TAMs	FABP5	384	193	106
+AT15	source	Stress-response TAMs	FAM3C	384	68	53
+AT15	source	Stress-response TAMs	FARP2	384	41	33
+AT15	source	Stress-response TAMs	FGF11	384	26	25
+AT15	source	Stress-response TAMs	GAS6	384	36	31
+AT15	source	Stress-response TAMs	GDF15	384	27	21
+AT15	source	Stress-response TAMs	GNAI2	384	149	104
+AT15	source	Stress-response TAMs	GNAS	384	386	201
+AT15	source	Stress-response TAMs	GPI	384	365	193
+AT15	source	Stress-response TAMs	GRN	384	212	125
+AT15	source	Stress-response TAMs	GSTO1	384	82	71
+AT15	source	Stress-response TAMs	GSTP1	384	72	62
+AT15	source	Stress-response TAMs	HBEGF	384	73	47
+AT15	source	Stress-response TAMs	HEBP1	384	33	26
+AT15	source	Stress-response TAMs	HLA-A	384	597	227
+AT15	source	Stress-response TAMs	HLA-B	384	469	216
+AT15	source	Stress-response TAMs	HMGB1	384	206	124
+AT15	source	Stress-response TAMs	HSPA1A	384	5457	310
+AT15	source	Stress-response TAMs	HSPA8	384	408	166
+AT15	source	Stress-response TAMs	IBSP	384	54	29
+AT15	source	Stress-response TAMs	ICAM1	384	119	72
+AT15	source	Stress-response TAMs	IL18	384	137	71
+AT15	source	Stress-response TAMs	IL1B	384	55	28
+AT15	source	Stress-response TAMs	ITGAV	384	334	153
+AT15	source	Stress-response TAMs	ITGB2	384	125	88
+AT15	source	Stress-response TAMs	ITGB3BP	384	42	31
+AT15	source	Stress-response TAMs	JAG1	384	47	34
+AT15	source	Stress-response TAMs	LAMC1	384	45	37
+AT15	source	Stress-response TAMs	LGALS1	384	282	142
+AT15	source	Stress-response TAMs	LGALS3	384	231	124
+AT15	source	Stress-response TAMs	LGALS8	384	116	93
+AT15	source	Stress-response TAMs	LGALS9	384	39	31
+AT15	source	Stress-response TAMs	LMAN1	384	70	58
+AT15	source	Stress-response TAMs	LPL	384	107	63
+AT15	source	Stress-response TAMs	LRIG1	384	30	20
+AT15	source	Stress-response TAMs	LRIG2	384	46	39
+AT15	source	Stress-response TAMs	LRPAP1	384	61	50
+AT15	source	Stress-response TAMs	MAML2	384	809	232
+AT15	source	Stress-response TAMs	MELTF	384	60	50
+AT15	source	Stress-response TAMs	MFNG	384	25	24
+AT15	source	Stress-response TAMs	MIF	384	256	156
+AT15	source	Stress-response TAMs	NAMPT	384	1028	242
+AT15	source	Stress-response TAMs	NECTIN2	384	70	47
+AT15	source	Stress-response TAMs	NRXN3	384	31	21
+AT15	source	Stress-response TAMs	NUCB2	384	26	21
+AT15	source	Stress-response TAMs	OSM	384	48	32
+AT15	source	Stress-response TAMs	P4HB	384	228	140
+AT15	source	Stress-response TAMs	PAM	384	501	196
+AT15	source	Stress-response TAMs	PDGFB	384	180	93
+AT15	source	Stress-response TAMs	PKM	384	421	216
+AT15	source	Stress-response TAMs	PLAU	384	180	80
+AT15	source	Stress-response TAMs	PLTP	384	91	58
+AT15	source	Stress-response TAMs	PSAP	384	1575	300
+AT15	source	Stress-response TAMs	PSEN1	384	197	126
+AT15	source	Stress-response TAMs	PTDSS1	384	22	22
+AT15	source	Stress-response TAMs	PTGS2	384	53	29
+AT15	source	Stress-response TAMs	PTPN6	384	44	38
+AT15	source	Stress-response TAMs	RPS19	384	276	170
+AT15	source	Stress-response TAMs	RTN4	384	684	258
+AT15	source	Stress-response TAMs	S100A4	384	65	44
+AT15	source	Stress-response TAMs	SDC2	384	177	99
+AT15	source	Stress-response TAMs	SEMA3C	384	142	72
+AT15	source	Stress-response TAMs	SEMA4C	384	34	28
+AT15	source	Stress-response TAMs	SEMA4D	384	109	81
+AT15	source	Stress-response TAMs	SEMA5A	384	28	20
+AT15	source	Stress-response TAMs	SEMA6B	384	56	43
+AT15	source	Stress-response TAMs	SEMA7A	384	25	22
+AT15	source	Stress-response TAMs	SERPINE1	384	571	119
+AT15	source	Stress-response TAMs	SIRPA	384	126	93
+AT15	source	Stress-response TAMs	SLC6A8	384	89	60
+AT15	source	Stress-response TAMs	SPP1	384	13008	345
+AT15	source	Stress-response TAMs	SPTAN1	384	121	80
+AT15	source	Stress-response TAMs	ST6GAL1	384	315	130
+AT15	source	Stress-response TAMs	TGFB1	384	120	81
+AT15	source	Stress-response TAMs	TGS1	384	48	37
+AT15	source	Stress-response TAMs	TIMP1	384	73	54
+AT15	source	Stress-response TAMs	TIMP2	384	215	137
+AT15	source	Stress-response TAMs	TLN1	384	96	78
+AT15	source	Stress-response TAMs	TNFSF13B	384	39	31
+AT15	source	Stress-response TAMs	TNFSF14	384	36	23
+AT15	source	Stress-response TAMs	TNFSF9	384	31	20
+AT15	source	Stress-response TAMs	TXLNA	384	40	35
+AT15	source	Stress-response TAMs	VCAN	384	611	169
+AT15	source	Stress-response TAMs	VCL	384	32	26
+AT15	source	Stress-response TAMs	VEGFA	384	405	200
+AT15	source	Stress-response TAMs	VEGFB	384	80	70
+AT15	source	Stress-response TAMs	VIM	384	589	236
+AT15	source	Stress-response TAMs	WNT5A	384	81	58
+AT15	source	Stress-response TAMs	YBX1	384	139	102
+AT15	source	T reg	ACTR2	25	21	11
+AT15	source	T reg	ADAM10	25	16	12
+AT15	source	T reg	ADAM12	25	9	5
+AT15	source	T reg	ADAM15	25	2	2
+AT15	source	T reg	ADAM17	25	11	6
+AT15	source	T reg	ADAM9	25	2	2
+AT15	source	T reg	ALCAM	25	5	4
+AT15	source	T reg	ANGPT2	25	4	3
+AT15	source	T reg	APOE	25	2	2
+AT15	source	T reg	ARF1	25	3	3
+AT15	source	T reg	ARF6	25	9	9
+AT15	source	T reg	ARPC5	25	9	7
+AT15	source	T reg	B2M	25	122	20
+AT15	source	T reg	C1QB	25	2	2
+AT15	source	T reg	CALM1	25	11	8
+AT15	source	T reg	CALM3	25	3	2
+AT15	source	T reg	CALR	25	6	4
+AT15	source	T reg	CCL28	25	2	2
+AT15	source	T reg	CD47	25	17	11
+AT15	source	T reg	CD55	25	5	3
+AT15	source	T reg	CD96	25	39	15
+AT15	source	T reg	CD99	25	12	8
+AT15	source	T reg	CEACAM1	25	5	5
+AT15	source	T reg	CIRBP	25	9	9
+AT15	source	T reg	CKLF	25	8	4
+AT15	source	T reg	CNTN2	25	2	2
+AT15	source	T reg	COL18A1	25	3	3
+AT15	source	T reg	COL1A2	25	2	2
+AT15	source	T reg	COL5A1	25	2	2
+AT15	source	T reg	COL6A2	25	2	2
+AT15	source	T reg	COL9A2	25	2	2
+AT15	source	T reg	COPA	25	7	6
+AT15	source	T reg	CSF1	25	3	3
+AT15	source	T reg	DKK3	25	2	2
+AT15	source	T reg	ENHO	25	2	2
+AT15	source	T reg	ENTPD1	25	21	12
+AT15	source	T reg	FARP2	25	3	3
+AT15	source	T reg	GNAI2	25	8	5
+AT15	source	T reg	GNAS	25	16	11
+AT15	source	T reg	GPI	25	4	3
+AT15	source	T reg	GSTO1	25	3	2
+AT15	source	T reg	HLA-A	25	61	19
+AT15	source	T reg	HLA-B	25	64	18
+AT15	source	T reg	HMGB1	25	9	8
+AT15	source	T reg	HSPA1A	25	3	3
+AT15	source	T reg	HSPA8	25	7	6
+AT15	source	T reg	IL15RA	25	3	2
+AT15	source	T reg	IL16	25	6	5
+AT15	source	T reg	ITGAV	25	3	2
+AT15	source	T reg	ITGB2	25	4	4
+AT15	source	T reg	JAM3	25	2	2
+AT15	source	T reg	JAML	25	6	4
+AT15	source	T reg	LGALS1	25	6	2
+AT15	source	T reg	LGALS3	25	3	2
+AT15	source	T reg	LGALS8	25	3	3
+AT15	source	T reg	LIPC	25	4	3
+AT15	source	T reg	LMAN1	25	3	2
+AT15	source	T reg	LRIG1	25	7	4
+AT15	source	T reg	LRIG2	25	3	3
+AT15	source	T reg	LRPAP1	25	4	4
+AT15	source	T reg	LTB	25	15	7
+AT15	source	T reg	MAML2	25	17	10
+AT15	source	T reg	MIF	25	5	5
+AT15	source	T reg	NAMPT	25	26	10
+AT15	source	T reg	NRXN1	25	4	4
+AT15	source	T reg	NRXN3	25	2	2
+AT15	source	T reg	NTNG2	25	4	2
+AT15	source	T reg	P4HB	25	4	3
+AT15	source	T reg	PAM	25	34	17
+AT15	source	T reg	PKM	25	7	5
+AT15	source	T reg	PSAP	25	6	6
+AT15	source	T reg	PSEN1	25	13	7
+AT15	source	T reg	PTDSS1	25	8	5
+AT15	source	T reg	PTPN6	25	6	3
+AT15	source	T reg	RPS19	25	28	16
+AT15	source	T reg	RTN4	25	8	4
+AT15	source	T reg	S100A4	25	23	9
+AT15	source	T reg	SELL	25	5	4
+AT15	source	T reg	SEMA3A	25	2	2
+AT15	source	T reg	SEMA4B	25	3	2
+AT15	source	T reg	SEMA4D	25	15	11
+AT15	source	T reg	SEMA5A	25	3	2
+AT15	source	T reg	SIRPG	25	9	6
+AT15	source	T reg	SPON2	25	4	3
+AT15	source	T reg	SPP1	25	3	3
+AT15	source	T reg	SPTAN1	25	10	9
+AT15	source	T reg	ST6GAL1	25	18	13
+AT15	source	T reg	TG	25	12	8
+AT15	source	T reg	TGFB1	25	7	5
+AT15	source	T reg	TGS1	25	5	4
+AT15	source	T reg	TIGIT	25	10	7
+AT15	source	T reg	TIMP1	25	6	4
+AT15	source	T reg	TLN1	25	7	6
+AT15	source	T reg	TNF	25	3	2
+AT15	source	T reg	TNFSF10	25	6	5
+AT15	source	T reg	TNFSF12	25	2	2
+AT15	source	T reg	VIM	25	13	7
+AT15	source	T reg	YBX1	25	7	6
+AT15	target	AC-gliosis-like 1	ABCA1	743	1485	379
+AT15	target	AC-gliosis-like 1	ACKR3	743	86	65
+AT15	target	AC-gliosis-like 1	ACVR1	743	152	90
+AT15	target	AC-gliosis-like 1	ACVR1B	743	198	146
+AT15	target	AC-gliosis-like 1	ADCY1	743	363	169
+AT15	target	AC-gliosis-like 1	ADCY8	743	501	187
+AT15	target	AC-gliosis-like 1	ADCY9	743	663	305
+AT15	target	AC-gliosis-like 1	ADGRE5	743	136	87
+AT15	target	AC-gliosis-like 1	ADGRV1	743	1550	306
+AT15	target	AC-gliosis-like 1	ADORA1	743	146	100
+AT15	target	AC-gliosis-like 1	ALK	743	225	61
+AT15	target	AC-gliosis-like 1	AMFR	743	362	230
+AT15	target	AC-gliosis-like 1	ANTXR1	743	380	214
+AT15	target	AC-gliosis-like 1	APLP2	743	869	391
+AT15	target	AC-gliosis-like 1	AQP1	743	76	38
+AT15	target	AC-gliosis-like 1	AR	743	327	156
+AT15	target	AC-gliosis-like 1	AXL	743	97	56
+AT15	target	AC-gliosis-like 1	C1QBP	743	136	111
+AT15	target	AC-gliosis-like 1	C5AR1	743	170	84
+AT15	target	AC-gliosis-like 1	CACNA1C	743	601	172
+AT15	target	AC-gliosis-like 1	CADM1	743	2760	490
+AT15	target	AC-gliosis-like 1	CALCRL	743	324	119
+AT15	target	AC-gliosis-like 1	CAV1	743	176	88
+AT15	target	AC-gliosis-like 1	CD44	743	2904	498
+AT15	target	AC-gliosis-like 1	CD46	743	490	276
+AT15	target	AC-gliosis-like 1	CD47	743	540	286
+AT15	target	AC-gliosis-like 1	CD63	743	1897	499
+AT15	target	AC-gliosis-like 1	CD72	743	44	39
+AT15	target	AC-gliosis-like 1	CD74	743	95	58
+AT15	target	AC-gliosis-like 1	CD81	743	743	343
+AT15	target	AC-gliosis-like 1	CD82	743	116	77
+AT15	target	AC-gliosis-like 1	CD9	743	358	207
+AT15	target	AC-gliosis-like 1	CD96	743	147	80
+AT15	target	AC-gliosis-like 1	CD99L2	743	235	167
+AT15	target	AC-gliosis-like 1	CDH11	743	1024	290
+AT15	target	AC-gliosis-like 1	CELSR1	743	106	65
+AT15	target	AC-gliosis-like 1	CELSR2	743	149	118
+AT15	target	AC-gliosis-like 1	CHL1	743	4260	578
+AT15	target	AC-gliosis-like 1	CHRM3	743	3064	471
+AT15	target	AC-gliosis-like 1	CLEC2D	743	158	124
+AT15	target	AC-gliosis-like 1	CNR1	743	462	193
+AT15	target	AC-gliosis-like 1	CNTNAP1	743	180	139
+AT15	target	AC-gliosis-like 1	COLEC12	743	63	45
+AT15	target	AC-gliosis-like 1	CXADR	743	159	94
+AT15	target	AC-gliosis-like 1	DAG1	743	397	231
+AT15	target	AC-gliosis-like 1	DCBLD2	743	1639	385
+AT15	target	AC-gliosis-like 1	DCC	743	691	99
+AT15	target	AC-gliosis-like 1	DPP4	743	138	88
+AT15	target	AC-gliosis-like 1	EDNRA	743	119	71
+AT15	target	AC-gliosis-like 1	EGFR	743	1118	332
+AT15	target	AC-gliosis-like 1	EPHA4	743	1703	367
+AT15	target	AC-gliosis-like 1	EPHA7	743	115	47
+AT15	target	AC-gliosis-like 1	EPHB1	743	558	209
+AT15	target	AC-gliosis-like 1	EPHB2	743	628	288
+AT15	target	AC-gliosis-like 1	ERAP1	743	136	105
+AT15	target	AC-gliosis-like 1	ERBB2	743	141	104
+AT15	target	AC-gliosis-like 1	ERBB4	743	484	127
+AT15	target	AC-gliosis-like 1	ESR1	743	73	55
+AT15	target	AC-gliosis-like 1	F2R	743	70	63
+AT15	target	AC-gliosis-like 1	F3	743	638	241
+AT15	target	AC-gliosis-like 1	FAS	743	141	73
+AT15	target	AC-gliosis-like 1	FGFR1	743	733	327
+AT15	target	AC-gliosis-like 1	FGFR2	743	230	143
+AT15	target	AC-gliosis-like 1	FZD3	743	537	262
+AT15	target	AC-gliosis-like 1	FZD6	743	201	122
+AT15	target	AC-gliosis-like 1	FZD7	743	122	88
+AT15	target	AC-gliosis-like 1	FZD8	743	53	46
+AT15	target	AC-gliosis-like 1	GJB2	743	74	39
+AT15	target	AC-gliosis-like 1	GLRA2	743	95	51
+AT15	target	AC-gliosis-like 1	GPC1	743	832	341
+AT15	target	AC-gliosis-like 1	GPC4	743	148	77
+AT15	target	AC-gliosis-like 1	GPNMB	743	87	48
+AT15	target	AC-gliosis-like 1	GRIN2B	743	485	172
+AT15	target	AC-gliosis-like 1	GRIN2D	743	47	38
+AT15	target	AC-gliosis-like 1	GRM7	743	166	84
+AT15	target	AC-gliosis-like 1	HAVCR2	743	159	103
+AT15	target	AC-gliosis-like 1	IGF1R	743	473	243
+AT15	target	AC-gliosis-like 1	IGF2R	743	499	261
+AT15	target	AC-gliosis-like 1	IL13RA2	743	64	54
+AT15	target	AC-gliosis-like 1	IL17RC	743	135	107
+AT15	target	AC-gliosis-like 1	IL1R1	743	533	155
+AT15	target	AC-gliosis-like 1	IL1RAP	743	1067	361
+AT15	target	AC-gliosis-like 1	IL1RAPL1	743	566	125
+AT15	target	AC-gliosis-like 1	IL6R	743	180	121
+AT15	target	AC-gliosis-like 1	IL6ST	743	903	357
+AT15	target	AC-gliosis-like 1	INSR	743	327	196
+AT15	target	AC-gliosis-like 1	ITGA2	743	117	50
+AT15	target	AC-gliosis-like 1	ITGA2B	743	47	43
+AT15	target	AC-gliosis-like 1	ITGA3	743	1042	277
+AT15	target	AC-gliosis-like 1	ITGA5	743	283	145
+AT15	target	AC-gliosis-like 1	ITGA6	743	116	81
+AT15	target	AC-gliosis-like 1	ITGA7	743	834	340
+AT15	target	AC-gliosis-like 1	ITGA9	743	398	172
+AT15	target	AC-gliosis-like 1	ITGAV	743	1048	347
+AT15	target	AC-gliosis-like 1	ITGB1	743	507	250
+AT15	target	AC-gliosis-like 1	ITGB4	743	113	85
+AT15	target	AC-gliosis-like 1	ITGB5	743	76	53
+AT15	target	AC-gliosis-like 1	ITGB8	743	2757	494
+AT15	target	AC-gliosis-like 1	JMJD6	743	79	65
+AT15	target	AC-gliosis-like 1	KCND2	743	1866	284
+AT15	target	AC-gliosis-like 1	KCNQ3	743	688	195
+AT15	target	AC-gliosis-like 1	KCNQ5	743	450	114
+AT15	target	AC-gliosis-like 1	KLRD1	743	69	49
+AT15	target	AC-gliosis-like 1	KREMEN1	743	119	85
+AT15	target	AC-gliosis-like 1	LAMP1	743	503	282
+AT15	target	AC-gliosis-like 1	LDLR	743	154	93
+AT15	target	AC-gliosis-like 1	LIFR	743	1186	354
+AT15	target	AC-gliosis-like 1	LPP	743	4834	607
+AT15	target	AC-gliosis-like 1	LRP1	743	678	337
+AT15	target	AC-gliosis-like 1	LRP10	743	185	138
+AT15	target	AC-gliosis-like 1	LRP4	743	179	110
+AT15	target	AC-gliosis-like 1	LRP5	743	173	130
+AT15	target	AC-gliosis-like 1	LRP6	743	492	266
+AT15	target	AC-gliosis-like 1	LRP8	743	416	202
+AT15	target	AC-gliosis-like 1	LRRC4C	743	1449	323
+AT15	target	AC-gliosis-like 1	MADCAM1	743	51	41
+AT15	target	AC-gliosis-like 1	MCAM	743	106	77
+AT15	target	AC-gliosis-like 1	MCFD2	743	257	177
+AT15	target	AC-gliosis-like 1	MERTK	743	148	104
+AT15	target	AC-gliosis-like 1	MET	743	327	130
+AT15	target	AC-gliosis-like 1	MRC2	743	1307	427
+AT15	target	AC-gliosis-like 1	MTTP	743	47	41
+AT15	target	AC-gliosis-like 1	NCAM2	743	1469	272
+AT15	target	AC-gliosis-like 1	NCSTN	743	144	112
+AT15	target	AC-gliosis-like 1	NECTIN1	743	80	68
+AT15	target	AC-gliosis-like 1	NECTIN2	743	134	95
+AT15	target	AC-gliosis-like 1	NLGN1	743	9234	611
+AT15	target	AC-gliosis-like 1	NLGN2	743	240	172
+AT15	target	AC-gliosis-like 1	NLGN3	743	147	114
+AT15	target	AC-gliosis-like 1	NOTCH1	743	120	96
+AT15	target	AC-gliosis-like 1	NOTCH2	743	618	309
+AT15	target	AC-gliosis-like 1	NOTCH3	743	96	78
+AT15	target	AC-gliosis-like 1	NRCAM	743	18639	680
+AT15	target	AC-gliosis-like 1	NRP1	743	1047	304
+AT15	target	AC-gliosis-like 1	NRP2	743	601	193
+AT15	target	AC-gliosis-like 1	NRXN1	743	3355	445
+AT15	target	AC-gliosis-like 1	NRXN2	743	206	143
+AT15	target	AC-gliosis-like 1	NRXN3	743	3285	301
+AT15	target	AC-gliosis-like 1	NT5E	743	105	73
+AT15	target	AC-gliosis-like 1	OPRM1	743	63	44
+AT15	target	AC-gliosis-like 1	OSMR	743	1377	413
+AT15	target	AC-gliosis-like 1	PARD3	743	1673	435
+AT15	target	AC-gliosis-like 1	PDE1C	743	157	73
+AT15	target	AC-gliosis-like 1	PDGFRA	743	402	175
+AT15	target	AC-gliosis-like 1	PILRA	743	136	102
+AT15	target	AC-gliosis-like 1	PILRB	743	640	337
+AT15	target	AC-gliosis-like 1	PLAUR	743	73	58
+AT15	target	AC-gliosis-like 1	PLD1	743	102	60
+AT15	target	AC-gliosis-like 1	PLXNA1	743	253	178
+AT15	target	AC-gliosis-like 1	PLXNA2	743	967	298
+AT15	target	AC-gliosis-like 1	PLXNA3	743	261	197
+AT15	target	AC-gliosis-like 1	PLXNA4	743	3082	464
+AT15	target	AC-gliosis-like 1	PLXNB1	743	161	126
+AT15	target	AC-gliosis-like 1	PLXNB2	743	191	142
+AT15	target	AC-gliosis-like 1	PLXNC1	743	66	60
+AT15	target	AC-gliosis-like 1	PLXND1	743	155	104
+AT15	target	AC-gliosis-like 1	PODXL	743	463	200
+AT15	target	AC-gliosis-like 1	PRLR	743	82	49
+AT15	target	AC-gliosis-like 1	PTK7	743	255	161
+AT15	target	AC-gliosis-like 1	PTPRA	743	1266	449
+AT15	target	AC-gliosis-like 1	PTPRJ	743	1100	373
+AT15	target	AC-gliosis-like 1	PTPRK	743	535	223
+AT15	target	AC-gliosis-like 1	PTPRS	743	1405	471
+AT15	target	AC-gliosis-like 1	PTPRZ1	743	8445	620
+AT15	target	AC-gliosis-like 1	PVR	743	56	53
+AT15	target	AC-gliosis-like 1	RACK1	743	777	385
+AT15	target	AC-gliosis-like 1	RAMP1	743	793	264
+AT15	target	AC-gliosis-like 1	RHBDF2	743	54	40
+AT15	target	AC-gliosis-like 1	RIPK1	743	361	231
+AT15	target	AC-gliosis-like 1	ROBO1	743	1416	336
+AT15	target	AC-gliosis-like 1	ROBO3	743	143	113
+AT15	target	AC-gliosis-like 1	ROR1	743	1736	383
+AT15	target	AC-gliosis-like 1	ROR2	743	131	60
+AT15	target	AC-gliosis-like 1	RPSA	743	489	294
+AT15	target	AC-gliosis-like 1	RXRA	743	105	80
+AT15	target	AC-gliosis-like 1	RYK	743	571	312
+AT15	target	AC-gliosis-like 1	SCARB1	743	134	110
+AT15	target	AC-gliosis-like 1	SCN8A	743	450	223
+AT15	target	AC-gliosis-like 1	SDC2	743	147	82
+AT15	target	AC-gliosis-like 1	SDC3	743	540	260
+AT15	target	AC-gliosis-like 1	SDC4	743	127	77
+AT15	target	AC-gliosis-like 1	SEMA4C	743	94	82
+AT15	target	AC-gliosis-like 1	SIRPA	743	130	98
+AT15	target	AC-gliosis-like 1	SLC16A1	743	481	243
+AT15	target	AC-gliosis-like 1	SLC16A7	743	131	88
+AT15	target	AC-gliosis-like 1	SMAP1	743	552	292
+AT15	target	AC-gliosis-like 1	SORL1	743	216	133
+AT15	target	AC-gliosis-like 1	SORT1	743	926	348
+AT15	target	AC-gliosis-like 1	STX1A	743	74	69
+AT15	target	AC-gliosis-like 1	STX3	743	61	46
+AT15	target	AC-gliosis-like 1	STX4	743	179	146
+AT15	target	AC-gliosis-like 1	TFRC	743	339	221
+AT15	target	AC-gliosis-like 1	TGFBR1	743	168	105
+AT15	target	AC-gliosis-like 1	TGFBR2	743	111	65
+AT15	target	AC-gliosis-like 1	TGFBR3	743	126	78
+AT15	target	AC-gliosis-like 1	THY1	743	128	88
+AT15	target	AC-gliosis-like 1	TNFRSF10B	743	192	127
+AT15	target	AC-gliosis-like 1	TNFRSF12A	743	854	350
+AT15	target	AC-gliosis-like 1	TNFRSF14	743	78	68
+AT15	target	AC-gliosis-like 1	TNFRSF19	743	368	169
+AT15	target	AC-gliosis-like 1	TNFRSF1A	743	515	287
+AT15	target	AC-gliosis-like 1	TNFRSF1B	743	45	38
+AT15	target	AC-gliosis-like 1	TNFRSF21	743	249	151
+AT15	target	AC-gliosis-like 1	TRADD	743	47	46
+AT15	target	AC-gliosis-like 1	TRAF2	743	58	50
+AT15	target	AC-gliosis-like 1	TRAF3	743	391	207
+AT15	target	AC-gliosis-like 1	TREM1	743	52	38
+AT15	target	AC-gliosis-like 1	TSHR	743	57	40
+AT15	target	AC-gliosis-like 1	TSPAN12	743	86	67
+AT15	target	AC-gliosis-like 1	TSPAN14	743	228	153
+AT15	target	AC-gliosis-like 1	TSPAN17	743	118	100
+AT15	target	AC-gliosis-like 1	TSPAN5	743	1244	367
+AT15	target	AC-gliosis-like 1	TYRO3	743	70	56
+AT15	target	AC-gliosis-like 1	UNC5B	743	99	81
+AT15	target	AC-gliosis-like 1	VANGL2	743	167	139
+AT15	target	AC-gliosis-like 1	VLDLR	743	96	81
+AT15	target	Gliosis-like	ABCA1	1486	4333	885
+AT15	target	Gliosis-like	ACKR1	1486	181	121
+AT15	target	Gliosis-like	ACKR3	1486	214	139
+AT15	target	Gliosis-like	ACVR1	1486	498	308
+AT15	target	Gliosis-like	ACVR1B	1486	487	341
+AT15	target	Gliosis-like	ADCY1	1486	428	238
+AT15	target	Gliosis-like	ADCY8	1486	988	363
+AT15	target	Gliosis-like	ADCY9	1486	1136	585
+AT15	target	Gliosis-like	ADGRE5	1486	299	218
+AT15	target	Gliosis-like	ADGRV1	1486	2271	606
+AT15	target	Gliosis-like	ADORA1	1486	235	167
+AT15	target	Gliosis-like	ALK	1486	309	156
+AT15	target	Gliosis-like	AMFR	1486	823	504
+AT15	target	Gliosis-like	ANTXR1	1486	910	493
+AT15	target	Gliosis-like	APLP2	1486	1721	745
+AT15	target	Gliosis-like	AQP1	1486	253	86
+AT15	target	Gliosis-like	AR	1486	702	353
+AT15	target	Gliosis-like	AXL	1486	385	209
+AT15	target	Gliosis-like	C1QBP	1486	277	212
+AT15	target	Gliosis-like	C5AR1	1486	479	271
+AT15	target	Gliosis-like	CACNA1C	1486	1568	505
+AT15	target	Gliosis-like	CADM1	1486	4983	1011
+AT15	target	Gliosis-like	CALCRL	1486	446	197
+AT15	target	Gliosis-like	CAV1	1486	948	359
+AT15	target	Gliosis-like	CD44	1486	7553	982
+AT15	target	Gliosis-like	CD46	1486	1050	586
+AT15	target	Gliosis-like	CD47	1486	1072	570
+AT15	target	Gliosis-like	CD63	1486	2525	818
+AT15	target	Gliosis-like	CD72	1486	121	89
+AT15	target	Gliosis-like	CD74	1486	211	139
+AT15	target	Gliosis-like	CD81	1486	1118	589
+AT15	target	Gliosis-like	CD82	1486	429	255
+AT15	target	Gliosis-like	CD9	1486	536	326
+AT15	target	Gliosis-like	CD96	1486	213	118
+AT15	target	Gliosis-like	CD99L2	1486	486	329
+AT15	target	Gliosis-like	CDH11	1486	1600	563
+AT15	target	Gliosis-like	CELSR1	1486	160	113
+AT15	target	Gliosis-like	CELSR2	1486	182	149
+AT15	target	Gliosis-like	CELSR3	1486	111	85
+AT15	target	Gliosis-like	CHL1	1486	5301	944
+AT15	target	Gliosis-like	CHRM3	1486	3142	684
+AT15	target	Gliosis-like	CLEC2D	1486	366	246
+AT15	target	Gliosis-like	CNR1	1486	353	187
+AT15	target	Gliosis-like	CNTNAP1	1486	376	293
+AT15	target	Gliosis-like	COLEC12	1486	196	119
+AT15	target	Gliosis-like	CXADR	1486	258	181
+AT15	target	Gliosis-like	DAG1	1486	790	476
+AT15	target	Gliosis-like	DCBLD2	1486	2762	735
+AT15	target	Gliosis-like	DCC	1486	828	186
+AT15	target	Gliosis-like	DPP4	1486	276	156
+AT15	target	Gliosis-like	EDAR	1486	120	83
+AT15	target	Gliosis-like	EDNRA	1486	331	165
+AT15	target	Gliosis-like	EDNRB	1486	108	78
+AT15	target	Gliosis-like	EGFR	1486	2547	703
+AT15	target	Gliosis-like	EPHA4	1486	2617	669
+AT15	target	Gliosis-like	EPHB1	1486	1019	447
+AT15	target	Gliosis-like	EPHB2	1486	1223	572
+AT15	target	Gliosis-like	ERAP1	1486	347	262
+AT15	target	Gliosis-like	ERBB2	1486	301	240
+AT15	target	Gliosis-like	ERBB4	1486	1114	246
+AT15	target	Gliosis-like	ESR1	1486	195	144
+AT15	target	Gliosis-like	F2R	1486	98	86
+AT15	target	Gliosis-like	F3	1486	1259	434
+AT15	target	Gliosis-like	FAP	1486	126	88
+AT15	target	Gliosis-like	FAS	1486	339	194
+AT15	target	Gliosis-like	FGFR1	1486	1726	718
+AT15	target	Gliosis-like	FGFR2	1486	415	230
+AT15	target	Gliosis-like	FZD3	1486	965	525
+AT15	target	Gliosis-like	FZD6	1486	480	295
+AT15	target	Gliosis-like	FZD7	1486	142	110
+AT15	target	Gliosis-like	GJB2	1486	162	86
+AT15	target	Gliosis-like	GPC1	1486	1438	594
+AT15	target	Gliosis-like	GPC4	1486	275	158
+AT15	target	Gliosis-like	GPNMB	1486	263	158
+AT15	target	Gliosis-like	GRIN2A	1486	162	82
+AT15	target	Gliosis-like	GRIN2B	1486	380	181
+AT15	target	Gliosis-like	GRIN2D	1486	101	83
+AT15	target	Gliosis-like	GRM7	1486	252	128
+AT15	target	Gliosis-like	HAVCR2	1486	346	211
+AT15	target	Gliosis-like	IGF1R	1486	1193	539
+AT15	target	Gliosis-like	IGF2R	1486	1176	585
+AT15	target	Gliosis-like	IL13RA2	1486	178	121
+AT15	target	Gliosis-like	IL17RC	1486	280	222
+AT15	target	Gliosis-like	IL1R1	1486	1655	495
+AT15	target	Gliosis-like	IL1RAP	1486	1634	572
+AT15	target	Gliosis-like	IL1RAPL1	1486	723	206
+AT15	target	Gliosis-like	IL6R	1486	363	251
+AT15	target	Gliosis-like	IL6ST	1486	2183	775
+AT15	target	Gliosis-like	INSR	1486	836	455
+AT15	target	Gliosis-like	ITGA1	1486	135	85
+AT15	target	Gliosis-like	ITGA2	1486	354	152
+AT15	target	Gliosis-like	ITGA2B	1486	96	75
+AT15	target	Gliosis-like	ITGA3	1486	3119	689
+AT15	target	Gliosis-like	ITGA5	1486	1296	412
+AT15	target	Gliosis-like	ITGA6	1486	263	173
+AT15	target	Gliosis-like	ITGA7	1486	1038	507
+AT15	target	Gliosis-like	ITGA9	1486	369	235
+AT15	target	Gliosis-like	ITGAV	1486	2408	744
+AT15	target	Gliosis-like	ITGAX	1486	141	82
+AT15	target	Gliosis-like	ITGB1	1486	1339	599
+AT15	target	Gliosis-like	ITGB4	1486	231	163
+AT15	target	Gliosis-like	ITGB5	1486	274	178
+AT15	target	Gliosis-like	ITGB8	1486	3974	829
+AT15	target	Gliosis-like	JMJD6	1486	304	240
+AT15	target	Gliosis-like	KCND2	1486	5723	753
+AT15	target	Gliosis-like	KCNQ1	1486	113	86
+AT15	target	Gliosis-like	KCNQ3	1486	1444	425
+AT15	target	Gliosis-like	KCNQ5	1486	695	199
+AT15	target	Gliosis-like	KLRD1	1486	120	87
+AT15	target	Gliosis-like	KREMEN1	1486	257	189
+AT15	target	Gliosis-like	LAMP1	1486	963	529
+AT15	target	Gliosis-like	LDLR	1486	443	216
+AT15	target	Gliosis-like	LIFR	1486	2429	680
+AT15	target	Gliosis-like	LPP	1486	9822	1164
+AT15	target	Gliosis-like	LRP1	1486	1152	637
+AT15	target	Gliosis-like	LRP10	1486	375	282
+AT15	target	Gliosis-like	LRP4	1486	297	204
+AT15	target	Gliosis-like	LRP5	1486	374	262
+AT15	target	Gliosis-like	LRP6	1486	854	501
+AT15	target	Gliosis-like	LRP8	1486	980	508
+AT15	target	Gliosis-like	LRRC4	1486	117	97
+AT15	target	Gliosis-like	LRRC4C	1486	2711	575
+AT15	target	Gliosis-like	MADCAM1	1486	144	122
+AT15	target	Gliosis-like	MCAM	1486	260	169
+AT15	target	Gliosis-like	MCFD2	1486	660	435
+AT15	target	Gliosis-like	MERTK	1486	319	201
+AT15	target	Gliosis-like	MET	1486	1308	440
+AT15	target	Gliosis-like	MRC2	1486	2217	788
+AT15	target	Gliosis-like	MTTP	1486	162	127
+AT15	target	Gliosis-like	NCAM2	1486	2528	494
+AT15	target	Gliosis-like	NCSTN	1486	320	246
+AT15	target	Gliosis-like	NECTIN1	1486	152	130
+AT15	target	Gliosis-like	NECTIN2	1486	402	249
+AT15	target	Gliosis-like	NLGN1	1486	10102	1001
+AT15	target	Gliosis-like	NLGN2	1486	506	373
+AT15	target	Gliosis-like	NLGN3	1486	143	124
+AT15	target	Gliosis-like	NOTCH1	1486	160	139
+AT15	target	Gliosis-like	NOTCH2	1486	1228	601
+AT15	target	Gliosis-like	NOTCH3	1486	269	191
+AT15	target	Gliosis-like	NRCAM	1486	36848	1329
+AT15	target	Gliosis-like	NRP1	1486	2573	649
+AT15	target	Gliosis-like	NRP2	1486	1197	419
+AT15	target	Gliosis-like	NRXN1	1486	4741	746
+AT15	target	Gliosis-like	NRXN2	1486	449	319
+AT15	target	Gliosis-like	NRXN3	1486	5583	690
+AT15	target	Gliosis-like	NT5E	1486	470	254
+AT15	target	Gliosis-like	OSMR	1486	2829	804
+AT15	target	Gliosis-like	PARD3	1486	3123	876
+AT15	target	Gliosis-like	PDE1C	1486	330	165
+AT15	target	Gliosis-like	PDGFRA	1486	584	242
+AT15	target	Gliosis-like	PILRA	1486	493	324
+AT15	target	Gliosis-like	PILRB	1486	1610	745
+AT15	target	Gliosis-like	PLAUR	1486	424	252
+AT15	target	Gliosis-like	PLD1	1486	254	168
+AT15	target	Gliosis-like	PLD2	1486	103	94
+AT15	target	Gliosis-like	PLXNA1	1486	436	319
+AT15	target	Gliosis-like	PLXNA2	1486	1638	602
+AT15	target	Gliosis-like	PLXNA3	1486	554	393
+AT15	target	Gliosis-like	PLXNA4	1486	4539	841
+AT15	target	Gliosis-like	PLXNB1	1486	338	251
+AT15	target	Gliosis-like	PLXNB2	1486	392	297
+AT15	target	Gliosis-like	PLXNC1	1486	161	133
+AT15	target	Gliosis-like	PLXND1	1486	424	288
+AT15	target	Gliosis-like	PODXL	1486	711	336
+AT15	target	Gliosis-like	PRLR	1486	152	94
+AT15	target	Gliosis-like	PTK7	1486	597	383
+AT15	target	Gliosis-like	PTPRA	1486	2659	935
+AT15	target	Gliosis-like	PTPRJ	1486	2064	686
+AT15	target	Gliosis-like	PTPRK	1486	1850	552
+AT15	target	Gliosis-like	PTPRS	1486	2683	951
+AT15	target	Gliosis-like	PTPRU	1486	147	115
+AT15	target	Gliosis-like	PTPRZ1	1486	9153	1012
+AT15	target	Gliosis-like	PVR	1486	143	116
+AT15	target	Gliosis-like	RACK1	1486	1491	750
+AT15	target	Gliosis-like	RAMP1	1486	785	360
+AT15	target	Gliosis-like	RHBDF2	1486	247	180
+AT15	target	Gliosis-like	RIPK1	1486	898	512
+AT15	target	Gliosis-like	ROBO1	1486	2489	696
+AT15	target	Gliosis-like	ROBO3	1486	330	260
+AT15	target	Gliosis-like	ROR1	1486	3537	728
+AT15	target	Gliosis-like	ROR2	1486	151	88
+AT15	target	Gliosis-like	RPSA	1486	955	558
+AT15	target	Gliosis-like	RXRA	1486	206	168
+AT15	target	Gliosis-like	RYK	1486	1292	649
+AT15	target	Gliosis-like	RYR2	1486	116	79
+AT15	target	Gliosis-like	S1PR3	1486	124	85
+AT15	target	Gliosis-like	SCARB1	1486	519	321
+AT15	target	Gliosis-like	SCN8A	1486	736	396
+AT15	target	Gliosis-like	SDC2	1486	333	197
+AT15	target	Gliosis-like	SDC3	1486	735	400
+AT15	target	Gliosis-like	SDC4	1486	458	271
+AT15	target	Gliosis-like	SEMA4C	1486	215	185
+AT15	target	Gliosis-like	SIRPA	1486	280	196
+AT15	target	Gliosis-like	SLC16A1	1486	1334	569
+AT15	target	Gliosis-like	SLC16A7	1486	403	231
+AT15	target	Gliosis-like	SLC1A5	1486	148	115
+AT15	target	Gliosis-like	SMAP1	1486	1425	657
+AT15	target	Gliosis-like	SORL1	1486	281	187
+AT15	target	Gliosis-like	SORT1	1486	1834	699
+AT15	target	Gliosis-like	STX1A	1486	201	172
+AT15	target	Gliosis-like	STX3	1486	237	170
+AT15	target	Gliosis-like	STX4	1486	413	302
+AT15	target	Gliosis-like	TFRC	1486	716	433
+AT15	target	Gliosis-like	TGFBR1	1486	373	250
+AT15	target	Gliosis-like	TGFBR2	1486	206	128
+AT15	target	Gliosis-like	TGFBR3	1486	370	233
+AT15	target	Gliosis-like	THY1	1486	203	155
+AT15	target	Gliosis-like	TNFRSF10B	1486	715	383
+AT15	target	Gliosis-like	TNFRSF12A	1486	1512	574
+AT15	target	Gliosis-like	TNFRSF14	1486	220	175
+AT15	target	Gliosis-like	TNFRSF19	1486	484	247
+AT15	target	Gliosis-like	TNFRSF1A	1486	825	492
+AT15	target	Gliosis-like	TNFRSF1B	1486	128	96
+AT15	target	Gliosis-like	TNFRSF21	1486	541	310
+AT15	target	Gliosis-like	TNFRSF25	1486	113	94
+AT15	target	Gliosis-like	TRADD	1486	133	123
+AT15	target	Gliosis-like	TRAF2	1486	142	120
+AT15	target	Gliosis-like	TRAF3	1486	866	448
+AT15	target	Gliosis-like	TREM1	1486	353	164
+AT15	target	Gliosis-like	TRPM2	1486	105	76
+AT15	target	Gliosis-like	TSHR	1486	101	82
+AT15	target	Gliosis-like	TSPAN12	1486	155	117
+AT15	target	Gliosis-like	TSPAN14	1486	294	222
+AT15	target	Gliosis-like	TSPAN17	1486	220	184
+AT15	target	Gliosis-like	TSPAN5	1486	1583	641
+AT15	target	Gliosis-like	TYRO3	1486	113	98
+AT15	target	Gliosis-like	UNC5B	1486	331	216
+AT15	target	Gliosis-like	VANGL2	1486	343	277
+AT15	target	Gliosis-like	VASN	1486	143	116
+AT15	target	Gliosis-like	VLDLR	1486	114	99
+AT15	target	Hypoxic 1	ABCA1	4074	6022	1703
+AT15	target	Hypoxic 1	ACKR3	4074	404	276
+AT15	target	Hypoxic 1	ADCY1	4074	985	612
+AT15	target	Hypoxic 1	ADCY8	4074	3535	979
+AT15	target	Hypoxic 1	ADCY9	4074	2798	1387
+AT15	target	Hypoxic 1	ADCYAP1R1	4074	442	311
+AT15	target	Hypoxic 1	ADGRV1	4074	3186	938
+AT15	target	Hypoxic 1	ADORA1	4074	526	389
+AT15	target	Hypoxic 1	ALK	4074	739	379
+AT15	target	Hypoxic 1	AMFR	4074	1947	1242
+AT15	target	Hypoxic 1	ANTXR1	4074	2884	1323
+AT15	target	Hypoxic 1	APLP2	4074	3533	1770
+AT15	target	Hypoxic 1	AR	4074	1159	611
+AT15	target	Hypoxic 1	ASGR1	4074	358	303
+AT15	target	Hypoxic 1	C1QBP	4074	1018	770
+AT15	target	Hypoxic 1	C5AR1	4074	317	245
+AT15	target	Hypoxic 1	CACNA1C	4074	4136	1232
+AT15	target	Hypoxic 1	CADM1	4074	12852	2427
+AT15	target	Hypoxic 1	CALCRL	4074	411	239
+AT15	target	Hypoxic 1	CAV1	4074	1139	441
+AT15	target	Hypoxic 1	CD44	4074	7169	1345
+AT15	target	Hypoxic 1	CD46	4074	3762	1812
+AT15	target	Hypoxic 1	CD47	4074	1872	1065
+AT15	target	Hypoxic 1	CD63	4074	3967	1624
+AT15	target	Hypoxic 1	CD74	4074	438	283
+AT15	target	Hypoxic 1	CD81	4074	3174	1632
+AT15	target	Hypoxic 1	CD82	4074	345	224
+AT15	target	Hypoxic 1	CD9	4074	1188	704
+AT15	target	Hypoxic 1	CD96	4074	680	341
+AT15	target	Hypoxic 1	CD99L2	4074	787	596
+AT15	target	Hypoxic 1	CDH11	4074	1962	794
+AT15	target	Hypoxic 1	CELSR2	4074	567	467
+AT15	target	Hypoxic 1	CELSR3	4074	538	424
+AT15	target	Hypoxic 1	CHL1	4074	10705	2159
+AT15	target	Hypoxic 1	CHRM3	4074	8272	1513
+AT15	target	Hypoxic 1	CLEC2D	4074	522	403
+AT15	target	Hypoxic 1	CNR1	4074	1475	669
+AT15	target	Hypoxic 1	CNTN1	4074	1452	513
+AT15	target	Hypoxic 1	CNTNAP1	4074	666	540
+AT15	target	Hypoxic 1	COLEC12	4074	365	218
+AT15	target	Hypoxic 1	CXADR	4074	2168	1101
+AT15	target	Hypoxic 1	DAG1	4074	1616	1040
+AT15	target	Hypoxic 1	DCBLD2	4074	3170	1246
+AT15	target	Hypoxic 1	DCC	4074	8017	1189
+AT15	target	Hypoxic 1	DPP4	4074	790	443
+AT15	target	Hypoxic 1	EDNRA	4074	415	252
+AT15	target	Hypoxic 1	EGFR	4074	3562	1190
+AT15	target	Hypoxic 1	EPHA4	4074	4582	1435
+AT15	target	Hypoxic 1	EPHA5	4074	462	243
+AT15	target	Hypoxic 1	EPHB1	4074	3499	1286
+AT15	target	Hypoxic 1	EPHB2	4074	3393	1538
+AT15	target	Hypoxic 1	ERAP1	4074	401	335
+AT15	target	Hypoxic 1	ERBB2	4074	457	377
+AT15	target	Hypoxic 1	ERBB4	4074	5210	922
+AT15	target	Hypoxic 1	ESR1	4074	530	317
+AT15	target	Hypoxic 1	F2R	4074	456	374
+AT15	target	Hypoxic 1	F3	4074	1201	565
+AT15	target	Hypoxic 1	FAS	4074	654	328
+AT15	target	Hypoxic 1	FGFR1	4074	6431	1975
+AT15	target	Hypoxic 1	FGFR2	4074	913	508
+AT15	target	Hypoxic 1	FZD3	4074	2572	1329
+AT15	target	Hypoxic 1	FZD6	4074	995	682
+AT15	target	Hypoxic 1	GLRA2	4074	1095	495
+AT15	target	Hypoxic 1	GP6	4074	335	284
+AT15	target	Hypoxic 1	GPC1	4074	1282	726
+AT15	target	Hypoxic 1	GPNMB	4074	768	431
+AT15	target	Hypoxic 1	GPR19	4074	324	270
+AT15	target	Hypoxic 1	GRIN2B	4074	2996	936
+AT15	target	Hypoxic 1	GRIN2D	4074	356	272
+AT15	target	Hypoxic 1	GRM5	4074	730	354
+AT15	target	Hypoxic 1	GRM7	4074	2342	609
+AT15	target	Hypoxic 1	HAVCR2	4074	2058	1095
+AT15	target	Hypoxic 1	IGF1R	4074	3745	1505
+AT15	target	Hypoxic 1	IGF2R	4074	3321	1606
+AT15	target	Hypoxic 1	IL13RA2	4074	269	231
+AT15	target	Hypoxic 1	IL17RC	4074	312	269
+AT15	target	Hypoxic 1	IL1R1	4074	741	306
+AT15	target	Hypoxic 1	IL1RAP	4074	1610	651
+AT15	target	Hypoxic 1	IL1RAPL1	4074	2222	680
+AT15	target	Hypoxic 1	IL6R	4074	448	307
+AT15	target	Hypoxic 1	IL6ST	4074	2755	1291
+AT15	target	Hypoxic 1	INSR	4074	2421	1314
+AT15	target	Hypoxic 1	ITGA2B	4074	404	316
+AT15	target	Hypoxic 1	ITGA3	4074	2410	844
+AT15	target	Hypoxic 1	ITGA5	4074	1175	529
+AT15	target	Hypoxic 1	ITGA6	4074	691	469
+AT15	target	Hypoxic 1	ITGA7	4074	1429	854
+AT15	target	Hypoxic 1	ITGA9	4074	926	579
+AT15	target	Hypoxic 1	ITGAV	4074	3426	1390
+AT15	target	Hypoxic 1	ITGB1	4074	2573	1353
+AT15	target	Hypoxic 1	ITGB4	4074	323	225
+AT15	target	Hypoxic 1	ITGB5	4074	527	381
+AT15	target	Hypoxic 1	ITGB8	4074	4706	1517
+AT15	target	Hypoxic 1	JMJD6	4074	1108	813
+AT15	target	Hypoxic 1	KCND2	4074	11868	1777
+AT15	target	Hypoxic 1	KCNQ1	4074	412	304
+AT15	target	Hypoxic 1	KCNQ3	4074	3909	1092
+AT15	target	Hypoxic 1	KCNQ5	4074	826	317
+AT15	target	Hypoxic 1	KLRD1	4074	1157	630
+AT15	target	Hypoxic 1	KREMEN1	4074	354	281
+AT15	target	Hypoxic 1	LAMP1	4074	3166	1563
+AT15	target	Hypoxic 1	LDLR	4074	581	355
+AT15	target	Hypoxic 1	LIFR	4074	3838	1416
+AT15	target	Hypoxic 1	LINGO1	4074	328	273
+AT15	target	Hypoxic 1	LPP	4074	9625	1996
+AT15	target	Hypoxic 1	LRP1	4074	2496	1426
+AT15	target	Hypoxic 1	LRP10	4074	543	427
+AT15	target	Hypoxic 1	LRP4	4074	927	585
+AT15	target	Hypoxic 1	LRP5	4074	690	548
+AT15	target	Hypoxic 1	LRP6	4074	3104	1573
+AT15	target	Hypoxic 1	LRP8	4074	1432	831
+AT15	target	Hypoxic 1	LRRC4	4074	382	326
+AT15	target	Hypoxic 1	LRRC4C	4074	5081	1285
+AT15	target	Hypoxic 1	MADCAM1	4074	331	260
+AT15	target	Hypoxic 1	MCAM	4074	422	312
+AT15	target	Hypoxic 1	MCFD2	4074	1626	1062
+AT15	target	Hypoxic 1	MERTK	4074	510	354
+AT15	target	Hypoxic 1	MET	4074	1080	472
+AT15	target	Hypoxic 1	MRC2	4074	2688	1219
+AT15	target	Hypoxic 1	MTTP	4074	404	309
+AT15	target	Hypoxic 1	NCAM2	4074	5212	1206
+AT15	target	Hypoxic 1	NCSTN	4074	607	499
+AT15	target	Hypoxic 1	NECTIN1	4074	771	517
+AT15	target	Hypoxic 1	NECTIN2	4074	469	338
+AT15	target	Hypoxic 1	NGFR	4074	356	265
+AT15	target	Hypoxic 1	NLGN1	4074	22187	2353
+AT15	target	Hypoxic 1	NLGN2	4074	1230	879
+AT15	target	Hypoxic 1	NLGN3	4074	454	368
+AT15	target	Hypoxic 1	NOTCH1	4074	375	279
+AT15	target	Hypoxic 1	NOTCH2	4074	1903	1022
+AT15	target	Hypoxic 1	NOTCH3	4074	286	235
+AT15	target	Hypoxic 1	NRCAM	4074	34257	2864
+AT15	target	Hypoxic 1	NRP1	4074	2832	1074
+AT15	target	Hypoxic 1	NRP2	4074	1877	790
+AT15	target	Hypoxic 1	NRXN1	4074	23708	2433
+AT15	target	Hypoxic 1	NRXN2	4074	1931	1136
+AT15	target	Hypoxic 1	NRXN3	4074	17932	1977
+AT15	target	Hypoxic 1	NT5E	4074	442	293
+AT15	target	Hypoxic 1	OSMR	4074	2337	935
+AT15	target	Hypoxic 1	PARD3	4074	6071	1914
+AT15	target	Hypoxic 1	PDE1C	4074	718	365
+AT15	target	Hypoxic 1	PDGFRA	4074	1174	582
+AT15	target	Hypoxic 1	PILRA	4074	1723	992
+AT15	target	Hypoxic 1	PILRB	4074	2856	1581
+AT15	target	Hypoxic 1	PLAUR	4074	355	254
+AT15	target	Hypoxic 1	PLXNA1	4074	831	647
+AT15	target	Hypoxic 1	PLXNA2	4074	4802	1227
+AT15	target	Hypoxic 1	PLXNA3	4074	1166	887
+AT15	target	Hypoxic 1	PLXNA4	4074	10380	1967
+AT15	target	Hypoxic 1	PLXNB1	4074	575	484
+AT15	target	Hypoxic 1	PLXNB2	4074	652	539
+AT15	target	Hypoxic 1	PLXNC1	4074	438	323
+AT15	target	Hypoxic 1	PLXND1	4074	413	300
+AT15	target	Hypoxic 1	PODXL	4074	824	560
+AT15	target	Hypoxic 1	PRLR	4074	557	301
+AT15	target	Hypoxic 1	PTK7	4074	1371	833
+AT15	target	Hypoxic 1	PTPRA	4074	6917	2514
+AT15	target	Hypoxic 1	PTPRJ	4074	3852	1523
+AT15	target	Hypoxic 1	PTPRK	4074	2599	959
+AT15	target	Hypoxic 1	PTPRS	4074	8778	2482
+AT15	target	Hypoxic 1	PTPRZ1	4074	12586	1972
+AT15	target	Hypoxic 1	PVR	4074	224	209
+AT15	target	Hypoxic 1	RACK1	4074	4205	1994
+AT15	target	Hypoxic 1	RAMP1	4074	1107	605
+AT15	target	Hypoxic 1	RIPK1	4074	1285	856
+AT15	target	Hypoxic 1	ROBO1	4074	4091	1242
+AT15	target	Hypoxic 1	ROBO3	4074	354	304
+AT15	target	Hypoxic 1	ROR1	4074	4019	1079
+AT15	target	Hypoxic 1	ROR2	4074	522	306
+AT15	target	Hypoxic 1	RPSA	4074	3440	1770
+AT15	target	Hypoxic 1	RXRA	4074	638	486
+AT15	target	Hypoxic 1	RYK	4074	3949	1841
+AT15	target	Hypoxic 1	RYR1	4074	295	234
+AT15	target	Hypoxic 1	RYR2	4074	347	219
+AT15	target	Hypoxic 1	SCARB1	4074	1752	894
+AT15	target	Hypoxic 1	SCN8A	4074	2099	1128
+AT15	target	Hypoxic 1	SDC2	4074	951	528
+AT15	target	Hypoxic 1	SDC3	4074	1636	920
+AT15	target	Hypoxic 1	SDC4	4074	458	262
+AT15	target	Hypoxic 1	SEMA4C	4074	523	456
+AT15	target	Hypoxic 1	SIRPA	4074	387	293
+AT15	target	Hypoxic 1	SLC16A1	4074	4099	1656
+AT15	target	Hypoxic 1	SLC16A7	4074	599	402
+AT15	target	Hypoxic 1	SMAP1	4074	3697	1740
+AT15	target	Hypoxic 1	SORL1	4074	954	643
+AT15	target	Hypoxic 1	SORT1	4074	3556	1550
+AT15	target	Hypoxic 1	STX1A	4074	706	573
+AT15	target	Hypoxic 1	STX3	4074	936	628
+AT15	target	Hypoxic 1	STX4	4074	913	698
+AT15	target	Hypoxic 1	TFRC	4074	2387	1335
+AT15	target	Hypoxic 1	TGFBR3	4074	1015	553
+AT15	target	Hypoxic 1	THY1	4074	493	374
+AT15	target	Hypoxic 1	TNFRSF10B	4074	1182	618
+AT15	target	Hypoxic 1	TNFRSF12A	4074	1568	789
+AT15	target	Hypoxic 1	TNFRSF19	4074	1013	544
+AT15	target	Hypoxic 1	TNFRSF1A	4074	935	596
+AT15	target	Hypoxic 1	TNFRSF21	4074	840	533
+AT15	target	Hypoxic 1	TRAF2	4074	382	335
+AT15	target	Hypoxic 1	TRAF3	4074	1563	842
+AT15	target	Hypoxic 1	TSPAN12	4074	500	348
+AT15	target	Hypoxic 1	TSPAN14	4074	744	566
+AT15	target	Hypoxic 1	TSPAN17	4074	385	331
+AT15	target	Hypoxic 1	TSPAN5	4074	6388	1918
+AT15	target	Hypoxic 1	TYRO3	4074	290	241
+AT15	target	Hypoxic 1	UNC5B	4074	682	414
+AT15	target	Hypoxic 1	VANGL2	4074	959	706
+AT15	target	Hypoxic 1	VLDLR	4074	313	263

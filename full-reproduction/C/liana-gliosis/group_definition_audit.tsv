@@ -1,0 +1,59 @@
+donor	role	state	in_published_table	in_public_script
+AT4	source	Angiogenic TAMs	True	True
+AT4	source	Naïve T cells	True	True
+AT4	source	Stress-response TAMs	True	True
+AT4	source	T reg	True	True
+AT4	target	AC-gliosis-like 1	True	True
+AT4	target	Gliosis-like	True	True
+AT4	target	Hypoxic 1	True	True
+AT4	target	Proliferative nIPC-like	True	True
+AT5	source	Angiogenic TAMs	True	True
+AT5	source	Naïve T cells	True	True
+AT5	source	Stress-response TAMs	True	True
+AT5	source	T reg	True	True
+AT5	target	AC progenitor-like 3	True	True
+AT5	target	AC progenitor-like 4	True	True
+AT5	target	AC-gliosis-like 1	True	True
+AT5	target	AC-gliosis-like 2	True	True
+AT5	target	AC-gliosis-like 3	True	True
+AT5	target	Gliosis-like	True	True
+AT5	target	Hypoxic 1	True	True
+AT5	target	Hypoxic 2	True	True
+AT6	source	Angiogenic TAMs	True	True
+AT6	source	Naïve T cells	True	True
+AT6	source	Stress-response TAMs	True	True
+AT6	source	T reg	True	True
+AT6	target	AC-gliosis-like 1	True	True
+AT6	target	AC-gliosis-like 2	True	True
+AT6	target	Gliosis-like	True	True
+AT6	target	Hypoxic 1	True	True
+AT10	source	Angiogenic TAMs	True	True
+AT10	source	Naïve T cells	True	True
+AT10	source	Stress-response TAMs	True	True
+AT10	source	T reg	True	True
+AT10	target	AC-gliosis-like 1	True	True
+AT10	target	Gliosis-like	True	True
+AT10	target	Hypoxic 1	True	True
+AT10	target	Hypoxic 2	True	True
+AT12	source	Angiogenic TAMs	True	True
+AT12	source	Naïve T cells	True	True
+AT12	source	Stress-response TAMs	True	True
+AT12	source	T reg	True	True
+AT12	target	AC-gliosis-like 1	True	True
+AT12	target	Gliosis-like	True	True
+AT12	target	Hypoxic 1	True	True
+AT12	target	OPC-like 1	True	True
+AT14	source	Angiogenic TAMs	True	True
+AT14	source	Naïve T cells	True	True
+AT14	source	Stress-response TAMs	True	True
+AT14	source	T reg	True	True
+AT14	target	AC-gliosis-like 1	True	True
+AT14	target	Gliosis-like	True	True
+AT14	target	Hypoxic 1	True	True
+AT15	source	Angiogenic TAMs	True	True
+AT15	source	Naïve T cells	True	True
+AT15	source	Stress-response TAMs	True	True
+AT15	source	T reg	True	True
+AT15	target	AC-gliosis-like 1	True	True
+AT15	target	Gliosis-like	True	True
+AT15	target	Hypoxic 1	True	True
